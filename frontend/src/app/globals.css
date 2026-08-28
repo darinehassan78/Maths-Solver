@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "katex/dist/katex.min.css";
+
+html,
+body {
+  background-color: #f7f8fb;
+}
+
+/* ---- Maths Notes Creator visual system ----
+   Notebook/sticky-note/highlighter aesthetic, scoped under .notes-page so
+   it never leaks into the Maths Tutor's own styling. */
+
+.notes-page {
+  background-color: theme("colors.notes.paper");
+  background-image:
+    linear-gradient(theme("colors.notes.blue" / 12%) 1px, transparent 1px),
+    linear-gradient(90deg, theme("colors.notes.blue" / 12%) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.notes-heading {
+  font-family: var(--font-hand), cursive;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+/* Sticky-note card: slight rotation + soft shadow + a "peel" corner. */
+.sticky-note {
+  position: relative;
+  border-radius: 0.5rem;
+  box-shadow: 0 6px 16px -4px rgb(0 0 0 / 0.18), 0 2px 4px -2px rgb(0 0 0 / 0.12);
+}
+
+.sticky-note::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 18px;
+  height: 18px;
+  background: linear-gradient(135deg, transparent 50%, rgb(0 0 0 / 0.12) 50%);
+  border-bottom-right-radius: 0.5rem;
+}
+
+.tilt-left {
+  transform: rotate(-1.5deg);
+}
+.tilt-right {
+  transform: rotate(1.5deg);
+}
+
+/* Highlighter effect behind a formula/keyword — a rough marker stroke,
+   not a perfect rectangle, drawn with a skewed pseudo-element so it never
+   interferes with the KaTeX markup it sits behind. */
+.highlight-box {
+  position: relative;
+  display: inline-block;
+}
+.highlight-box::before {
+  content: "";
+  position: absolute;
+  inset: -0.15em -0.4em;
+  background: theme("colors.notes.yellow" / 55%);
+  transform: skewX(-4deg) rotate(-0.4deg);
+  border-radius: 0.35em 0.6em 0.4em 0.55em / 0.6em 0.35em 0.55em 0.4em;
+  z-index: 0;
+}
+.highlight-box > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Marker-style bold underline used under key terms in headings. */
+.marker-underline {
+  position: relative;
+  display: inline-block;
+}
+.marker-underline::after {
+  content: "";
+  position: absolute;
+  left: -0.1em;
+  right: -0.1em;
+  bottom: -0.12em;
+  height: 0.28em;
+  background: currentColor;
+  opacity: 0.35;
+  border-radius: 999px;
+}
+
+@page {
+  margin: 14mm 12mm;
+}
+
+@media print {
+  /* Chrome/Edge/Firefox all default to stripping background-color and
+     background-image on print (the "Background graphics" checkbox is
+     usually OFF by default) — without this, every sticky-note colour and
+     the highlighter effect renders as plain white, which is the actual
+     cause of a printed page looking black-and-white even though the
+     on-screen CSS never removed any colour. This forces the browser to
+     honour authored backgrounds regardless of that toggle's default. */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+
+  html,
+  body {
+    background-color: white;
+  }
+
+  .notes-page {
+    background-image: none;
+    background-color: white;
+  }
+
+  .print-hide {
+    display: none !important;
+  }
+  .print-show {
+    display: block !important;
+  }
+
+  .sticky-note {
+    box-shadow: none;
+    border: 1px solid rgb(0 0 0 / 0.15);
+    transform: none !important;
+  }
+  /* The corner "peel" shadow reads as a smudge on paper; drop it. */
+  .sticky-note::after {
+    display: none;
+  }
+
+  .avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid; /* legacy alias for engines without break-inside support */
+  }
+}

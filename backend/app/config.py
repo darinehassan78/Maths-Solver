@@ -1,0 +1,77 @@
+from functools import lru_cache
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+
+class Settings(BaseSettings):
+    model_config = SettingsConfigDict(env_file=".env", extra="ignore")
+
+    # LLM providers — default is Gemini: Google AI Studio issues a free API
+    # key with no card required, and it covers text, vision, and (partially)
+    # grounded search, so a zero-cost setup needs only ONE key.
+    llm_provider: str = "gemini"
+
+    # NOTE: flagship "-flash" models (e.g. gemini-3.6-flash) carry a very
+    # low free-tier daily cap (observed: 20 requests/day) — one "Solve"
+    # click alone costs ~4 calls (classify, solve, verify-extraction,
+    # verify), so that cap exhausts almost immediately. The "-flash-lite"
+    # tier has a much more usable free daily quota, at some cost to raw
+    # reasoning strength (offset here by the verification pipeline). Swap
+    # to a flagship model if you add billing.
+    gemini_api_key: str = ""
+    gemini_solver_model: str = "gemini-flash-lite-latest"
+    gemini_verifier_model: str = "gemini-flash-lite-latest"
+    gemini_vision_model: str = "gemini-flash-lite-latest"
+    gemini_research_model: str = "gemini-flash-lite-latest"
+    # Maths Notes Creator agent (see app/agents/notes_agent.py) — separate
+    # role/model slot so it can be tuned independently of the solver, e.g.
+    # a stronger model for content quality once billing is added, without
+    # touching the Maths Tutor's own configuration.
+    gemini_notes_model: str = "gemini-flash-lite-latest"
+
+    anthropic_api_key: str = ""
+    anthropic_solver_model: str = "claude-sonnet-5"
+    anthropic_verifier_model: str = "claude-sonnet-5"
+    anthropic_vision_model: str = "claude-sonnet-5"
+    anthropic_research_model: str = "claude-sonnet-5"
+    anthropic_notes_model: str = "claude-sonnet-5"
+
+    openai_api_key: str = ""
+    openai_solver_model: str = "gpt-4o"
+    openai_vision_model: str = "gpt-4o"
+    openai_notes_model: str = "gpt-4o"
+
+    # Embeddings — default matches llm_provider so one free Gemini key
+    # covers the whole stack. gemini-embedding-001 natively outputs 3072-dim
+    # vectors but is requested truncated to EMBEDDING_DIM (see
+    # GeminiEmbeddingProvider); if you switch to openai/voyage, update
+    # EMBEDDING_DIM to match (1536 for OpenAI text-embedding-3-small) and
+    # re-run app.db.init_db.
+    embeddings_provider: str = "gemini"
+    gemini_embeddings_model: str = "models/gemini-embedding-001"
+    openai_embeddings_model: str = "text-embedding-3-small"
+    voyage_api_key: str = ""
+    voyage_embeddings_model: str = "voyage-3"
+    embedding_dim: int = 768
+
+    # Database — defaults to a local SQLite file so the app runs with zero
+    # external services. Point this at Postgres (e.g. a Supabase connection
+    # string) for production/multi-instance use; nothing else in the code
+    # needs to change (see app/db/session.py, app/db/init_db.py).
+    database_url: str = "sqlite:///./maths_tutor.db"
+
+    # App behaviour
+    environment: str = "development"
+    cors_origins: str = "http://localhost:3000"
+    max_verification_revisions: int = 2
+    knowledge_retrieval_top_k: int = 5
+    knowledge_min_similarity: float = 0.72
+    research_max_sources: int = 4
+
+    @property
+    def cors_origin_list(self) -> list[str]:
+        return [o.strip() for o in self.cors_origins.split(",") if o.strip()]
+
+
+@lru_cache
+def get_settings() -> Settings:
+    return Settings()
