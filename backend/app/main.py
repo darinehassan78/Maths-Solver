@@ -7,6 +7,8 @@ from fastapi.staticfiles import StaticFiles
 
 from app.api.routes import (
     assessments,
+    auth,
+    billing,
     health,
     meta,
     notes,
@@ -43,6 +45,8 @@ app.add_middleware(
 
 app.include_router(health.router)
 app.include_router(meta.router)
+app.include_router(auth.router)
+app.include_router(billing.router)
 app.include_router(settings_routes.router)
 app.include_router(solve.router)
 app.include_router(upload.router)

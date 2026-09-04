@@ -1,7 +1,9 @@
-from fastapi import APIRouter
+from fastapi import APIRouter, Depends
 from pydantic import BaseModel
 
+from app.auth.dependencies import get_current_user_optional
 from app.config import get_settings
+from app.db.models import User
 from app.user_settings import get_user_gemini_api_key, set_user_gemini_api_key
 
 router = APIRouter(prefix="/api/settings", tags=["settings"])
@@ -12,12 +14,14 @@ class ApiKeyPayload(BaseModel):
 
 
 @router.get("/status")
-def get_status():
+def get_status(user: User | None = Depends(get_current_user_optional)):
     """Lets the frontend decide whether to show the "enter your API key"
-    setup screen before letting anyone use Logic or Newton.
+    setup screen before letting anyone use Logic or Newton. A signed-in
+    user's own saved key (see app/api/routes/auth.py) counts too, so logging
+    in on a new device skips this screen instead of asking again.
     """
     settings = get_settings()
-    has_key = bool(get_user_gemini_api_key() or settings.gemini_api_key)
+    has_key = bool((user and user.gemini_api_key) or get_user_gemini_api_key() or settings.gemini_api_key)
     return {"has_api_key": has_key}
 
 

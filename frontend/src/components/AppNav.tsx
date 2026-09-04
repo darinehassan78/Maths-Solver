@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useAuth } from "@/components/AuthProvider";
 
 // Shared entry point for switching between the app's features: Logic
 // (the Maths Tutor — solves a question), Newton (the Maths Notes
@@ -11,10 +12,12 @@ import { usePathname } from "next/navigation";
 // on every route without touching any of the other features' own pages.
 export default function AppNav() {
   const pathname = usePathname();
+  const { user } = useAuth();
   const isNotes = pathname?.startsWith("/notes");
   const isAssessments = pathname?.startsWith("/assessments");
   const isTutor = pathname?.startsWith("/tutor");
-  const isLogic = !isNotes && !isAssessments && !isTutor;
+  const isAccount = pathname?.startsWith("/account") || pathname?.startsWith("/login") || pathname?.startsWith("/signup");
+  const isLogic = !isNotes && !isAssessments && !isTutor && !isAccount;
 
   return (
     <nav className="mx-auto flex max-w-3xl flex-wrap items-center gap-2 px-4 pt-6 print:hidden">
@@ -53,6 +56,22 @@ export default function AppNav() {
         }`}
       >
         Ada <span className="font-normal opacity-80">· Tutor</span>
+      </Link>
+      <Link
+        href={user ? "/account" : "/login"}
+        title={user ? "Your account" : "Log in / sign up"}
+        className={`ml-auto rounded-full px-4 py-2 text-sm font-semibold transition ${
+          isAccount ? "bg-slate-900 text-white" : "bg-white text-slate-600 hover:bg-slate-100"
+        }`}
+      >
+        {user ? (
+          <>
+            Account
+            {user.has_active_subscription && <span className="ml-1 opacity-80">· Premium</span>}
+          </>
+        ) : (
+          "Log in"
+        )}
       </Link>
     </nav>
   );

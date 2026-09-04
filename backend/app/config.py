@@ -93,6 +93,32 @@ class Settings(BaseSettings):
     knowledge_min_similarity: float = 0.72
     research_max_sources: int = 4
 
+    # Accounts (app/auth/*) — JWT bearer tokens, not cookies, since the
+    # frontend and backend run on different ports/origins in dev and the
+    # .exe build. CHANGE jwt_secret_key for any real deployment: the
+    # placeholder default is fine for local dev only (tokens signed with it
+    # are forgeable by anyone who reads this file).
+    jwt_secret_key: str = "dev-only-insecure-secret-change-me"
+    jwt_algorithm: str = "HS256"
+    jwt_expire_minutes: int = 60 * 24 * 14  # 14 days
+
+    # Stripe billing (app/billing/*) — premium subscription unlocks features
+    # like Ada's talking-video avatar. Students still bring their own Gemini
+    # key for solving/notes/tutoring either way (see app/auth/dependencies.py
+    # + app/providers/factory.py) — this subscription is not about covering
+    # anyone's AI usage costs, only about premium extras.
+    stripe_secret_key: str = ""
+    stripe_publishable_key: str = ""
+    # Set from the Stripe Dashboard (or `stripe listen --print-secret`)
+    # webhook endpoint for POST /api/billing/webhook — without this,
+    # incoming webhook events are rejected rather than trusted unverified.
+    stripe_webhook_secret: str = ""
+    stripe_price_lookup_key: str = "premium_monthly"
+    stripe_price_amount_cents: int = 3000
+    # Where Stripe Checkout/Portal send the browser back to after
+    # payment/management — the Next.js dev server or the exe's own origin.
+    frontend_url: str = "http://localhost:3000"
+
     @property
     def cors_origin_list(self) -> list[str]:
         return [o.strip() for o in self.cors_origins.split(",") if o.strip()]

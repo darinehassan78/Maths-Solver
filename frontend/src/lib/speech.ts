@@ -153,14 +153,22 @@ export async function speak(text: string, options: SpeakOptions = {}): Promise<v
 // must fall back to the existing audio-only speak() above on ANY failure,
 // same modularity rule as voice.
 export async function fetchTalkingVideo(text: string, signal?: AbortSignal): Promise<Blob> {
-  const { API_BASE } = await import("./api");
+  const { API_BASE, authHeader } = await import("./api");
   const res = await fetch(`${API_BASE}/api/tutor/talking-video`, {
     method: "POST",
-    headers: { "Content-Type": "application/json" },
+    headers: { "Content-Type": "application/json", ...authHeader() },
     body: JSON.stringify({ text }),
     signal,
   });
-  if (!res.ok) throw new Error(`Talking video unavailable (${res.status})`);
+  // 401/402 mean "sign in" / "subscribe" — a premium gate (see
+  // app/api/routes/tutor.py), not a real outage, but this still throws so
+  // the caller's existing any-failure fallback to audio-only kicks in the
+  // same way it would for a genuine service outage.
+  if (!res.ok) {
+    if (res.status === 401) throw new Error("Sign in to use the talking-video avatar");
+    if (res.status === 402) throw new Error("Talking-video avatar is a premium feature");
+    throw new Error(`Talking video unavailable (${res.status})`);
+  }
   return res.blob();
 }
 

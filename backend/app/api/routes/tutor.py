@@ -2,7 +2,9 @@ import httpx
 from fastapi import APIRouter, Depends, HTTPException, Response
 from sqlalchemy.orm import Session
 
+from app.auth.dependencies import get_current_user_optional, get_current_user_required
 from app.config import get_settings
+from app.db.models import User
 from app.db.session import get_db
 from app.providers.elevenlabs_provider import synthesize_speech
 from app.schemas.tutor import (
@@ -31,7 +33,9 @@ def get_greeting():
 
 
 @router.post("/message", response_model=TutorMessageResponse)
-async def send_message(request: TutorMessageRequest, db: Session = Depends(get_db)):
+async def send_message(
+    request: TutorMessageRequest, db: Session = Depends(get_db), _user=Depends(get_current_user_optional)
+):
     if request.turn_intent == "new_problem" and not request.student_message and not request.image:
         raise HTTPException(400, "Provide a question in student_message and/or an image.")
     if request.turn_intent == "teach_topic" and not request.notes_slug and not (request.topic and request.subtopic):
@@ -59,7 +63,7 @@ async def synthesize(request: TutorSpeechRequest):
 
 
 @router.post("/talking-video")
-async def synthesize_talking_video(request: TutorSpeechRequest):
+async def synthesize_talking_video(request: TutorSpeechRequest, user: User = Depends(get_current_user_required)):
     """Ada's optional talking-head video: synthesizes her voice (same path as
     /speech), then hands that audio to the isolated Wav2Lip microservice
     (backend/lipsync/service.py, its own process/venv) to lip-sync it onto
@@ -68,7 +72,13 @@ async def synthesize_talking_video(request: TutorSpeechRequest):
     the default per-turn path. Any failure (service not running, missing
     checkpoint, timeout) surfaces as a plain error; the frontend falls back
     to the existing audio-only avatar, which must keep working regardless.
+
+    Premium-gated (see app/billing/*): requires a signed-in account with an
+    active subscription, checked fresh from the DB on every call rather than
+    trusted from a token, so a cancelled subscription takes effect immediately.
     """
+    if not user.has_active_subscription:
+        raise HTTPException(402, "The talking-video avatar is a premium feature — subscribe to unlock it.")
     settings = get_settings()
     try:
         audio = await synthesize_speech(to_speakable(request.text))

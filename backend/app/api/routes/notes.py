@@ -1,5 +1,6 @@
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, Depends, HTTPException
 
+from app.auth.dependencies import get_current_user_optional
 from app.content.algebraic_fractions import ALGEBRAIC_FRACTIONS
 from app.content.algebraic_proof import ALGEBRAIC_PROOF
 from app.content.arithmetic_sequences import ARITHMETIC_SEQUENCES
@@ -193,7 +194,7 @@ def get_methods_guide(slug: str):
 
 
 @router.post("/generate", response_model=NoteContent)
-async def generate_notes(request: NotesRequest):
+async def generate_notes(request: NotesRequest, _user=Depends(get_current_user_optional)):
     """Live generation path for the Maths Notes Creator agent (generate ->
     verify -> revise, see services/notes_service.py). Used to produce new
     topics for review before they're frozen into app/content/ like the

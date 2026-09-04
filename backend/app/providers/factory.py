@@ -1,6 +1,7 @@
 from functools import lru_cache
 from enum import Enum
 
+from app.auth.context import current_user_var
 from app.config import get_settings
 from app.providers.anthropic_provider import AnthropicProvider
 from app.providers.base import LLMProvider
@@ -67,11 +68,17 @@ def get_llm_provider(role: AgentRole) -> LLMProvider:
     model_field = _MODEL_FIELD_BY_ROLE[provider_name][role]
     model = getattr(settings, model_field)
     if provider_name == "gemini":
-        # A key saved through the Settings UI (see app/user_settings.py) wins
-        # over `.env` — that's how the standalone .exe build gets a key
-        # without anyone editing files, while `.env` still works unchanged
+        # Preference order: a signed-in student's own key on their account
+        # (set via PUT /api/auth/me/api-key — see app/auth/context.py for how
+        # it gets here without threading a `user` param through every
+        # service function) > a key saved through the local Settings UI (see
+        # app/user_settings.py, the no-account/.exe flow) > `.env`'s own key
         # for local development.
-        api_key = get_user_gemini_api_key() or settings.gemini_api_key
+        user = current_user_var.get()
+        if user is not None and user.gemini_api_key:
+            api_key = user.gemini_api_key
+        else:
+            api_key = get_user_gemini_api_key() or settings.gemini_api_key
     elif provider_name == "anthropic":
         api_key = settings.anthropic_api_key
     else:

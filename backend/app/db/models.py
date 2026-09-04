@@ -13,6 +13,37 @@ def _uuid() -> str:
     return str(uuid.uuid4())
 
 
+class User(Base):
+    """An account, added so a student's own Gemini key and premium status
+    follow them across devices instead of living only in a single install's
+    local settings file (see app/user_settings.py, which is still used for
+    the anonymous/no-account flow — accounts are additive, not a replacement).
+    """
+
+    __tablename__ = "users"
+
+    id: Mapped[str] = mapped_column(String, primary_key=True, default=_uuid)
+    email: Mapped[str] = mapped_column(String, unique=True, index=True)
+    hashed_password: Mapped[str] = mapped_column(String)
+    created_at: Mapped[datetime.datetime] = mapped_column(DateTime, default=datetime.datetime.utcnow)
+
+    # The student's own free Gemini key, entered once and remembered on
+    # their account — see app/auth/context.py + app/providers/factory.py for
+    # how this is preferred over the local-file/`.env` fallback when logged in.
+    gemini_api_key: Mapped[str] = mapped_column(String, nullable=True)
+
+    # Stripe subscription state (app/billing/stripe_service.py keeps this in
+    # sync via webhook events — never trust client input for these fields).
+    stripe_customer_id: Mapped[str] = mapped_column(String, nullable=True, index=True)
+    stripe_subscription_id: Mapped[str] = mapped_column(String, nullable=True)
+    subscription_status: Mapped[str] = mapped_column(String, default="none")  # none|active|past_due|canceled
+    subscription_current_period_end: Mapped[datetime.datetime] = mapped_column(DateTime, nullable=True)
+
+    @property
+    def has_active_subscription(self) -> bool:
+        return self.subscription_status in ("active", "trialing")
+
+
 class KnowledgeChunk(Base):
     """A single stored, structured note produced by the research agent.
     Schema mirrors spec section 5: every fact carries its provenance and a

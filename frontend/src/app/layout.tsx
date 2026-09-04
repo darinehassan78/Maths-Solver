@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Kalam } from "next/font/google";
 import AppNav from "@/components/AppNav";
 import ApiKeyGate from "@/components/ApiKeyGate";
+import { AuthProvider } from "@/components/AuthProvider";
 import "./globals.css";
 
 // Handwritten/marker display font for the Maths Notes Creator's headings —
@@ -24,10 +25,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={kalam.variable}>
       <body className="min-h-screen text-slate-900 antialiased">
-        <ApiKeyGate>
-          <AppNav />
-          {children}
-        </ApiKeyGate>
+        <AuthProvider>
+          <ApiKeyGate>
+            <AppNav />
+            {children}
+          </ApiKeyGate>
+        </AuthProvider>
       </body>
     </html>
   );

@@ -22,10 +22,25 @@ class ApiError extends Error {
   }
 }
 
+// Attaches a signed-in student's token (see lib/authApi.ts) to every request
+// when one's saved, so the backend can prefer their own account's Gemini key
+// (app/auth/context.py + app/providers/factory.py) and gate premium features
+// — reading localStorage directly here (rather than importing authApi, which
+// would create a cycle) keeps this the one place every request flows through.
+// Exported because lib/speech.ts's fetchTalkingVideo() calls fetch() directly
+// (it needs a Blob response, which the shared `request()` JSON helper below
+// doesn't support) and still needs this same header to reach a gated,
+// premium-only endpoint.
+export function authHeader(): Record<string, string> {
+  if (typeof window === "undefined") return {};
+  const token = window.localStorage.getItem("ai_maths_tutor_token");
+  return token ? { Authorization: `Bearer ${token}` } : {};
+}
+
 export async function request<T>(path: string, options?: RequestInit): Promise<T> {
   const res = await fetch(`${API_BASE}${path}`, {
     ...options,
-    headers: { "Content-Type": "application/json", ...(options?.headers ?? {}) },
+    headers: { "Content-Type": "application/json", ...authHeader(), ...(options?.headers ?? {}) },
   });
   if (!res.ok) {
     const body = await res.text();
