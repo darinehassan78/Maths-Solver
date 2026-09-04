@@ -1,5 +1,5 @@
 import { request } from "./api";
-import type { AvailableTopics, NoteContent, NotesRequest } from "./notesTypes";
+import type { AvailableTopics, MethodsGuideContent, NoteContent, NotesRequest } from "./notesTypes";
 
 export function fetchAvailableNoteTopics(): Promise<AvailableTopics> {
   return request<AvailableTopics>("/api/notes/available");
@@ -7,6 +7,10 @@ export function fetchAvailableNoteTopics(): Promise<AvailableTopics> {
 
 export function fetchSampleNotes(slug: string): Promise<NoteContent> {
   return request<NoteContent>(`/api/notes/sample/${slug}`);
+}
+
+export function fetchMethodsGuide(slug: string): Promise<MethodsGuideContent> {
+  return request<MethodsGuideContent>(`/api/notes/methods-guide/${slug}`);
 }
 
 export function generateNotes(payload: NotesRequest): Promise<NoteContent> {

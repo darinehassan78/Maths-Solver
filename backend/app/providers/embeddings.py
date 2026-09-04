@@ -2,6 +2,7 @@ from abc import ABC, abstractmethod
 from functools import lru_cache
 
 from app.config import get_settings
+from app.user_settings import get_user_gemini_api_key
 
 
 class EmbeddingProvider(ABC):
@@ -67,14 +68,25 @@ class GeminiEmbeddingProvider(EmbeddingProvider):
 
 
 @lru_cache
+def _build_embedding_provider(provider_name: str, api_key: str) -> EmbeddingProvider:
+    settings = get_settings()
+    if provider_name == "openai":
+        return OpenAIEmbeddingProvider(api_key, settings.openai_embeddings_model)
+    if provider_name == "voyage":
+        return VoyageEmbeddingProvider(api_key, settings.voyage_embeddings_model)
+    if provider_name == "gemini":
+        return GeminiEmbeddingProvider(api_key, settings.gemini_embeddings_model, settings.embedding_dim)
+    raise ValueError(f"Unknown EMBEDDINGS_PROVIDER: {provider_name!r}")
+
+
 def get_embedding_provider() -> EmbeddingProvider:
     settings = get_settings()
-    if settings.embeddings_provider == "openai":
-        return OpenAIEmbeddingProvider(settings.openai_api_key, settings.openai_embeddings_model)
-    if settings.embeddings_provider == "voyage":
-        return VoyageEmbeddingProvider(settings.voyage_api_key, settings.voyage_embeddings_model)
-    if settings.embeddings_provider == "gemini":
-        return GeminiEmbeddingProvider(
-            settings.gemini_api_key, settings.gemini_embeddings_model, settings.embedding_dim
-        )
-    raise ValueError(f"Unknown EMBEDDINGS_PROVIDER: {settings.embeddings_provider!r}")
+    provider_name = settings.embeddings_provider
+    if provider_name == "gemini":
+        # Same user-supplied-key override as app/providers/factory.py.
+        api_key = get_user_gemini_api_key() or settings.gemini_api_key
+    elif provider_name == "voyage":
+        api_key = settings.voyage_api_key
+    else:
+        api_key = settings.openai_api_key
+    return _build_embedding_provider(provider_name, api_key)

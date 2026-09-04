@@ -1,6 +1,7 @@
 import MathRenderer from "@/components/MathRenderer";
 import type { NoteContent } from "@/lib/notesTypes";
 import { ArrowDoodle, SparkDoodle, StarDoodle } from "./Doodle";
+import AreaModelGrid from "./AreaModelGrid";
 import CommonMistakeBanner from "./CommonMistakeBanner";
 import CurriculumBadgeRow from "./CurriculumBadgeRow";
 import ExamTipCard from "./ExamTipCard";
@@ -23,7 +24,7 @@ export default function NotesPageTemplate({ content }: { content: NoteContent })
         <header className="flex flex-col gap-3 print:break-inside-avoid">
           <div className="flex items-center gap-2 text-notes-magenta">
             <StarDoodle className="h-6 w-6" />
-            <span className="text-xs font-bold uppercase tracking-widest">Study notes</span>
+            <span className="text-xs font-bold uppercase tracking-widest">Study notes by Newton</span>
           </div>
           <h1 className="notes-heading text-4xl text-notes-ink sm:text-5xl print:text-3xl">{content.topic_title}</h1>
           <CurriculumBadgeRow
@@ -71,6 +72,11 @@ export default function NotesPageTemplate({ content }: { content: NoteContent })
             {content.graph && (
               <div className="mt-4 rounded-lg bg-white p-2">
                 <QuadraticGraph spec={content.graph} />
+              </div>
+            )}
+            {content.area_model_grid && (
+              <div className="mt-4 rounded-lg bg-white p-4">
+                <AreaModelGrid spec={content.area_model_grid} />
               </div>
             )}
           </StickyNote>

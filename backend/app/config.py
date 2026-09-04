@@ -27,6 +27,10 @@ class Settings(BaseSettings):
     # a stronger model for content quality once billing is added, without
     # touching the Maths Tutor's own configuration.
     gemini_notes_model: str = "gemini-flash-lite-latest"
+    # Ada, the AI Maths Tutor (see app/agents/tutor_agent.py) — its own role/
+    # model slot for the same reason as NOTES above: tunable independently
+    # without touching Logic or Newton's configuration.
+    gemini_tutor_model: str = "gemini-flash-lite-latest"
 
     anthropic_api_key: str = ""
     anthropic_solver_model: str = "claude-sonnet-5"
@@ -34,11 +38,13 @@ class Settings(BaseSettings):
     anthropic_vision_model: str = "claude-sonnet-5"
     anthropic_research_model: str = "claude-sonnet-5"
     anthropic_notes_model: str = "claude-sonnet-5"
+    anthropic_tutor_model: str = "claude-sonnet-5"
 
     openai_api_key: str = ""
     openai_solver_model: str = "gpt-4o"
     openai_vision_model: str = "gpt-4o"
     openai_notes_model: str = "gpt-4o"
+    openai_tutor_model: str = "gpt-4o"
 
     # Embeddings — default matches llm_provider so one free Gemini key
     # covers the whole stack. gemini-embedding-001 natively outputs 3072-dim
@@ -58,6 +64,26 @@ class Settings(BaseSettings):
     # string) for production/multi-instance use; nothing else in the code
     # needs to change (see app/db/session.py, app/db/init_db.py).
     database_url: str = "sqlite:///./maths_tutor.db"
+
+    # Ada's voice (app/providers/elevenlabs_provider.py) — a dedicated TTS
+    # service, not one of the LLMProvider text/vision providers above.
+    # Browser SpeechSynthesis (frontend/src/lib/speech.ts) is the automatic
+    # fallback whenever this isn't configured or a request fails, so voice
+    # quality degrades gracefully instead of breaking the tutor.
+    elevenlabs_api_key: str = ""
+    elevenlabs_voice_id: str = "WjrwlXNGb3bgzMj6GAMH"  # the user's own cloned voice, created in their ElevenLabs account
+    elevenlabs_model: str = "eleven_multilingual_v2"
+
+    # Ada's optional talking-head video (backend/lipsync/service.py) — a
+    # totally separate FastAPI process/venv (own torch/opencv/librosa, see
+    # that service's own docstring for why). Off by default: CPU-only
+    # Wav2Lip inference is slow (see the timing note in lib/tutorApi.ts's
+    # fetchTalkingVideo), so this is opt-in per session from the avatar
+    # panel, never called automatically. Any failure (service not running,
+    # timeout, missing checkpoint) must degrade to the existing audio-only
+    # avatar — never break the tutor itself.
+    lipsync_service_url: str = "http://127.0.0.1:8100"
+    lipsync_timeout_seconds: float = 120.0
 
     # App behaviour
     environment: str = "development"

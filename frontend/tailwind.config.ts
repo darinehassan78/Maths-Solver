@@ -31,6 +31,28 @@ const config: Config = {
           ink: "#1b1530",
           paper: "#fffdf7",
         },
+        // Assessments & Revision palette: exam-paper teal/amber, distinct
+        // from both the Maths Tutor's blue and Maths Notes' pink/magenta —
+        // a third, separate visual identity for a third, separate feature.
+        assess: {
+          teal: "#0f766e",
+          emerald: "#059669",
+          amber: "#d97706",
+          ink: "#0b2b26",
+          paper: "#f3faf8",
+        },
+        // Ada, the AI Maths Tutor's palette: a calm, premium "tutoring
+        // studio" plum/violet with a warm gold accent — distinct from the
+        // Maths Tutor's blue, Maths Notes' pink/magenta, and Assessments'
+        // teal, so Ada reads as her own space (a private lesson, not a form).
+        tutor: {
+          violet: "#6d28d9",
+          plum: "#4c1d95",
+          gold: "#d4a017",
+          rose: "#e11d48",
+          ink: "#241a33",
+          paper: "#faf8fc",
+        },
       },
       fontFamily: {
         hand: ["var(--font-hand)", "cursive"],

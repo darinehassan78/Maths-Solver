@@ -30,6 +30,7 @@ APPROVED_DOMAINS: list[str] = [
     "nctm.org",
     "corbettmaths.com",
     "revisionmaths.com",
+    "christosnikolaidis.com",
 ]
 
 

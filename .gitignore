@@ -12,6 +12,16 @@ __pycache__/
 venv/
 backend/.env
 backend/*.db
+.env.txt
+
+# Standalone .exe build (see build_exe.py) — regenerated, not source
+backend/frontend_out/
+backend/build/
+backend/dist/
+backend/*.spec
+/dist/
+/Student Package/
+/Student Package.zip
 
 # OS / editor
 .DS_Store

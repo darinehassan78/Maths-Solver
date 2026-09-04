@@ -18,12 +18,18 @@ import math
 import sympy
 from sympy import Eq, symbols
 from sympy.parsing.sympy_parser import (
+    convert_xor,
     implicit_multiplication_application,
     parse_expr,
     standard_transformations,
 )
 
-_TRANSFORMATIONS = standard_transformations + (implicit_multiplication_application,)
+# convert_xor treats "^" as power (matching the LaTeX "^" every generated
+# string also has to satisfy for KaTeX display, e.g. "x^2") rather than
+# Python's bitwise XOR, which is never a legitimate meaning in this app's
+# maths-expression context — so this is a strict superset of what already
+# parsed, not a behaviour change for any existing "**"-based expression.
+_TRANSFORMATIONS = standard_transformations + (implicit_multiplication_application, convert_xor)
 
 _SAFE_NAMES = {
     name: getattr(sympy, name)
@@ -165,6 +171,22 @@ def _solution_sets_match(sympy_solutions: list, candidate_strs: list[str]) -> bo
             return False
         remaining.remove(match)
     return True
+
+
+def evaluate_at(expr: str, variable_values: dict[str, float]) -> dict:
+    """Evaluates `expr` at the given point, no expected value to compare
+    against — used where the caller wants the raw number back (e.g. to
+    check its sign for an inequality region), not a match/no-match verdict.
+    """
+    try:
+        f = _safe_parse(expr)
+        subs = {symbols(name): val for name, val in variable_values.items()}
+        result = complex(f.evalf(subs=subs))
+        if abs(result.imag) > 1e-9:
+            return {"error": f"Non-real result: {result}"}
+        return {"value": result.real}
+    except MathParseError as exc:
+        return {"error": str(exc)}
 
 
 def numeric_substitution_check(expr: str, variable_values: dict[str, float], expected_value: float, tol: float = 1e-6) -> dict:

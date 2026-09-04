@@ -1,0 +1,351 @@
+"""Edexcel IGCSE Mathematics A, Higher tier, Year 10 -- Number -> Indices
+and Surds. Part of the Assessments & Revision START-SMALL sample. Every
+numeric/algebraic answer was independently re-derived with SymPy before
+being hardcoded here -- see tests/test_assessments.py.
+
+Original questions written for this app; not copied from any past paper
+or the project's DARINE/IGCSE resource folder (used only to confirm
+authentic Edexcel non-calculator-paper command-word/mark-scheme style --
+this whole topic is deliberately non-calculator, matching real Paper 1
+conventions).
+"""
+from app.assessments.schemas import MarkSchemePoint, Question, WorkedSolutionStep
+
+_CURRICULUM = "GCSE / IGCSE"
+_EXAM_BOARD = "Edexcel"
+_QUALIFICATION = "IGCSE Mathematics A"
+_YEAR = "Year 10"
+_COURSE = "Higher"
+_TOPIC = "Number"
+_SUBTOPIC = "Indices and Surds"
+
+_PREREQS = ["Prime factorisation", "Multiplying and dividing fractions", "Expanding double brackets"]
+
+
+def _q(**kwargs) -> Question:
+    return Question(
+        curriculum=_CURRICULUM,
+        exam_board=_EXAM_BOARD,
+        qualification=_QUALIFICATION,
+        year_grade=_YEAR,
+        course=_COURSE,
+        topic=_TOPIC,
+        subtopic=_SUBTOPIC,
+        curriculum_validated=True,
+        year_validated=True,
+        math_validated=True,
+        exam_style_validated=True,
+        **kwargs,
+    )
+
+
+NUMBER_INDICES_AND_SURDS: list[Question] = [
+    _q(
+        id="gcse-edexcel-y10-num-surds-01",
+        difficulty=1, difficulty_label="Foundation",
+        question_type="short_answer", calculator_allowed=False,
+        marks=1, estimated_minutes=1,
+        skills=["Applying the laws of indices (multiplication)"],
+        prerequisites=_PREREQS,
+        question=r"Write $3^4 \times 3^2$ as a single power of 3.",
+        answer="3^6", answer_type="algebraic_equivalent",
+        accepted_equivalents=["3**6"],
+        worked_solution=[
+            WorkedSolutionStep(step_number=1, work=r"$3^4\times3^2=3^{4+2}=3^6$", explanation="Same base multiplying -> add the powers."),
+        ],
+        mark_scheme=[MarkSchemePoint(code="B1", marks=1, description="3^6")],
+        common_mistakes=["Multiplying the powers (4x2=8) instead of adding them.", "Evaluating to 729 when the question asks for a single power, not a number (both should be accepted, but the power form shows the law is understood)."],
+        teacher_notes="Bare law-of-indices recall, the simplest possible check.",
+        verification_notes=["sympy.simplify(3**4*3**2) = 729 = 3**6."],
+    ),
+    _q(
+        id="gcse-edexcel-y10-num-surds-02",
+        difficulty=1, difficulty_label="Foundation",
+        question_type="calculation", calculator_allowed=False,
+        marks=2, estimated_minutes=2,
+        skills=["Evaluating zero, negative and fractional indices"],
+        prerequisites=_PREREQS,
+        question=r"Evaluate $5^0 + 2^{-1}$, giving your answer as a fraction.",
+        answer="3/2", answer_type="fraction_equivalent",
+        accepted_equivalents=["1.5", "1 1/2"],
+        worked_solution=[
+            WorkedSolutionStep(step_number=1, work=r"$5^0=1$", explanation="Anything (non-zero) to the power 0 is 1."),
+            WorkedSolutionStep(step_number=2, work=r"$2^{-1}=\dfrac12$", explanation="A negative power means 'reciprocal of' -- 2^-1 = 1/2^1."),
+            WorkedSolutionStep(step_number=3, work=r"$1+\dfrac12=\dfrac32$", explanation="Add the two results."),
+        ],
+        mark_scheme=[
+            MarkSchemePoint(code="M1", marks=1, description="5^0=1 and 2^-1=1/2 both correctly evaluated"),
+            MarkSchemePoint(code="A1", marks=1, description="3/2 (or exact equivalent, e.g. 1.5)"),
+        ],
+        common_mistakes=["Evaluating 2^-1 as -2 (confusing a negative index with a negative number).", "Saying 5^0=0 instead of 1."],
+        teacher_notes="Combines the two most commonly-confused index rules (zero index, negative index) in one short question.",
+        verification_notes=["sympy: 5**0 + Rational(1,2) = 3/2."],
+    ),
+    _q(
+        id="gcse-edexcel-y10-num-surds-03",
+        difficulty=1, difficulty_label="Foundation",
+        question_type="algebraic_manipulation", calculator_allowed=False,
+        marks=2, estimated_minutes=2,
+        skills=["Simplifying a surd"],
+        prerequisites=_PREREQS,
+        question=r"Simplify $\sqrt{50}$.",
+        answer="5*sqrt(2)", answer_type="algebraic_equivalent",
+        accepted_equivalents=["5*sqrt(2)", "5√2"],
+        worked_solution=[
+            WorkedSolutionStep(step_number=1, work=r"$50=25\times2$", explanation="Find the largest square factor of 50 -- 25 is a square number (5^2)."),
+            WorkedSolutionStep(step_number=2, work=r"$\sqrt{50}=\sqrt{25}\times\sqrt{2}=5\sqrt{2}$", explanation="Split the square root over the product and simplify the square factor."),
+        ],
+        mark_scheme=[
+            MarkSchemePoint(code="M1", marks=1, description="Largest square factor 25 correctly identified"),
+            MarkSchemePoint(code="A1", marks=1, description="5*sqrt(2)"),
+        ],
+        common_mistakes=["Using a smaller square factor (e.g. 2x25 spotted but only pulling out a factor of 2), leaving the surd not fully simplified, e.g. writing 2sqrt(12.5).", "Writing sqrt(50)=25sqrt(2) by multiplying instead of square-rooting the 25."],
+        teacher_notes="Entry-level surd simplification -- the 'find the largest square factor' skill every later surd question depends on.",
+        verification_notes=["sympy.sqrt(50) simplifies to 5*sqrt(2)."],
+    ),
+    _q(
+        id="gcse-edexcel-y10-num-surds-04",
+        difficulty=2, difficulty_label="Standard",
+        question_type="algebraic_manipulation", calculator_allowed=False,
+        marks=2, estimated_minutes=2,
+        skills=["Applying the laws of indices (power of a power, division)"],
+        prerequisites=_PREREQS,
+        question=r"Simplify $(2^3)^2 \div 2^4$, giving your answer as a single number.",
+        answer="4", answer_type="exact",
+        worked_solution=[
+            WorkedSolutionStep(step_number=1, work=r"$(2^3)^2=2^{3\times2}=2^6$", explanation="Power of a power -- multiply the indices."),
+            WorkedSolutionStep(step_number=2, work=r"$2^6\div2^4=2^{6-4}=2^2$", explanation="Same base dividing -- subtract the powers."),
+            WorkedSolutionStep(step_number=3, work=r"$2^2=4$", explanation="Evaluate."),
+        ],
+        mark_scheme=[
+            MarkSchemePoint(code="M1", marks=1, description="(2^3)^2 correctly simplified to 2^6"),
+            MarkSchemePoint(code="A1", marks=1, description="4"),
+        ],
+        common_mistakes=["Adding the indices in (2^3)^2 instead of multiplying (giving 2^5 instead of 2^6).", "Subtracting the indices the wrong way round (2^4-6 instead of 2^6-4)."],
+        teacher_notes="Combines the power-of-a-power and division laws in sequence.",
+        verification_notes=["sympy.Rational((2**3)**2, 2**4) = 4."],
+    ),
+    _q(
+        id="gcse-edexcel-y10-num-surds-05",
+        difficulty=2, difficulty_label="Standard",
+        question_type="calculation", calculator_allowed=False,
+        marks=3, estimated_minutes=3,
+        skills=["Evaluating zero, negative and fractional indices"],
+        prerequisites=_PREREQS,
+        question=r"Evaluate $8^{2/3}$.",
+        answer="4", answer_type="exact",
+        worked_solution=[
+            WorkedSolutionStep(step_number=1, work=r"$8^{2/3}=\left(8^{1/3}\right)^2$", explanation="A fractional index a/b means: take the b-th root, then raise to the power a."),
+            WorkedSolutionStep(step_number=2, work=r"$8^{1/3}=\sqrt[3]{8}=2$", explanation="Evaluate the cube root of 8."),
+            WorkedSolutionStep(step_number=3, work=r"$2^2=4$", explanation="Square the result."),
+        ],
+        mark_scheme=[
+            MarkSchemePoint(code="M1", marks=1, description="Rewritten as (8^(1/3))^2 or (8^2)^(1/3)"),
+            MarkSchemePoint(code="M1", marks=1, description="Cube root of 8 correctly evaluated as 2"),
+            MarkSchemePoint(code="A1", marks=1, description="4"),
+        ],
+        common_mistakes=["Cubing 8 first (8^2=64) then trying to cube-root 64, which is harder and error-prone than rooting first.", "Treating 2/3 as a decimal and using a calculator despite this being a non-calculator question."],
+        teacher_notes="Fractional-index question deliberately chosen so the cube root is a whole number, keeping it accessible without a calculator.",
+        verification_notes=["sympy.nsimplify(8**Rational(2,3)) = 4."],
+    ),
+    _q(
+        id="gcse-edexcel-y10-num-surds-06",
+        difficulty=2, difficulty_label="Standard",
+        question_type="algebraic_manipulation", calculator_allowed=False,
+        marks=3, estimated_minutes=4,
+        skills=["Simplifying a surd"],
+        prerequisites=_PREREQS,
+        question=r"Simplify $\sqrt{48} + \sqrt{27}$, giving your answer in the form $k\sqrt{3}$.",
+        answer="7*sqrt(3)", answer_type="algebraic_equivalent",
+        accepted_equivalents=["7*sqrt(3)", "7√3"],
+        worked_solution=[
+            WorkedSolutionStep(step_number=1, work=r"$\sqrt{48}=\sqrt{16\times3}=4\sqrt{3}$", explanation="16 is the largest square factor of 48."),
+            WorkedSolutionStep(step_number=2, work=r"$\sqrt{27}=\sqrt{9\times3}=3\sqrt{3}$", explanation="9 is the largest square factor of 27."),
+            WorkedSolutionStep(step_number=3, work=r"$4\sqrt{3}+3\sqrt{3}=7\sqrt{3}$", explanation="Both terms are now 'like surds' (same number under the root), so add the coefficients."),
+        ],
+        mark_scheme=[
+            MarkSchemePoint(code="M1", marks=1, description="sqrt(48) simplified to 4sqrt(3)"),
+            MarkSchemePoint(code="M1", marks=1, description="sqrt(27) simplified to 3sqrt(3)"),
+            MarkSchemePoint(code="A1", marks=1, description="7sqrt(3)"),
+        ],
+        common_mistakes=["Adding under the root, e.g. writing sqrt(48+27)=sqrt(75), which is not a valid surd rule.", "Correctly simplifying each surd but then adding the numbers under the root instead of the coefficients."],
+        teacher_notes="Tests that both surds must share the SAME number under the root before they can be combined -- a frequent source of error.",
+        verification_notes=["sympy.simplify(sqrt(48)+sqrt(27)) = 7*sqrt(3)."],
+    ),
+    _q(
+        id="gcse-edexcel-y10-num-surds-07",
+        difficulty=2, difficulty_label="Standard",
+        question_type="algebraic_manipulation", calculator_allowed=False,
+        marks=3, estimated_minutes=3,
+        skills=["Rationalising a monomial denominator"],
+        prerequisites=_PREREQS,
+        question=r"Rationalise the denominator of $\dfrac{6}{\sqrt3}$, simplifying fully.",
+        answer="2*sqrt(3)", answer_type="algebraic_equivalent",
+        accepted_equivalents=["2*sqrt(3)", "2√3"],
+        worked_solution=[
+            WorkedSolutionStep(step_number=1, work=r"$\dfrac{6}{\sqrt3}\times\dfrac{\sqrt3}{\sqrt3}=\dfrac{6\sqrt3}{3}$", explanation="Multiply top and bottom by sqrt(3) so the denominator becomes rational: sqrt(3)*sqrt(3)=3."),
+            WorkedSolutionStep(step_number=2, work=r"$\dfrac{6\sqrt3}{3}=2\sqrt3$", explanation="Simplify the fraction 6/3."),
+        ],
+        mark_scheme=[
+            MarkSchemePoint(code="M1", marks=1, description="Multiplies numerator and denominator by sqrt(3)"),
+            MarkSchemePoint(code="A1", marks=1, description="6sqrt(3)/3 obtained (unsimplified)"),
+            MarkSchemePoint(code="A1", marks=1, description="2sqrt(3), fully simplified"),
+        ],
+        common_mistakes=["Stopping at 6sqrt(3)/3 without simplifying the fraction (losing the final accuracy mark).", "Multiplying only the denominator by sqrt(3), forgetting to also multiply the numerator."],
+        teacher_notes="Simplest form of rationalising -- a monomial (single-term) denominator.",
+        verification_notes=["sympy.radsimp(6/sqrt(3)) = 2*sqrt(3)."],
+    ),
+    _q(
+        id="gcse-edexcel-y10-num-surds-08",
+        difficulty=3, difficulty_label="Challenging",
+        question_type="algebraic_manipulation", calculator_allowed=False,
+        marks=4, estimated_minutes=5,
+        skills=["Rationalising a binomial denominator"],
+        prerequisites=_PREREQS,
+        question=r"Rationalise the denominator of $\dfrac{4}{3+\sqrt5}$, simplifying fully.",
+        answer="3-sqrt(5)", answer_type="algebraic_equivalent",
+        accepted_equivalents=["3-sqrt(5)", "3-√5"],
+        worked_solution=[
+            WorkedSolutionStep(step_number=1, work=r"$\dfrac{4}{3+\sqrt5}\times\dfrac{3-\sqrt5}{3-\sqrt5}$", explanation="Multiply top and bottom by the conjugate (3-sqrt5) -- this uses (a+b)(a-b)=a^2-b^2 to remove the surd from the denominator."),
+            WorkedSolutionStep(step_number=2, work=r"\text{Denominator: } 3^2-(\sqrt5)^2=9-5=4", explanation="The denominator is now rational."),
+            WorkedSolutionStep(step_number=3, work=r"\text{Numerator: } 4(3-\sqrt5)=12-4\sqrt5", explanation="Expand the numerator."),
+            WorkedSolutionStep(step_number=4, work=r"$\dfrac{12-4\sqrt5}{4}=3-\sqrt5$", explanation="Divide every term by 4 to simplify fully."),
+        ],
+        mark_scheme=[
+            MarkSchemePoint(code="M1", marks=1, description="Multiplies numerator and denominator by the conjugate 3-sqrt5"),
+            MarkSchemePoint(code="M1", marks=1, description="Denominator correctly evaluated as 4"),
+            MarkSchemePoint(code="A1", marks=1, description="Numerator correctly expanded to 12-4sqrt5"),
+            MarkSchemePoint(code="A1", marks=1, description="3-sqrt(5), fully simplified"),
+        ],
+        common_mistakes=["Using (3+sqrt5) again instead of the conjugate (3-sqrt5), which does not remove the surd.", "Forgetting to divide EVERY term of the numerator by 4, e.g. leaving (12-4sqrt5)/4 unsimplified or only dividing the first term."],
+        teacher_notes="First binomial-denominator rationalising question -- the conjugate/difference-of-two-squares idea is the key new skill versus Q7.",
+        verification_notes=["sympy.radsimp(4/(3+sqrt(5))) = 3-sqrt(5)."],
+    ),
+    _q(
+        id="gcse-edexcel-y10-num-surds-09",
+        difficulty=3, difficulty_label="Challenging",
+        question_type="algebraic_manipulation", calculator_allowed=False,
+        marks=4, estimated_minutes=5,
+        skills=["Simplifying a surd"],
+        prerequisites=_PREREQS,
+        question=r"Simplify $(\sqrt2+3)(\sqrt2-5)$ fully, giving your answer in the form $a+b\sqrt2$.",
+        answer="-13-2*sqrt(2)", answer_type="algebraic_equivalent",
+        accepted_equivalents=["-13-2*sqrt(2)", "-13-2√2"],
+        worked_solution=[
+            WorkedSolutionStep(step_number=1, work=r"$(\sqrt2+3)(\sqrt2-5)=\sqrt2\cdot\sqrt2-5\sqrt2+3\sqrt2-15$", explanation="Expand using FOIL, exactly as with any two brackets."),
+            WorkedSolutionStep(step_number=2, work=r"$\sqrt2\cdot\sqrt2=2$", explanation="A surd multiplied by itself gives the number under the root."),
+            WorkedSolutionStep(step_number=3, work=r"$2-5\sqrt2+3\sqrt2-15$", explanation="Substitute that back in."),
+            WorkedSolutionStep(step_number=4, work=r"$=-13-2\sqrt2$", explanation="Collect the rational terms (2-15=-13) and the surd terms (-5sqrt2+3sqrt2=-2sqrt2) separately."),
+        ],
+        mark_scheme=[
+            MarkSchemePoint(code="M1", marks=1, description="Correctly expands all four terms"),
+            MarkSchemePoint(code="A1", marks=1, description="sqrt2*sqrt2 correctly evaluated as 2"),
+            MarkSchemePoint(code="A1", marks=1, description="Rational and surd terms correctly collected separately"),
+            MarkSchemePoint(code="A1", marks=1, description="-13-2sqrt(2)"),
+        ],
+        common_mistakes=["Trying to combine the rational part and the surd part into one term (they must stay separate, e.g. writing -15sqrt2 by mistake).", "Sign error collecting -5sqrt2+3sqrt2 as +2sqrt2 instead of -2sqrt2."],
+        teacher_notes="Surd arithmetic embedded in a double-bracket expansion -- combines two skills students often practise separately.",
+        verification_notes=["sympy.expand((sqrt(2)+3)*(sqrt(2)-5)) = -13-2*sqrt(2)."],
+    ),
+    _q(
+        id="gcse-edexcel-y10-num-surds-10",
+        difficulty=3, difficulty_label="Challenging",
+        question_type="algebraic_manipulation", calculator_allowed=False,
+        marks=3, estimated_minutes=4,
+        skills=["Applying the laws of indices (negative indices)"],
+        prerequisites=_PREREQS,
+        question=r"Solve $2^x = \dfrac{1}{32}$.",
+        answer="x=-5", answer_type="numeric_tolerance",
+        worked_solution=[
+            WorkedSolutionStep(step_number=1, work=r"$32=2^5$, so $\dfrac{1}{32}=2^{-5}$", explanation="Write the right-hand side as a power of 2, using the negative-index rule for a reciprocal."),
+            WorkedSolutionStep(step_number=2, work=r"$2^x=2^{-5}$", explanation="Both sides now share the same base."),
+            WorkedSolutionStep(step_number=3, work=r"$x=-5$", explanation="If the bases are equal, the powers must be equal too."),
+        ],
+        mark_scheme=[
+            MarkSchemePoint(code="M1", marks=1, description="1/32 correctly rewritten as 2^-5"),
+            MarkSchemePoint(code="C1", marks=1, description="Correctly reasons that equal bases require equal exponents"),
+            MarkSchemePoint(code="A1", marks=1, description="x=-5"),
+        ],
+        common_mistakes=["Giving x=5 (missing the negative sign, since 1/32 is a reciprocal not just 32).", "Not recognising 32 as a power of 2 and attempting to solve with logs, which isn't expected/available at this stage."],
+        teacher_notes="Solving an index equation by matching bases -- an essential precursor to logarithms later.",
+        verification_notes=["sympy.solve(Eq(2**x, Rational(1,32)), x) -> [-5]."],
+    ),
+    _q(
+        id="gcse-edexcel-y10-num-surds-11",
+        difficulty=4, difficulty_label="Exam Style",
+        question_type="exam_structured", calculator_allowed=False,
+        marks=3, estimated_minutes=4,
+        skills=["Simplifying a surd"],
+        prerequisites=_PREREQS,
+        question=r"Show that $(\sqrt3+1)^2 = 4+2\sqrt3$.",
+        answer="4+2*sqrt(3)", answer_type="algebraic_equivalent",
+        worked_solution=[
+            WorkedSolutionStep(step_number=1, work=r"$(\sqrt3+1)^2=(\sqrt3+1)(\sqrt3+1)=\sqrt3\cdot\sqrt3+\sqrt3+\sqrt3+1$", explanation="Expand the square as a product of two identical brackets."),
+            WorkedSolutionStep(step_number=2, work=r"$=3+2\sqrt3+1$", explanation="sqrt3*sqrt3=3, and the two middle sqrt3 terms combine."),
+            WorkedSolutionStep(step_number=3, work=r"$=4+2\sqrt3$, as required.", explanation="Collect the rational terms (3+1=4)."),
+        ],
+        mark_scheme=[
+            MarkSchemePoint(code="M1", marks=1, description="Correctly expands (sqrt3+1)^2 into four terms"),
+            MarkSchemePoint(code="A1", marks=1, description="sqrt3*sqrt3=3 and the two middle terms combined to 2sqrt3"),
+            MarkSchemePoint(code="C1", marks=1, description="Correctly concludes 4+2sqrt3, matching the given result"),
+        ],
+        common_mistakes=["Writing (sqrt3+1)^2 = 3+1 = 4, forgetting the middle cross terms entirely (a very common squaring-a-bracket error).", "Not writing a concluding statement, losing the communication mark on a 'show that' question."],
+        teacher_notes="'Show that' command term applied to surds -- as with the quadratics topic, the given answer means full working is what's assessed.",
+        verification_notes=["sympy.expand((sqrt(3)+1)**2) = 4+2*sqrt(3)."],
+    ),
+    _q(
+        id="gcse-edexcel-y10-num-surds-12",
+        difficulty=4, difficulty_label="Exam Style",
+        question_type="exam_structured", calculator_allowed=False,
+        marks=5, estimated_minutes=6,
+        skills=["Rationalising a binomial denominator"],
+        prerequisites=_PREREQS,
+        question=r"Simplify $\dfrac{2+\sqrt3}{2-\sqrt3}$ fully, giving your answer in the form $p+q\sqrt3$.",
+        answer="7+4*sqrt(3)", answer_type="algebraic_equivalent",
+        accepted_equivalents=["7+4*sqrt(3)", "7+4√3"],
+        worked_solution=[
+            WorkedSolutionStep(step_number=1, work=r"$\dfrac{2+\sqrt3}{2-\sqrt3}\times\dfrac{2+\sqrt3}{2+\sqrt3}$", explanation="Multiply top and bottom by the conjugate of the denominator, 2+sqrt3."),
+            WorkedSolutionStep(step_number=2, work=r"\text{Denominator: } 2^2-(\sqrt3)^2=4-3=1", explanation="Difference of two squares makes the denominator rational -- here it simplifies all the way to 1."),
+            WorkedSolutionStep(step_number=3, work=r"\text{Numerator: } (2+\sqrt3)^2=4+4\sqrt3+3=7+4\sqrt3", explanation="Expand the squared bracket in the numerator."),
+            WorkedSolutionStep(step_number=4, work=r"$\dfrac{7+4\sqrt3}{1}=7+4\sqrt3$", explanation="Since the denominator is 1, the numerator is the final simplified answer."),
+        ],
+        mark_scheme=[
+            MarkSchemePoint(code="M1", marks=1, description="Multiplies numerator and denominator by the conjugate 2+sqrt3"),
+            MarkSchemePoint(code="M1", marks=1, description="Denominator correctly evaluated as 1"),
+            MarkSchemePoint(code="M1", marks=1, description="Numerator correctly expanded (2+sqrt3)^2=4+4sqrt3+3"),
+            MarkSchemePoint(code="A1", marks=1, description="Numerator simplified to 7+4sqrt3"),
+            MarkSchemePoint(code="A1", marks=1, description="Final answer 7+4sqrt3 (recognising the denominator of 1)"),
+        ],
+        common_mistakes=["Multiplying by (2-sqrt3) again (the original denominator) instead of its conjugate (2+sqrt3).", "Forgetting that dividing by 1 changes nothing, and leaving the answer as an unnecessary fraction over 1."],
+        teacher_notes="Exam-style multi-mark rationalising question where the numerator and denominator are both binomials, and the denominator happens to simplify to exactly 1 -- a satisfying, checkable result.",
+        verification_notes=["sympy.radsimp((2+sqrt(3))/(2-sqrt(3))) = (2+sqrt(3))**2 = 7+4*sqrt(3) after expansion."],
+    ),
+    _q(
+        id="gcse-edexcel-y10-num-surds-13",
+        difficulty=5, difficulty_label="Mastery",
+        question_type="problem_solving", calculator_allowed=False,
+        marks=5, estimated_minutes=7,
+        skills=["Simplifying a surd", "Applying the laws of indices"],
+        prerequisites=_PREREQS,
+        question=r"Given that $(a+\sqrt{b})^2 = 19+8\sqrt3$, where $a$ and $b$ are positive integers, find the values of $a$ and $b$.",
+        answer="a=4, b=3", answer_type="multiple_valid",
+        accepted_equivalents=["a = 4 and b = 3"],
+        worked_solution=[
+            WorkedSolutionStep(step_number=1, work=r"$(a+\sqrt b)^2=a^2+2a\sqrt b+b$", explanation="Expand the square in general, keeping the rational and surd parts separate."),
+            WorkedSolutionStep(step_number=2, work=r"\text{Compare rational parts: } a^2+b=19", explanation="The rational (non-surd) part of the expansion must match the rational part of 19+8sqrt3."),
+            WorkedSolutionStep(step_number=3, work=r"\text{Compare surd parts: } 2a\sqrt b=8\sqrt3", explanation="The surd part must match too -- this only works if sqrt b is a multiple of sqrt3."),
+            WorkedSolutionStep(step_number=4, work=r"\text{Try } b=3: 2a\sqrt3=8\sqrt3 \Rightarrow a=4", explanation="If b=3, sqrt b=sqrt3 directly, so the surd equation gives a=4 immediately."),
+            WorkedSolutionStep(step_number=5, work=r"\text{Check: } a^2+b=16+3=19\ \checkmark", explanation="Confirm both conditions are satisfied simultaneously, so a=4, b=3 is the unique positive-integer solution."),
+        ],
+        mark_scheme=[
+            MarkSchemePoint(code="M1", marks=1, description="(a+sqrt b)^2 correctly expanded as a^2+2a*sqrt(b)+b"),
+            MarkSchemePoint(code="M1", marks=1, description="Rational parts correctly compared: a^2+b=19"),
+            MarkSchemePoint(code="M1", marks=1, description="Surd parts correctly compared: 2a*sqrt(b)=8sqrt3"),
+            MarkSchemePoint(code="A1", marks=1, description="b=3 and a=4 correctly deduced"),
+            MarkSchemePoint(code="A1", marks=1, description="Both conditions verified together (a^2+b=19 checked)"),
+        ],
+        common_mistakes=["Trying to solve for a and b using only one of the two comparisons (rational OR surd) instead of both together.", "Guessing values of a and b that satisfy a^2+b=19 without checking the surd condition 2a*sqrt(b)=8sqrt3 also holds."],
+        teacher_notes="Mastery-level 'unfamiliar context, connects concepts' question -- requires recognising that matching a surd identity means separately equating its rational and irrational parts, a genuinely new idea beyond mechanical simplification.",
+        verification_notes=["sympy.expand((4+sqrt(3))**2) = 19+8*sqrt(3), confirming a=4, b=3 exactly."],
+    ),
+]

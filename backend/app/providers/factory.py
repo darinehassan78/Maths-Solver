@@ -6,6 +6,7 @@ from app.providers.anthropic_provider import AnthropicProvider
 from app.providers.base import LLMProvider
 from app.providers.gemini_provider import GeminiProvider
 from app.providers.openai_provider import OpenAIProvider
+from app.user_settings import get_user_gemini_api_key
 
 
 class AgentRole(str, Enum):
@@ -14,6 +15,7 @@ class AgentRole(str, Enum):
     VISION = "vision"
     RESEARCH = "research"
     NOTES = "notes"  # Maths Notes Creator agent — see app/agents/notes_agent.py
+    TUTOR = "tutor"  # Ada, the AI Maths Tutor — see app/agents/tutor_agent.py
 
 
 _MODEL_FIELD_BY_ROLE = {
@@ -23,6 +25,7 @@ _MODEL_FIELD_BY_ROLE = {
         AgentRole.VISION: "anthropic_vision_model",
         AgentRole.RESEARCH: "anthropic_research_model",
         AgentRole.NOTES: "anthropic_notes_model",
+        AgentRole.TUTOR: "anthropic_tutor_model",
     },
     "openai": {
         AgentRole.SOLVER: "openai_solver_model",
@@ -30,6 +33,7 @@ _MODEL_FIELD_BY_ROLE = {
         AgentRole.VISION: "openai_vision_model",
         AgentRole.RESEARCH: "openai_solver_model",
         AgentRole.NOTES: "openai_notes_model",
+        AgentRole.TUTOR: "openai_tutor_model",
     },
     "gemini": {
         AgentRole.SOLVER: "gemini_solver_model",
@@ -37,19 +41,19 @@ _MODEL_FIELD_BY_ROLE = {
         AgentRole.VISION: "gemini_vision_model",
         AgentRole.RESEARCH: "gemini_research_model",
         AgentRole.NOTES: "gemini_notes_model",
+        AgentRole.TUTOR: "gemini_tutor_model",
     },
 }
 
 
 @lru_cache
-def _build_provider(provider_name: str, model: str) -> LLMProvider:
-    settings = get_settings()
+def _build_provider(provider_name: str, model: str, api_key: str) -> LLMProvider:
     if provider_name == "anthropic":
-        return AnthropicProvider(api_key=settings.anthropic_api_key, model=model)
+        return AnthropicProvider(api_key=api_key, model=model)
     if provider_name == "openai":
-        return OpenAIProvider(api_key=settings.openai_api_key, model=model)
+        return OpenAIProvider(api_key=api_key, model=model)
     if provider_name == "gemini":
-        return GeminiProvider(api_key=settings.gemini_api_key, model=model)
+        return GeminiProvider(api_key=api_key, model=model)
     raise ValueError(f"Unknown LLM_PROVIDER: {provider_name!r}")
 
 
@@ -62,4 +66,14 @@ def get_llm_provider(role: AgentRole) -> LLMProvider:
     provider_name = settings.llm_provider
     model_field = _MODEL_FIELD_BY_ROLE[provider_name][role]
     model = getattr(settings, model_field)
-    return _build_provider(provider_name, model)
+    if provider_name == "gemini":
+        # A key saved through the Settings UI (see app/user_settings.py) wins
+        # over `.env` — that's how the standalone .exe build gets a key
+        # without anyone editing files, while `.env` still works unchanged
+        # for local development.
+        api_key = get_user_gemini_api_key() or settings.gemini_api_key
+    elif provider_name == "anthropic":
+        api_key = settings.anthropic_api_key
+    else:
+        api_key = settings.openai_api_key
+    return _build_provider(provider_name, model, api_key)

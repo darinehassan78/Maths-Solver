@@ -1,6 +1,6 @@
 from fastapi import APIRouter
 
-from app.core.curriculum_data import TOPICS, Curriculum, TeachingMode
+from app.core.curriculum_data import TOPICS, Curriculum, TeachingMode, TutorMode
 
 router = APIRouter(prefix="/api/meta", tags=["meta"])
 
@@ -15,5 +15,8 @@ def get_options():
         "topics": TOPICS,
         "teaching_modes": [
             {"value": m.value, "label": m.value.replace("_", " ").title()} for m in TeachingMode
+        ],
+        "tutor_modes": [
+            {"value": m.value, "label": m.value.replace("_", " ").title()} for m in TutorMode
         ],
     }

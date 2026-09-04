@@ -114,4 +114,5 @@ export interface MetaOptions {
   curricula: string[];
   topics: string[];
   teaching_modes: { value: TeachingMode; label: string }[];
+  tutor_modes: { value: string; label: string }[];
 }

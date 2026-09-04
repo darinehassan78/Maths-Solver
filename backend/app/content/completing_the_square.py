@@ -32,6 +32,7 @@ _CURRICULA_COVERING_THIS_TOPIC = [
 
 COMPLETING_THE_SQUARE = NoteContent(
     topic_title="Completing the Square",
+    topic="Quadratics",
     curriculum="IB Mathematics AA HL",
     level="HL",
     applicable_curricula=_CURRICULA_COVERING_THIS_TOPIC,

@@ -1,9 +1,14 @@
 # AI Maths Tutor
 
-A full-stack AI tutor for IB Mathematics (AA/AI, SL/HL), GCSE/IGCSE, A-Level, Further Maths, AP
-Calculus and other secondary-school curricula. Solves questions step by step like an expert tutor,
-verifies its own working with both deterministic maths tools and an independent AI check, and
-grows a cited knowledge base by researching trusted educational sources on demand.
+A full-stack app with two named agents sharing one curriculum/verification layer:
+
+- **Logic** — the Maths Tutor. Solves questions step by step for IB Mathematics (AA/AI, SL/HL),
+  GCSE/IGCSE, A-Level, Further Maths, AP Calculus and other secondary-school curricula, verifies
+  its own working with both deterministic maths tools and an independent AI check, and grows a
+  cited knowledge base by researching trusted educational sources on demand.
+- **Newton** — the Maths Notes Creator. Generates colourful, verified revision notes for the same
+  curricula, reusing Logic's curriculum data, provider setup, and verification tools rather than
+  duplicating them. See [Newton (Maths Notes Creator)](#newton-maths-notes-creator) below.
 
 ## Architecture
 
@@ -64,24 +69,52 @@ citable notes and retrieved like any other knowledge base entry next time.
 ```
 backend/
   app/
-    agents/          solver, verifier, vision, research, check-work,
-                      similar-question agents + all system prompts
-    api/routes/       FastAPI routers (solve, upload, research, meta, health)
+    agents/          Logic's agents (solver, verifier, vision, research,
+                      check-work, similar-question) + Newton's agents
+                      (notes_agent, notes_verifier_agent) + all prompts
+    api/routes/       FastAPI routers (solve, upload, research, meta,
+                      health, notes)
+    content/          Newton's static, hand-verified topic content
+                      (one topic so far: completing_the_square.py)
     core/             curriculum/topic/command-term reference data
     db/               SQLAlchemy models + session + init script
     knowledge/        vector store, approved-source allow-list
     providers/        LLM provider + embedding provider abstractions
-    schemas/          Pydantic request/response models
-    services/         orchestration (pipeline, classification, research,
-                      check-work, similar-question)
-    tools/            SymPy + SciPy/NumPy deterministic verification tools
-  tests/              pytest unit tests for the deterministic tools
+    schemas/          Pydantic request/response models (solve.py for
+                      Logic, notes.py for Newton)
+    services/         orchestration (pipeline, notes_service, plus one
+                      service per Logic sub-agent)
+    tools/            SymPy + SciPy/NumPy deterministic verification
+                      tools, shared by both agents' verification passes
+  tests/              pytest unit tests for both agents' correctness
 frontend/
   src/
-    app/              Next.js App Router page + layout
-    components/       selectors, question/image input, solution view, etc.
-    lib/              typed API client, shared TS types
+    app/              Next.js App Router — Logic's page at `/`, Newton's
+                      at `/notes` and `/notes/[topic-slug]`
+    components/       Logic's selectors/solution view; components/notes/
+                      holds Newton's reusable sticky-note visual system
+    lib/              typed API clients + shared TS types (notesApi.ts /
+                      notesTypes.ts kept separate from Logic's own)
 ```
+
+### Newton (Maths Notes Creator)
+
+Newton turns one topic into colourful, teenager-facing revision notes — see
+`app/schemas/notes.py` for the 15-section `NoteContent` shape (why it matters, key ideas,
+formulas, a real plotted graph where relevant, a worked example, common mistakes, exam tips,
+a memory trick, practice questions, and which curricula the topic applies to).
+
+Like Logic, every draft goes through **generate → verify → revise**
+(`app/services/notes_service.py`): a deterministic SymPy check independently re-derives the
+worked example's algebra and (when present) the plotted graph's vertex/roots/y-intercept from
+its own a/b/c, plus an independent second-AI check, before anything is marked `verified: true`.
+
+Only one topic is currently approved and live: **Completing the Square**
+(`app/content/completing_the_square.py`) — a static, hand-reviewed file rather than a live
+generation call, so the sample stays guaranteed-correct regardless of model variance. Further
+topics go through the same live `POST /api/notes/generate` pipeline, get reviewed, and are then
+frozen into a new file the same way — each one needs explicit approval before being added to
+`_AVAILABLE_TOPICS` in `app/api/routes/notes.py`.
 
 ## Installation
 

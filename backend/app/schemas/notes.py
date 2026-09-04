@@ -54,6 +54,23 @@ class QuadraticGraphSpec(BaseModel):
     axis_of_symmetry_x: float
 
 
+class AreaModelGridSpec(BaseModel):
+    """Structured spec for a grid/box-method multiplication diagram (e.g.
+    $(x+3)(x+2)$ split into a 2x2 grid of partial products), rendered
+    exactly by the AreaModelGrid frontend component from computed data
+    rather than left to prose — every cell is independently recomputed and
+    checked (see verify_area_model_grid), the same principle as
+    QuadraticGraphSpec. Terms/cells are plain SymPy-parseable notation
+    (e.g. "x", "3", "x^2", "3x"), NOT full LaTeX — the frontend wraps them
+    for KaTeX itself. Optional: topics with nothing to grid-multiply omit it.
+    """
+
+    top_terms: list[str]  # across the top, e.g. ["x", "3"]
+    side_terms: list[str]  # down the side, e.g. ["x", "2"]
+    cells: list[list[str]]  # cells[row][col] = side_terms[row] * top_terms[col]
+    result: str  # the fully combined/simplified expression, e.g. "x^2+5x+6"
+
+
 class NoteContent(BaseModel):
     """The 15 required sections for one revision-notes topic. Deliberately
     flat and JSON-serialisable so the exact same shape can be produced live
@@ -63,6 +80,7 @@ class NoteContent(BaseModel):
 
     # 1 + 15. Identity / labels
     topic_title: str
+    topic: str = ""  # broad taxonomy bucket this subtopic lives under, e.g. "Algebra" (from app.core.curriculum_data.TOPICS)
     curriculum: str  # the curriculum/level these notes are written/pitched at
     level: str
     # Every curriculum (from app.core.curriculum_data.Curriculum) that
@@ -85,6 +103,7 @@ class NoteContent(BaseModel):
     # optional exact plotted graph illustrating the same description.
     visual_explanation: str
     graph: QuadraticGraphSpec | None = None
+    area_model_grid: AreaModelGridSpec | None = None
 
     # 6. Step-by-step worked example
     worked_example: WorkedExample
@@ -109,5 +128,49 @@ class NoteContent(BaseModel):
     challenge_question: PracticeQuestion
 
     # Verification metadata (populated by notes_service, not the agent itself)
+    verified: bool = False
+    verification_notes: list[str] = []
+
+
+class MethodEntry(BaseModel):
+    """One method inside a MethodsGuideContent (e.g. one row of a
+    "factorising methods" toolkit page) — a recognisable trigger, a mini
+    worked example, and its own common pitfall, but not a full 15-section
+    NoteContent, since several of these sit on one page together.
+    """
+
+    name: str
+    when_to_use: str  # short, concrete recognition rule
+    formula: str | None = None  # LaTeX-wrapped general pattern, when there is one
+    mini_example: WorkedExample
+    common_pitfall: str
+    see_also_slug: str | None = None  # link to a full dedicated page for this method, if one exists
+
+
+class MethodsGuideContent(BaseModel):
+    """A survey/toolkit page comparing several methods for the same kind of
+    problem (e.g. "Factorising Methods": common factor, product-sum,
+    difference of two squares, slip and slide, completing the square) —
+    structurally different from NoteContent (one topic, one worked example)
+    because the whole point is showing several methods side by side with a
+    decision guide for picking between them, so it gets its own schema and
+    template rather than being force-fit into the single-topic shape.
+    """
+
+    topic_title: str  # kept as topic_title (not guide_title) so it slots into the same landing-page card listing as NoteContent
+    topic: str = ""  # broad taxonomy bucket, e.g. "Algebra"
+    curriculum: str
+    level: str
+    applicable_curricula: list[str] = []
+    difficulty: str = "reference"
+
+    why_it_matters: str
+    decision_guide: list[str]  # ordered checklist: "is it X? use method A. else is it Y? ..."
+    methods: list[MethodEntry]
+    memory_trick: str
+
+    quick_practice: PracticeQuestion
+    challenge_question: PracticeQuestion
+
     verified: bool = False
     verification_notes: list[str] = []

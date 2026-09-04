@@ -45,6 +45,19 @@ body {
   border-bottom-right-radius: 0.5rem;
 }
 
+/* Native <details> tree on the notes landing page (NotesTopicTree): hide
+   the default disclosure triangle in every engine so the hand-drawn
+   chevron is the only expand/collapse indicator shown. Unscoped since the
+   landing page itself sits outside .notes-page (only individual topic
+   pages use that class) and no other <details> exists in the app. */
+details > summary {
+  list-style: none;
+}
+details > summary::marker,
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
 .tilt-left {
   transform: rotate(-1.5deg);
 }
@@ -88,6 +101,95 @@ body {
   background: currentColor;
   opacity: 0.35;
   border-radius: 999px;
+}
+
+/* ---- Ada, the AI Maths Tutor: idle/speaking avatar motion ----
+   A static photo can't truly blink or gesture, but a slow "breathing" pulse
+   (scale) combined with a tiny head sway (rotate) — plus two independently
+   timed blink bars below — are enough to keep the avatar from reading as a
+   frozen headshot (spec section 13's "avoid excessive animation, goal is
+   realism" — everything here stays subtle, sub-2% scale / sub-2deg tilt).
+   Only used when AvatarPanel is showing the static photo — video mode has
+   real motion from Wav2Lip, so this layer is skipped there. */
+@keyframes tutor-breathe {
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+  50% {
+    transform: scale(1.015) rotate(-0.6deg);
+  }
+  75% {
+    transform: scale(1.008) rotate(0.4deg);
+  }
+}
+@keyframes tutor-speaking {
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+  50% {
+    transform: scale(1.03) rotate(0.5deg);
+  }
+}
+.tutor-avatar-idle {
+  animation: tutor-breathe 6.5s ease-in-out infinite;
+}
+.tutor-avatar-speaking {
+  animation: tutor-speaking 0.9s ease-in-out infinite;
+}
+
+/* Two blink bars with different, non-multiple periods so they occasionally
+   land close together (a natural-looking double-blink) without ever
+   perfectly syncing into a robotic single rhythm. Position is an estimate
+   of the eye line on the current portrait crop (frontend/public/tutor/
+   ada-avatar.png) — a plain dark bar rather than an eyelid shape, since a
+   near-instant dark flash across the eye band reads as a blink even if the
+   alignment isn't pixel-perfect, while a precisely-shaped eyelid would look
+   broken when it inevitably isn't. Re-check the top/height percentages here
+   if that image is ever replaced with a different crop. */
+@keyframes tutor-blink {
+  0%,
+  96%,
+  100% {
+    transform: scaleY(0);
+    opacity: 0;
+  }
+  97.5%,
+  98.5% {
+    transform: scaleY(1);
+    opacity: 0.92;
+  }
+}
+.tutor-avatar-blink {
+  position: absolute;
+  left: 24%;
+  right: 24%;
+  top: 40%;
+  height: 6%;
+  background: #241812;
+  border-radius: 999px;
+  transform-origin: center;
+  pointer-events: none;
+}
+.tutor-avatar-blink-a {
+  animation: tutor-blink 5.2s ease-in-out infinite;
+}
+.tutor-avatar-blink-b {
+  animation: tutor-blink 7.8s ease-in-out infinite;
+  animation-delay: 1.4s;
+}
+@media (prefers-reduced-motion: reduce) {
+  .tutor-avatar-idle,
+  .tutor-avatar-speaking,
+  .tutor-avatar-blink-a,
+  .tutor-avatar-blink-b {
+    animation: none;
+  }
+  .tutor-avatar-blink-a,
+  .tutor-avatar-blink-b {
+    display: none;
+  }
 }
 
 @page {

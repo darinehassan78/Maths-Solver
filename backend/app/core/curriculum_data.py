@@ -13,6 +13,7 @@ class Curriculum(str, Enum):
     IB_AI_HL = "IB Mathematics AI HL"
     GCSE_IGCSE = "GCSE / IGCSE"
     A_LEVEL = "A-Level Mathematics"
+    EDEXCEL_IAL = "Edexcel International A-Level"
     FURTHER_MATHS = "Further Mathematics"
     AP_CALCULUS = "AP Calculus"
     AMERICAN = "American curriculum"
@@ -30,11 +31,27 @@ class TeachingMode(str, Enum):
     SIMILAR_QUESTION = "similar_question"
 
 
+class TutorMode(str, Enum):
+    """Conversational modes for Ada, the AI Maths Tutor (app/agents/tutor_agent.py).
+    Deliberately a separate enum from TeachingMode above: TeachingMode picks
+    the SHAPE of Logic's one-shot solve output, while TutorMode picks how
+    Ada paces a multi-turn conversation around that (or Newton's notes) —
+    the two are related but not interchangeable.
+    """
+
+    GUIDED = "guided"  # Socratic: ask questions, don't reveal the answer yet
+    EXPLAIN = "explain"  # walk through Logic's full solution, step by step
+    QUICK = "quick"  # short check-your-work style explanation
+    TEACH_ME = "teach_me"  # teach the underlying topic via Newton before/instead of solving
+    REVISION = "revision"  # quiz the student, adjusting difficulty
+
+
 TOPICS: list[str] = [
     "Algebra",
     "Functions",
     "Quadratics",
     "Trigonometry",
+    "Geometry",
     "Sequences and Series",
     "Logarithms and Exponentials",
     "Vectors",

@@ -14,7 +14,7 @@ import type {
 // — same base URL, same error handling, so the notes API client
 // (lib/notesApi.ts) reuses `request`/`ApiError` from here rather than
 // duplicating fetch/error-parsing logic.
-const API_BASE = process.env.NEXT_PUBLIC_API_BASE_URL ?? "http://localhost:8000";
+export const API_BASE = process.env.NEXT_PUBLIC_API_BASE_URL ?? "http://localhost:8000";
 
 class ApiError extends Error {
   constructor(message: string, public status: number) {
@@ -36,6 +36,26 @@ export async function request<T>(path: string, options?: RequestInit): Promise<T
 
 export function fetchMetaOptions(): Promise<MetaOptions> {
   return request<MetaOptions>("/api/meta/options");
+}
+
+export interface SettingsStatus {
+  has_api_key: boolean;
+}
+
+// Used by ApiKeyGate to decide whether to show the "enter your API key"
+// setup screen — only relevant for the standalone .exe build, where each
+// recipient supplies their own free Gemini key instead of one being shipped
+// in the app. Harmless no-op check in normal local dev, where `.env` already
+// has a key and this always reports true.
+export function fetchSettingsStatus(): Promise<SettingsStatus> {
+  return request<SettingsStatus>("/api/settings/status");
+}
+
+export function saveApiKey(apiKey: string): Promise<SettingsStatus> {
+  return request<SettingsStatus>("/api/settings/api-key", {
+    method: "POST",
+    body: JSON.stringify({ api_key: apiKey }),
+  });
 }
 
 export function solveQuestion(payload: SolveRequest): Promise<SolveResponse> {
