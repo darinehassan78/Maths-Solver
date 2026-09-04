@@ -1,0 +1,24 @@
+# Not needed by (and in some cases actively harmful to) the deployed Python
+# function — the standalone .exe build output, the isolated lipsync
+# microservice (its own separate venv/torch/vendored Wav2Lip repo, never
+# meant to run as a Vercel function), local dev artifacts, and the local
+# SQLite file (production uses DATABASE_URL pointed at Postgres instead).
+.venv/
+build/
+dist/
+frontend_out/
+lipsync/
+*.db
+dev_out.log
+dev_err.log
+uvicorn.out.log
+uvicorn.err.log
+uvicorn_out.log
+uvicorn_err.log
+out.log
+err.log
+__pycache__/
+*.pyc
+tests/
+requirements-dev.txt
+AIMathsTutor.spec

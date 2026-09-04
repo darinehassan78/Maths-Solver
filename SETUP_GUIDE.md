@@ -146,7 +146,7 @@ run `claude`, and describe what you want built — that's how this project itsel
 cd backend
 python -m venv .venv
 .venv\Scripts\activate
-pip install -r requirements.txt
+pip install -r requirements.txt -r requirements-dev.txt
 copy .env.example .env
 ```
 

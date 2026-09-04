@@ -1,0 +1,9 @@
+# Dev/build-only tools — never needed at runtime (local `uvicorn` dev or a
+# deployed serverless function), so kept out of requirements.txt to keep the
+# Vercel Python function bundle under its size limit. Install alongside
+# requirements.txt for local development:
+#   pip install -r requirements.txt -r requirements-dev.txt
+-r requirements.txt
+pytest==8.3.3
+pytest-asyncio==0.24.0
+pyinstaller==6.22.2    # only needed to build the standalone .exe (see backend/build_exe.py)

@@ -13,6 +13,7 @@ venv/
 backend/.env
 backend/*.db
 .env.txt
+/.env
 
 # Standalone .exe build (see build_exe.py) — regenerated, not source
 backend/frontend_out/
