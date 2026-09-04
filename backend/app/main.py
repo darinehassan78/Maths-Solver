@@ -1,9 +1,13 @@
+import logging
 import sys
 from pathlib import Path
 
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
+
+logger = logging.getLogger("app")
 
 from app.api.routes import (
     assessments,
@@ -42,6 +46,33 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+@app.exception_handler(Exception)
+async def unhandled_exception_handler(request: Request, exc: Exception) -> JSONResponse:
+    """Starlette's own error handling sits OUTSIDE the CORSMiddleware added
+    above, so an unhandled exception's default 500 response never gets CORS
+    headers — the browser then reports a plain "Failed to fetch" instead of
+    a readable error, on any origin, for any endpoint that hits a real bug.
+    Registering a handler here runs it through the normal routing/middleware
+    stack instead of Starlette's raw crash page — but on Vercel specifically,
+    responses with a 5xx status still arrive at the browser missing the CORS
+    header even so (observed directly: 200s get it, the exact same request
+    made to return a 500 doesn't — a platform/edge quirk, not something
+    fixable from the middleware side). So this sets it directly as a
+    belt-and-suspenders fix, rather than trusting CORSMiddleware to see this
+    response at all. Logs the real exception server-side (Vercel/uvicorn
+    logs) but returns a generic message — never leak internals like a DB
+    connection string in the body.
+    """
+    logger.exception("Unhandled exception on %s %s", request.method, request.url.path)
+    response = JSONResponse(status_code=500, content={"detail": "Internal server error."})
+    origin = request.headers.get("origin")
+    if origin and origin in settings.cors_origin_list:
+        response.headers["Access-Control-Allow-Origin"] = origin
+        response.headers["Access-Control-Allow-Credentials"] = "true"
+        response.headers["Vary"] = "Origin"
+    return response
+
 
 app.include_router(health.router)
 app.include_router(meta.router)
