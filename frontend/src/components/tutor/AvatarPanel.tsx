@@ -93,13 +93,17 @@ export default function AvatarPanel({
   }
 
   const showVideo = videoMode && videoUrl && !videoRendering;
+  // The CSS breathe/speak pulse scales and rotates the whole circle. That
+  // suits the still photo, but on a lip-synced video it makes the face
+  // wobble, so the video plays perfectly still.
+  const motionClass = showVideo ? "" : speaking ? "tutor-avatar-speaking" : "tutor-avatar-idle";
 
   return (
     <div className="flex flex-col items-center gap-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
       <div
         className={`relative h-40 w-40 overflow-hidden rounded-full ring-4 transition ${
           loading ? "ring-tutor-gold" : "ring-tutor-violet/30"
-        } ${speaking ? "tutor-avatar-speaking" : "tutor-avatar-idle"}`}
+        } ${motionClass}`}
       >
         {showVideo ? (
           <video
@@ -109,7 +113,16 @@ export default function AvatarPanel({
             autoPlay
             playsInline
             onPlay={() => setSpeaking(true)}
-            onEnded={() => setSpeaking(false)}
+            onEnded={() => {
+              // Back to the (identical-framed) photo instead of freezing on
+              // the last frame with her mouth half open.
+              setSpeaking(false);
+              setVideoUrl(null);
+            }}
+            onError={() => {
+              setSpeaking(false);
+              setVideoUrl(null);
+            }}
           />
         ) : imageFailed ? (
           <div className="flex h-full w-full items-center justify-center bg-tutor-violet text-3xl font-bold text-white">
@@ -123,12 +136,9 @@ export default function AvatarPanel({
             onError={() => setImageFailed(true)}
           />
         )}
-        {!showVideo && !imageFailed && (
-          <>
-            <span className="tutor-avatar-blink tutor-avatar-blink-a" />
-            <span className="tutor-avatar-blink tutor-avatar-blink-b" />
-          </>
-        )}
+        {/* The CSS "blink" bars were removed (2026-12-26): their eye-line was a
+            guess that, on this wide portrait, flashed as a dark box in the
+            middle of the picture. */}
         {loading && (
           <span className="absolute bottom-1 right-1 h-4 w-4 animate-pulse rounded-full border-2 border-white bg-tutor-gold" />
         )}

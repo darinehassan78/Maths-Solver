@@ -1,0 +1,506 @@
+{
+  "topic_title": "Area of a Triangle (½ab sin C) and Solving Triangles",
+  "topic": "Trigonometry",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Pure Mathematics 1 (WMA11)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Most real triangles (bearings, surveying, structural supports, exam mechanics diagrams) don't have a right angle, so $\\tfrac12 \\times \\text{base} \\times \\text{height}$ and SOHCAHTOA simply don't apply — this toolkit (area formula, sine rule, cosine rule) is the only way in, and it reappears constantly in WMA11 multi-part 'show that' questions.",
+  "key_ideas": [
+    "$\\text{Area} = \\tfrac12 ab\\sin C$ needs two sides AND the angle trapped between them.",
+    "Sine rule needs a matching side–angle pair (a side and the angle directly opposite it).",
+    "Cosine rule is the fallback with no matching pair: SAS to find a side, SSS to find an angle.",
+    "Sine rule angle problems can be ambiguous — check if the obtuse solution actually fits.",
+    "Always sketch, label every known side/angle, then choose the method — don't guess."
+  ],
+  "formulas": [
+    "$$\\text{Area} = \\tfrac{1}{2}ab\\sin C$$",
+    "$$\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}$$",
+    "$$\\frac{\\sin A}{a} = \\frac{\\sin B}{b} = \\frac{\\sin C}{c}$$",
+    "$$a^2 = b^2 + c^2 - 2bc\\cos A$$",
+    "$$\\cos A = \\frac{b^2+c^2-a^2}{2bc}$$"
+  ],
+  "visual_explanation": "First triangle: angle $C=30°$ sits exactly where sides $a=8$ and $b=5$ meet — that trapped angle is the one you plug into $\\tfrac12ab\\sin C$; swap in any other angle and the formula breaks. Second triangle is the worked example: two sides (9 cm, 11 cm) and the included angle $52°$ at $B$ are given, so the same SAS information unlocks both the missing side $AC$ (cosine rule) and the area ($\\tfrac12ab\\sin C$ again) from one sketch.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "triangle",
+      "title": "Area formula: ½ab sin C",
+      "caption": "Two known sides and the angle trapped between them — that's all $\\tfrac12ab\\sin C$ needs.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "cm",
+      "vertices": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "side_lengths": {
+        "XY": 8.0,
+        "XZ": 5.0
+      },
+      "angle_sizes": {
+        "X": 30.0
+      },
+      "side_labels": {
+        "XY": "a = 8",
+        "XZ": "b = 5"
+      },
+      "angle_labels": {
+        "X": "C = 30°"
+      },
+      "side_colours": {
+        "XY": "blue",
+        "XZ": "teal"
+      },
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "X",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "X",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Y",
+            "x": 8.0,
+            "y": 0.0,
+            "label": "Y",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Z",
+            "x": 4.330127018922194,
+            "y": 2.499999999999999,
+            "label": "Z",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 8.0,
+            "y2": 0.0,
+            "label": "a = 8",
+            "style": "thick",
+            "colour": "blue",
+            "length": 8.0,
+            "name": "XY"
+          },
+          {
+            "x1": 8.0,
+            "y1": 0.0,
+            "x2": 4.330127018922194,
+            "y2": 2.499999999999999,
+            "label": "",
+            "style": "solid",
+            "colour": "ink",
+            "length": 4.440491830557162,
+            "name": "YZ"
+          },
+          {
+            "x1": 4.330127018922194,
+            "y1": 2.499999999999999,
+            "x2": 0.0,
+            "y2": 0.0,
+            "label": "b = 5",
+            "style": "thick",
+            "colour": "teal",
+            "length": 5.0,
+            "name": "ZX"
+          }
+        ],
+        "polygons": [
+          {
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                8.0,
+                0.0
+              ],
+              [
+                4.330127018922194,
+                2.499999999999999
+              ]
+            ],
+            "colour": "blue"
+          }
+        ],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 8.0,
+            "ay": 0.0,
+            "bx": 4.330127018922194,
+            "by": 2.499999999999999,
+            "label": "C = 30°",
+            "right": false,
+            "colour": "magenta",
+            "size": 29.999999999999993,
+            "name": "YXZ"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": 0.0,
+        "x_max": 8.0,
+        "y_min": 0.0,
+        "y_max": 2.499999999999999,
+        "triangle": {
+          "angles": {
+            "X": 29.999999999999993,
+            "Y": 34.26357108049336,
+            "Z": 115.73642891950664
+          },
+          "sides": {
+            "XY": 8.0,
+            "YZ": 4.440491830557162,
+            "ZX": 5.0
+          }
+        }
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "triangle",
+      "title": "Cosine rule + area together",
+      "caption": "The same SAS setup finds the missing side AC and the area in one sketch.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "cm",
+      "vertices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "side_lengths": {
+        "AB": 9.0,
+        "BC": 11.0
+      },
+      "angle_sizes": {
+        "B": 52.0
+      },
+      "side_labels": {
+        "AB": "9 cm",
+        "BC": "11 cm"
+      },
+      "angle_labels": {
+        "B": "52°"
+      },
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "A",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "A",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 9.0,
+            "y": 0.0,
+            "label": "B",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "C",
+            "x": 2.2277237714177596,
+            "y": 8.668118289673941,
+            "label": "C",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 9.0,
+            "y2": 0.0,
+            "label": "9 cm",
+            "style": "solid",
+            "colour": "ink",
+            "length": 9.0,
+            "name": "AB"
+          },
+          {
+            "x1": 9.0,
+            "y1": 0.0,
+            "x2": 2.2277237714177596,
+            "y2": 8.668118289673941,
+            "label": "11 cm",
+            "style": "solid",
+            "colour": "ink",
+            "length": 11.0,
+            "name": "BC"
+          },
+          {
+            "x1": 2.2277237714177596,
+            "y1": 8.668118289673941,
+            "x2": 0.0,
+            "y2": 0.0,
+            "label": "",
+            "style": "solid",
+            "colour": "ink",
+            "length": 8.949806025021976,
+            "name": "CA"
+          }
+        ],
+        "polygons": [
+          {
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                9.0,
+                0.0
+              ],
+              [
+                2.2277237714177596,
+                8.668118289673941
+              ]
+            ],
+            "colour": "blue"
+          }
+        ],
+        "circles": [],
+        "angles": [
+          {
+            "x": 9.0,
+            "y": 0.0,
+            "ax": 2.2277237714177596,
+            "ay": 8.668118289673941,
+            "bx": 0.0,
+            "by": 0.0,
+            "label": "52°",
+            "right": false,
+            "colour": "magenta",
+            "size": 52.0,
+            "name": "CBA"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": 0.0,
+        "x_max": 9.0,
+        "y_min": 0.0,
+        "y_max": 8.668118289673941,
+        "triangle": {
+          "angles": {
+            "A": 75.58679688880916,
+            "B": 52.0,
+            "C": 52.41320311119084
+          },
+          "sides": {
+            "AB": 9.0,
+            "BC": 11.0,
+            "CA": 8.949806025021976
+          }
+        }
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "In triangle $ABC$, $AB = 9\\text{ cm}$, $BC = 11\\text{ cm}$ and angle $ABC = 52°$. (a) Find $AC$, giving your answer to 3 significant figures. (b) Find the area of triangle $ABC$, giving your answer to 3 significant figures.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "Sketch triangle $ABC$ with $AB=9$, $BC=11$ and the included angle $B=52°$ marked between them.",
+        "explanation": "Two sides and the angle between them (SAS) is known — no matching side–angle pair exists for the sine rule, so use the cosine rule to find $AC$."
+      },
+      {
+        "step_number": 2,
+        "work": "$$AC^2 = AB^2 + BC^2 - 2(AB)(BC)\\cos B$$",
+        "explanation": "$AC$ is opposite the known angle $B$, so it plays the role of $a$ in $a^2=b^2+c^2-2bc\\cos A$."
+      },
+      {
+        "step_number": 3,
+        "work": "$$AC^2 = 9^2 + 11^2 - 2(9)(11)\\cos 52° = 202 - 198\\cos 52°$$",
+        "explanation": "Substitute the values and keep full calculator accuracy for $\\cos 52°$."
+      },
+      {
+        "step_number": 4,
+        "work": "$$AC^2 = 202 - 121.90\\ldots = 80.099\\ldots \\implies AC = 8.95\\text{ cm (3 s.f.)}$$",
+        "explanation": "Square root to get the side length; round only at the final step."
+      },
+      {
+        "step_number": 5,
+        "work": "$$\\text{Area} = \\tfrac12(AB)(BC)\\sin B = \\tfrac12(9)(11)\\sin 52°$$",
+        "explanation": "The same two sides $AB$, $BC$ enclose angle $B$, so they slot straight into the area formula — no need to use the new side $AC$."
+      },
+      {
+        "step_number": 6,
+        "work": "$$\\text{Area} = 49.5\\sin 52° = 39.0\\text{ cm}^2\\text{ (3 s.f.)}$$",
+        "explanation": "Evaluate with the calculator in degree mode and round to 3 s.f."
+      }
+    ],
+    "result": "$AC \\approx 8.95\\text{ cm}$ and the area of triangle $ABC \\approx 39.0\\text{ cm}^2$."
+  },
+  "why_the_method_works": "The cosine rule is just Pythagoras' theorem corrected for a non-right angle (it reduces exactly to $a^2=b^2+c^2$ when $A=90°$), and $\\tfrac12ab\\sin C$ is the ordinary $\\tfrac12 \\times \\text{base} \\times \\text{height}$ formula with the height $h = b\\sin C$ substituted in — so both formulas are really the familiar right-angle tools wearing a disguise.",
+  "common_mistakes": [
+    "Using the sine rule when there's no side directly opposite a known angle (should use the cosine rule instead) — always check for a genuine matching pair first.",
+    "Plugging a random pair of sides into $\\tfrac12ab\\sin C$ instead of the two sides that actually enclose the given angle.",
+    "Dropping the obtuse solution when solving $\\sin\\theta = k$ for an angle, even though the question's context (e.g. obtuse triangle stated) requires it.",
+    "Rounding $\\cos A$ or $AC^2$ too early, then carrying that rounding error into the final 3 s.f. answer — keep full calculator value until the last line."
+  ],
+  "exam_tips": [
+    "Sketch the triangle first and label every known side/angle before deciding: right angle → SOHCAHTOA, matching side–angle pair → sine rule, otherwise → cosine rule.",
+    "For 'find the area' parts, check which two sides enclose the angle you're given — if you've just found a new side with the cosine rule, you usually don't need it for the area.",
+    "If a question says 'angle is obtuse' or gives two possible triangles, always test both solutions of $\\sin\\theta = k$ and discard the one that breaks the angle sum of $180°$.",
+    "Keep your calculator in DEGREES for this chapter and store unrounded values (e.g. with ANS) to carry through multi-part questions."
+  ],
+  "calculator_guidance": "On a Casio fx-CG50, confirm the angle unit is Deg before starting. Compute $\\cos B$ or $\\sin B$ first, store with the ANS key, then build the cosine-rule or area expression from ANS so no rounding creeps in until the final displayed answer.",
+  "memory_trick": "No right angle? Ask: 'Do I have a side facing its own angle?' YES → SINE (matching pair). NO → COSINE (SAS or SSS). And for area with no height marked, just think '½ the two sides, times the SINE of the GAP between them'.",
+  "quick_practice": {
+    "prompt": "Triangle $DEF$ has $DE = 6\\text{ cm}$, $DF = 9\\text{ cm}$ and angle $EDF = 40°$. Find the area of triangle $DEF$, giving your answer to 3 significant figures.",
+    "answer": "$$\\text{Area} = \\tfrac12(6)(9)\\sin 40° = 27\\sin 40° = 17.4\\text{ cm}^2 \\text{ (3 s.f.)}$$"
+  },
+  "challenge_question": {
+    "prompt": "In triangle $PQR$, $PQ = 12\\text{ cm}$, $QR = 8\\text{ cm}$ and angle $QPR = 35°$. (a) Find the two possible values of angle $PRQ$, to 1 decimal place. (b) Given that angle $PRQ$ is obtuse, find the area of triangle $PQR$, to 3 significant figures.",
+    "answer": "Using the sine rule, $\\sin(\\angle PRQ) = \\dfrac{12\\sin 35°}{8} = 0.8604$, giving $\\angle PRQ = 59.4°$ or $120.6°$. Taking the obtuse case, $\\angle PQR = 180° - 35° - 120.6° = 24.4°$, and since $PQ$, $QR$ enclose angle $Q$: $$\\text{Area} = \\tfrac12(12)(8)\\sin 24.4° = 19.8\\text{ cm}^2 \\text{ (3 s.f.)}$$"
+  },
+  "verified": true,
+  "verification_notes": []
+}

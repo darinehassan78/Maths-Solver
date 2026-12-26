@@ -1,7 +1,7 @@
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 
-from app.auth.dependencies import get_current_user_required
+from app.auth.dependencies import get_current_user_required, is_admin
 from app.auth.security import create_access_token, hash_password, verify_password
 from app.db.models import User
 from app.db.session import get_db
@@ -23,6 +23,7 @@ def _to_user_out(user: User) -> UserOut:
         has_gemini_api_key=bool(user.gemini_api_key),
         subscription_status=user.subscription_status,
         has_active_subscription=user.has_active_subscription,
+        is_admin=is_admin(user),
     )
 
 

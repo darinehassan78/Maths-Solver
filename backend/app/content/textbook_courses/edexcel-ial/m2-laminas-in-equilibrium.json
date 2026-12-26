@@ -1,0 +1,758 @@
+{
+  "topic_title": "Laminas and Frameworks in Equilibrium: Suspension and Tipping",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 2 (WME02)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "This is a guaranteed M2 exam question (usually 8–12 marks): find a composite shape's centre of mass, then use it to predict exactly how the object hangs or when it topples — the same physics that tells engineers whether a loaded shelf bracket, a parked vehicle on a ramp, or a crane's counterweight will stay put.",
+  "key_ideas": [
+    "Composite shape = treat each piece (square, triangle, rod...) as a single particle at its own centroid, then use $\\sum m_ix_i=\\bar x\\sum m_i$.",
+    "A hole or removed region is just a particle with NEGATIVE mass.",
+    "A framework rod acts as a particle at its midpoint, with mass proportional to its length.",
+    "Freely suspended ⇒ $G$ hangs vertically below the pivot — no other position is in equilibrium.",
+    "On a slope, tipping starts the instant $G$ is directly above the lowest (pivot) contact vertex."
+  ],
+  "formulas": [
+    "$$\\sum m_i x_i=\\bar x\\sum m_i,\\qquad \\sum m_i y_i=\\bar y\\sum m_i$$",
+    "$$\\text{Centroid of a triangle }(x_1,y_1),(x_2,y_2),(x_3,y_3):\\ \\left(\\dfrac{x_1+x_2+x_3}{3},\\ \\dfrac{y_1+y_2+y_3}{3}\\right)$$",
+    "$$\\text{Removed region (hole): include it as a particle of negative mass at its own centroid}$$",
+    "$$\\text{Framework rod: mass}\\propto\\text{length, acting as a particle at the rod's midpoint}$$",
+    "$$\\tan\\theta=\\dfrac{\\bar y}{\\bar x}\\quad\\big(\\text{suspended from origin }A\\text{ with edge }AB\\text{ horizontal; }\\theta=\\text{angle }AB\\text{ makes with the vertical}\\big)$$",
+    "$$\\tan\\alpha=\\dfrac{a}{h}\\quad\\big(\\text{on the point of tipping about the pivot vertex: }a=\\text{horizontal pivot}\\to G\\text{ distance},\\ h=\\text{height of }G\\text{ above the base}\\big)$$"
+  ],
+  "visual_explanation": "First picture: an L-shaped lamina with its corner $A$ pinned. The dashed split line shows how it's built from a $4\\times4$ square and a $2\\times2$ rectangle, whose centroids combine to give $G$. The dashed line $AG$ is what becomes vertical once the shape is left to hang — the marked angle $\\theta$ between $AB$ and $AG$ is exactly the tilt you'd see in real life. Second picture: a block on a slope, drawn to scale at its critical angle. $G$ sits exactly above the pivot corner $O$ — any steeper and the block topples about that corner. The marked angle $\\alpha$ between the slope and the horizontal is the tipping angle, driven purely by the block's proportions (half-width over height of $G$).",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Suspended L-shaped lamina",
+      "caption": "$G=(2.6,\\,1.8)$ hangs vertically below the pivot $A$, tilting $AB$ by $\\theta\\approx34.7°$ from the vertical.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "A",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "A (pivot)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 6.0,
+          "y": 0.0,
+          "label": "B",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "C",
+          "x": 6.0,
+          "y": 2.0,
+          "label": "C",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "D",
+          "x": 4.0,
+          "y": 2.0,
+          "label": "D",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "E",
+          "x": 4.0,
+          "y": 4.0,
+          "label": "E",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "F",
+          "x": 0.0,
+          "y": 4.0,
+          "label": "F",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "G",
+          "x": 2.6,
+          "y": 1.8,
+          "label": "G (centre of mass)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "M",
+          "x": 4.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "A",
+          "end": "G",
+          "label": "line AG → vertical when hung",
+          "style": "dashed",
+          "colour": "magenta"
+        },
+        {
+          "start": "M",
+          "end": "D",
+          "label": "split: 4×4 square + 2×2 rectangle",
+          "style": "dashed",
+          "colour": "slate"
+        }
+      ],
+      "polygons": [
+        {
+          "points": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "colour": "blue"
+        }
+      ],
+      "circles": [],
+      "angles": [
+        {
+          "at": "A",
+          "start": "B",
+          "end": "G",
+          "label": "θ ≈ 34.7°",
+          "right": false,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": true,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "A",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "A (pivot)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 6.0,
+            "y": 0.0,
+            "label": "B",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "C",
+            "x": 6.0,
+            "y": 2.0,
+            "label": "C",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "D",
+            "x": 4.0,
+            "y": 2.0,
+            "label": "D",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "E",
+            "x": 4.0,
+            "y": 4.0,
+            "label": "E",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "F",
+            "x": 0.0,
+            "y": 4.0,
+            "label": "F",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "G",
+            "x": 2.6,
+            "y": 1.8,
+            "label": "G (centre of mass)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "M",
+            "x": 4.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 2.6,
+            "y2": 1.8,
+            "label": "line AG → vertical when hung",
+            "style": "dashed",
+            "colour": "magenta",
+            "length": 3.1622776601683795,
+            "name": "AG"
+          },
+          {
+            "x1": 4.0,
+            "y1": 0.0,
+            "x2": 4.0,
+            "y2": 2.0,
+            "label": "split: 4×4 square + 2×2 rectangle",
+            "style": "dashed",
+            "colour": "slate",
+            "length": 2.0,
+            "name": "MD"
+          }
+        ],
+        "polygons": [
+          {
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                6.0,
+                0.0
+              ],
+              [
+                6.0,
+                2.0
+              ],
+              [
+                4.0,
+                2.0
+              ],
+              [
+                4.0,
+                4.0
+              ],
+              [
+                0.0,
+                4.0
+              ]
+            ],
+            "colour": "blue"
+          }
+        ],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 6.0,
+            "ay": 0.0,
+            "bx": 2.6,
+            "by": 1.8,
+            "label": "θ ≈ 34.7°",
+            "right": false,
+            "colour": "magenta",
+            "size": 34.69515353123397,
+            "name": "BAG"
+          }
+        ],
+        "texts": [],
+        "axes": true,
+        "x_min": 0.0,
+        "x_max": 6.0,
+        "y_min": 0.0,
+        "y_max": 4.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "On the point of tipping on a slope",
+      "caption": "$G$ sits directly above the pivot vertex $O$: $\\tan\\alpha=\\dfrac{2}{5}$, so $\\alpha\\approx21.8°$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "O",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "O (pivot)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "P",
+          "x": 3.71,
+          "y": 1.49,
+          "label": "",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Q",
+          "x": -3.71,
+          "y": 9.28,
+          "label": "",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "R",
+          "x": 0.0,
+          "y": 10.77,
+          "label": "",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "G",
+          "x": 0.0,
+          "y": 5.39,
+          "label": "G",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "H",
+          "x": 2.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "S1",
+          "x": -1.86,
+          "y": -0.74,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "S2",
+          "x": 5.57,
+          "y": 2.23,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "S1",
+          "end": "S2",
+          "label": "incline, angle α to horizontal",
+          "style": "solid",
+          "colour": "slate"
+        },
+        {
+          "start": "G",
+          "end": "O",
+          "label": "weight acts along this vertical",
+          "style": "dashed",
+          "colour": "magenta"
+        }
+      ],
+      "polygons": [
+        {
+          "points": [
+            "O",
+            "P",
+            "R",
+            "Q"
+          ],
+          "colour": "blue"
+        }
+      ],
+      "circles": [],
+      "angles": [
+        {
+          "at": "O",
+          "start": "H",
+          "end": "P",
+          "label": "α ≈ 21.8°",
+          "right": false,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "O",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "O (pivot)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "P",
+            "x": 3.71,
+            "y": 1.49,
+            "label": "",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Q",
+            "x": -3.71,
+            "y": 9.28,
+            "label": "",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "R",
+            "x": 0.0,
+            "y": 10.77,
+            "label": "",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "G",
+            "x": 0.0,
+            "y": 5.39,
+            "label": "G",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "H",
+            "x": 2.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "S1",
+            "x": -1.86,
+            "y": -0.74,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "S2",
+            "x": 5.57,
+            "y": 2.23,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": -1.86,
+            "y1": -0.74,
+            "x2": 5.57,
+            "y2": 2.23,
+            "label": "incline, angle α to horizontal",
+            "style": "solid",
+            "colour": "slate",
+            "length": 8.001612337522982,
+            "name": "S1S2"
+          },
+          {
+            "x1": 0.0,
+            "y1": 5.39,
+            "x2": 0.0,
+            "y2": 0.0,
+            "label": "weight acts along this vertical",
+            "style": "dashed",
+            "colour": "magenta",
+            "length": 5.39,
+            "name": "GO"
+          }
+        ],
+        "polygons": [
+          {
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                3.71,
+                1.49
+              ],
+              [
+                0.0,
+                10.77
+              ],
+              [
+                -3.71,
+                9.28
+              ]
+            ],
+            "colour": "blue"
+          }
+        ],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 2.0,
+            "ay": 0.0,
+            "bx": 3.71,
+            "by": 1.49,
+            "label": "α ≈ 21.8°",
+            "right": false,
+            "colour": "magenta",
+            "size": 21.8812456346543,
+            "name": "HOP"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": -3.71,
+        "x_max": 5.57,
+        "y_min": -0.74,
+        "y_max": 10.77
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "A uniform rigid L-shaped lamina has vertices $A(0,0)$, $B(6,0)$, $C(6,2)$, $D(4,2)$, $E(4,4)$, $F(0,4)$ (lengths in cm). It is freely suspended from the vertex $A$ by a smooth pin, so it can rotate until it hangs in equilibrium. Find the angle that $AB$ makes with the vertical.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "Since the lamina is uniform, mass is proportional to area, so split it into two rectangles using the same $A$-origin axes: Rectangle 1 $=A(0,0)$–$(4,0)$–$E(4,4)$–$F(0,4)$, area $16$, centroid $(2,2)$; Rectangle 2 $=(4,0)$–$B(6,0)$–$C(6,2)$–$D(4,2)$, area $4$, centroid $(5,1)$.",
+        "explanation": "A uniform composite lamina is split into simple shapes, each replaced by a particle of mass proportional to its area, at its own centroid."
+      },
+      {
+        "step_number": 2,
+        "work": "$$m_1=16k,\\quad m_2=4k,\\quad \\sum m_i=20k$$",
+        "explanation": "Let mass per unit area be $k$; total mass is the sum of the two pieces."
+      },
+      {
+        "step_number": 3,
+        "work": "$$\\sum m_ix_i=16k(2)+4k(5)=52k \\implies \\bar x=\\dfrac{52k}{20k}=2.6$$",
+        "explanation": "Apply $\\sum m_ix_i=\\bar x\\sum m_i$ using the same axes (origin at $A$) for every piece."
+      },
+      {
+        "step_number": 4,
+        "work": "$$\\sum m_iy_i=16k(2)+4k(1)=36k \\implies \\bar y=\\dfrac{36k}{20k}=1.8$$",
+        "explanation": "Same method for $\\bar y$."
+      },
+      {
+        "step_number": 5,
+        "work": "$$G=(2.6,\\,1.8)$$",
+        "explanation": "The centre of mass of the whole lamina, measured from $A$ along $AB$ and perpendicular to it."
+      },
+      {
+        "step_number": 6,
+        "work": "$$\\tan\\theta=\\dfrac{\\bar y}{\\bar x}=\\dfrac{1.8}{2.6}=0.6923$$",
+        "explanation": "When freely suspended from $A$, equilibrium requires $G$ to lie vertically below $A$, so the line $AG$ becomes vertical; $\\theta$ is the angle between the (originally horizontal) edge $AB$ and that new vertical, equal to the angle $\\angle BAG$ in the original figure."
+      },
+      {
+        "step_number": 7,
+        "work": "$$\\theta=\\tan^{-1}(0.6923)=34.7°\\ (3\\text{ s.f.})$$",
+        "explanation": "Take inverse tangent, rounded to 3 significant figures as standard for Edexcel IAL."
+      }
+    ],
+    "result": "$AB$ hangs at $34.7°$ to the vertical (3 s.f.)."
+  },
+  "why_the_method_works": "A rigid body suspended from a single smooth point is in equilibrium only when the resultant moment about that point is zero; since the only other force is the weight acting at $G$, its line of action must pass through the suspension point — meaning $G$ is vertically below it. On a slope, equilibrium needs the normal reaction's line of action to stay within the base of contact; as the tilt increases this reaction is pushed to the very edge, and the body topples the instant the weight's vertical line falls outside the base, past the pivot vertex.",
+  "common_mistakes": [
+    "Flipping the ratio in $\\tan\\theta=\\bar y/\\bar x$ — the angle is measured between the stated horizontal edge and $AG$, so swapping to $\\bar x/\\bar y$ gives the complementary (wrong) angle.",
+    "Treating a removed region (a hole or notch) as ADDED positive mass instead of subtracting it as negative mass in $\\sum m_ix_i$.",
+    "Mixing axes: computing each piece's centroid relative to its own local corner instead of converting every coordinate to the SAME origin before summing.",
+    "Assuming the normal reaction still acts at the centre of the base when a body is on the point of tipping — at that instant it acts exactly at the pivot edge/vertex, not the centroid of the base."
+  ],
+  "exam_tips": [
+    "Draw a clearly labelled diagram with the suspension or pivot point as the origin before writing any equation — this earns an explicit method mark.",
+    "State the assumption outright: 'uniform lamina ⇒ mass ∝ area' (or 'rod ⇒ mass ∝ length') — examiners look for this line.",
+    "Remember $g$ cancels in pure suspension-angle questions since it's a ratio of masses/areas; only bring in $g=9.8\\text{ m s}^{-2}$ if asked for an actual force like the reaction or tension.",
+    "For tipping questions, name the pivot vertex explicitly (the lowest corner in the direction of tilt) before writing $\\tan\\alpha=a/h$.",
+    "Round final angles to 3 significant figures, consistent with Edexcel IAL's use of $g=9.8$."
+  ],
+  "calculator_guidance": "On a Casio fx-CG50, compute $\\bar x$ and $\\bar y$ as exact fractions first, store them, then use $\\tan^{-1}(\\text{Ans})$ in Degree mode to get $\\theta$ directly — check MODE is set to Degree, not Radian. For composite centroids, enter each piece's area/mass and coordinate into list mode and use $\\Sigma(\\text{List1}\\times\\text{List2})\\div\\Sigma\\text{List1}$ to verify $\\bar x$ or $\\bar y$ quickly.",
+  "memory_trick": "Picture $G$ as a bead on a string: however you pick the shape up, the bead always slides until it hangs dead straight below your finger. It's 'on the tip' the moment that same bead sits directly above the last toe still touching the ground — one more degree and over it goes.",
+  "quick_practice": {
+    "prompt": "A uniform triangular lamina has vertices $(0,0)$, $(8,0)$ and $(0,6)$ (cm). It is freely suspended from $(0,0)$, with the edge to $(8,0)$ taken as horizontal. Find the angle that edge makes with the vertical.",
+    "answer": "The centroid is $\\left(\\dfrac{0+8+0}{3},\\dfrac{0+0+6}{3}\\right)=(2.67,\\,2)$. Then $\\tan\\theta=\\dfrac{2}{2.67}=0.75$, so $\\theta=\\tan^{-1}(0.75)\\approx 36.9°$ (3 s.f.)."
+  },
+  "challenge_question": {
+    "prompt": "A framework is made from three light, uniform rods forming a right-angled triangle $ABC$ with $A(0,0)$, $B(8,0)$ and $C(0,6)$ (cm), rigidly joined at the vertices. It is freely suspended from $A$, with $AB$ taken as horizontal. Find the angle $AB$ makes with the vertical.",
+    "answer": "Masses are proportional to rod lengths, each acting at its midpoint: $AB$ (length 8) at $(4,0)$; $BC$ (length 10) at $(4,3)$; $CA$ (length 6) at $(0,3)$. Total 'mass' $=24$. $\\sum m_ix_i=8(4)+10(4)+6(0)=72\\Rightarrow\\bar x=3$. $\\sum m_iy_i=8(0)+10(3)+6(3)=48\\Rightarrow\\bar y=2$. So $G=(3,2)$, and $\\tan\\theta=\\dfrac{2}{3}=0.667$, giving $\\theta=\\tan^{-1}(0.667)\\approx 33.7°$ (3 s.f.)."
+  },
+  "verified": true,
+  "verification_notes": []
+}

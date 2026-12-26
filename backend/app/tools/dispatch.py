@@ -58,6 +58,10 @@ async def run_deterministic_verification(question_text: str, candidate: dict) ->
         try:
             outcome = _DISPATCH_TABLE[check_type](params)
             results.append({"check_type": check_type, "params": params, "result": outcome})
-        except (KeyError, TypeError, ValueError) as exc:
+        except Exception as exc:  # noqa: BLE001 - SymPy/NumPy/SciPy raise many exception
+            # types (NotImplementedError for equations they can't solve symbolically,
+            # PolynomialError, etc.) for legitimately unsolvable inputs. Any one of these
+            # is an optional cross-check, not the solution itself — it must degrade to
+            # "this check couldn't run" rather than 500 the whole /api/solve request.
             results.append({"check_type": check_type, "params": params, "error": str(exc)})
     return results

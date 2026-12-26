@@ -1,0 +1,325 @@
+{
+  "topic_title": "Mutually Exclusive & Independent Events — The Probability Formulae",
+  "topic": "Probability",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Statistics 1 (WST01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "S1 exam questions almost always give you a Venn diagram or a table of probabilities and ask you to PROVE independence or spot mutual exclusivity before using the right version of the addition rule — pick the wrong rule and every later mark (tree diagrams, conditional probability) collapses with it.",
+  "key_ideas": [
+    "Mutually exclusive: events can't both happen, $P(A\\cap B)=0$, so $P(A\\cup B)=P(A)+P(B)$.",
+    "Independent: one event doesn't affect the other, $P(A\\cap B)=P(A)\\times P(B)$.",
+    "General addition rule $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$ always works — it just simplifies when events are mutually exclusive.",
+    "To TEST independence: calculate $P(A)\\times P(B)$ and compare it to the given $P(A\\cap B)$ — then write a conclusion sentence.",
+    "Mutually exclusive (with non-zero probabilities) and independent are opposites in spirit: if A happening rules out B, they are NOT independent."
+  ],
+  "formulas": [
+    "$$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$$",
+    "$$\\text{Mutually exclusive: } P(A\\cap B)=0 \\implies P(A\\cup B)=P(A)+P(B)$$",
+    "$$\\text{Independent: } P(A\\cap B)=P(A)\\times P(B)$$",
+    "$$P(A|B)=\\dfrac{P(A\\cap B)}{P(B)}$$",
+    "$$\\text{Independent equivalently: } P(A|B)=P(A) \\text{ and } P(B|A)=P(B)$$"
+  ],
+  "visual_explanation": "The Venn diagram is filled from the middle outward: the overlap $0.15$ goes in first, then each circle is topped up to its own total probability, and whatever's left outside fills $\\xi$. Read $P(A\\cup B)$ straight off by adding every region inside the two circles. The tree diagram shows the OTHER key idea: because A (rain) and B (bus late) are independent, the second-stage branch probabilities $0.35$ and $0.65$ are IDENTICAL whether or not it rained — the first event has no effect on the second. If the branches changed depending on the first outcome, that would be a sign of dependence, not independence.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "venn",
+      "title": "P(A ∪ B) built from the Venn diagram",
+      "caption": "$P(A)=0.3$, $P(B)=0.5$, $P(A\\cap B)=0.15$ — fill the overlap first, then each circle, then outside.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [
+        "A",
+        "B"
+      ],
+      "regions": {
+        "A": "0.15",
+        "AB": "0.15",
+        "B": "0.35",
+        "none": "0.35"
+      },
+      "shade_regions": [
+        "A",
+        "AB",
+        "B"
+      ],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [
+        {
+          "set": "A",
+          "total": 0.3
+        },
+        {
+          "set": "B",
+          "total": 0.5
+        },
+        {
+          "set": "everything",
+          "total": 0.9999999999999999
+        }
+      ],
+      "row_totals": []
+    },
+    {
+      "kind": "tree",
+      "title": "Independence on a tree: branches don't change",
+      "caption": "P(bus late) is 0.35 whether it rained or not — the events are independent.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [
+        {
+          "label": "Rain",
+          "prob": "0.4",
+          "children": [
+            {
+              "label": "Bus late",
+              "prob": "0.35",
+              "children": []
+            },
+            {
+              "label": "Bus on time",
+              "prob": "0.65",
+              "children": []
+            }
+          ]
+        },
+        {
+          "label": "No rain",
+          "prob": "0.6",
+          "children": [
+            {
+              "label": "Bus late",
+              "prob": "0.35",
+              "children": []
+            },
+            {
+              "label": "Bus on time",
+              "prob": "0.65",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [
+        {
+          "path": [
+            "Rain",
+            "Bus late"
+          ],
+          "probability": "7/50",
+          "value": 0.14
+        },
+        {
+          "path": [
+            "Rain",
+            "Bus on time"
+          ],
+          "probability": "13/50",
+          "value": 0.26
+        },
+        {
+          "path": [
+            "No rain",
+            "Bus late"
+          ],
+          "probability": "21/100",
+          "value": 0.21
+        },
+        {
+          "path": [
+            "No rain",
+            "Bus on time"
+          ],
+          "probability": "39/100",
+          "value": 0.39
+        }
+      ],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "For events $A$ and $B$, $P(A)=0.3$, $P(B)=0.5$ and $P(A\\cap B)=0.15$. Determine whether $A$ and $B$ are independent, and find $P(A\\cup B)$.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$P(A)\\times P(B)=0.3\\times0.5=0.15$$",
+        "explanation": "To test independence, calculate what $P(A\\cap B)$ WOULD be if the events were independent."
+      },
+      {
+        "step_number": 2,
+        "work": "$$P(A)\\times P(B)=0.15=P(A\\cap B)$$",
+        "explanation": "Compare this to the given intersection probability — they match exactly."
+      },
+      {
+        "step_number": 3,
+        "work": "$$\\text{Since } P(A\\cap B)=P(A)\\times P(B), \\ A \\text{ and } B \\text{ are independent.}$$",
+        "explanation": "Always write the conclusion as a full sentence — a bare calculation isn't enough for the mark."
+      },
+      {
+        "step_number": 4,
+        "work": "$$P(A\\cap B)=0.15\\neq 0 \\implies A,B \\text{ are not mutually exclusive}$$",
+        "explanation": "Since the intersection isn't zero, we must use the full addition rule, not the mutually-exclusive shortcut."
+      },
+      {
+        "step_number": 5,
+        "work": "$$P(A\\cup B)=0.3+0.5-0.15=0.65$$",
+        "explanation": "Apply the general addition rule using the given (or now-confirmed) intersection probability."
+      }
+    ],
+    "result": "$A$ and $B$ are independent (not mutually exclusive), and $P(A\\cup B)=0.65$."
+  },
+  "why_the_method_works": "The addition rule $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$ corrects for double-counting: adding $P(A)$ and $P(B)$ counts the overlap twice, so it must be subtracted once. Independence is a statement about MULTIPLICATION ($P(A\\cap B)=P(A)P(B)$) because, intuitively, if knowing A happened changes nothing about B, the chance of 'both' is just the product of the two separate chances — exactly how independent repeated trials multiply.",
+  "common_mistakes": [
+    "Treating 'mutually exclusive' and 'independent' as the same idea — if $P(A\\cap B)=0$ and both probabilities are non-zero, the events CANNOT be independent, since $P(A)P(B)\\neq 0$.",
+    "Using $P(A\\cup B)=P(A)+P(B)$ when the events are NOT mutually exclusive, forgetting to subtract $P(A\\cap B)$.",
+    "Testing independence by checking only $P(A\\cap B)=0$ (that tests mutual exclusivity) instead of checking $P(A\\cap B)=P(A)\\times P(B)$.",
+    "In conditional probability, dividing by the wrong event's probability, e.g. computing $\\frac{P(A\\cap B)}{P(A)}$ when asked for $P(A|B)$, which needs division by $P(B)$."
+  ],
+  "exam_tips": [
+    "When asked to 'determine whether A and B are independent', always show the comparison $P(A)\\times P(B)$ vs $P(A\\cap B)$ explicitly, then write a one-line conclusion — method marks are given for the comparison itself.",
+    "If a question says 'A and B are independent, find $P(A\\cap B)$', use $P(A\\cap B)=P(A)P(B)$ directly — don't search for it in a diagram.",
+    "On Venn diagram questions, fill the intersection region first, then work outward; label every number you place so marks aren't lost for an unclear diagram.",
+    "Quote probabilities to 3 significant figures or exact fractions unless the question specifies otherwise."
+  ],
+  "calculator_guidance": "Use your calculator to quickly check $P(A)\\times P(B)$ against the given $P(A\\cap B)$ — store values in memory (e.g. ALPHA + letters) to avoid rounding errors when a question chains several probabilities together.",
+  "memory_trick": "ME events can't ME-et: if they're Mutually Exclusive, $P(A\\cap B)=0$. INdependent events don't INterfere: $P(A\\cap B)=P(A)\\times P(B)$ — multiply, don't fear overlap.",
+  "quick_practice": {
+    "prompt": "Events $C$ and $D$ satisfy $P(C)=0.2$, $P(D)=0.6$ and $P(C\\cap D)=0.12$. Show that $C$ and $D$ are independent, then find $P(C\\cup D)$.",
+    "answer": "$P(C)\\times P(D)=0.2\\times0.6=0.12=P(C\\cap D)$, so $C$ and $D$ are independent. $$P(C\\cup D)=0.2+0.6-0.12=0.68$$"
+  },
+  "challenge_question": {
+    "prompt": "Events $E$ and $F$ satisfy $P(E)=0.45$, $P(F)=0.3$ and $P(E\\cup F)=0.615$. Find $P(E\\cap F)$, and state whether $E$ and $F$ are independent, mutually exclusive, or neither.",
+    "answer": "Rearranging the addition rule: $$P(E\\cap F)=P(E)+P(F)-P(E\\cup F)=0.45+0.3-0.615=0.135$$ Testing independence: $P(E)\\times P(F)=0.45\\times0.3=0.135=P(E\\cap F)$, so $E$ and $F$ are independent (and since $P(E\\cap F)\\neq0$, they are not mutually exclusive)."
+  },
+  "verified": true,
+  "verification_notes": []
+}

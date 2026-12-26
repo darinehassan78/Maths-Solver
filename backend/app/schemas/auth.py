@@ -22,6 +22,7 @@ class UserOut(BaseModel):
     has_gemini_api_key: bool
     subscription_status: str
     has_active_subscription: bool
+    is_admin: bool = False  # can see private material (ADMIN_EMAILS)
 
 
 class ApiKeyUpdateRequest(BaseModel):

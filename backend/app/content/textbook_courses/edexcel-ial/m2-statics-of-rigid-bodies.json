@@ -1,0 +1,824 @@
+{
+  "topic_title": "Rigid Bodies in Equilibrium: Ladders, Rods and Hinges with Friction",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 2 (WME02)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "This is the signature M2 statics question — a ladder leaning against a wall, or a rod resting on a hinge — and it appears on almost every exam paper. It's also real physics: it tells you exactly how steep a ladder can be, or how much friction a surface needs, before something slips.",
+  "key_ideas": [
+    "A rigid body in equilibrium needs BOTH zero resultant force (resolve in two directions) AND zero resultant moment about any point.",
+    "Smooth surface ⇒ reaction is perpendicular only (no friction); rough surface or a hinge ⇒ the reaction has two unknown components.",
+    "Take moments about the point where two unknown forces act (e.g. the foot of the ladder, or the hinge) — this deletes them from the equation in one move.",
+    "Limiting friction $F=\\mu R$ gives the LEAST value of $\\mu$ needed for equilibrium to be possible at all.",
+    "If a hinge reaction is given as horizontal/vertical components $X,Y$: the magnitude is $\\sqrt{X^2+Y^2}$, but $\\arctan(Y/X)$ is the angle to the HORIZONTAL — not the angle to the rod — unless $X,Y$ were resolved along and perpendicular to the rod itself."
+  ],
+  "formulas": [
+    "$$\\sum F_x = 0,\\quad \\sum F_y = 0,\\quad \\sum M_P = 0 \\text{ (about any point } P\\text{)}$$",
+    "$$M = Fd \\quad (d = \\text{perpendicular distance from } P \\text{ to the line of action})$$",
+    "$$F \\le \\mu R, \\quad F=\\mu R \\text{ when sliding is about to happen}$$",
+    "$$\\text{Ladder (smooth wall, rough ground): } R = W, \\qquad F = S$$",
+    "$$S \\times l\\sin\\theta = W \\times \\tfrac{l}{2}\\cos\\theta \\quad (\\text{moments about the foot})$$",
+    "$$\\text{Hinge reaction components } X,Y:\\ \\ \\text{magnitude } = \\sqrt{X^2+Y^2},\\ \\ \\text{angle to the HORIZONTAL} = \\arctan\\!\\left(\\frac{Y}{X}\\right)$$",
+    "$$\\mu_{\\min} = \\frac{F}{R} \\text{ at the point of slipping}$$"
+  ],
+  "visual_explanation": "In the first picture, the ladder AB sits at 65° to the ground. Weight $W$ pulls down at the midpoint $M$, the ground pushes up with $R$ and grips with friction $F$ at the foot $A$, and the smooth wall only pushes horizontally with $S$ at the top $B$ — notice there's no vertical arrow at $B$, because a smooth wall can't hold the ladder up. Resolving vertically only involves $R$ and $W$; resolving horizontally only involves $F$ and $S$; and taking moments about $A$ wipes out $R$ and $F$ in one go, leaving a single equation for $S$. The second picture is a warning sign: a hinge reaction's horizontal component $X$ and vertical component $Y$ combine (by Pythagoras) to the dashed resultant $R$, but the angle marked, $\\arctan(Y/X)$, is measured from the horizontal ground direction — not from the tilted rod, which points off at its own angle entirely.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Ladder in equilibrium: forces diagram",
+      "caption": "Weight $W$ acts at the midpoint $M$; the rough ground supplies $R$ (normal) and $F$ (friction) at $A$; the smooth wall supplies only the horizontal $S$ at $B$. Ladder at $65°$ to the ground.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "A",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "A",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 2.536,
+          "y": 5.438,
+          "label": "B",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "M",
+          "x": 1.268,
+          "y": 2.719,
+          "label": "M",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Rtop",
+          "x": 0.0,
+          "y": 2.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Fend",
+          "x": 0.466,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Send",
+          "x": 2.07,
+          "y": 5.438,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Wend",
+          "x": 1.268,
+          "y": 0.719,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Gref",
+          "x": 1.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Gl",
+          "x": -1.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Gr",
+          "x": 4.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Wb",
+          "x": 2.536,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Wt",
+          "x": 2.536,
+          "y": 6.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "A",
+          "end": "B",
+          "label": "ladder, 6 m",
+          "style": "thick",
+          "colour": "ink"
+        },
+        {
+          "start": "A",
+          "end": "Rtop",
+          "label": "R = 200 N",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "A",
+          "end": "Fend",
+          "label": "F = 46.6 N",
+          "style": "arrow",
+          "colour": "green"
+        },
+        {
+          "start": "B",
+          "end": "Send",
+          "label": "S = 46.6 N",
+          "style": "arrow",
+          "colour": "orange"
+        },
+        {
+          "start": "M",
+          "end": "Wend",
+          "label": "W = 200 N",
+          "style": "arrow",
+          "colour": "magenta"
+        },
+        {
+          "start": "Gl",
+          "end": "Gr",
+          "label": "ground",
+          "style": "thick",
+          "colour": "slate"
+        },
+        {
+          "start": "Wb",
+          "end": "Wt",
+          "label": "wall",
+          "style": "dashed",
+          "colour": "slate"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [
+        {
+          "at": "A",
+          "start": "B",
+          "end": "Gref",
+          "label": "65°",
+          "right": false,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "A",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "A",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 2.536,
+            "y": 5.438,
+            "label": "B",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "M",
+            "x": 1.268,
+            "y": 2.719,
+            "label": "M",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Rtop",
+            "x": 0.0,
+            "y": 2.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Fend",
+            "x": 0.466,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Send",
+            "x": 2.07,
+            "y": 5.438,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Wend",
+            "x": 1.268,
+            "y": 0.719,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Gref",
+            "x": 1.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Gl",
+            "x": -1.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Gr",
+            "x": 4.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Wb",
+            "x": 2.536,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Wt",
+            "x": 2.536,
+            "y": 6.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 2.536,
+            "y2": 5.438,
+            "label": "ladder, 6 m",
+            "style": "thick",
+            "colour": "ink",
+            "length": 6.000261660961129,
+            "name": "AB"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 2.0,
+            "label": "R = 200 N",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 2.0,
+            "name": "ARtop"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.466,
+            "y2": 0.0,
+            "label": "F = 46.6 N",
+            "style": "arrow",
+            "colour": "green",
+            "length": 0.466,
+            "name": "AFend"
+          },
+          {
+            "x1": 2.536,
+            "y1": 5.438,
+            "x2": 2.07,
+            "y2": 5.438,
+            "label": "S = 46.6 N",
+            "style": "arrow",
+            "colour": "orange",
+            "length": 0.4660000000000002,
+            "name": "BSend"
+          },
+          {
+            "x1": 1.268,
+            "y1": 2.719,
+            "x2": 1.268,
+            "y2": 0.719,
+            "label": "W = 200 N",
+            "style": "arrow",
+            "colour": "magenta",
+            "length": 2.0,
+            "name": "MWend"
+          },
+          {
+            "x1": -1.0,
+            "y1": 0.0,
+            "x2": 4.0,
+            "y2": 0.0,
+            "label": "ground",
+            "style": "thick",
+            "colour": "slate",
+            "length": 5.0,
+            "name": "GlGr"
+          },
+          {
+            "x1": 2.536,
+            "y1": 0.0,
+            "x2": 2.536,
+            "y2": 6.0,
+            "label": "wall",
+            "style": "dashed",
+            "colour": "slate",
+            "length": 6.0,
+            "name": "WbWt"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 2.536,
+            "ay": 5.438,
+            "bx": 1.0,
+            "by": 0.0,
+            "label": "65°",
+            "right": false,
+            "colour": "magenta",
+            "size": 64.99810511469224,
+            "name": "BAGref"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": -1.0,
+        "x_max": 4.0,
+        "y_min": 0.0,
+        "y_max": 6.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "Hinge reaction: components aren't along the rod",
+      "caption": "$X=30$ N and $Y=40$ N give resultant $R=\\sqrt{30^2+40^2}=50$ N at $\\arctan(40/30)=53.1°$ to the HORIZONTAL — the rod itself is tilted at a different angle, so this is not the angle to the rod.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "A",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "A (hinge)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 1.5,
+          "y": 1.0,
+          "label": "B",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Xpt",
+          "x": 3.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Ypt",
+          "x": 0.0,
+          "y": 4.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Rpt",
+          "x": 3.0,
+          "y": 4.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "A",
+          "end": "B",
+          "label": "rod",
+          "style": "thick",
+          "colour": "ink"
+        },
+        {
+          "start": "A",
+          "end": "Xpt",
+          "label": "X = 30 N",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "A",
+          "end": "Ypt",
+          "label": "Y = 40 N",
+          "style": "arrow",
+          "colour": "green"
+        },
+        {
+          "start": "A",
+          "end": "Rpt",
+          "label": "R = 50 N",
+          "style": "dashed",
+          "colour": "magenta"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [
+        {
+          "at": "A",
+          "start": "Rpt",
+          "end": "Xpt",
+          "label": "53.1° to horizontal",
+          "right": false,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "A",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "A (hinge)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 1.5,
+            "y": 1.0,
+            "label": "B",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Xpt",
+            "x": 3.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Ypt",
+            "x": 0.0,
+            "y": 4.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Rpt",
+            "x": 3.0,
+            "y": 4.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 1.5,
+            "y2": 1.0,
+            "label": "rod",
+            "style": "thick",
+            "colour": "ink",
+            "length": 1.8027756377319946,
+            "name": "AB"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 3.0,
+            "y2": 0.0,
+            "label": "X = 30 N",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 3.0,
+            "name": "AXpt"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 4.0,
+            "label": "Y = 40 N",
+            "style": "arrow",
+            "colour": "green",
+            "length": 4.0,
+            "name": "AYpt"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 3.0,
+            "y2": 4.0,
+            "label": "R = 50 N",
+            "style": "dashed",
+            "colour": "magenta",
+            "length": 5.0,
+            "name": "ARpt"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 3.0,
+            "ay": 4.0,
+            "bx": 3.0,
+            "by": 0.0,
+            "label": "53.1° to horizontal",
+            "right": false,
+            "colour": "magenta",
+            "size": 53.13010235415598,
+            "name": "RptAXpt"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": 0.0,
+        "x_max": 3.0,
+        "y_min": 0.0,
+        "y_max": 4.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "A uniform ladder $AB$ has length $6$ m and weight $200$ N. It rests with end $A$ on rough horizontal ground and end $B$ against a smooth vertical wall, making an angle of $65°$ with the ground. The ladder is in equilibrium. Find (a) the normal reaction from the ground, (b) the reaction from the wall, and (c) the least possible coefficient of friction between the ladder and the ground.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "Model the ladder as a uniform rigid rod (weight $W=200$ N acting at the midpoint $M$). Wall is smooth $\\Rightarrow$ its reaction $S$ at $B$ is horizontal only. Ground is rough $\\Rightarrow$ its reaction at $A$ has a normal part $R$ (vertical) and a friction part $F$ (horizontal).",
+        "explanation": "State the forces before doing any algebra — this is essential for M2 marks."
+      },
+      {
+        "step_number": 2,
+        "work": "$$R = W = 200\\text{ N}$$",
+        "explanation": "Resolve vertically: $R$ and $W$ are the only vertical forces."
+      },
+      {
+        "step_number": 3,
+        "work": "$$F = S$$",
+        "explanation": "Resolve horizontally: $F$ and $S$ are the only horizontal forces."
+      },
+      {
+        "step_number": 4,
+        "work": "$$S\\times(6\\sin65°) = W\\times(3\\cos65°)$$",
+        "explanation": "Take moments about $A$ — this eliminates the two unknowns $R$ and $F$, which both act at $A$. $S$ acts at height $6\\sin65°$, and $W$'s line of action is a horizontal distance $3\\cos65°$ from $A$ (half the ladder's horizontal extent)."
+      },
+      {
+        "step_number": 5,
+        "work": "$$S = \\frac{200\\times 3\\cos65°}{6\\sin65°} = \\frac{100}{\\tan65°} = 46.6\\text{ N (3 s.f.)}$$",
+        "explanation": "Solve for $S$; then $F=S=46.6$ N from Step 3."
+      },
+      {
+        "step_number": 6,
+        "work": "$$\\mu_{\\min} = \\frac{F}{R} = \\frac{46.6}{200} = 0.233\\text{ (3 s.f.)}$$",
+        "explanation": "At the least possible $\\mu$, friction is limiting: $F=\\mu R$."
+      }
+    ],
+    "result": "$$R = 200\\text{ N}, \\quad S = F \\approx 46.6\\text{ N}, \\quad \\mu_{\\min} \\approx 0.233$$"
+  },
+  "why_the_method_works": "Every point of a rigid body in equilibrium has zero net force and zero net turning effect, so resolving in two directions handles 'no sliding' while taking moments about a cleverly chosen point handles 'no rotating' — and choosing that point to be where two unknown forces act turns a messy simultaneous-equations problem into a quick chain of one-unknown equations.",
+  "common_mistakes": [
+    "Giving the smooth wall a vertical reaction component — 'smooth' means the reaction is perpendicular to that surface only, so at a vertical wall it must be purely horizontal.",
+    "Swapping sine and cosine in the moment equation: the horizontal distance from the pivot to a point on the ladder is (length)$\\times\\cos\\theta$, and the vertical height is (length)$\\times\\sin\\theta$ — mixing these up flips the whole answer.",
+    "Measuring an extra load's (e.g. a person's) moment arm as the full distance up the ladder instead of that distance times $\\cos\\theta$ (the horizontal component needed for a vertical weight's moment).",
+    "Calling $\\arctan(Y/X)$ from a hinge's horizontal/vertical components 'the angle the reaction makes with the rod' — it's the angle to the horizontal; the rod itself may be tilted at a completely different angle."
+  ],
+  "exam_tips": [
+    "Draw the force diagram first and label every force ($W$, $R$, $F$, $S$ or $X$, $Y$) with its direction before writing any equation.",
+    "Choose your moment point to be where two unknowns act (the foot of the ladder, or the hinge) — it usually turns the problem into a single equation in one unknown.",
+    "Keep exact surd/trig values through your working and only round to 3 s.f. (with $g=9.8$) at the very final answer.",
+    "'Least possible $\\mu$' always means the limiting case $F=\\mu R$ — just use the $F$ and $R$ you already found, don't restart.",
+    "If there's an extra load (a person, a bucket) on the ladder, include its weight in BOTH the vertical resolve (for $R$) and the moment equation (at its own horizontal distance from the pivot)."
+  ],
+  "calculator_guidance": "On a GDC, store $\\sin\\theta$, $\\cos\\theta$ and $\\tan\\theta$ as variables before substituting into the moment equation, to avoid re-typing and rounding errors; evaluate the moment equation as one expression (e.g. solve $S\\cdot6\\sin65 - 200\\cdot3\\cos65=0$) rather than rounding partway through, then round only the final $S$, $F$, $R$, $\\mu$ values to 3 s.f.",
+  "memory_trick": "SMOOTH WALL = SIDEWAYS ONLY: a smooth wall can only shove the ladder sideways, never hold its weight — so the ground alone carries all the weight ($R=W$), and taking moments about the FOOT instantly 'deletes' both $R$ and $F$, like a magnet pulling the hardest two unknowns out of the equation.",
+  "quick_practice": {
+    "prompt": "A uniform ladder of length $5$ m and weight $150$ N rests with its foot on rough horizontal ground and its top against a smooth vertical wall, at $70°$ to the horizontal. Find the least possible coefficient of friction between the ladder and the ground.",
+    "answer": "$$R=150\\text{ N},\\quad S=F\\approx 27.3\\text{ N}$$ $$\\mu_{\\min}=\\dfrac{27.3}{150}\\approx 0.182$$"
+  },
+  "challenge_question": {
+    "prompt": "A uniform ladder $AB$, length $5$ m and weight $180$ N, rests with $A$ on rough horizontal ground (coefficient of friction $\\mu$) and $B$ against a smooth vertical wall, at $68°$ to the horizontal. A boy of weight $320$ N stands on the ladder. Given that the ladder is on the point of slipping when the boy is $3.5$ m from $A$, find $\\mu$.",
+    "answer": "$$R = 180+320 = 500\\text{ N}$$ $$S\\times(5\\sin68°) = 180\\times(2.5\\cos68°) + 320\\times(3.5\\cos68°)\\ \\Rightarrow\\ S=F\\approx126.9\\text{ N}$$ $$\\mu=\\dfrac{126.9}{500}\\approx 0.254$$"
+  },
+  "verified": true,
+  "verification_notes": []
+}

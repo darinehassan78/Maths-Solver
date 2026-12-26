@@ -1,5 +1,8 @@
 "use client";
 
+import ComingSoon from "@/components/ComingSoon";
+import { ADA_ENABLED } from "@/lib/features";
+
 import { useEffect, useState } from "react";
 import { ApiError, fetchMetaOptions } from "@/lib/api";
 import { fetchAvailableNoteTopics } from "@/lib/notesApi";
@@ -26,7 +29,11 @@ type Composer = "new_problem" | "teach_topic" | "revision" | null;
 const REVISION_YEAR_GRADE = "Year 10";
 const REVISION_COURSE = "Higher";
 
-export default function TutorPage() {
+export default function Page() {
+  return ADA_ENABLED ? <TutorPage /> : <ComingSoon name="Ada" />;
+}
+
+function TutorPage() {
   const [meta, setMeta] = useState<MetaOptions | null>(null);
   const [availableTopics, setAvailableTopics] = useState<AvailableTopicSummary[]>([]);
   const [curriculum, setCurriculum] = useState("IB Mathematics AA SL");
@@ -177,7 +184,7 @@ export default function TutorPage() {
     <main className="mx-auto flex max-w-5xl flex-col gap-6 px-4 py-8">
       <header>
         <p className="text-xs font-bold uppercase tracking-widest text-tutor-violet">Meet Ada</p>
-        <h1 className="text-2xl font-bold text-tutor-ink">AI Maths Tutor</h1>
+        <h1 className="text-2xl font-bold text-tutor-ink">EcoMaths by Miss Darine</h1>
         <p className="mt-1 text-sm text-slate-600">
           A private, conversational lesson — Ada teaches using Logic&apos;s verified solutions and
           Newton&apos;s verified notes, one step at a time.

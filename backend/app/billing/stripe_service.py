@@ -32,7 +32,7 @@ def ensure_price_id() -> str:
     existing = stripe.Price.list(lookup_keys=[settings.stripe_price_lookup_key], active=True, limit=1)
     if existing.data:
         return existing.data[0].id
-    product = stripe.Product.create(name="AI Maths Tutor Premium")
+    product = stripe.Product.create(name="EcoMaths by Miss Darine Premium")
     price = stripe.Price.create(
         product=product.id,
         unit_amount=settings.stripe_price_amount_cents,

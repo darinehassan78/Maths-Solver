@@ -1,3 +1,5 @@
+import asyncio
+
 from app.agents.prompts import VERIFIER_SYSTEM_PROMPT
 from app.providers.factory import AgentRole, get_llm_provider
 from app.tools.dispatch import run_deterministic_verification
@@ -15,14 +17,21 @@ async def verify_solution(question_text: str, candidate: dict) -> dict:
     A deterministic check failure is treated as decisive (is_correct=False)
     even if the LLM verifier missed it.
     """
-    deterministic_checks = await run_deterministic_verification(question_text, candidate)
-
     provider = get_llm_provider(AgentRole.VERIFIER)
     prompt = (
         f"Original question:\n{question_text}\n\n"
         f"Candidate solution to verify (JSON, produced by a separate solving agent):\n{candidate}"
     )
-    raw = await provider.complete(system=VERIFIER_SYSTEM_PROMPT, user_prompt=prompt, max_tokens=2048, temperature=0.0)
+    # The two stages are independent, so they run at the same time (each is
+    # a separate AI call; in sequence they doubled the wait).
+    # See solver_agent.py: 2048 was sized for Gemini's terser output and
+    # truncates mid-JSON-string on Claude Sonnet 5's more verbose
+    # independent re-derivation + issue explanations for a genuinely
+    # complex candidate solution — reproduced live 2026-09-28.
+    deterministic_checks, raw = await asyncio.gather(
+        run_deterministic_verification(question_text, candidate),
+        provider.complete(system=VERIFIER_SYSTEM_PROMPT, user_prompt=prompt, max_tokens=4096, temperature=0.0),
+    )
     verification = extract_json_object(raw)
     verification["deterministic_checks"] = deterministic_checks
 

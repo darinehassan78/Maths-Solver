@@ -1,0 +1,260 @@
+{
+  "topic_title": "Histograms, Frequency Density and Outliers",
+  "topic": "Statistics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Statistics 1 (WST01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Exam papers love unequal class widths precisely because they catch out anyone who just plots frequency — this topic is where 'read the question properly' separates full marks from a method error, and the outlier fence calculation shows up almost every time box plots appear.",
+  "key_ideas": [
+    "In a histogram, AREA of a bar is proportional to frequency — not height.",
+    "Frequency density $=$ frequency $\\div$ class width; this is what you plot on the y-axis.",
+    "Always use true class boundaries for widths (watch rounded data, e.g. 'to the nearest minute').",
+    "To estimate a frequency in part of a class, take that fraction of the bar's area (assume frequency is spread evenly).",
+    "An outlier lies beyond $Q_1 - k(\\text{IQR})$ or $Q_3 + k(\\text{IQR})$ — $k$ is usually given in the question."
+  ],
+  "formulas": [
+    "$$\\text{frequency density} = \\dfrac{\\text{frequency}}{\\text{class width}}$$",
+    "$$\\text{frequency} = k \\times \\text{area of bar}$$",
+    "$$\\text{IQR} = Q_3 - Q_1$$",
+    "$$\\text{lower fence} = Q_1 - k(Q_3 - Q_1)$$",
+    "$$\\text{upper fence} = Q_3 + k(Q_3 - Q_1)$$"
+  ],
+  "visual_explanation": "First picture: the histogram from the waiting-times example. The bars are NOT evenly spaced — their widths match the true class boundaries (10, 10, 20, 30, 30). Notice the $10$–$20$ bar and the $20$–$40$ bar are drawn to the SAME height, because both have frequency density $1.5$ — they're tied for the tallest bars on the chart, even though the $20$–$40$ bar covers twice the width. Meanwhile the $40$–$70$ and $70$–$100$ bars are actually the widest bars of all (width $30$ each), yet they're the shortest, since their frequencies are spread thinly across that wide range. That contrast — same height but different area, or same width but different height — is exactly why you read AREA off a histogram, never height alone. Second picture: the outlier number line for the handspan data. $Q_1$ and $Q_3$ sit as solid dots in the middle. The lower and upper fences, built from $Q_1 - k(\\text{IQR})$ and $Q_3 + k(\\text{IQR})$, are marked as hollow dots with dotted guide lines up to their labels — hollow because a fence is a boundary, not an actual data value. The $29.8$ reading is also a hollow dot, sitting beyond the upper fence: anything past a fence gets flagged as an outlier.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "histogram",
+      "title": "Waiting times: frequency density histogram",
+      "caption": "Unequal widths (10, 10, 20, 30, 30) mean height alone is misleading — area gives the true frequency.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [
+        {
+          "lower": 0.0,
+          "upper": 10.0,
+          "frequency": 8.0
+        },
+        {
+          "lower": 10.0,
+          "upper": 20.0,
+          "frequency": 15.0
+        },
+        {
+          "lower": 20.0,
+          "upper": 40.0,
+          "frequency": 30.0
+        },
+        {
+          "lower": 40.0,
+          "upper": 70.0,
+          "frequency": 18.0
+        },
+        {
+          "lower": 70.0,
+          "upper": 100.0,
+          "frequency": 9.0
+        }
+      ],
+      "x_label": "Waiting time (minutes)",
+      "series": [],
+      "data": [],
+      "stem_unit": 10.0,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [
+        {
+          "lower": 0.0,
+          "upper": 10.0,
+          "frequency": 8.0,
+          "frequency_density": 0.8
+        },
+        {
+          "lower": 10.0,
+          "upper": 20.0,
+          "frequency": 15.0,
+          "frequency_density": 1.5
+        },
+        {
+          "lower": 20.0,
+          "upper": 40.0,
+          "frequency": 30.0,
+          "frequency_density": 1.5
+        },
+        {
+          "lower": 40.0,
+          "upper": 70.0,
+          "frequency": 18.0,
+          "frequency_density": 0.6
+        },
+        {
+          "lower": 70.0,
+          "upper": 100.0,
+          "frequency": 9.0,
+          "frequency_density": 0.3
+        }
+      ],
+      "boxes": [],
+      "stem_rows": []
+    },
+    {
+      "kind": "number_line",
+      "title": "Outlier fences for handspan data",
+      "caption": "$29.8$ lies beyond the upper fence of $27.75$, so it is classed as an outlier.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "panels": [],
+      "line_points": [
+        {
+          "value": "19",
+          "label": "Q₁ = 19",
+          "open": false
+        },
+        {
+          "value": "22.5",
+          "label": "Q₃ = 22.5",
+          "open": false
+        },
+        {
+          "value": "13.75",
+          "label": "lower fence = 13.75",
+          "open": true
+        },
+        {
+          "value": "27.75",
+          "label": "upper fence = 27.75",
+          "open": true
+        },
+        {
+          "value": "29.8",
+          "label": "29.8 (outlier)",
+          "open": true
+        }
+      ],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10.0,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [
+        {
+          "value": 19.0,
+          "label": "Q₁ = 19",
+          "open": false
+        },
+        {
+          "value": 22.5,
+          "label": "Q₃ = 22.5",
+          "open": false
+        },
+        {
+          "value": 13.75,
+          "label": "lower fence = 13.75",
+          "open": true
+        },
+        {
+          "value": 27.75,
+          "label": "upper fence = 27.75",
+          "open": true
+        },
+        {
+          "value": 29.8,
+          "label": "29.8 (outlier)",
+          "open": true
+        }
+      ],
+      "number_line_intervals": [],
+      "line_min": 11,
+      "line_max": 33,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "Waiting times (minutes) for 80 customers were grouped as: $0\\text{–}10$ (frequency $8$), $10\\text{–}20$ (frequency $15$), $20\\text{–}40$ (frequency $30$), $40\\text{–}70$ (frequency $18$), $70\\text{–}100$ (frequency $9$). Find the frequency densities needed to draw the histogram, then estimate how many customers waited between $20$ and $30$ minutes.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$\\text{widths: } 10,\\ 10,\\ 20,\\ 30,\\ 30$$",
+        "explanation": "Subtract the lower boundary from the upper boundary of each class to get its true width."
+      },
+      {
+        "step_number": 2,
+        "work": "$$0\\text{–}10:\\ \\frac{8}{10}=0.8 \\qquad 10\\text{–}20:\\ \\frac{15}{10}=1.5$$\n$$20\\text{–}40:\\ \\frac{30}{20}=1.5 \\qquad 40\\text{–}70:\\ \\frac{18}{30}=0.6 \\qquad 70\\text{–}100:\\ \\frac{9}{30}=0.3$$",
+        "explanation": "Divide each frequency by its class width to get frequency density — this is the height of each bar."
+      },
+      {
+        "step_number": 3,
+        "work": "$$\\text{heights: } 0.8,\\ 1.5,\\ 1.5,\\ 0.6,\\ 0.3$$",
+        "explanation": "These five values, plotted against the class boundaries with no gaps between bars, form the completed histogram."
+      },
+      {
+        "step_number": 4,
+        "work": "$$20\\text{–}30 \\text{ is half of the } 20\\text{–}40 \\text{ bar (width } 10 \\text{ out of } 20)$$\n$$\\text{estimated frequency} = \\text{density} \\times \\text{width} = 1.5 \\times 10 = 15$$",
+        "explanation": "Since area is proportional to frequency, take the fraction of the bar's area that corresponds to $20$–$30$, assuming the 30 customers are spread evenly across the $20$–$40$ class."
+      }
+    ],
+    "result": "$$\\text{Estimated number of customers waiting } 20\\text{–}30 \\text{ minutes} = 15$$"
+  },
+  "why_the_method_works": "If classes have different widths but you plot raw frequency, a wide bar looks 'tall and important' purely because it's collecting more values across a bigger range, which distorts the shape of the distribution; dividing by width converts each bar's height into a fair 'frequency per unit' measure, so area (height × width) correctly gives back the true frequency for every bar regardless of its width.",
+  "common_mistakes": [
+    "Plotting frequency on the y-axis instead of frequency density when class widths are unequal — this is the single most common lost mark.",
+    "Using the stated class limits instead of true boundaries, e.g. treating '40–70' to the nearest minute as width 30 when it should be checked whether it's actually 39.5 to 70.5 (width 31).",
+    "When finding outlier fences, computing $k \\times Q_3$ or $k \\times Q_1$ instead of $k \\times (Q_3 - Q_1)$ — the multiplier applies to the IQR, not to a quartile.",
+    "Forgetting that estimating a partial-class frequency assumes the data is spread evenly across that class — stating the answer as exact rather than an estimate."
+  ],
+  "exam_tips": [
+    "Before drawing or reading a histogram, write out a quick table with columns: class, width, frequency, frequency density — this avoids silly division errors under time pressure.",
+    "If the vertical axis scale is unlabelled or in awkward units, find the scaling constant $k$ from one bar you can calculate exactly, then apply the same $k$ to read off other frequencies.",
+    "For outlier questions, always compute the IQR first as a standalone line before substituting into the fence formulas — examiners give a method mark just for $Q_3 - Q_1$.",
+    "State clearly whether a value 'is' or 'is not' an outlier by comparing it directly to the fence, e.g. '$52 > 45$ so it is an outlier' — a bare calculation without this comparison can lose the final mark."
+  ],
+  "calculator_guidance": "A GDC won't draw a histogram with frequency density automatically from a frequency table, so compute frequency density by hand or using the calculator's basic arithmetic/table mode (enter frequency and width as two lists, then compute List1 ÷ List2). For outlier fences, use 1-Var Stats on raw data to get $Q_1$ and $Q_3$ instantly, then just substitute into $Q_1-k(Q_3-Q_1)$ and $Q_3+k(Q_3-Q_1)$ by hand.",
+  "memory_trick": "Think of frequency density as 'how crowded the bar is per unit width' — squeeze the same frequency into a narrow class and it gets taller (more crowded); spread it over a wide class and it flattens out. AREA holds the true population, HEIGHT is just how squashed it looks.",
+  "quick_practice": {
+    "prompt": "A distribution has three classes: $0\\text{–}5$ (frequency $20$), $5\\text{–}15$ (frequency $30$), $15\\text{–}35$ (frequency $40$). Find the frequency density of the middle class, then estimate the frequency for $5\\text{–}10$.",
+    "answer": "Middle class width $=10$, so frequency density $=\\frac{30}{10}=3$. Since $5$–$10$ is half of $5$–$15$ (width $5$ out of $10$), estimated frequency $=3\\times5=15$."
+  },
+  "challenge_question": {
+    "prompt": "A survey of 50 adults' handspans (cm) is grouped with boundaries $15\\text{–}18$, $18\\text{–}20$, $20\\text{–}23$, $23\\text{–}30$, with frequencies $6$, $20$, $18$, $6$ respectively. (a) Find the frequency density of each class. (b) Given $Q_1 = 19$ and $Q_3 = 22.5$, use $k = 1.5$ to find the outlier fences and state whether a recorded handspan of $29.8\\,\\text{cm}$ should be classed as an outlier.",
+    "answer": "Widths are $3, 2, 3, 7$, so densities are $\\frac{6}{3}=2$, $\\frac{20}{2}=10$, $\\frac{18}{3}=6$, $\\frac{6}{7}\\approx 0.857$. IQR $= 22.5 - 19 = 3.5$, so lower fence $= 19 - 1.5(3.5) = 13.75$ and upper fence $= 22.5 + 1.5(3.5) = 27.75$. Since $29.8 > 27.75$, the value is classified as an outlier."
+  },
+  "verified": true,
+  "verification_notes": []
+}

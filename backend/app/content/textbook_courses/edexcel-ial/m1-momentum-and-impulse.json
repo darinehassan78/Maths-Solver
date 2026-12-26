@@ -1,0 +1,535 @@
+{
+  "topic_title": "Momentum and Impulse in One Dimension",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 1 (WME01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "This is the M1 collisions topic examiners love to combine with F=ma and energy questions — trolleys coupling, balls bouncing off walls, bullets embedding in blocks. Get the sign convention and the 'before = after' equation right and these are easy marks; get a sign wrong and the whole answer flips.",
+  "key_ideas": [
+    "Momentum $p=mv$ is a vector (units N s) — fix a positive direction before writing any equation.",
+    "Impulse is the change in momentum: $I=Ft=mv-mu$, so impulse is what a force 'delivers' over time.",
+    "With no external impulse (e.g. smooth horizontal surface, no outside push), total momentum is conserved: before = after.",
+    "Newton's third law means the impulse one body exerts on another is equal and opposite — the collision pair always cancels.",
+    "If two bodies coalesce (stick together), they share ONE common velocity afterwards — one unknown, not two."
+  ],
+  "formulas": [
+    "$$p = mv$$",
+    "$$I = Ft = mv - mu$$",
+    "$$m_1u_1 + m_2u_2 = m_1v_1 + m_2v_2$$",
+    "$$\\text{impulse on A} = -(\\text{impulse on B})$$"
+  ],
+  "visual_explanation": "The top picture is read as two separate rows, not one merged scene. The upper row, labelled BEFORE, shows the 5 kg truck with a blue arrow (speed 4 m s⁻¹) heading toward the stationary 7 kg truck, which has no arrow at all because it isn't moving. The lower row, labelled AFTER, shows a single 12 kg dot (the two trucks now coupled) with a shorter green arrow (≈1.67 m s⁻¹) — shorter because the same total momentum is now shared across a bigger mass. The bottom picture takes the same collision and checks Newton's third law: it shows the impulse arrows acting on each truck during the impact. The 5 kg truck gets a pink arrow pointing backwards (impulse ≈ −11.7 N s, slowing it down), while the 7 kg truck gets a green arrow pointing forwards (impulse ≈ +11.7 N s, speeding it up) — same size, opposite direction, exactly cancelling so the pair's total momentum never changes.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Before and after: two trucks couple together",
+      "caption": "Before: the 5 kg truck moves at $4\\text{ m s}^{-1}$ toward the stationary 7 kg truck (momentum $=20$ N s). After: they couple into one 12 kg mass moving at $\\approx 1.67\\text{ m s}^{-1}$ — same total momentum, shared across more mass, so a shorter arrow.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "BeforeLabel",
+          "x": -1.5,
+          "y": 2.0,
+          "label": "BEFORE",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Truck5",
+          "x": 0.0,
+          "y": 2.0,
+          "label": "5 kg truck",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Truck7",
+          "x": 3.0,
+          "y": 2.0,
+          "label": "7 kg truck (at rest)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Tip5",
+          "x": 1.6,
+          "y": 2.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "AfterLabel",
+          "x": -1.5,
+          "y": 0.0,
+          "label": "AFTER",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Combined",
+          "x": 1.5,
+          "y": 0.0,
+          "label": "12 kg combined",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "TipC",
+          "x": 2.17,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "Truck5",
+          "end": "Tip5",
+          "label": "u = 4 m s⁻¹",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "Combined",
+          "end": "TipC",
+          "label": "v ≈ 1.67 m s⁻¹",
+          "style": "arrow",
+          "colour": "green"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "BeforeLabel",
+            "x": -1.5,
+            "y": 2.0,
+            "label": "BEFORE",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Truck5",
+            "x": 0.0,
+            "y": 2.0,
+            "label": "5 kg truck",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Truck7",
+            "x": 3.0,
+            "y": 2.0,
+            "label": "7 kg truck (at rest)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Tip5",
+            "x": 1.6,
+            "y": 2.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "AfterLabel",
+            "x": -1.5,
+            "y": 0.0,
+            "label": "AFTER",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Combined",
+            "x": 1.5,
+            "y": 0.0,
+            "label": "12 kg combined",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "TipC",
+            "x": 2.17,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 2.0,
+            "x2": 1.6,
+            "y2": 2.0,
+            "label": "u = 4 m s⁻¹",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 1.6,
+            "name": "Truck5Tip5"
+          },
+          {
+            "x1": 1.5,
+            "y1": 0.0,
+            "x2": 2.17,
+            "y2": 0.0,
+            "label": "v ≈ 1.67 m s⁻¹",
+            "style": "arrow",
+            "colour": "green",
+            "length": 0.6699999999999999,
+            "name": "CombinedTipC"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [],
+        "texts": [],
+        "axes": false,
+        "x_min": -1.5,
+        "x_max": 3.0,
+        "y_min": 0.0,
+        "y_max": 2.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "Newton's third law: equal and opposite impulses",
+      "caption": "During the collision the 5 kg truck feels an impulse of about $-11.7$ N s (slowing it down) while the 7 kg truck feels about $+11.7$ N s (speeding it up) — equal in size, opposite in direction, exactly as Newton's third law requires.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "TruckA",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "5 kg truck",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "TruckB",
+          "x": 4.0,
+          "y": 0.0,
+          "label": "7 kg truck",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "TipA",
+          "x": -1.5,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "TipB",
+          "x": 5.5,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "TruckA",
+          "end": "TipA",
+          "label": "impulse ≈ −11.7 N s",
+          "style": "arrow",
+          "colour": "pink"
+        },
+        {
+          "start": "TruckB",
+          "end": "TipB",
+          "label": "impulse ≈ +11.7 N s",
+          "style": "arrow",
+          "colour": "green"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "TruckA",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "5 kg truck",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "TruckB",
+            "x": 4.0,
+            "y": 0.0,
+            "label": "7 kg truck",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "TipA",
+            "x": -1.5,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "TipB",
+            "x": 5.5,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": -1.5,
+            "y2": 0.0,
+            "label": "impulse ≈ −11.7 N s",
+            "style": "arrow",
+            "colour": "pink",
+            "length": 1.5,
+            "name": "TruckATipA"
+          },
+          {
+            "x1": 4.0,
+            "y1": 0.0,
+            "x2": 5.5,
+            "y2": 0.0,
+            "label": "impulse ≈ +11.7 N s",
+            "style": "arrow",
+            "colour": "green",
+            "length": 1.5,
+            "name": "TruckBTipB"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [],
+        "texts": [],
+        "axes": false,
+        "x_min": -1.5,
+        "x_max": 5.5,
+        "y_min": 0.0,
+        "y_max": 0.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "A 5 kg truck moving at 4 m s⁻¹ along a straight, smooth horizontal track collides with a stationary 7 kg truck. On impact the trucks couple together and move on as one. Find (a) their common speed immediately after the collision, (b) the magnitude of the impulse exerted on the 7 kg truck during the collision.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$\\text{Model: each truck is a particle; the track is smooth, so no external horizontal impulse acts on the system.}$$",
+        "explanation": "This justifies using conservation of momentum for the two-truck system. Take the direction of the 5 kg truck's initial motion as positive."
+      },
+      {
+        "step_number": 2,
+        "work": "$$\\text{momentum before} = 5(4) + 7(0) = 20 \\text{ N s}$$",
+        "explanation": "The 7 kg truck starts at rest, contributing zero momentum."
+      },
+      {
+        "step_number": 3,
+        "work": "$$\\text{momentum after} = (5+7)v = 12v$$",
+        "explanation": "Since the trucks couple together, they share one common velocity $v$ after impact — this is a single unknown, not two."
+      },
+      {
+        "step_number": 4,
+        "work": "$$12v = 20 \\implies v = \\tfrac{5}{3} \\approx 1.67\\text{ m s}^{-1}$$",
+        "explanation": "Conservation of momentum: momentum before equals momentum after. Round to 3 s.f. as the final stated answer."
+      },
+      {
+        "step_number": 5,
+        "work": "$$I_{\\text{on 7 kg truck}} = 7(v-0) = 7\\left(\\tfrac{5}{3}\\right) = \\tfrac{35}{3} \\approx 11.7\\text{ N s}$$",
+        "explanation": "Impulse = change in momentum of the 7 kg truck alone. (Check: impulse on the 5 kg truck is $5(\\tfrac{5}{3}-4)\\approx-11.7$ N s — equal and opposite, as Newton's third law requires.)"
+      }
+    ],
+    "result": "$$v \\approx 1.67\\text{ m s}^{-1}, \\quad |I| \\approx 11.7\\text{ N s}$$"
+  },
+  "why_the_method_works": "Newton's third law says the contact force the 5 kg truck exerts on the 7 kg truck is equal and opposite to the force the 7 kg truck exerts back, for exactly the same contact time — so their impulses cancel exactly, meaning the total momentum of the pair cannot change. That's the physical reason 'momentum before = momentum after' is always valid when nothing external pushes on the system.",
+  "common_mistakes": [
+    "Giving the stationary body a 'positive' velocity of 0 but then forgetting that an opposing body moving the other way needs a NEGATIVE sign — not just a smaller number.",
+    "Treating coalescing bodies as having two separate unknown final velocities instead of one common velocity $v$, which wastes an equation and confuses the algebra.",
+    "Computing 'impulse on B' using A's momentum change instead of B's — the impulse exerted ON a body equals the change in THAT body's own momentum.",
+    "In rebound problems, using the rebound speed with the same sign as the approach speed, e.g. writing $I=m(v-u)$ as $0.2(4-6)$ instead of $0.2(-4-6)$, which halves the magnitude and can flip the direction."
+  ],
+  "exam_tips": [
+    "Draw a quick before/after sketch with a defined positive arrow before writing $m_1u_1+m_2u_2=m_1v_1+m_2v_2$ — examiners give method marks for a consistent sign convention even if arithmetic slips.",
+    "State 'momentum before = momentum after' as a line of working, not just the numbers — Edexcel mark schemes reward showing the conservation equation explicitly.",
+    "Quote final velocities/impulses to 3 significant figures (or 2 if the question's given data only has 2 s.f.), and always include units: N s for impulse, m s⁻¹ for velocity.",
+    "If a question asks for 'the impulse exerted by A on B', calculate B's momentum change — don't just halve or guess from A's."
+  ],
+  "calculator_guidance": "A GDC's simultaneous-equation solver is useful once a collision gives two unknown final velocities (e.g. needing a second equation such as a given impulse or velocity ratio) — enter the two linear equations in $v_1,v_2$ directly rather than solving by hand. ANS→Frac can confirm exact fractions like $5/3$ or $35/3$ before rounding to 3 s.f.",
+  "memory_trick": "Picture a pool break: the cue ball's momentum doesn't vanish, it just redistributes among all the balls it hits — 'Big Mo doesn't disappear, it just changes seats,' as long as nothing outside the table (friction, a cushion push) interferes.",
+  "quick_practice": {
+    "prompt": "A 2 kg ball moving at 6 m s⁻¹ collides with a stationary 4 kg ball and they coalesce. Find (a) their common velocity after impact, (b) the impulse exerted on the 4 kg ball.",
+    "answer": "Momentum before $=2(6)=12$ N s. Common mass $=6$ kg, so $6v=12 \\Rightarrow v=2\\text{ m s}^{-1}$. Impulse on 4 kg ball $=4(2-0)=8\\text{ N s}$."
+  },
+  "challenge_question": {
+    "prompt": "Particles A (3 kg) and B (5 kg) move towards each other on a smooth horizontal line, A at 8 m s⁻¹ and B at 2 m s⁻¹ in the opposite direction. After colliding, A rebounds at 4 m s⁻¹ in the direction it came from. Find B's velocity after the collision, and the magnitude of the impulse A exerts on B.",
+    "answer": "Taking A's original direction as positive: $u_A=8, u_B=-2$. Momentum before $=3(8)+5(-2)=14$ N s. After, $v_A=-4$, so $3(-4)+5v_B=14 \\Rightarrow v_B=5.2\\text{ m s}^{-1}$ (in A's original direction). Impulse on B $=5(5.2-(-2))=36\\text{ N s}$."
+  },
+  "verified": true,
+  "verification_notes": []
+}

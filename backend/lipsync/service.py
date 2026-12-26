@@ -15,6 +15,7 @@ tool (module-level argument parsing, globals), not a library, so shelling
 out is both simpler and keeps this service's code independent of Wav2Lip's
 internal structure.
 """
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -58,12 +59,18 @@ async def synthesize_video(request: Request):
         audio_path = tmp_path / "speech.mp3"
         out_path = tmp_path / "talking.mp4"
         audio_path.write_bytes(audio_bytes)
+        # Wav2Lip treats --face as a picture only if the text after the FIRST
+        # dot in the whole path is png/jpg, so a dot anywhere in a folder name
+        # sends it down the video branch (fps 0, then a MemoryError). A copy in
+        # the temp folder keeps the path dot-free apart from the extension.
+        face_path = tmp_path / "face.png"
+        shutil.copyfile(AVATAR_IMAGE, face_path)
 
         cmd = [
             PYTHON,
             str(WAV2LIP_DIR / "inference.py"),
             "--checkpoint_path", str(CHECKPOINT),
-            "--face", str(AVATAR_IMAGE),
+            "--face", str(face_path),
             "--audio", str(audio_path),
             "--outfile", str(out_path),
             "--static", "True",

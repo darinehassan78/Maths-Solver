@@ -1,0 +1,492 @@
+{
+  "topic_title": "Scalar Product & the Angle Between Two Lines",
+  "topic": "Vectors",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Pure Mathematics 4 (WMA14)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "This is the Edexcel P4 method for turning two 3D line equations into a single angle — the standard exam question asks you to 'show that' two lines meet or are skew, then 'find the acute angle between them', and almost every mark comes from using the correct (direction) vectors in the dot product formula.",
+  "key_ideas": [
+    "The scalar product: $\\mathbf a\\cdot\\mathbf b = a_1b_1+a_2b_2+a_3b_3 = |\\mathbf a||\\mathbf b|\\cos\\theta$.",
+    "For the ANGLE BETWEEN LINES, always use the direction vectors ($\\mathbf b$ and $\\mathbf d$), never the position vectors ($\\mathbf a$ and $\\mathbf c$).",
+    "Take the modulus of the dot product so $\\cos\\theta$ comes out positive — this guarantees the ACUTE angle the exam wants.",
+    "Non-zero vectors are perpendicular exactly when their scalar product is $0$ — a quick way to check right angles without a protractor.",
+    "Two lines can still have a well-defined angle between them even if they are skew (don't meet) — the angle only depends on direction, not position."
+  ],
+  "formulas": [
+    "$$\\mathbf a\\cdot\\mathbf b = a_1b_1+a_2b_2+a_3b_3$$",
+    "$$\\mathbf a\\cdot\\mathbf b = |\\mathbf a||\\mathbf b|\\cos\\theta$$",
+    "$$\\cos\\theta = \\frac{\\mathbf a\\cdot\\mathbf b}{|\\mathbf a||\\mathbf b|}$$",
+    "$$\\cos\\theta = \\left|\\frac{\\mathbf b_1\\cdot\\mathbf b_2}{|\\mathbf b_1||\\mathbf b_2|}\\right| \\quad \\text{(acute angle between lines, using direction vectors)}$$",
+    "$$\\mathbf a\\cdot\\mathbf b = 0 \\iff \\mathbf a \\perp \\mathbf b \\quad (\\mathbf a,\\mathbf b \\ne \\mathbf 0)$$"
+  ],
+  "visual_explanation": "In the first picture, $\\mathbf b_1=(3,1)$ and $\\mathbf b_2=(1,2)$ are drawn as arrows from the origin — that's exactly how you should picture a line's direction vector, detached from wherever the line actually sits. The marked angle $\\theta=45°$ is what the formula $\\cos\\theta=\\dfrac{\\mathbf b_1\\cdot\\mathbf b_2}{|\\mathbf b_1||\\mathbf b_2|}$ actually computes. The second picture shows the special case: when the dot product comes out to exactly $0$ (here $2(3)+3(-2)=0$), the two arrows sit at a true right angle — no cosine needed, it's an instant perpendicularity check.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Angle between two direction vectors",
+      "caption": "$\\mathbf b_1=(3,1)$ and $\\mathbf b_2=(1,2)$ give $\\cos\\theta=\\tfrac{5}{\\sqrt{50}}=\\tfrac{1}{\\sqrt2}$, so $\\theta=45°$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "O",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "O",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "P",
+          "x": 3.0,
+          "y": 1.0,
+          "label": "b₁ = (3, 1)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Q",
+          "x": 1.0,
+          "y": 2.0,
+          "label": "b₂ = (1, 2)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "O",
+          "end": "P",
+          "label": "b₁",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "O",
+          "end": "Q",
+          "label": "b₂",
+          "style": "arrow",
+          "colour": "pink"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [
+        {
+          "at": "O",
+          "start": "P",
+          "end": "Q",
+          "label": "θ = 45°",
+          "right": false,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": true,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "O",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "O",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "P",
+            "x": 3.0,
+            "y": 1.0,
+            "label": "b₁ = (3, 1)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Q",
+            "x": 1.0,
+            "y": 2.0,
+            "label": "b₂ = (1, 2)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 3.0,
+            "y2": 1.0,
+            "label": "b₁",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 3.1622776601683795,
+            "name": "OP"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 1.0,
+            "y2": 2.0,
+            "label": "b₂",
+            "style": "arrow",
+            "colour": "pink",
+            "length": 2.23606797749979,
+            "name": "OQ"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 3.0,
+            "ay": 1.0,
+            "bx": 1.0,
+            "by": 2.0,
+            "label": "θ = 45°",
+            "right": false,
+            "colour": "magenta",
+            "size": 45.0,
+            "name": "POQ"
+          }
+        ],
+        "texts": [],
+        "axes": true,
+        "x_min": 0.0,
+        "x_max": 3.0,
+        "y_min": 0.0,
+        "y_max": 2.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "Perpendicular direction vectors",
+      "caption": "$\\mathbf a\\cdot\\mathbf b = 2(3)+3(-2)=0$, so the vectors — and the lines they define — meet at $90°$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "O",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "O",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A",
+          "x": 2.0,
+          "y": 3.0,
+          "label": "a = (2, 3)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 3.0,
+          "y": -2.0,
+          "label": "b = (3, −2)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "O",
+          "end": "A",
+          "label": "a",
+          "style": "arrow",
+          "colour": "teal"
+        },
+        {
+          "start": "O",
+          "end": "B",
+          "label": "b",
+          "style": "arrow",
+          "colour": "orange"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [
+        {
+          "at": "O",
+          "start": "A",
+          "end": "B",
+          "label": "90°",
+          "right": true,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": true,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "O",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "O",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A",
+            "x": 2.0,
+            "y": 3.0,
+            "label": "a = (2, 3)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 3.0,
+            "y": -2.0,
+            "label": "b = (3, −2)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 2.0,
+            "y2": 3.0,
+            "label": "a",
+            "style": "arrow",
+            "colour": "teal",
+            "length": 3.605551275463989,
+            "name": "OA"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 3.0,
+            "y2": -2.0,
+            "label": "b",
+            "style": "arrow",
+            "colour": "orange",
+            "length": 3.605551275463989,
+            "name": "OB"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 2.0,
+            "ay": 3.0,
+            "bx": 3.0,
+            "by": -2.0,
+            "label": "90°",
+            "right": true,
+            "colour": "magenta",
+            "size": 90.0,
+            "name": "AOB"
+          }
+        ],
+        "texts": [],
+        "axes": true,
+        "x_min": 0.0,
+        "x_max": 3.0,
+        "y_min": -2.0,
+        "y_max": 3.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "Lines $l_1$ and $l_2$ have vector equations $$\\mathbf r_1 = \\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix}+\\lambda\\begin{pmatrix}2\\\\1\\\\-2\\end{pmatrix}, \\qquad \\mathbf r_2 = \\begin{pmatrix}0\\\\1\\\\4\\end{pmatrix}+\\mu\\begin{pmatrix}1\\\\-2\\\\2\\end{pmatrix}.$$ Find the acute angle between $l_1$ and $l_2$, giving your answer in radians to 3 significant figures.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$\\mathbf b_1=\\begin{pmatrix}2\\\\1\\\\-2\\end{pmatrix}, \\quad \\mathbf b_2=\\begin{pmatrix}1\\\\-2\\\\2\\end{pmatrix}$$",
+        "explanation": "The angle between the lines depends only on their direction vectors — ignore the position vectors $(1,2,3)$ and $(0,1,4)$ completely."
+      },
+      {
+        "step_number": 2,
+        "work": "$$\\mathbf b_1\\cdot\\mathbf b_2 = (2)(1)+(1)(-2)+(-2)(2) = 2-2-4=-4$$",
+        "explanation": "Multiply matching components and add — watch the sign on the $-2\\times2$ term."
+      },
+      {
+        "step_number": 3,
+        "work": "$$|\\mathbf b_1|=\\sqrt{2^2+1^2+(-2)^2}=\\sqrt9=3, \\qquad |\\mathbf b_2|=\\sqrt{1^2+(-2)^2+2^2}=\\sqrt9=3$$",
+        "explanation": "Find each magnitude separately using Pythagoras in 3D."
+      },
+      {
+        "step_number": 4,
+        "work": "$$\\cos\\theta = \\left|\\frac{-4}{3\\times3}\\right| = \\frac{4}{9}$$",
+        "explanation": "Take the modulus of the dot product before dividing — this forces an acute angle, as the question requires."
+      },
+      {
+        "step_number": 5,
+        "work": "$$\\theta = \\arccos\\left(\\frac{4}{9}\\right) = 1.11 \\text{ rad (3 s.f.)}$$",
+        "explanation": "Evaluate on a calculator set to radian mode (the IAL default unless degrees are specified)."
+      }
+    ],
+    "result": "$$\\theta \\approx 1.11 \\text{ radians} \\;(63.6°)$$"
+  },
+  "why_the_method_works": "The scalar product formula $\\mathbf a\\cdot\\mathbf b=|\\mathbf a||\\mathbf b|\\cos\\theta$ literally measures how much one vector points along another, so rearranging it for $\\cos\\theta$ gives the angle between any two directions in space; applying it to the two lines' direction vectors (rather than their position vectors, which only fix a starting point) isolates the pure 'tilt' between the lines, and taking the modulus simply picks out the acute angle from the two supplementary angles that cos can give.",
+  "common_mistakes": [
+    "Plugging the position vectors $\\mathbf a$ (or $\\mathbf c$) into the dot product instead of the direction vectors $\\mathbf b$ (or $\\mathbf d-\\mathbf c$) — this gives a meaningless answer.",
+    "Forgetting the modulus sign in $\\cos\\theta=\\left|\\tfrac{\\mathbf b_1\\cdot\\mathbf b_2}{|\\mathbf b_1||\\mathbf b_2|}\\right|$, so a negative dot product gives an obtuse angle when the acute one was asked for.",
+    "Sign slips multiplying negative components, e.g. computing $(-2)(2)=+4$ instead of $-4$ inside the dot product.",
+    "Leaving the calculator in degree mode when the question (or the rest of the P4 paper) expects radians, or vice versa."
+  ],
+  "exam_tips": [
+    "Write out $\\mathbf b_1\\cdot\\mathbf b_2$, $|\\mathbf b_1|$ and $|\\mathbf b_2|$ as separate labelled lines — in 'show that' questions the method marks are awarded for these, not just the final angle.",
+    "Check the question's units before rounding: 'radians to 3 s.f.' vs 'degrees to 1 d.p.' are both common on the same paper.",
+    "If a question first asks you to show two lines intersect or are skew, do that part fully before moving to the angle — the angle calculation uses the same direction vectors regardless of the outcome.",
+    "State the formula $\\cos\\theta=\\left|\\dfrac{\\mathbf b_1\\cdot\\mathbf b_2}{|\\mathbf b_1||\\mathbf b_2|}\\right|$ explicitly before substituting — examiners reward quoting the correct formula."
+  ],
+  "calculator_guidance": "On a Casio fx-CG50, enter each direction vector as a 1×3 matrix (or use VECTOR mode if available) to get the dot product and magnitudes instantly, then use $\\cos^{-1}$ with the calculator set to Radian mode (check the setup menu) to get $\\theta$ directly — but still write the exact fraction (e.g. $\\tfrac{4}{9}$) in your working for full method marks.",
+  "memory_trick": "DOT, DIVIDE, DROP THE SIGN: dot the two DIRECTION vectors, divide by the magnitudes, then drop any minus sign (take the modulus) to keep the angle acute.",
+  "quick_practice": {
+    "prompt": "Lines $l_1: \\mathbf r=(2,-1,0)+\\lambda(1,0,1)$ and $l_2: \\mathbf r=(3,0,2)+\\mu(0,1,1)$ are given. Find the acute angle between $l_1$ and $l_2$, giving your answer in radians to 3 significant figures.",
+    "answer": "Direction vectors $(1,0,1)$ and $(0,1,1)$: dot product $=1$, magnitudes $\\sqrt2$ and $\\sqrt2$, so $\\cos\\theta=\\tfrac{1}{2}$, giving $$\\theta = \\frac{\\pi}{3} \\approx 1.05 \\text{ rad } (60°).$$"
+  },
+  "challenge_question": {
+    "prompt": "Lines $l_1: \\mathbf r=(1,2,-1)+\\lambda(3,-1,k)$ and $l_2: \\mathbf r=(0,1,2)+\\mu(1,2,-1)$ are perpendicular. Find the value of $k$.",
+    "answer": "Direction vectors $(3,-1,k)$ and $(1,2,-1)$ must give dot product $0$: $$3(1)+(-1)(2)+k(-1)=0 \\implies 1-k=0,$$ so $$k=1.$$"
+  },
+  "verified": true,
+  "verification_notes": []
+}

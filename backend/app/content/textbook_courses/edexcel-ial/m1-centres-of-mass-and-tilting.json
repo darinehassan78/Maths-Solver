@@ -1,0 +1,710 @@
+{
+  "topic_title": "Centres of Mass of Non-Uniform Rods and Tilting",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 1 (WME01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "A spanner, a cricket bat or a loaded shelf isn't uniform — its weight doesn't act at the midpoint, so engineers (and examiners) need moments to pin down exactly where the 'effective weight' acts and exactly when a beam is about to tip off a support. This is the classic M1 'two supports + unknown centre of mass + tilting' question that appears almost every exam series.",
+  "key_ideas": [
+    "A non-uniform rod's weight does NOT act at the midpoint — find $\\bar x$ from a moment equation, never by assuming symmetry.",
+    "Taking moments about the point where an unknown force acts makes that force's moment zero (distance = 0), eliminating it instantly.",
+    "'On the point of tilting about support X' means the reaction at every OTHER support has just become zero.",
+    "Resolving vertically (sum of reactions = total weight) gives you a free check on every answer.",
+    "Always draw a force diagram and state your pivot before writing any moment equation — sign errors come from skipping this."
+  ],
+  "formulas": [
+    "$$M = Fd$$",
+    "$$\\sum F_{\\uparrow} = \\sum F_{\\downarrow}, \\qquad \\sum M_{\\circlearrowleft} = \\sum M_{\\circlearrowright} \\text{ (about any single point)}$$",
+    "$$R_C\\cdot AC + R_D\\cdot AD = W\\bar{x}$$",
+    "$$\\text{At the point of tilting about a support, the reaction at every other support} = 0$$"
+  ],
+  "visual_explanation": "The first picture freezes the rod AB on its two supports before anything is attached. Read it left to right: $A$, then $C$ (0.5 m along) with its reaction arrow $R_C=16\\text{ N}$ pointing up, then $G$ (1.5 m along) with the weight arrow $W=24\\text{ N}$ pointing down — notice $G$ sits well to the left of the rod's true midpoint (2 m), which is the whole point: the rod is heavier towards $A$. Finally $D$ (3.5 m along) carries $R_D=8\\text{ N}$ upward, and $B$ sits at the far end with no arrow at all. The second picture shows the instant of tilting about $D$: $C$ now has no arrow whatsoever, because the rod has just lost contact there ($R_C=0$); $G$ still carries the rod's own weight arrow $W=24\\text{ N}$ down; a new, much longer arrow at $B$ shows the attached particle's weight $W=96\\text{ N}$ pulling that end down; and $D$'s arrow has grown into $R_D=120\\text{ N}$, now single-handedly carrying everything. Compare the two pictures: the only support left with an arrow in picture two is $D$ — that's exactly what 'tilting about $D$' means.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Non-uniform rod on two supports (before tilting)",
+      "caption": "$R_C+R_D=16+8=24\\text{ N}=$ total weight, and $G$ (1.5 m from $A$) sits left of the midpoint since the rod is heavier near $A$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "A",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "A",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "C",
+          "x": 0.5,
+          "y": 0.0,
+          "label": "C",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "G",
+          "x": 1.5,
+          "y": 0.0,
+          "label": "G",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "D",
+          "x": 3.5,
+          "y": 0.0,
+          "label": "D",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 4.0,
+          "y": 0.0,
+          "label": "B",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "RC_top",
+          "x": 0.5,
+          "y": 1.6,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "RD_top",
+          "x": 3.5,
+          "y": 0.8,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "W_bottom",
+          "x": 1.5,
+          "y": -2.4,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "A",
+          "end": "B",
+          "label": "rod AB",
+          "style": "thick",
+          "colour": "slate"
+        },
+        {
+          "start": "C",
+          "end": "RC_top",
+          "label": "R_C = 16 N",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "D",
+          "end": "RD_top",
+          "label": "R_D = 8 N",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "G",
+          "end": "W_bottom",
+          "label": "W = 24 N",
+          "style": "arrow",
+          "colour": "red"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "A",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "A",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "C",
+            "x": 0.5,
+            "y": 0.0,
+            "label": "C",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "G",
+            "x": 1.5,
+            "y": 0.0,
+            "label": "G",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "D",
+            "x": 3.5,
+            "y": 0.0,
+            "label": "D",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 4.0,
+            "y": 0.0,
+            "label": "B",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "RC_top",
+            "x": 0.5,
+            "y": 1.6,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "RD_top",
+            "x": 3.5,
+            "y": 0.8,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "W_bottom",
+            "x": 1.5,
+            "y": -2.4,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 4.0,
+            "y2": 0.0,
+            "label": "rod AB",
+            "style": "thick",
+            "colour": "slate",
+            "length": 4.0,
+            "name": "AB"
+          },
+          {
+            "x1": 0.5,
+            "y1": 0.0,
+            "x2": 0.5,
+            "y2": 1.6,
+            "label": "R_C = 16 N",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 1.6,
+            "name": "CRC_top"
+          },
+          {
+            "x1": 3.5,
+            "y1": 0.0,
+            "x2": 3.5,
+            "y2": 0.8,
+            "label": "R_D = 8 N",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 0.8,
+            "name": "DRD_top"
+          },
+          {
+            "x1": 1.5,
+            "y1": 0.0,
+            "x2": 1.5,
+            "y2": -2.4,
+            "label": "W = 24 N",
+            "style": "arrow",
+            "colour": "red",
+            "length": 2.4,
+            "name": "GW_bottom"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [],
+        "texts": [],
+        "axes": false,
+        "x_min": 0.0,
+        "x_max": 4.0,
+        "y_min": -2.4,
+        "y_max": 1.6
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "On the point of tilting about D",
+      "caption": "$C$ has no arrow left (contact lost, $R_C=0$); $R_D$ alone supports the rod's weight plus the particle's weight at $B$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "A",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "A",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "C",
+          "x": 0.5,
+          "y": 0.0,
+          "label": "C",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "G",
+          "x": 1.5,
+          "y": 0.0,
+          "label": "G",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "D",
+          "x": 3.5,
+          "y": 0.0,
+          "label": "D",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 4.0,
+          "y": 0.0,
+          "label": "B",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "RD_top",
+          "x": 3.5,
+          "y": 6.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "W_bottom",
+          "x": 1.5,
+          "y": -1.2,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Wb_bottom",
+          "x": 4.0,
+          "y": -4.8,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "A",
+          "end": "B",
+          "label": "rod AB",
+          "style": "thick",
+          "colour": "slate"
+        },
+        {
+          "start": "D",
+          "end": "RD_top",
+          "label": "R_D = 120 N",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "G",
+          "end": "W_bottom",
+          "label": "W = 24 N",
+          "style": "arrow",
+          "colour": "red"
+        },
+        {
+          "start": "B",
+          "end": "Wb_bottom",
+          "label": "W = 96 N",
+          "style": "arrow",
+          "colour": "magenta"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "A",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "A",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "C",
+            "x": 0.5,
+            "y": 0.0,
+            "label": "C",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "G",
+            "x": 1.5,
+            "y": 0.0,
+            "label": "G",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "D",
+            "x": 3.5,
+            "y": 0.0,
+            "label": "D",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 4.0,
+            "y": 0.0,
+            "label": "B",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "RD_top",
+            "x": 3.5,
+            "y": 6.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "W_bottom",
+            "x": 1.5,
+            "y": -1.2,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Wb_bottom",
+            "x": 4.0,
+            "y": -4.8,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 4.0,
+            "y2": 0.0,
+            "label": "rod AB",
+            "style": "thick",
+            "colour": "slate",
+            "length": 4.0,
+            "name": "AB"
+          },
+          {
+            "x1": 3.5,
+            "y1": 0.0,
+            "x2": 3.5,
+            "y2": 6.0,
+            "label": "R_D = 120 N",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 6.0,
+            "name": "DRD_top"
+          },
+          {
+            "x1": 1.5,
+            "y1": 0.0,
+            "x2": 1.5,
+            "y2": -1.2,
+            "label": "W = 24 N",
+            "style": "arrow",
+            "colour": "red",
+            "length": 1.2,
+            "name": "GW_bottom"
+          },
+          {
+            "x1": 4.0,
+            "y1": 0.0,
+            "x2": 4.0,
+            "y2": -4.8,
+            "label": "W = 96 N",
+            "style": "arrow",
+            "colour": "magenta",
+            "length": 4.8,
+            "name": "BWb_bottom"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [],
+        "texts": [],
+        "axes": false,
+        "x_min": 0.0,
+        "x_max": 4.0,
+        "y_min": -4.8,
+        "y_max": 6.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "A non-uniform rod AB has length $4\\text{ m}$ and weight $24\\text{ N}$. It rests horizontally in equilibrium on two smooth supports at $C$ and $D$, where $AC = 0.5\\text{ m}$ and $AD = 3.5\\text{ m}$, with reactions $R_C = 16\\text{ N}$ and $R_D = 8\\text{ N}$. (a) Find the distance of the rod's centre of mass $G$ from $A$. (b) A particle of weight $W$ is now attached at $B$. Find $W$ for which the rod is on the point of tilting about $D$, and find $R_D$ at that instant.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "Model the rod as a rigid body and both supports as smooth, so $R_C$ and $R_D$ act vertically; check $R_C+R_D = 16+8 = 24\\text{ N} = $ total weight, confirming vertical equilibrium.",
+        "explanation": "State the modelling assumptions and use resolving vertically as a quick consistency check before tackling moments."
+      },
+      {
+        "step_number": 2,
+        "work": "$$24\\bar{x} = R_C(0.5) + R_D(3.5)$$",
+        "explanation": "Take moments about A: the weight (down, at $G$, distance $\\bar x$ from A) gives the clockwise moment $24\\bar x$; the two upward reactions give anticlockwise moments. In equilibrium these balance."
+      },
+      {
+        "step_number": 3,
+        "work": "$$24\\bar{x} = 16(0.5) + 8(3.5) = 8 + 28 = 36 \\implies \\bar{x} = 1.5$$",
+        "explanation": "Substitute the known reactions and distances, then solve for $\\bar x$."
+      },
+      {
+        "step_number": 4,
+        "work": "$$G \\text{ is } 1.5\\text{ m from } A$$",
+        "explanation": "This is 1 m to the right of $C$, confirming the rod is heavier towards the $A$ end since $G$ sits left of the midpoint (2 m)."
+      },
+      {
+        "step_number": 5,
+        "work": "At the point of tilting about $D$, $R_C = 0$. Distances from $D$: $G$ is $3.5-1.5=2\\text{ m}$ to the left, $B$ is $4-3.5=0.5\\text{ m}$ to the right.",
+        "explanation": "Use the tilting condition to eliminate $R_C$, then take moments about $D$ so $R_D$ also drops out."
+      },
+      {
+        "step_number": 6,
+        "work": "$$W(0.5) = 24(2) \\implies W = 96$$",
+        "explanation": "The particle's weight at $B$ (right of $D$) gives a clockwise moment that must balance the rod's own weight (left of $D$) for equilibrium at the instant of tilting."
+      },
+      {
+        "step_number": 7,
+        "work": "$$R_D = 24 + 96 = 120$$",
+        "explanation": "With $R_C = 0$, resolving vertically gives $R_D$ equal to the total weight supported."
+      }
+    ],
+    "result": "$$\\bar{x} = 1.5\\text{ m from } A, \\qquad W = 96\\text{ N}, \\qquad R_D = 120\\text{ N}$$"
+  },
+  "why_the_method_works": "Because the rod is rigid and in equilibrium, the clockwise and anticlockwise turning effects about ANY chosen point must balance exactly — choosing the point where an unknown force acts (distance zero) removes it from the equation entirely. Tilting about a support is the exact instant contact is lost at every other support, so forcing those reactions to zero turns the physical idea of 'about to tip' into a standard moments equation.",
+  "common_mistakes": [
+    "Assuming a non-uniform rod's weight acts at its geometric midpoint — it only does so if the rod is explicitly stated to be uniform.",
+    "Mixing distances measured from different points in the same moment equation (e.g. one term from $A$, another from $B$) instead of measuring everything from a single stated pivot.",
+    "When asked for tilting about $D$, trying to solve for two unknown reactions at once instead of immediately setting $R_C = 0$ first.",
+    "Getting the clockwise/anticlockwise signs muddled because no force diagram was drawn before the moment equation was written."
+  ],
+  "exam_tips": [
+    "Draw and label a full force diagram first, marking your chosen pivot clearly — this earns method marks even if the final number goes wrong.",
+    "To eliminate an unknown reaction, always take moments about the point where that force acts.",
+    "For tilting questions, write 'R(other support) = 0' as your first line of working before setting up the moment equation.",
+    "Finish with a resolving-vertically check: the sum of all upward reactions should equal the sum of all downward weights."
+  ],
+  "calculator_guidance": "A GDC's equation solver can quickly check the arithmetic once your moment equation is set up (e.g. solving $24\\bar x = 36$ or $0.5W = 48$), but the moment equation itself — including which distances and which forces appear — must be derived by hand, since that reasoning carries the method marks.",
+  "memory_trick": "Picture a seesaw lifting off one pivot: at the exact instant of tipping, that pivot's reaction vanishes — 'lift-off means zero force'. That's your free extra equation in every tilting question.",
+  "quick_practice": {
+    "prompt": "A non-uniform rod AB of length $3\\text{ m}$ and weight $18\\text{ N}$ rests horizontally on two supports at $A$ and $B$. The reaction at $A$ is $12\\text{ N}$. Find the distance of the rod's centre of mass from $A$.",
+    "answer": "Resolving vertically: $R_B = 18-12 = 6\\text{ N}$. Taking moments about $A$: $18\\bar x = R_B(3) = 18$, so $\\bar x = 1\\text{ m}$. The centre of mass is $1\\text{ m}$ from $A$."
+  },
+  "challenge_question": {
+    "prompt": "A non-uniform rod AB has length $5\\text{ m}$ and weight $40\\text{ N}$, with centre of mass $3\\text{ m}$ from $A$. It rests horizontally on supports at $C$ and $D$, where $AC = 1\\text{ m}$ and $AD = 4\\text{ m}$. A particle of weight $W$ is placed at $B$. Find $W$ for which the rod is on the point of tilting about $D$, and find $R_D$ at that instant.",
+    "answer": "At tilting about $D$, $R_C = 0$. Distances from $D$: the centre of mass is $4-3=1\\text{ m}$ to the left, $B$ is $5-4=1\\text{ m}$ to the right. Moments about $D$: $W(1) = 40(1) \\implies W = 40\\text{ N}$. Resolving vertically: $R_D = 40+40 = 80\\text{ N}$."
+  },
+  "verified": true,
+  "verification_notes": [
+    "Minor presentation issue: formula 3, $$R_C\\cdot AC + R_D\\cdot AD = W\\bar{x}$$, is not a general formula but the specific moment equation obtained by taking moments about A for this particular worked example (two supports, pivot at the left end). Listing it as a standalone 'formula' is slightly misleading since the equation's form depends on where the pivot is chosen and where the supports/G lie relative to it; it is really an instance of the general moment-balance principle (formula 2), not an independent law.",
+    "The key idea 'tilting about X means every OTHER support's reaction is zero' is correct for the classic two-support case used throughout the notes, but as a completely general statement it implicitly assumes all other supports lie on the same side of the pivot (true for a straight rod tipping at an end support); this caveat is not stated, though it does not affect the correctness of the worked example or practice questions, which are all two-support cases."
+  ]
+}

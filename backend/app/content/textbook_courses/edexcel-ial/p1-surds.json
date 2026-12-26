@@ -1,0 +1,236 @@
+{
+  "topic_title": "Surds and Rationalising the Denominator",
+  "topic": "Algebra",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Pure Mathematics 1 (WMA11)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "foundation",
+  "why_it_matters": "Non-calculator papers love surds because they test exact arithmetic — leave a root in the denominator and you lose marks even if the value is 'correct', since Edexcel wants the answer in simplest exact form like $a+b\\sqrt{c}$.",
+  "key_ideas": [
+    "$\\sqrt{a}\\times\\sqrt{b}=\\sqrt{ab}$ lets you split or combine surds under one root",
+    "Simplify a surd by pulling out the largest square factor, e.g. $\\sqrt{72}=6\\sqrt{2}$",
+    "To rationalise $\\dfrac{1}{\\sqrt{a}}$, multiply top and bottom by $\\sqrt{a}$",
+    "To rationalise $\\dfrac{1}{a\\pm\\sqrt{b}}$, multiply by the conjugate $a\\mp\\sqrt{b}$ to trigger difference of two squares",
+    "$\\sqrt{a+b}\\neq\\sqrt{a}+\\sqrt{b}$ — never split a surd across a plus or minus sign"
+  ],
+  "formulas": [
+    "$\\sqrt{ab}=\\sqrt{a}\\sqrt{b}$",
+    "$\\sqrt{\\dfrac{a}{b}}=\\dfrac{\\sqrt{a}}{\\sqrt{b}}$",
+    "$\\dfrac{1}{\\sqrt{a}}=\\dfrac{\\sqrt{a}}{a}$",
+    "$\\dfrac{1}{a+\\sqrt{b}}=\\dfrac{a-\\sqrt{b}}{a^2-b}$",
+    "$\\dfrac{1}{a-\\sqrt{b}}=\\dfrac{a+\\sqrt{b}}{a^2-b}$",
+    "$(a+\\sqrt{b})(a-\\sqrt{b})=a^2-b$"
+  ],
+  "visual_explanation": "Look at the top number line first: $\\sqrt{2}$ and $\\sqrt{3}$ sit where you'd expect, but $\\sqrt{48}$ and $4\\sqrt{3}$ land on exactly the same dot — that's the proof that pulling out the largest square factor ($\\sqrt{48}=\\sqrt{16\\times3}=4\\sqrt{3}$) only changes the way the number *looks*, never its actual value. Then check the bottom number line, which plots the worked example directly: the original fraction $\\dfrac{3}{5-\\sqrt{3}}$ and the fully rationalised answer $\\dfrac{15}{22}+\\dfrac{3}{22}\\sqrt{3}$ sit on the SAME point too. That's the entire justification for multiplying by the conjugate — you're multiplying by a disguised version of $1$, so the value can't shift, only the denominator gets cleaned up.",
+  "graph": null,
+  "area_model_grid": {
+    "top_terms": [
+      "5",
+      "sqrt(3)"
+    ],
+    "side_terms": [
+      "5",
+      "-sqrt(3)"
+    ],
+    "cells": [
+      [
+        "25",
+        "5*sqrt(3)"
+      ],
+      [
+        "-5*sqrt(3)",
+        "-3"
+      ]
+    ],
+    "result": "22"
+  },
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "number_line",
+      "title": "Same value, different disguise",
+      "caption": "$\\sqrt{48}$ and $4\\sqrt{3}$ mark the identical point — simplifying a surd never changes its size.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "panels": [],
+      "line_points": [
+        {
+          "value": "sqrt(2)",
+          "label": "√2",
+          "open": false
+        },
+        {
+          "value": "sqrt(3)",
+          "label": "√3",
+          "open": false
+        },
+        {
+          "value": "sqrt(48)",
+          "label": "√48",
+          "open": false
+        },
+        {
+          "value": "4*sqrt(3)",
+          "label": "4√3",
+          "open": false
+        }
+      ],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10.0,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [
+        {
+          "value": 1.4142135623730951,
+          "label": "√2",
+          "open": false
+        },
+        {
+          "value": 1.7320508075688772,
+          "label": "√3",
+          "open": false
+        },
+        {
+          "value": 6.928203230275509,
+          "label": "√48",
+          "open": false
+        },
+        {
+          "value": 6.928203230275509,
+          "label": "4√3",
+          "open": false
+        }
+      ],
+      "number_line_intervals": [],
+      "line_min": 0,
+      "line_max": 8,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": []
+    },
+    {
+      "kind": "number_line",
+      "title": "Rationalising doesn't move the value",
+      "caption": "The original fraction and its conjugate-rationalised form land on exactly the same point.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "panels": [],
+      "line_points": [
+        {
+          "value": "3/(5-sqrt(3))",
+          "label": "3 / (5 − √3)",
+          "open": false
+        },
+        {
+          "value": "15/22 + 3*sqrt(3)/22",
+          "label": "15/22 + (3/22)√3",
+          "open": false
+        }
+      ],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10.0,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [
+        {
+          "value": 0.9180069283048469,
+          "label": "3 / (5 − √3)",
+          "open": false
+        },
+        {
+          "value": 0.9180069283048469,
+          "label": "15/22 + (3/22)√3",
+          "open": false
+        }
+      ],
+      "number_line_intervals": [],
+      "line_min": -1,
+      "line_max": 2,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "Express $\\dfrac{3}{5-\\sqrt{3}}$ in the form $a+b\\sqrt{3}$, where $a$ and $b$ are rational numbers.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$\\dfrac{3}{5-\\sqrt{3}}\\times\\dfrac{5+\\sqrt{3}}{5+\\sqrt{3}}$",
+        "explanation": "Multiply top and bottom by the conjugate of the denominator, $5+\\sqrt{3}$, so the denominator becomes a difference of two squares."
+      },
+      {
+        "step_number": 2,
+        "work": "$(5-\\sqrt{3})(5+\\sqrt{3})=5^2-(\\sqrt{3})^2=25-3=22$",
+        "explanation": "Expand the denominator using $(a-\\sqrt{b})(a+\\sqrt{b})=a^2-b$; this is exactly the grid above with $a=5,\\ b=\\sqrt{3}$, where the surd terms cancel."
+      },
+      {
+        "step_number": 3,
+        "work": "$3(5+\\sqrt{3})=15+3\\sqrt{3}$",
+        "explanation": "Expand the numerator by multiplying $3$ into the bracket."
+      },
+      {
+        "step_number": 4,
+        "work": "$\\dfrac{15+3\\sqrt{3}}{22}=\\dfrac{15}{22}+\\dfrac{3}{22}\\sqrt{3}$",
+        "explanation": "Split the fraction into the required form $a+b\\sqrt{3}$."
+      }
+    ],
+    "result": "$\\dfrac{15}{22}+\\dfrac{3}{22}\\sqrt{3}$"
+  },
+  "why_the_method_works": "Multiplying by the conjugate creates a difference of two squares, $(a+\\sqrt{b})(a-\\sqrt{b})=a^2-b$, which guarantees the surd term cancels completely, leaving a rational denominator — and since you multiplied by $1$ (the conjugate over itself), the value of the expression never changes.",
+  "common_mistakes": [
+    "Multiplying only the denominator by the conjugate and forgetting to also multiply the numerator, which changes the value of the fraction",
+    "Writing $\\sqrt{a+b}=\\sqrt{a}+\\sqrt{b}$ when simplifying expressions like $\\sqrt{9+16}$ — this is false; surds only split over multiplication and division",
+    "Choosing the wrong conjugate sign, e.g. multiplying $5-\\sqrt{3}$ by $5-\\sqrt{3}$ instead of $5+\\sqrt{3}$, which leaves a surd in the denominator instead of removing it",
+    "Forgetting to simplify the surd first, e.g. leaving $\\sqrt{50}$ instead of writing $5\\sqrt{2}$, so the final answer isn't in simplest exact form"
+  ],
+  "exam_tips": [
+    "These questions are usually marked 'without using a calculator' — show every algebraic step so method marks are available even if the final simplification slips",
+    "If asked for the form $a+b\\sqrt{c}$, always finish by splitting the fraction into two separate terms over the denominator, don't leave it as one combined fraction",
+    "Always simplify surds inside a rationalised answer too — check your final numerator doesn't still hide a square factor under a root",
+    "Double-check the conjugate's sign matches exactly: for $a-\\sqrt{b}$ use $a+\\sqrt{b}$, not $-a+\\sqrt{b}$ or $a-\\sqrt{b}$ again"
+  ],
+  "calculator_guidance": "These are non-calculator questions, but you can use a GDC afterwards to sanity-check: type in the original expression as a decimal and compare it to your exact answer evaluated as a decimal (e.g. $\\frac{15}{22}+\\frac{3}{22}\\sqrt{3}\\approx0.918$) — if they don't match, you've made an algebra error.",
+  "memory_trick": "\"Same sign stays, flip sign to fly\" — to rationalise, flip the sign in the middle of the denominator to get the conjugate, and watch the middle surd terms fly away when you expand.",
+  "quick_practice": {
+    "prompt": "Simplify $\\dfrac{4}{\\sqrt{2}}$ and write $\\sqrt{48}$ in the form $k\\sqrt{3}$.",
+    "answer": "$\\dfrac{4}{\\sqrt{2}}=2\\sqrt{2}$ and $\\sqrt{48}=4\\sqrt{3}$"
+  },
+  "challenge_question": {
+    "prompt": "Express $\\dfrac{2+\\sqrt{5}}{3-\\sqrt{5}}$ in the form $a+b\\sqrt{5}$, where $a$ and $b$ are rational numbers.",
+    "answer": "$\\dfrac{11}{4}+\\dfrac{5}{4}\\sqrt{5}$"
+  },
+  "verified": true,
+  "verification_notes": []
+}

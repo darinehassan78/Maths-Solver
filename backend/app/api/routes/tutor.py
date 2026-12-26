@@ -2,7 +2,7 @@ import httpx
 from fastapi import APIRouter, Depends, HTTPException, Response
 from sqlalchemy.orm import Session
 
-from app.auth.dependencies import get_current_user_optional, get_current_user_required
+from app.auth.dependencies import get_current_user_for_ai, get_current_user_required
 from app.config import get_settings
 from app.db.models import User
 from app.db.session import get_db
@@ -34,7 +34,7 @@ def get_greeting():
 
 @router.post("/message", response_model=TutorMessageResponse)
 async def send_message(
-    request: TutorMessageRequest, db: Session = Depends(get_db), _user=Depends(get_current_user_optional)
+    request: TutorMessageRequest, db: Session = Depends(get_db), _user=Depends(get_current_user_for_ai)
 ):
     if request.turn_intent == "new_problem" and not request.student_message and not request.image:
         raise HTTPException(400, "Provide a question in student_message and/or an image.")

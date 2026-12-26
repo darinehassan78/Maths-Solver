@@ -1,0 +1,722 @@
+{
+  "topic_title": "3D Circular Motion: Conical Pendulums and Banked Tracks",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 3 (WME03)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "challenging",
+  "why_it_matters": "This is the classic M3 exam question that combines circular motion with resolving forces in three dimensions — it shows up almost every series as a conical pendulum or banked-track problem worth 8-12 marks. It's also real engineering: motorway and velodrome banking angles are chosen precisely so vehicles don't need friction to corner safely at the design speed.",
+  "key_ideas": [
+    "A conical pendulum's string sweeps out a cone — the radius of the circle is $r = l\\sin\\theta$, NOT the string length $l$.",
+    "Always resolve the forces on the particle vertically (net force = 0) and horizontally (net force = resultant centripetal force $mv^2/r$).",
+    "On a smooth banked track at the 'design speed', the normal reaction alone supplies the centripetal force: $\\tan\\theta = v^2/(rg)$.",
+    "On a rough banked track there's a RANGE of safe speeds $v_{\\min} \\le v \\le v_{\\max}$ — friction acts down the slope at high speed (stopping sliding up/out) and up the slope at low speed (stopping sliding down/in).",
+    "Never mix up which trig ratio goes where: the component along the vertical string direction that balances weight uses $\\cos\\theta$; the one driving the circular motion uses $\\sin\\theta$."
+  ],
+  "formulas": [
+    "$$v = r\\omega$$",
+    "$$a = \\dfrac{v^2}{r} = r\\omega^2$$",
+    "$$F = \\dfrac{mv^2}{r} = mr\\omega^2$$",
+    "$$T\\cos\\theta = mg$$",
+    "$$T\\sin\\theta = mr\\omega^2 = \\dfrac{mv^2}{r}$$",
+    "$$r = l\\sin\\theta$$",
+    "$$\\text{Smooth banked track: } \\tan\\theta = \\dfrac{v^2}{rg}$$",
+    "$$\\text{Rough banked track (max speed before sliding up): } v_{\\max}^2 = rg\\left(\\dfrac{\\tan\\theta+\\mu}{1-\\mu\\tan\\theta}\\right)$$",
+    "$$\\text{Rough banked track (min speed before sliding down): } v_{\\min}^2 = rg\\left(\\dfrac{\\tan\\theta-\\mu}{1+\\mu\\tan\\theta}\\right)$$"
+  ],
+  "visual_explanation": "In the first picture, the particle P hangs from the fixed point O on a taut string, tracing a horizontal circle centred at C directly below O. The two dashed lines show the key geometry: the vertical height $l\\cos\\theta$ and the TRUE radius $r = l\\sin\\theta$ — notice the radius is the horizontal dashed line, not the string itself. The blue arrow along the string is the tension $T$; the red arrow straight down is the weight $mg$. Resolve the blue arrow's vertical part against $mg$, and its horizontal part is what drives the circle. In the second picture, a car sits on the banked surface; the blue arrow $R$ is perpendicular to the slope and the red arrow $mg$ is straight down. The angle $\\theta$ marked at the car is between the slope and the horizontal — exactly the $\\theta$ in $\\tan\\theta = v^2/(rg)$. The dashed horizontal line points to the centre of the circular path, showing which direction 'centripetal' actually means here.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Conical pendulum: forces on the particle",
+      "caption": "Resolve the tension $T$ using the angle $\\theta$: vertically $T\\cos\\theta = mg$, horizontally $T\\sin\\theta = mv^2/r$, with $r = l\\sin\\theta$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "O",
+          "x": 0.0,
+          "y": 4.0,
+          "label": "O (fixed support)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "C",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "C (centre of circle)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "P",
+          "x": 3.0,
+          "y": 0.0,
+          "label": "P (mass m)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Ttip",
+          "x": 2.1,
+          "y": 1.2,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Wtip",
+          "x": 3.0,
+          "y": -1.5,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "O",
+          "end": "P",
+          "label": "string, length l",
+          "style": "solid",
+          "colour": "ink"
+        },
+        {
+          "start": "O",
+          "end": "C",
+          "label": "l cos θ",
+          "style": "dashed",
+          "colour": "slate"
+        },
+        {
+          "start": "C",
+          "end": "P",
+          "label": "r = l sin θ",
+          "style": "dashed",
+          "colour": "slate"
+        },
+        {
+          "start": "P",
+          "end": "Ttip",
+          "label": "T (tension)",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "P",
+          "end": "Wtip",
+          "label": "mg (weight)",
+          "style": "arrow",
+          "colour": "red"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [
+        {
+          "at": "O",
+          "start": "C",
+          "end": "P",
+          "label": "θ",
+          "right": false,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "O",
+            "x": 0.0,
+            "y": 4.0,
+            "label": "O (fixed support)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "C",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "C (centre of circle)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "P",
+            "x": 3.0,
+            "y": 0.0,
+            "label": "P (mass m)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Ttip",
+            "x": 2.1,
+            "y": 1.2,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Wtip",
+            "x": 3.0,
+            "y": -1.5,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 4.0,
+            "x2": 3.0,
+            "y2": 0.0,
+            "label": "string, length l",
+            "style": "solid",
+            "colour": "ink",
+            "length": 5.0,
+            "name": "OP"
+          },
+          {
+            "x1": 0.0,
+            "y1": 4.0,
+            "x2": 0.0,
+            "y2": 0.0,
+            "label": "l cos θ",
+            "style": "dashed",
+            "colour": "slate",
+            "length": 4.0,
+            "name": "OC"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 3.0,
+            "y2": 0.0,
+            "label": "r = l sin θ",
+            "style": "dashed",
+            "colour": "slate",
+            "length": 3.0,
+            "name": "CP"
+          },
+          {
+            "x1": 3.0,
+            "y1": 0.0,
+            "x2": 2.1,
+            "y2": 1.2,
+            "label": "T (tension)",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 1.5,
+            "name": "PTtip"
+          },
+          {
+            "x1": 3.0,
+            "y1": 0.0,
+            "x2": 3.0,
+            "y2": -1.5,
+            "label": "mg (weight)",
+            "style": "arrow",
+            "colour": "red",
+            "length": 1.5,
+            "name": "PWtip"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 4.0,
+            "ax": 0.0,
+            "ay": 0.0,
+            "bx": 3.0,
+            "by": 0.0,
+            "label": "θ",
+            "right": false,
+            "colour": "magenta",
+            "size": 36.86989764584402,
+            "name": "COP"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": 0.0,
+        "x_max": 3.0,
+        "y_min": -1.5,
+        "y_max": 4.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "Banked track: forces on the car (smooth case)",
+      "caption": "No friction needed at the design speed: the normal reaction $R$ alone has enough horizontal component to act as the centripetal force, giving $\\tan\\theta = v^2/(rg)$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "A",
+          "x": -2.0,
+          "y": -1.1547,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 2.0,
+          "y": 1.1547,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "M",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "car (mass m)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "H",
+          "x": 2.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Hc",
+          "x": -2.0,
+          "y": 0.0,
+          "label": "centre of circular path",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Rtip",
+          "x": -1.25,
+          "y": 2.165,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Wtip",
+          "x": 0.0,
+          "y": -2.5,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "A",
+          "end": "B",
+          "label": "banked track surface",
+          "style": "solid",
+          "colour": "slate"
+        },
+        {
+          "start": "M",
+          "end": "H",
+          "label": "",
+          "style": "dashed",
+          "colour": "ink"
+        },
+        {
+          "start": "M",
+          "end": "Hc",
+          "label": "r (radius, to centre)",
+          "style": "dashed",
+          "colour": "ink"
+        },
+        {
+          "start": "M",
+          "end": "Rtip",
+          "label": "R (normal reaction)",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "M",
+          "end": "Wtip",
+          "label": "mg (weight)",
+          "style": "arrow",
+          "colour": "red"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [
+        {
+          "at": "M",
+          "start": "H",
+          "end": "B",
+          "label": "θ",
+          "right": false,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "A",
+            "x": -2.0,
+            "y": -1.1547,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 2.0,
+            "y": 1.1547,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "M",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "car (mass m)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "H",
+            "x": 2.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Hc",
+            "x": -2.0,
+            "y": 0.0,
+            "label": "centre of circular path",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Rtip",
+            "x": -1.25,
+            "y": 2.165,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Wtip",
+            "x": 0.0,
+            "y": -2.5,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": -2.0,
+            "y1": -1.1547,
+            "x2": 2.0,
+            "y2": 1.1547,
+            "label": "banked track surface",
+            "style": "solid",
+            "colour": "slate",
+            "length": 4.618801615137849,
+            "name": "AB"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 2.0,
+            "y2": 0.0,
+            "label": "",
+            "style": "dashed",
+            "colour": "ink",
+            "length": 2.0,
+            "name": "MH"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": -2.0,
+            "y2": 0.0,
+            "label": "r (radius, to centre)",
+            "style": "dashed",
+            "colour": "ink",
+            "length": 2.0,
+            "name": "MHc"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": -1.25,
+            "y2": 2.165,
+            "label": "R (normal reaction)",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 2.499944999394987,
+            "name": "MRtip"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": -2.5,
+            "label": "mg (weight)",
+            "style": "arrow",
+            "colour": "red",
+            "length": 2.5,
+            "name": "MWtip"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 2.0,
+            "ay": 0.0,
+            "bx": 2.0,
+            "by": 1.1547,
+            "label": "θ",
+            "right": false,
+            "colour": "magenta",
+            "size": 29.99998843242657,
+            "name": "HMB"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": -2.0,
+        "x_max": 2.0,
+        "y_min": -2.5,
+        "y_max": 2.165
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "A small ball of mass $0.5\\text{ kg}$ is attached to one end of a light inextensible string of length $1.2\\text{ m}$; the other end is fixed at a point $O$. The ball moves with constant speed in a horizontal circle below $O$, with the string making a constant angle of $25°$ with the downward vertical. Find the tension in the string and the speed of the ball.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "Model: the ball is a particle, the string is light and inextensible, so the tension is uniform along it. The ball moves in a horizontal circle of radius $r = l\\sin\\theta$ centred directly below $O$.",
+        "explanation": "State the modelling assumptions before resolving forces — this is expected in M3 answers."
+      },
+      {
+        "step_number": 2,
+        "work": "$$r = l\\sin\\theta = 1.2\\sin 25° = 0.507\\text{ m}$$",
+        "explanation": "The radius of the horizontal circle is the HORIZONTAL distance from the centre to the ball, not the string length."
+      },
+      {
+        "step_number": 3,
+        "work": "$$T\\cos\\theta = mg$$",
+        "explanation": "Vertical resolution: there is no vertical acceleration, so the vertical component of tension balances the weight."
+      },
+      {
+        "step_number": 4,
+        "work": "$$T = \\dfrac{mg}{\\cos\\theta} = \\dfrac{0.5\\times 9.8}{\\cos 25°} = 5.41\\text{ N}$$",
+        "explanation": "Substitute $m = 0.5$, $g = 9.8$, $\\theta = 25°$ and evaluate."
+      },
+      {
+        "step_number": 5,
+        "work": "$$T\\sin\\theta = \\dfrac{mv^2}{r}$$",
+        "explanation": "Horizontal resolution: the horizontal component of tension is the resultant force, which must equal the centripetal force $mv^2/r$."
+      },
+      {
+        "step_number": 6,
+        "work": "$$v^2 = \\dfrac{T\\sin\\theta \\times r}{m} = \\dfrac{5.41\\sin 25° \\times 0.507}{0.5} = 2.32$$",
+        "explanation": "Rearrange for $v^2$ and substitute the values found above."
+      },
+      {
+        "step_number": 7,
+        "work": "$$v = \\sqrt{2.32} = 1.52\\text{ m s}^{-1}$$",
+        "explanation": "Take the square root; speed is positive."
+      }
+    ],
+    "result": "$$T \\approx 5.41\\text{ N}, \\quad v \\approx 1.52\\text{ m s}^{-1}$$"
+  },
+  "why_the_method_works": "A particle moving at constant speed on a horizontal circle has zero vertical acceleration but a non-zero horizontal acceleration of magnitude $v^2/r$ directed towards the centre. Splitting the forces into vertical and horizontal components turns a 3D geometry problem into two simple 1D equations: 'vertical forces balance' and 'horizontal resultant = centripetal force'.",
+  "common_mistakes": [
+    "Using $r = l$ instead of $r = l\\sin\\theta$ when finding the speed or angular speed of a conical pendulum — the string length is the hypotenuse, not the radius.",
+    "Swapping sine and cosine: writing $T\\sin\\theta = mg$ (vertical) and $T\\cos\\theta = mv^2/r$ (horizontal) the wrong way round — the component adjacent to $\\theta$ (measured from the vertical) is the one that balances weight.",
+    "Using the smooth-track formula $\\tan\\theta = v^2/(rg)$ on a rough track without checking whether the speed is actually the one unique 'no-friction' speed — if the question mentions a coefficient of friction and asks for a range, you need the $v_{\\max}$/$v_{\\min}$ formulas instead.",
+    "Getting the friction direction backwards on a rough banked track: friction acts DOWN the slope (towards the low side) to stop the car sliding up and out at high speed, and UP the slope to stop it sliding down and in at low speed."
+  ],
+  "exam_tips": [
+    "Start every 3D circular motion question with a clear force diagram showing the centre of the circle and the true radius — examiners award marks for a correct diagram even before equations appear.",
+    "Write the radius as $r = l\\sin\\theta$ explicitly as a labelled step; it's a very common place to lose a mark silently.",
+    "For rough banked tracks, decide immediately whether you need $v_{\\max}$ (about to slide up) or $v_{\\min}$ (about to slide down) — re-derive from $R\\sin\\theta \\pm F\\cos\\theta = mv^2/r$ and $R\\cos\\theta \\mp F\\sin\\theta = mg$ if you can't recall the compact formula, using $F = \\mu R$ at the limiting case.",
+    "Keep $g = 9.8\\text{ m s}^{-2}$ and round only the FINAL answer to 2 or 3 significant figures; carry extra decimal places through intermediate steps to avoid rounding errors."
+  ],
+  "calculator_guidance": "Set your GDC to degree mode before evaluating $\\sin\\theta$, $\\cos\\theta$, $\\tan\\theta$. For rough banked track problems, compute $\\tan\\theta$ first, store it, then substitute into the $v_{\\max}^2$/$v_{\\min}^2$ formulas directly rather than re-typing the angle each time — this avoids transcription errors. You can also check a conical pendulum answer by computing $T\\cos\\theta$ and confirming it equals $mg$ to the accuracy you're working to.",
+  "memory_trick": "\"Cos Carries, Sin Swings\": the component of tension using $\\cos\\theta$ CARRIES the weight (vertical balance); the component using $\\sin\\theta$ SWINGS the particle round the circle (centripetal force).",
+  "quick_practice": {
+    "prompt": "A conical pendulum has a particle of mass $0.3\\text{ kg}$ on a light string of length $0.9\\text{ m}$, with the other end fixed. The string stays at a constant angle of $20°$ to the vertical as the particle moves in a horizontal circle. Find (a) the tension in the string, (b) the speed of the particle.",
+    "answer": "$r = 0.9\\sin20° = 0.308\\text{ m}$. Vertically: $T = \\dfrac{0.3\\times9.8}{\\cos20°} = 3.13\\text{ N}$. Horizontally: $v^2 = \\dfrac{T\\sin20°\\times r}{0.3} = 1.10$, so $v \\approx 1.05\\text{ m s}^{-1}$."
+  },
+  "challenge_question": {
+    "prompt": "A car travels round a circular track of radius $80\\text{ m}$, banked at $15°$ to the horizontal. The coefficient of friction between the tyres and the track is $0.25$. Find the maximum speed at which the car can travel without slipping up the bank, and the minimum speed without slipping down it.",
+    "answer": "With $\\tan15° = 0.268$: $v_{\\max}^2 = 80(9.8)\\dfrac{0.268+0.25}{1-0.25(0.268)} = 435$, so $v_{\\max} \\approx 20.9\\text{ m s}^{-1}$. $v_{\\min}^2 = 80(9.8)\\dfrac{0.268-0.25}{1+0.25(0.268)} = 13.2$, so $v_{\\min} \\approx 3.63\\text{ m s}^{-1}$."
+  },
+  "verified": true,
+  "verification_notes": []
+}

@@ -1,0 +1,660 @@
+{
+  "topic_title": "Circles and Triangles: Angle in a Semicircle & the Circle Through Three Points",
+  "topic": "Coordinate Geometry",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Pure Mathematics 2 (WMA12)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Exam questions often hide a shortcut: if you spot a right angle in a triangle inscribed in a circle, the hypotenuse must be a diameter, so the centre is just its midpoint — no messy simultaneous equations needed. If there's no right angle, you need the full perpendicular-bisector method, which turns up whenever a question gives three points and asks for 'the circle through' them.",
+  "key_ideas": [
+    "The perpendicular bisector of any chord always passes through the centre of the circle.",
+    "Two different chords give two perpendicular bisectors; where they cross IS the centre.",
+    "Angle in a semicircle: if $PQ$ is a diameter and $R$ lies on the circle, then $\\angle PRQ = 90°$ (Thales' theorem).",
+    "Converse (huge shortcut): if $\\angle PRQ = 90°$, then $PQ$ must be a diameter, so centre $=$ midpoint of $PQ$ and radius $= \\tfrac12 |PQ|$.",
+    "Always verify your final centre/radius using the third point — it must give the same distance."
+  ],
+  "formulas": [
+    "$(x-a)^2+(y-b)^2=r^2$",
+    "$x^2+y^2+2fx+2gy+c=0 \\Rightarrow \\text{centre } (-f,-g), \\ r=\\sqrt{f^2+g^2-c}$",
+    "$\\text{midpoint of } (x_1,y_1),(x_2,y_2) = \\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)$",
+    "$m_1 m_2 = -1 \\ \\text{(perpendicular gradients)}$",
+    "$PQ \\text{ diameter}, R \\text{ on circle} \\Rightarrow \\angle PRQ = 90°$"
+  ],
+  "visual_explanation": "In the first picture, triangle $ABD$ sits inside its circumscribed circle. Look at the two dashed segments: each runs from the midpoint of a chord ($AB$ or $AD$) straight to the centre $C$ — that's the perpendicular bisector in action. Where the two dashed lines meet is the centre, exactly as the algebra finds it. In the second picture, $P$ and $Q$ are the two ends of a diameter and $R$ sits anywhere else on the circle; the small square at $R$ shows the angle $\\angle PRQ$ is always exactly $90°$, whatever point $R$ you choose on the circle.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Locating the centre from two perpendicular bisectors",
+      "caption": "Triangle $ABD$ inscribed in its circumscribed circle; the dashed lines are perpendicular bisectors meeting at the centre $C(3,2)$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "A",
+          "x": 8.0,
+          "y": 2.0,
+          "label": "A(8, 2)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 3.0,
+          "y": 7.0,
+          "label": "B(3, 7)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "D",
+          "x": 0.0,
+          "y": -2.0,
+          "label": "D(0, −2)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "C",
+          "x": 3.0,
+          "y": 2.0,
+          "label": "C(3, 2)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "M1",
+          "x": 5.5,
+          "y": 4.5,
+          "label": "midpoint AB",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "M2",
+          "x": 4.0,
+          "y": 0.0,
+          "label": "midpoint AD",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "A",
+          "end": "B",
+          "label": "chord AB",
+          "style": "solid",
+          "colour": "ink"
+        },
+        {
+          "start": "A",
+          "end": "D",
+          "label": "chord AD",
+          "style": "solid",
+          "colour": "ink"
+        },
+        {
+          "start": "B",
+          "end": "D",
+          "label": "",
+          "style": "solid",
+          "colour": "ink"
+        },
+        {
+          "start": "M1",
+          "end": "C",
+          "label": "perp. bisector of AB",
+          "style": "dashed",
+          "colour": "blue"
+        },
+        {
+          "start": "M2",
+          "end": "C",
+          "label": "perp. bisector of AD",
+          "style": "dashed",
+          "colour": "teal"
+        }
+      ],
+      "polygons": [],
+      "circles": [
+        {
+          "center": "C",
+          "radius": 5.0,
+          "through": null,
+          "dashed": false,
+          "colour": "ink"
+        }
+      ],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "A",
+            "x": 8.0,
+            "y": 2.0,
+            "label": "A(8, 2)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 3.0,
+            "y": 7.0,
+            "label": "B(3, 7)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "D",
+            "x": 0.0,
+            "y": -2.0,
+            "label": "D(0, −2)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "C",
+            "x": 3.0,
+            "y": 2.0,
+            "label": "C(3, 2)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "M1",
+            "x": 5.5,
+            "y": 4.5,
+            "label": "midpoint AB",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "M2",
+            "x": 4.0,
+            "y": 0.0,
+            "label": "midpoint AD",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 8.0,
+            "y1": 2.0,
+            "x2": 3.0,
+            "y2": 7.0,
+            "label": "chord AB",
+            "style": "solid",
+            "colour": "ink",
+            "length": 7.0710678118654755,
+            "name": "AB"
+          },
+          {
+            "x1": 8.0,
+            "y1": 2.0,
+            "x2": 0.0,
+            "y2": -2.0,
+            "label": "chord AD",
+            "style": "solid",
+            "colour": "ink",
+            "length": 8.94427190999916,
+            "name": "AD"
+          },
+          {
+            "x1": 3.0,
+            "y1": 7.0,
+            "x2": 0.0,
+            "y2": -2.0,
+            "label": "",
+            "style": "solid",
+            "colour": "ink",
+            "length": 9.486832980505138,
+            "name": "BD"
+          },
+          {
+            "x1": 5.5,
+            "y1": 4.5,
+            "x2": 3.0,
+            "y2": 2.0,
+            "label": "perp. bisector of AB",
+            "style": "dashed",
+            "colour": "blue",
+            "length": 3.5355339059327378,
+            "name": "M1C"
+          },
+          {
+            "x1": 4.0,
+            "y1": 0.0,
+            "x2": 3.0,
+            "y2": 2.0,
+            "label": "perp. bisector of AD",
+            "style": "dashed",
+            "colour": "teal",
+            "length": 2.23606797749979,
+            "name": "M2C"
+          }
+        ],
+        "polygons": [],
+        "circles": [
+          {
+            "cx": 3.0,
+            "cy": 2.0,
+            "r": 5.0,
+            "dashed": false,
+            "colour": "ink"
+          }
+        ],
+        "angles": [],
+        "texts": [],
+        "axes": false,
+        "x_min": -2.0,
+        "x_max": 8.0,
+        "y_min": -3.0,
+        "y_max": 7.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "The angle in a semicircle is 90°",
+      "caption": "$P$ and $Q$ are the ends of a diameter; wherever $R$ sits on the circle, $\\angle PRQ = 90°$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "P",
+          "x": -5.0,
+          "y": 0.0,
+          "label": "P(−5, 0)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Q",
+          "x": 5.0,
+          "y": 0.0,
+          "label": "Q(5, 0)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "R",
+          "x": 3.0,
+          "y": 4.0,
+          "label": "R(3, 4)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "O",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "O",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "P",
+          "end": "Q",
+          "label": "diameter PQ",
+          "style": "solid",
+          "colour": "ink"
+        },
+        {
+          "start": "P",
+          "end": "R",
+          "label": "",
+          "style": "solid",
+          "colour": "ink"
+        },
+        {
+          "start": "R",
+          "end": "Q",
+          "label": "",
+          "style": "solid",
+          "colour": "ink"
+        }
+      ],
+      "polygons": [],
+      "circles": [
+        {
+          "center": "O",
+          "radius": 5.0,
+          "through": null,
+          "dashed": false,
+          "colour": "ink"
+        }
+      ],
+      "angles": [
+        {
+          "at": "R",
+          "start": "P",
+          "end": "Q",
+          "label": "90°",
+          "right": true,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "P",
+            "x": -5.0,
+            "y": 0.0,
+            "label": "P(−5, 0)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Q",
+            "x": 5.0,
+            "y": 0.0,
+            "label": "Q(5, 0)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "R",
+            "x": 3.0,
+            "y": 4.0,
+            "label": "R(3, 4)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "O",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "O",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": -5.0,
+            "y1": 0.0,
+            "x2": 5.0,
+            "y2": 0.0,
+            "label": "diameter PQ",
+            "style": "solid",
+            "colour": "ink",
+            "length": 10.0,
+            "name": "PQ"
+          },
+          {
+            "x1": -5.0,
+            "y1": 0.0,
+            "x2": 3.0,
+            "y2": 4.0,
+            "label": "",
+            "style": "solid",
+            "colour": "ink",
+            "length": 8.94427190999916,
+            "name": "PR"
+          },
+          {
+            "x1": 3.0,
+            "y1": 4.0,
+            "x2": 5.0,
+            "y2": 0.0,
+            "label": "",
+            "style": "solid",
+            "colour": "ink",
+            "length": 4.47213595499958,
+            "name": "RQ"
+          }
+        ],
+        "polygons": [],
+        "circles": [
+          {
+            "cx": 0.0,
+            "cy": 0.0,
+            "r": 5.0,
+            "dashed": false,
+            "colour": "ink"
+          }
+        ],
+        "angles": [
+          {
+            "x": 3.0,
+            "y": 4.0,
+            "ax": -5.0,
+            "ay": 0.0,
+            "bx": 5.0,
+            "by": 0.0,
+            "label": "90°",
+            "right": true,
+            "colour": "magenta",
+            "size": 90.0,
+            "name": "PRQ"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": -5.0,
+        "x_max": 5.0,
+        "y_min": -5.0,
+        "y_max": 5.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "Show that the circle passing through $A(8,2)$, $B(3,7)$ and $D(0,-2)$ has equation $(x-3)^2+(y-2)^2=25$.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$\\text{midpoint of } AB = \\left(\\dfrac{8+3}{2},\\dfrac{2+7}{2}\\right) = (5.5,\\,4.5)$\n$m_{AB} = \\dfrac{7-2}{3-8} = -1$",
+        "explanation": "Find the midpoint and gradient of chord $AB$."
+      },
+      {
+        "step_number": 2,
+        "work": "$\\text{perp. gradient} = 1$\n$$y-4.5 = 1(x-5.5) \\Rightarrow y = x-1$$",
+        "explanation": "The perpendicular bisector of $AB$ has gradient $-1/m_{AB}=1$ and passes through its midpoint."
+      },
+      {
+        "step_number": 3,
+        "work": "$\\text{midpoint of } AD = \\left(\\dfrac{8+0}{2},\\dfrac{2+(-2)}{2}\\right) = (4,\\,0)$\n$m_{AD} = \\dfrac{-2-2}{0-8} = 0.5$",
+        "explanation": "Repeat for a second chord, $AD$, so the two bisectors meet at a single point — the centre."
+      },
+      {
+        "step_number": 4,
+        "work": "$\\text{perp. gradient} = -2$\n$$y-0=-2(x-4) \\Rightarrow y=-2x+8$$",
+        "explanation": "Form the perpendicular bisector of $AD$."
+      },
+      {
+        "step_number": 5,
+        "work": "$$x-1=-2x+8$$\n$$3x=9 \\Rightarrow x=3,\\ y=2$$",
+        "explanation": "Solve the two bisector equations simultaneously — this common point is the centre of the circle."
+      },
+      {
+        "step_number": 6,
+        "work": "$$r=\\sqrt{(8-3)^2+(2-2)^2}=\\sqrt{25}=5$$",
+        "explanation": "Find the radius as the distance from the centre $(3,2)$ to one of the original points, $A$."
+      },
+      {
+        "step_number": 7,
+        "work": "$$\\sqrt{(3-3)^2+(7-2)^2}=\\sqrt{25}=5$$",
+        "explanation": "Check using point $B(3,7)$: same radius, confirming the centre is correct."
+      },
+      {
+        "step_number": 8,
+        "work": "$$(x-3)^2+(y-2)^2=25$$",
+        "explanation": "Write the equation of the circle using centre $(3,2)$ and radius $5$, as required."
+      }
+    ],
+    "result": "$$(x-3)^2+(y-2)^2=25$$"
+  },
+  "why_the_method_works": "Every point on the perpendicular bisector of a segment $AB$ is equidistant from $A$ and $B$; since the centre of a circle is equidistant from every point on the circle, it must lie on the perpendicular bisector of any chord. One chord only narrows the centre down to a line, but a second chord's bisector pins it down to a single point — the two lines cross exactly at the centre.",
+  "common_mistakes": [
+    "Using the gradient of the chord itself (not its negative reciprocal) when writing the perpendicular bisector equation.",
+    "Computing the midpoint as $\\left(\\dfrac{x_1-x_2}{2},\\dfrac{y_1-y_2}{2}\\right)$ instead of using addition.",
+    "Finding the centre but forgetting to verify with the third point, so an arithmetic slip in steps 1–5 goes uncaught.",
+    "Spotting a right angle in the triangle but not realising this means the hypotenuse is a diameter, so grinding through the full perpendicular-bisector method when the midpoint shortcut was available."
+  ],
+  "exam_tips": [
+    "For 'show that $\\angle PRQ = 90°$' questions: find gradient $PR$ and gradient $RQ$, multiply them, show the product is $-1$, then state clearly 'since $m_1 m_2=-1$, $PR \\perp RQ$ so $\\angle PRQ=90°$'.",
+    "If a right angle is established, go straight for centre $=$ midpoint of the hypotenuse and radius $=$ half its length — this is much faster than two perpendicular bisectors.",
+    "Choose chords with simple-looking gradients when there's a choice of three possible chords, to avoid messy fractions.",
+    "Always finish 'circle through 3 points' questions by checking the radius from the third point — this costs seconds but protects the whole question's marks."
+  ],
+  "calculator_guidance": "On a Casio fx-CG50, use the Equation (simultaneous linear equation) solver to solve the two perpendicular bisector equations for the centre once you've derived them by hand. You can also graph both bisector lines in the Graph app and read off their intersection to check your algebra before writing the final answer.",
+  "memory_trick": "Picture two roads (the perpendicular bisectors) crossing at the town square — that square is always the circle's centre. And for semicircles: 'diameter spotted, right angle guaranteed' — Thales' theorem fires automatically.",
+  "quick_practice": {
+    "prompt": "Triangle $PQR$ has vertices $P(-3,0)$, $Q(5,0)$ and $R(1,4)$. Show that $\\angle PRQ = 90°$, and hence find the centre and radius of the circle through $P$, $Q$ and $R$.",
+    "answer": "Gradient $PR = \\dfrac{4-0}{1-(-3)}=1$, gradient $QR=\\dfrac{4-0}{1-5}=-1$; product $=-1$ so $\\angle PRQ=90°$. Hence $PQ$ is a diameter: centre $=\\left(\\dfrac{-3+5}{2},0\\right)=(1,0)$, radius $=\\tfrac12|PQ|=4$."
+  },
+  "challenge_question": {
+    "prompt": "A circle passes through $E(9,-1)$, $F(4,4)$ and $G(1,3)$. Find the equation of the circle in the form $(x-a)^2+(y-b)^2=r^2$.",
+    "answer": "Perpendicular bisector of $EF$: midpoint $(6.5,1.5)$, gradient $EF=-1$ so bisector $y=x-5$. Perpendicular bisector of $EG$: midpoint $(5,1)$, gradient $EG=-0.5$ so bisector $y=2x-9$. Solving gives centre $(4,-1)$, and radius $=\\sqrt{(9-4)^2+(-1+1)^2}=5$. So the circle is $$(x-4)^2+(y+1)^2=25$$"
+  },
+  "verified": true,
+  "verification_notes": []
+}

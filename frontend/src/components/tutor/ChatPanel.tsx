@@ -52,6 +52,29 @@ export default function ChatPanel({
   const [micSupported, setMicSupported] = useState(false);
   const [listening, setListening] = useState(false);
   const listRef = useRef<HTMLDivElement>(null);
+  const [pastedFile, setPastedFile] = useState<File | null>(null);
+
+  // Pasting a screenshot (Win+Shift+S then Ctrl+V) anywhere in Ada's chat
+  // opens the "New problem" box with the picture already loaded. While that
+  // box is open, ImageUpload's own paste listener takes over instead.
+  useEffect(() => {
+    if (composer === "new_problem") return;
+    function handlePaste(e: ClipboardEvent) {
+      for (const item of e.clipboardData?.items ?? []) {
+        if (item.type.startsWith("image/")) {
+          const file = item.getAsFile();
+          if (file) {
+            e.preventDefault();
+            setPastedFile(file);
+            onOpenComposer("new_problem");
+          }
+          break;
+        }
+      }
+    }
+    window.addEventListener("paste", handlePaste);
+    return () => window.removeEventListener("paste", handlePaste);
+  }, [composer, onOpenComposer]);
 
   useEffect(() => {
     setMicSupported(isSpeechRecognitionSupported());
@@ -75,6 +98,7 @@ export default function ChatPanel({
     onStartNewProblem(problemText.trim(), problemImage);
     setProblemText("");
     setProblemImage(null);
+    setPastedFile(null);
   }
 
   function submitTeachTopic() {
@@ -198,7 +222,7 @@ export default function ChatPanel({
             value={problemText}
             onChange={(e) => setProblemText(e.target.value)}
           />
-          <ImageUpload onImageReady={setProblemImage} onUseExtractedText={setProblemText} />
+          <ImageUpload onImageReady={setProblemImage} onUseExtractedText={setProblemText} initialFile={pastedFile} />
           <button
             type="button"
             disabled={loading || (!problemText.trim() && !problemImage)}
@@ -302,7 +326,7 @@ export default function ChatPanel({
           )}
           <input
             className="flex-1 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-tutor-violet focus:outline-none focus:ring-2 focus:ring-tutor-violet/20"
-            placeholder="Reply to Ada…"
+            placeholder="Reply to Ada… (or paste a screenshot with Ctrl+V)"
             value={chatText}
             onChange={(e) => setChatText(e.target.value)}
             onKeyDown={(e) => {

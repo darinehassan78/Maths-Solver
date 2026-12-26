@@ -14,6 +14,7 @@ strips the builtins namespace and only exposes a fixed set of SymPy names.
 from __future__ import annotations
 
 import math
+import re
 
 import sympy
 from sympy import Eq, symbols
@@ -37,9 +38,13 @@ _SAFE_NAMES = {
         "sin", "cos", "tan", "asin", "acos", "atan", "sinh", "cosh", "tanh",
         "exp", "log", "ln", "sqrt", "Abs", "pi", "E", "I", "oo", "factorial",
         "Rational", "Integer", "Float", "Symbol", "symbols", "Matrix",
-        "binomial", "gamma", "floor", "ceiling",
+        "binomial", "gamma", "floor", "ceiling", "sec", "csc", "cot",
     )
 }
+# UK/IB spellings of the same functions (P3 writes cosec x and arcsin x).
+_SAFE_NAMES.update(
+    cosec=sympy.csc, arcsin=sympy.asin, arccos=sympy.acos, arctan=sympy.atan,
+)
 
 
 class MathParseError(ValueError):
@@ -144,6 +149,11 @@ def verify_equation_solution(equation: str, variable: str, candidate_solutions: 
                     is_root = abs(complex(residual_val.evalf())) < 1e-9
                 except Exception:  # noqa: BLE001
                     is_root = False
+            if not is_root:
+                # A rounded answer ("5.64" for 2^x = 50) never satisfies the
+                # equation exactly: accept it when it is a true root rounded
+                # to the number of decimal places it was given to.
+                is_root = any(_rounds_to(s, candidate_str) for s in true_solutions)
             all_candidates_valid &= is_root
             substitution_results.append({"candidate": candidate_str, "satisfies_equation": is_root})
 
@@ -165,12 +175,31 @@ def _solution_sets_match(sympy_solutions: list, candidate_strs: list[str]) -> bo
     if len(sympy_solutions) != len(candidates):
         return False
     remaining = list(sympy_solutions)
-    for cand in candidates:
-        match = next((s for s in remaining if sympy.simplify(s - cand) == 0), None)
+    for cand, cand_str in zip(candidates, candidate_strs):
+        match = next(
+            (s for s in remaining if sympy.simplify(s - cand) == 0 or _rounds_to(s, cand_str)), None
+        )
         if match is None:
             return False
         remaining.remove(match)
     return True
+
+
+def _rounds_to(exact, candidate_str: str) -> bool:
+    """True when `candidate_str` is a decimal (e.g. "5.64", "-0.250") that
+    `exact` rounds to at that many decimal places. Only decimals count:
+    a whole number like "6" must still match exactly."""
+    m = re.fullmatch(r"\s*[-+]?\d*\.(\d+)\s*", candidate_str)
+    if not m:
+        return False
+    try:
+        value = complex(sympy.N(exact, 30))
+        claimed = float(candidate_str)
+    except Exception:  # noqa: BLE001 - not a plain number
+        return False
+    if abs(value.imag) > 1e-12:
+        return False
+    return abs(value.real - claimed) <= 0.5 * 10 ** -len(m.group(1)) + 1e-12
 
 
 def evaluate_at(expr: str, variable_values: dict[str, float]) -> dict:

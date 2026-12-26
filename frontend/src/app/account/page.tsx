@@ -85,7 +85,7 @@ export default function AccountPage() {
         {user.has_active_subscription ? (
           <>
             <p className="text-xs text-slate-500">
-              Premium features unlocked, including Ada&apos;s talking-video avatar.
+              Premium is active: unlimited Logic questions, all notes and every past-paper model answer.
             </p>
             <button
               onClick={handleManageSubscription}
@@ -98,8 +98,8 @@ export default function AccountPage() {
         ) : (
           <>
             <p className="text-xs text-slate-500">
-              $30/month unlocks premium features, including Ada&apos;s talking-video avatar. You still use
-              your own free Gemini key either way.
+              $30/month: unlimited Logic questions, all notes and every past-paper model answer. New
+              accounts get a free week first (5 Logic questions included).
             </p>
             <button
               onClick={handleUpgrade}

@@ -1,0 +1,808 @@
+{
+  "topic_title": "Friction and the Coefficient of Friction",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 1 (WME01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Almost every M1 'forces on a rough surface' question — a box being dragged, a car braking, a crate on a ramp — hinges on one inequality, $F \\le \\mu R$. Get the direction of friction or the value of $R$ wrong and the whole equation collapses, so this is one of the highest-leverage skills for the whole Forces and Dynamics section of the paper.",
+  "key_ideas": [
+    "Friction always opposes relative sliding, or the direction an object is tending to slide.",
+    "Friction isn't fixed: it adjusts itself, $0 \\le F \\le \\mu R$, until slipping is about to happen.",
+    "'Limiting equilibrium' or 'on the point of moving' is the trigger phrase for $F = \\mu R$ exactly.",
+    "$R$ is whatever you get from resolving perpendicular to the surface — it equals $mg$ only if nothing else pushes into or out of the surface.",
+    "Once motion starts, friction stays at its limiting value $\\mu R$ and feeds straight into $F=ma$."
+  ],
+  "formulas": [
+    "$$F \\le \\mu R$$",
+    "$$F_{\\text{limiting}} = \\mu R$$",
+    "$$R = mg\\cos\\theta \\quad \\text{(block on a slope, no other perpendicular forces)}$$",
+    "$$mg\\sin\\theta \\text{ acts down the slope}, \\quad mg\\cos\\theta \\text{ acts into the slope}$$",
+    "$$\\text{component of a force } F \\text{ at angle } \\theta \\text{ to it} = F\\cos\\theta$$"
+  ],
+  "visual_explanation": "In the first picture, a crate is being dragged along flat rough ground by a rope pulled upward at an angle. Notice the tension arrow has a vertical slice — that slice helps lift the crate, so the normal reaction $R$ is smaller than $mg$. Friction (red) points backwards along the ground, opposing the direction the crate is being pulled. In the second picture a particle sits on a slope; the forces are drawn along their true directions — weight straight down, normal reaction perpendicular to the slope, and friction plus the applied force $P$ both pointing up the slope because the particle is on the point of sliding down. Read the arrows left to right: weight is the 'driving' force, friction and $P$ are what's resisting it, and $R$ only balances what's left perpendicular to the surface.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Crate pulled by an angled rope on rough ground",
+      "caption": "$T$ has a vertical component, so $R \\ne mg$ — it's reduced to $R = mg - T\\sin20°$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "C",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "crate",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "G1",
+          "x": -3.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "G2",
+          "x": 3.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Wtip",
+          "x": 0.0,
+          "y": -3.92,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Rtip",
+          "x": 0.0,
+          "y": 3.48,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Ftip",
+          "x": -1.22,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Ttip",
+          "x": 1.22,
+          "y": 0.444,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Href",
+          "x": 2.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "G1",
+          "end": "G2",
+          "label": "rough ground",
+          "style": "dashed",
+          "colour": "slate"
+        },
+        {
+          "start": "C",
+          "end": "Wtip",
+          "label": "weight, mg = 78.4 N",
+          "style": "arrow",
+          "colour": "ink"
+        },
+        {
+          "start": "C",
+          "end": "Rtip",
+          "label": "normal reaction, R = 69.5 N",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "C",
+          "end": "Ftip",
+          "label": "friction, F = 24.3 N (limiting)",
+          "style": "arrow",
+          "colour": "red"
+        },
+        {
+          "start": "C",
+          "end": "Ttip",
+          "label": "tension, T = 25.9 N",
+          "style": "arrow",
+          "colour": "green"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [
+        {
+          "at": "C",
+          "start": "Href",
+          "end": "Ttip",
+          "label": "20°",
+          "right": false,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "C",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "crate",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "G1",
+            "x": -3.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "G2",
+            "x": 3.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Wtip",
+            "x": 0.0,
+            "y": -3.92,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Rtip",
+            "x": 0.0,
+            "y": 3.48,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Ftip",
+            "x": -1.22,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Ttip",
+            "x": 1.22,
+            "y": 0.444,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Href",
+            "x": 2.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": -3.0,
+            "y1": 0.0,
+            "x2": 3.0,
+            "y2": 0.0,
+            "label": "rough ground",
+            "style": "dashed",
+            "colour": "slate",
+            "length": 6.0,
+            "name": "G1G2"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": -3.92,
+            "label": "weight, mg = 78.4 N",
+            "style": "arrow",
+            "colour": "ink",
+            "length": 3.92,
+            "name": "CWtip"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 3.48,
+            "label": "normal reaction, R = 69.5 N",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 3.48,
+            "name": "CRtip"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": -1.22,
+            "y2": 0.0,
+            "label": "friction, F = 24.3 N (limiting)",
+            "style": "arrow",
+            "colour": "red",
+            "length": 1.22,
+            "name": "CFtip"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 1.22,
+            "y2": 0.444,
+            "label": "tension, T = 25.9 N",
+            "style": "arrow",
+            "colour": "green",
+            "length": 1.298281941644418,
+            "name": "CTtip"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 2.0,
+            "ay": 0.0,
+            "bx": 1.22,
+            "by": 0.444,
+            "label": "20°",
+            "right": false,
+            "colour": "magenta",
+            "size": 19.99818832716183,
+            "name": "HrefCTtip"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": -3.0,
+        "x_max": 3.0,
+        "y_min": -3.92,
+        "y_max": 3.48
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "Particle held in limiting equilibrium on a rough slope",
+      "caption": "On the point of sliding down, friction is limiting ($F=\\mu R$) and acts up the slope alongside the applied force $P$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "P",
+          "x": 2.0,
+          "y": 1.155,
+          "label": "particle",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Bslope",
+          "x": 4.0,
+          "y": 2.309,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Hbase",
+          "x": 4.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Wtip2",
+          "x": 2.0,
+          "y": -2.112,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Rtip2",
+          "x": 0.585,
+          "y": 3.605,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Ftip2",
+          "x": 2.612,
+          "y": 1.509,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Ptip2",
+          "x": 2.803,
+          "y": 1.619,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "A",
+          "end": "Bslope",
+          "label": "slope",
+          "style": "solid",
+          "colour": "slate"
+        },
+        {
+          "start": "A",
+          "end": "Hbase",
+          "label": "horizontal (reference)",
+          "style": "dashed",
+          "colour": "slate"
+        },
+        {
+          "start": "P",
+          "end": "Wtip2",
+          "label": "weight, mg = 49.0 N",
+          "style": "arrow",
+          "colour": "ink"
+        },
+        {
+          "start": "P",
+          "end": "Rtip2",
+          "label": "normal reaction, R = 42.4 N",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "P",
+          "end": "Ftip2",
+          "label": "friction, F = μR = 10.6 N",
+          "style": "arrow",
+          "colour": "red"
+        },
+        {
+          "start": "P",
+          "end": "Ptip2",
+          "label": "applied force, P = 13.9 N",
+          "style": "arrow",
+          "colour": "green"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [
+        {
+          "at": "A",
+          "start": "Hbase",
+          "end": "Bslope",
+          "label": "30°",
+          "right": false,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "P",
+            "x": 2.0,
+            "y": 1.155,
+            "label": "particle",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Bslope",
+            "x": 4.0,
+            "y": 2.309,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Hbase",
+            "x": 4.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Wtip2",
+            "x": 2.0,
+            "y": -2.112,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Rtip2",
+            "x": 0.585,
+            "y": 3.605,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Ftip2",
+            "x": 2.612,
+            "y": 1.509,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Ptip2",
+            "x": 2.803,
+            "y": 1.619,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 4.0,
+            "y2": 2.309,
+            "label": "slope",
+            "style": "solid",
+            "colour": "slate",
+            "length": 4.618601628198735,
+            "name": "ABslope"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 4.0,
+            "y2": 0.0,
+            "label": "horizontal (reference)",
+            "style": "dashed",
+            "colour": "slate",
+            "length": 4.0,
+            "name": "AHbase"
+          },
+          {
+            "x1": 2.0,
+            "y1": 1.155,
+            "x2": 2.0,
+            "y2": -2.112,
+            "label": "weight, mg = 49.0 N",
+            "style": "arrow",
+            "colour": "ink",
+            "length": 3.2670000000000003,
+            "name": "PWtip2"
+          },
+          {
+            "x1": 2.0,
+            "y1": 1.155,
+            "x2": 0.585,
+            "y2": 3.605,
+            "label": "normal reaction, R = 42.4 N",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 2.829262271335056,
+            "name": "PRtip2"
+          },
+          {
+            "x1": 2.0,
+            "y1": 1.155,
+            "x2": 2.612,
+            "y2": 1.509,
+            "label": "friction, F = μR = 10.6 N",
+            "style": "arrow",
+            "colour": "red",
+            "length": 0.7070077793065647,
+            "name": "PFtip2"
+          },
+          {
+            "x1": 2.0,
+            "y1": 1.155,
+            "x2": 2.803,
+            "y2": 1.619,
+            "label": "applied force, P = 13.9 N",
+            "style": "arrow",
+            "colour": "green",
+            "length": 0.9274184600276187,
+            "name": "PPtip2"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 4.0,
+            "ay": 0.0,
+            "bx": 4.0,
+            "by": 2.309,
+            "label": "30°",
+            "right": false,
+            "colour": "magenta",
+            "size": 29.995691061887808,
+            "name": "HbaseABslope"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": 0.0,
+        "x_max": 4.0,
+        "y_min": -2.112,
+        "y_max": 3.605
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "A crate of mass $8\\text{ kg}$ lies on rough horizontal ground, with coefficient of friction $\\mu = 0.35$ between the crate and the ground. A rope attached to the crate is pulled with tension $T$ at $20°$ above the horizontal. Find the value of $T$ for which the crate is on the point of sliding along the ground. Model the crate as a particle, and take $g = 9.8\\text{ m s}^{-2}$.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$mg = 8 \\times 9.8 = 78.4\\text{ N}$",
+        "explanation": "Find the weight of the crate first — it will be needed in both resolved directions."
+      },
+      {
+        "step_number": 2,
+        "work": "$R + T\\sin20° = mg \\implies R = 78.4 - T\\sin20°$",
+        "explanation": "Resolve vertically. The tension has an upward component $T\\sin20°$, so $R$ is reduced below $mg$ — it is NOT simply $mg$ here."
+      },
+      {
+        "step_number": 3,
+        "work": "$T\\cos20° = F$, and in limiting equilibrium $F = \\mu R$",
+        "explanation": "Resolve horizontally; since the crate is on the point of sliding, friction takes its maximum value $\\mu R$, opposing the direction the crate would move (backwards)."
+      },
+      {
+        "step_number": 4,
+        "work": "$T\\cos20° = 0.35\\left(78.4 - T\\sin20°\\right)$",
+        "explanation": "Substitute the expression for $R$ from Step 2 into the limiting friction equation."
+      },
+      {
+        "step_number": 5,
+        "work": "$T\\cos20° + 0.35T\\sin20° = 27.44$",
+        "explanation": "Expand and collect all terms in $T$ on the left-hand side."
+      },
+      {
+        "step_number": 6,
+        "work": "$T(0.9397 + 0.35\\times0.3420) = 27.44 \\implies T(1.0594) = 27.44$",
+        "explanation": "Factorise out $T$ and evaluate the trig values (degree mode)."
+      },
+      {
+        "step_number": 7,
+        "work": "$$T = \\dfrac{27.44}{1.0594} = 25.9\\text{ N (3 s.f.)}$$",
+        "explanation": "Divide to find $T$, rounding to 3 significant figures as g = 9.8 limits precision."
+      }
+    ],
+    "result": "$$T \\approx 25.9\\text{ N}$$"
+  },
+  "why_the_method_works": "A particle in equilibrium has zero resultant force, so resolving in two perpendicular directions turns one vector equation into two scalar ones. Because friction can only ever reach its ceiling value $\\mu R$ when slipping is imminent, writing $F=\\mu R$ exactly at that moment converts an inequality into a solvable equation.",
+  "common_mistakes": [
+    "Assuming $R = mg$ even though an applied force (like the angled tension here) has a vertical component — always resolve perpendicular to the surface including every force before writing down $R$.",
+    "Forgetting to decide the direction of impending motion first, so friction ends up pointing the wrong way (e.g. drawing it down the slope when the object is about to slide down, when it should point up the slope).",
+    "Writing $F = \\mu R$ in a general equilibrium question where the body is simply 'resting' or 'in equilibrium' but not stated to be on the point of moving — here $F$ is whatever value balances the other forces, and could be less than $\\mu R$.",
+    "On an incline, using $mg$ instead of $mg\\cos\\theta$ for the perpendicular equation, or missing the $mg\\sin\\theta$ term along the slope entirely."
+  ],
+  "exam_tips": [
+    "Draw the force diagram before writing any equation, labelling every force including the normal reaction and friction — this diagram is usually worth marks on its own.",
+    "Underline or state the key phrase 'on the point of moving' / 'limiting equilibrium' in your working as your justification for writing $F = \\mu R$.",
+    "On a slope, resolve along and perpendicular to the slope (not horizontally/vertically) — it keeps $R$ isolated and avoids messy simultaneous equations.",
+    "Keep full calculator accuracy through intermediate steps and only round the final answer to 2 or 3 s.f., since $g=9.8$ already limits precision."
+  ],
+  "calculator_guidance": "Set your GDC to degree mode before evaluating $\\sin$/$\\cos$ of angles. For two-unknown resolving problems, you can rearrange by hand into one equation in one unknown (as above) and use the calculator just for the final arithmetic division — or enter the two resolved equations into the simultaneous equation solver if your model supports it.",
+  "memory_trick": "Think of $\\mu R$ as friction's 'credit limit': $F$ can be anything up to that limit while nothing moves, but the moment you're told it's 'on the point of' slipping, friction is maxed out at exactly $F=\\mu R$ — no more, no less.",
+  "quick_practice": {
+    "prompt": "A box of mass $3\\text{ kg}$ rests on rough horizontal ground, with $\\mu = 0.4$ between the box and the ground. Find the minimum horizontal force needed to make the box just start to slide. Use $g=9.8\\text{ m s}^{-2}$.",
+    "answer": "$R = mg = 29.4\\text{ N}$, so the minimum force is $F=\\mu R = 0.4 \\times 29.4 = 11.76 \\approx 11.8\\text{ N}$."
+  },
+  "challenge_question": {
+    "prompt": "A box of mass $10\\text{ kg}$ rests on a rough plane inclined at $15°$ to the horizontal, with $\\mu = 0.2$. A force of magnitude $P$, acting at $10°$ above the line of greatest slope (i.e. angled away from the surface), pulls the box up the plane. Find the value of $P$ for which the box is on the point of moving up the slope. Use $g=9.8\\text{ m s}^{-2}$.",
+    "answer": "Resolving perpendicular to the plane: $R = mg\\cos15° - P\\sin10°$. Resolving along the plane (friction acts down-slope, limiting): $P\\cos10° = mg\\sin15° + \\mu R$. Combining gives $P(\\cos10°+\\mu\\sin10°) = mg(\\sin15°+\\mu\\cos15°)$, so $P = \\dfrac{98(0.2588+0.2\\times0.9659)}{0.9848+0.2\\times0.1736} \\approx 43.4\\text{ N}$."
+  },
+  "verified": true,
+  "verification_notes": []
+}

@@ -1,0 +1,578 @@
+{
+  "topic_title": "Radian Measure, Arc Length, Sector & Segment Area",
+  "topic": "Trigonometry",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Pure Mathematics 1 (WMA11)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Radians aren't just 'another unit' — every formula in calculus (derivatives of $\\sin x$, $\\cos x$, small-angle approximations) only works when angles are in radians, and WMA11 exam papers routinely give arc/sector questions with angles already in radians, expecting exact $\\pi$ answers, not degrees.",
+  "key_ideas": [
+    "$\\pi$ radians $=180°$ — this single fact converts any angle both ways.",
+    "Arc length $l=r\\theta$ only works with $\\theta$ in radians — no extra factor needed.",
+    "Sector area $A=\\tfrac12 r^2\\theta$ — same formula family, always with the $\\tfrac12$.",
+    "A segment is the sector minus the triangle: $\\tfrac12 r^2(\\theta-\\sin\\theta)$.",
+    "Memorise $\\tfrac{\\pi}{6},\\tfrac{\\pi}{4},\\tfrac{\\pi}{3},\\tfrac{\\pi}{2}$ as $30°,45°,60°,90°$ instantly."
+  ],
+  "formulas": [
+    "$\\pi\\text{ rad}=180°$",
+    "$1\\text{ rad}=\\dfrac{180°}{\\pi}$",
+    "$l=r\\theta$",
+    "$A_{\\text{sector}}=\\tfrac12 r^2\\theta$",
+    "$A_{\\text{segment}}=\\tfrac12 r^2(\\theta-\\sin\\theta)$",
+    "$\\text{Perimeter of sector}=2r+r\\theta$"
+  ],
+  "visual_explanation": "In the first picture, $O$ is the centre of the circle and $OA$, $OB$ are both radii of length $8\\text{ cm}$, with the angle between them at $O$ marked as $\\theta=\\dfrac{5\\pi}{6}$. The straight chord $AB$ closes off triangle $OAB$ — that's the flat-sided triangle you'd get if you just joined $A$ to $B$ with a ruler. The tinted region, though, is NOT that triangle: it's the curved sliver sitting between the chord $AB$ and the arc $AB$ that bulges outward — this is the actual segment from part (c). You can see visually why $A_{\\text{segment}}=A_{\\text{sector}}-A_{\\triangle OAB}$: the full sector (bounded by the two radii and the arc) is made up of exactly the triangle plus this tinted segment, so subtracting the triangle's area from the sector's area peels away the straight-edged part and leaves only the curved sliver shaded here. The labelled radii remind you where $r=8$ feeds into both $l=r\\theta$ and $\\tfrac12r^2\\theta$. Underneath, the number line is your conversion cheat-sheet: read along it and you'll see the degree equivalent sitting right next to each common radian value, from $0$ all the way round to $2\\pi$ — exactly the values examiners expect you to know without a calculator.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Sector $OAB$ with the segment cut off by chord $AB$",
+      "caption": "$r=8\\text{ cm}$, $\\theta=\\dfrac{5\\pi}{6}$: the tinted sliver between chord $AB$ and arc $AB$ is the segment; triangle $OAB$ (the straight-edged part) is unshaded.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "O",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "O",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A",
+          "x": 8.0,
+          "y": 0.0,
+          "label": "A",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": -6.9282,
+          "y": 4.0,
+          "label": "B",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "M",
+          "x": 0.0,
+          "y": 8.0,
+          "label": "arc AB, l = 20π/3 cm",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "P1",
+          "x": 6.9282,
+          "y": 4.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "P2",
+          "x": 4.0,
+          "y": 6.9282,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "P4",
+          "x": -4.0,
+          "y": 6.9282,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "O",
+          "end": "A",
+          "label": "8 cm",
+          "style": "solid",
+          "colour": "blue"
+        },
+        {
+          "start": "O",
+          "end": "B",
+          "label": "8 cm",
+          "style": "solid",
+          "colour": "blue"
+        },
+        {
+          "start": "A",
+          "end": "B",
+          "label": "chord AB",
+          "style": "solid",
+          "colour": "slate"
+        }
+      ],
+      "polygons": [
+        {
+          "points": [
+            "A",
+            "P1",
+            "P2",
+            "M",
+            "P4",
+            "B"
+          ],
+          "colour": "amber"
+        }
+      ],
+      "circles": [],
+      "angles": [
+        {
+          "at": "O",
+          "start": "A",
+          "end": "B",
+          "label": "θ = 5π/6",
+          "right": false,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "O",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "O",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A",
+            "x": 8.0,
+            "y": 0.0,
+            "label": "A",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": -6.9282,
+            "y": 4.0,
+            "label": "B",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "M",
+            "x": 0.0,
+            "y": 8.0,
+            "label": "arc AB, l = 20π/3 cm",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "P1",
+            "x": 6.9282,
+            "y": 4.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "P2",
+            "x": 4.0,
+            "y": 6.9282,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "P4",
+            "x": -4.0,
+            "y": 6.9282,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 8.0,
+            "y2": 0.0,
+            "label": "8 cm",
+            "style": "solid",
+            "colour": "blue",
+            "length": 8.0,
+            "name": "OA"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": -6.9282,
+            "y2": 4.0,
+            "label": "8 cm",
+            "style": "solid",
+            "colour": "blue",
+            "length": 7.999997202499511,
+            "name": "OB"
+          },
+          {
+            "x1": 8.0,
+            "y1": 0.0,
+            "x2": -6.9282,
+            "y2": 4.0,
+            "label": "chord AB",
+            "style": "solid",
+            "colour": "slate",
+            "length": 15.454810100418575,
+            "name": "AB"
+          }
+        ],
+        "polygons": [
+          {
+            "points": [
+              [
+                8.0,
+                0.0
+              ],
+              [
+                6.9282,
+                4.0
+              ],
+              [
+                4.0,
+                6.9282
+              ],
+              [
+                0.0,
+                8.0
+              ],
+              [
+                -4.0,
+                6.9282
+              ],
+              [
+                -6.9282,
+                4.0
+              ]
+            ],
+            "colour": "amber"
+          }
+        ],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 8.0,
+            "ay": 0.0,
+            "bx": -6.9282,
+            "by": 4.0,
+            "label": "θ = 5π/6",
+            "right": false,
+            "colour": "magenta",
+            "size": 149.99998843242386,
+            "name": "AOB"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": -6.9282,
+        "x_max": 8.0,
+        "y_min": 0.0,
+        "y_max": 8.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "number_line",
+      "title": "Radians ↔ degrees cheat-sheet",
+      "caption": "The common angles examiners expect instantly, read straight off in both units.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [
+        {
+          "value": "0",
+          "label": "0 = 0°",
+          "open": false
+        },
+        {
+          "value": "pi/6",
+          "label": "π/6 = 30°",
+          "open": false
+        },
+        {
+          "value": "pi/4",
+          "label": "π/4 = 45°",
+          "open": false
+        },
+        {
+          "value": "pi/3",
+          "label": "π/3 = 60°",
+          "open": false
+        },
+        {
+          "value": "pi/2",
+          "label": "π/2 = 90°",
+          "open": false
+        },
+        {
+          "value": "pi",
+          "label": "π = 180°",
+          "open": false
+        },
+        {
+          "value": "3*pi/2",
+          "label": "3π/2 = 270°",
+          "open": false
+        },
+        {
+          "value": "2*pi",
+          "label": "2π = 360°",
+          "open": false
+        }
+      ],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [
+        {
+          "value": 0.0,
+          "label": "0 = 0°",
+          "open": false
+        },
+        {
+          "value": 0.5235987755982989,
+          "label": "π/6 = 30°",
+          "open": false
+        },
+        {
+          "value": 0.7853981633974483,
+          "label": "π/4 = 45°",
+          "open": false
+        },
+        {
+          "value": 1.0471975511965979,
+          "label": "π/3 = 60°",
+          "open": false
+        },
+        {
+          "value": 1.5707963267948966,
+          "label": "π/2 = 90°",
+          "open": false
+        },
+        {
+          "value": 3.141592653589793,
+          "label": "π = 180°",
+          "open": false
+        },
+        {
+          "value": 4.71238898038469,
+          "label": "3π/2 = 270°",
+          "open": false
+        },
+        {
+          "value": 6.283185307179586,
+          "label": "2π = 360°",
+          "open": false
+        }
+      ],
+      "number_line_intervals": [],
+      "line_min": -1,
+      "line_max": 8,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "The sector $AOB$ of a circle, centre $O$ and radius $8\\text{ cm}$, has angle $\\theta=\\dfrac{5\\pi}{6}$ radians. Find, giving exact answers in terms of $\\pi$ where appropriate, (a) the length of arc $AB$, (b) the area of sector $AOB$, (c) the area of the shaded segment cut off by chord $AB$.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$\\theta=\\dfrac{5\\pi}{6}$ is already in radians, so the radian formulas apply directly.",
+        "explanation": "Always check the units of $\\theta$ first — if it were in degrees you'd need to convert using $\\pi\\text{ rad}=180°$ before using $l=r\\theta$."
+      },
+      {
+        "step_number": 2,
+        "work": "$$l=r\\theta=8\\times\\frac{5\\pi}{6}=\\frac{20\\pi}{3}\\text{ cm}$$",
+        "explanation": "Substitute directly into $l=r\\theta$; simplify the fraction fully."
+      },
+      {
+        "step_number": 3,
+        "work": "$$A_{\\text{sector}}=\\tfrac12 r^2\\theta=\\tfrac12\\times 64\\times\\frac{5\\pi}{6}=\\frac{80\\pi}{3}\\text{ cm}^2$$",
+        "explanation": "Substitute $r=8$ (so $r^2=64$) and $\\theta=\\dfrac{5\\pi}{6}$ into $A=\\tfrac12 r^2\\theta$."
+      },
+      {
+        "step_number": 4,
+        "work": "$$\\sin\\theta=\\sin\\frac{5\\pi}{6}=\\frac12 \\quad\\Rightarrow\\quad A_{\\text{segment}}=\\tfrac12(64)\\left(\\frac{5\\pi}{6}-\\frac12\\right)=\\frac{80\\pi}{3}-16\\text{ cm}^2$$",
+        "explanation": "Use $A_{\\text{segment}}=\\tfrac12 r^2(\\theta-\\sin\\theta)$, with calculator in RADIAN mode to get $\\sin\\dfrac{5\\pi}{6}=\\dfrac12$ exactly."
+      },
+      {
+        "step_number": 5,
+        "work": "$$\\frac{80\\pi}{3}-16\\approx 67.8\\text{ cm}^2 \\;(3\\text{ s.f.})$$",
+        "explanation": "Evaluate numerically if a decimal answer is requested — otherwise leave the exact form."
+      }
+    ],
+    "result": "$$l=\\frac{20\\pi}{3}\\text{ cm},\\quad A_{\\text{sector}}=\\frac{80\\pi}{3}\\text{ cm}^2,\\quad A_{\\text{segment}}=\\frac{80\\pi}{3}-16\\text{ cm}^2\\approx 67.8\\text{ cm}^2$$"
+  },
+  "why_the_method_works": "A radian is defined so that when the arc length exactly equals the radius, the angle is $1$ radian — that's why no conversion factor appears in $l=r\\theta$. Since a full circle ($2\\pi$ radians) has area $\\pi r^2$, any fraction $\\theta$ of the full turn scales the area by $\\dfrac{\\theta}{2\\pi}$, giving $A=\\pi r^2\\times\\dfrac{\\theta}{2\\pi}=\\tfrac12 r^2\\theta$; subtracting the triangle $OAB$ (area $\\tfrac12 r^2\\sin\\theta$) from the sector leaves the segment.",
+  "common_mistakes": [
+    "Leaving the calculator in DEGREE mode when computing $\\sin\\theta$ for a segment — $\\sin(5\\pi/6)$ in degree mode gives a completely wrong value since the calculator reads $5\\pi/6\\approx 2.618$ as degrees.",
+    "Forgetting the $\\tfrac12$ in $A=\\tfrac12 r^2\\theta$ and writing $A=r^2\\theta$ — this doubles every sector area.",
+    "Using the segment formula $\\tfrac12 r^2(\\theta-\\sin\\theta)$ when only the sector was asked for, or vice versa — always re-read whether the question wants the region bounded by two radii (sector) or by the chord (segment).",
+    "Converting degrees to radians the wrong way round, e.g. multiplying by $\\dfrac{180}{\\pi}$ instead of $\\dfrac{\\pi}{180}$, which inflates the angle instead of shrinking it."
+  ],
+  "exam_tips": [
+    "The first line of working should always state whether $\\theta$ is already in radians or needs converting — examiners award this as a method mark.",
+    "'Give your answer in the form $a\\pi+b$' or '$k\\pi$' means leave $\\pi$ symbolic — don't round early.",
+    "For 'show that' arc/sector questions, substitute values exactly as fractions (e.g. $\\dfrac{5\\pi}{6}$, not $2.618$) so the final line matches the given exact answer.",
+    "Set your GDC to RAD mode at the start of any radian question and switch back to DEG afterwards — mixed-mode errors are one of the most common lost marks."
+  ],
+  "calculator_guidance": "On a Casio fx-CG50, go to Setup → Angle → Rad before evaluating any trig function with a radian argument (e.g. $\\sin(5\\pi/6)$); entering $\\pi$ via the $\\pi$ button keeps fractions exact. Use the fraction template (the $\\blacksquare/\\blacksquare$ key) to enter $\\theta=5\\pi/6$ precisely, and the calculator's 'Math' output mode will often simplify sector/segment areas back into exact $\\pi$ form, letting you check a 'show that' answer symbolically rather than just as a decimal.",
+  "memory_trick": "Picture unrolling the radius itself along the circle's edge — the angle it sweeps out IS one radian. So 'radian = radius wrapped round' reminds you $l=r\\theta$ has no messy conversion factor, while the $\\tfrac12$ in area formulas is just the usual 'half base times height' hiding inside $\\tfrac12r^2\\theta$.",
+  "quick_practice": {
+    "prompt": "A sector has radius $5\\text{ cm}$ and angle $\\theta=\\dfrac{\\pi}{3}$ radians. Find the exact arc length and the exact sector area.",
+    "answer": "$$l=5\\times\\frac{\\pi}{3}=\\frac{5\\pi}{3}\\text{ cm}\\approx 5.24\\text{ cm}$$ $$A=\\tfrac12(25)\\left(\\frac{\\pi}{3}\\right)=\\frac{25\\pi}{6}\\text{ cm}^2\\approx 13.1\\text{ cm}^2$$"
+  },
+  "challenge_question": {
+    "prompt": "A sector of a circle with radius $10\\text{ cm}$ has perimeter $32\\text{ cm}$. Find $\\theta$ in radians, and hence find the exact area of the sector.",
+    "answer": "Perimeter $=2r+r\\theta=32 \\Rightarrow 20+10\\theta=32 \\Rightarrow \\theta=1.2$ rad. $$A=\\tfrac12(10)^2(1.2)=60\\text{ cm}^2$$"
+  },
+  "verified": true,
+  "verification_notes": []
+}

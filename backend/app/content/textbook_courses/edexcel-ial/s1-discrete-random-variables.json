@@ -1,0 +1,297 @@
+{
+  "topic_title": "Discrete Random Variables: Probability Distributions & the CDF",
+  "topic": "Statistics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Statistics 1 (WST01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Every probability-based exam question — from dice games to insurance payouts — boils down to a table of $x$ and $P(X=x)$. S1 papers routinely give you an unknown constant $k$ in a formula and ask you to find it, build $F(x)$, then extract $E(X)$ and $Var(X)$ from it — master the table layout once and every question type in this chapter becomes routine.",
+  "key_ideas": [
+    "All probabilities in the distribution must sum to exactly $1$ — this is how you find unknown constants like $k$.",
+    "$F(x) = P(X \\le x)$ is a running total: it only ever goes up, and it always finishes at $1$.",
+    "Undo the CDF with subtraction: $P(X=x) = F(x) - F(x-1)$ for consecutive integer values.",
+    "Watch strict vs non-strict inequalities: for integer $X$, $P(X<3) = F(2)$, not $F(3)$.",
+    "$E(X)$ and $Var(X)$ come straight from a three-row table: $x$, $xP(X=x)$, $x^2P(X=x)$."
+  ],
+  "formulas": [
+    "$\\displaystyle\\sum_{\\text{all }x} P(X=x) = 1$",
+    "$F(x) = P(X \\le x) = \\displaystyle\\sum_{t \\le x} P(X=t)$",
+    "$P(X=x) = F(x) - F(x-1)$ for consecutive integer-valued $X$",
+    "$P(a < X \\le b) = F(b) - F(a)$",
+    "$E(X) = \\displaystyle\\sum x\\,P(X=x)$",
+    "$E(X^2) = \\displaystyle\\sum x^2\\,P(X=x)$",
+    "$Var(X) = E(X^2) - [E(X)]^2$",
+    "$E(aX+b) = aE(X)+b$, $\\quad Var(aX+b) = a^2\\,Var(X)$",
+    "$X \\sim \\text{Discrete Uniform}(1,\\dots,n) \\Rightarrow E(X) = \\dfrac{n+1}{2},\\ Var(X) = \\dfrac{(n+1)(n-1)}{12}$"
+  ],
+  "visual_explanation": "Look at the two charts stacked one above the other. The top bar chart shows the probability distribution $P(X=x)$ for $x=1,2,3$ in the worked example — notice the bars get taller as $x$ increases, because $P(X=x)=kx^2$ grows with $x$. The bottom bar chart shows the cumulative distribution $F(x)$ for the same values: each bar is the running total of everything before it, which is why the bars only ever grow, finishing at exactly $1$ when $x=3$. Reading down from one chart to the other is the fastest way to see what 'cumulative' actually means — and why $P(X=3)=F(3)-F(2)$ is just 'the jump in height' between the second and third bars of the $F(x)$ chart underneath.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "bar_chart",
+      "title": "Probability distribution P(X = x)",
+      "caption": "$P(X=x)=\\dfrac{x^2}{14}$ for $x=1,2,3$ — the bars get taller as $x$ grows.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "P(X = x)",
+      "categories": [
+        {
+          "label": "x = 1",
+          "value": 0.0714
+        },
+        {
+          "label": "x = 2",
+          "value": 0.2857
+        },
+        {
+          "label": "x = 3",
+          "value": 0.6429
+        }
+      ],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "x",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [
+        {
+          "label": "x = 1",
+          "value": 0.0714
+        },
+        {
+          "label": "x = 2",
+          "value": 0.2857
+        },
+        {
+          "label": "x = 3",
+          "value": 0.6429
+        }
+      ],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "bar_chart",
+      "title": "Cumulative distribution F(x)",
+      "caption": "$F(x)$ is the running total of the bars above — it only climbs, finishing at $1$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "F(x)",
+      "categories": [
+        {
+          "label": "x = 1",
+          "value": 0.0714
+        },
+        {
+          "label": "x = 2",
+          "value": 0.3571
+        },
+        {
+          "label": "x = 3",
+          "value": 1.0
+        }
+      ],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [
+        "x = 3"
+      ],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "x",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [
+        {
+          "label": "x = 1",
+          "value": 0.0714
+        },
+        {
+          "label": "x = 2",
+          "value": 0.3571
+        },
+        {
+          "label": "x = 3",
+          "value": 1.0
+        }
+      ],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "A discrete random variable $X$ has probability distribution $P(X=x) = kx^2$ for $x = 1, 2, 3$. Find $k$, the cumulative distribution function $F(x)$, $E(X)$ and $Var(X)$.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$k(1^2 + 2^2 + 3^2) = 1$$ $$14k = 1 \\Rightarrow k = \\dfrac{1}{14}$$",
+        "explanation": "All probabilities must sum to 1, so substitute $x=1,2,3$ and solve for $k$."
+      },
+      {
+        "step_number": 2,
+        "work": "$$P(X=1)=\\dfrac{1}{14},\\ P(X=2)=\\dfrac{4}{14},\\ P(X=3)=\\dfrac{9}{14}$$",
+        "explanation": "Substitute $k=\\frac{1}{14}$ back into $P(X=x)=kx^2$ to get each individual probability."
+      },
+      {
+        "step_number": 3,
+        "work": "$$F(1)=\\dfrac{1}{14}\\approx 0.0714$$ $$F(2)=\\dfrac{1}{14}+\\dfrac{4}{14}=\\dfrac{5}{14}\\approx 0.3571$$ $$F(3)=\\dfrac{5}{14}+\\dfrac{9}{14}=1$$",
+        "explanation": "Build $F(x)$ by accumulating the probabilities so far — it must finish at exactly 1."
+      },
+      {
+        "step_number": 4,
+        "work": "$$E(X) = 1\\left(\\tfrac{1}{14}\\right)+2\\left(\\tfrac{4}{14}\\right)+3\\left(\\tfrac{9}{14}\\right) = \\dfrac{36}{14} = \\dfrac{18}{7} \\approx 2.5714$$",
+        "explanation": "Use $E(X)=\\sum xP(X=x)$, adding an $xP(X=x)$ row to the table."
+      },
+      {
+        "step_number": 5,
+        "work": "$$E(X^2) = 1\\left(\\tfrac{1}{14}\\right)+4\\left(\\tfrac{4}{14}\\right)+9\\left(\\tfrac{9}{14}\\right) = \\dfrac{98}{14} = 7$$",
+        "explanation": "Use $E(X^2)=\\sum x^2P(X=x)$, the third row of the table."
+      },
+      {
+        "step_number": 6,
+        "work": "$$Var(X) = 7 - \\left(\\dfrac{18}{7}\\right)^2 = 7 - \\dfrac{324}{49} = \\dfrac{19}{49} \\approx 0.3878$$",
+        "explanation": "Apply $Var(X)=E(X^2)-[E(X)]^2$ and simplify to a single fraction, then round to 4 d.p."
+      }
+    ],
+    "result": "$$k = \\dfrac{1}{14}, \\quad F(1)=\\dfrac{1}{14},\\ F(2)=\\dfrac{5}{14},\\ F(3)=1$$ $$E(X) = \\dfrac{18}{7} \\approx 2.5714, \\quad Var(X) = \\dfrac{19}{49} \\approx 0.3878$$"
+  },
+  "why_the_method_works": "A probability distribution is just a way of splitting certainty (probability 1) across every possible outcome, so the total must be 1 — that's the one equation that pins down any unknown constant. The CDF is nothing more than those probabilities added up in order, which is why it always increases and tops out at 1; subtracting consecutive CDF values simply 'un-does' that addition to recover one probability at a time.",
+  "common_mistakes": [
+    "Writing $P(X=3) = F(3)$ instead of $F(3) - F(2)$ — forgetting that $F$ is a running total, not an individual probability.",
+    "Mixing up $P(X<3)$ and $P(X\\le 3)$ for integer-valued $X$: $P(X<3)=F(2)$, while $P(X\\le3)=F(3)$.",
+    "Computing $Var(aX+b)$ as $a\\,Var(X)$ instead of $a^2\\,Var(X)$ — the constant $b$ never appears in the variance at all since shifting doesn't change spread.",
+    "Finding $k$ by setting the largest probability equal to 1 instead of summing ALL the probabilities and setting the total equal to 1."
+  ],
+  "exam_tips": [
+    "Always draw the three-row table ($x$, $P(X=x)$, $xP(X=x)$, $x^2P(X=x)$) even if the question doesn't ask for $F(x)$ — it keeps $E(X)$ and $Var(X)$ calculations error-free.",
+    "Keep probabilities as exact fractions throughout the working and only convert to decimals (3 s.f. or 4 d.p.) at the final answer, as rounding early changes $Var(X)$ noticeably.",
+    "If asked to 'show that' a value of $k$, substitute it back in and confirm the probabilities sum to 1 as your final line — examiners want that check written down.",
+    "When a question gives $F(x)$ directly and asks for a probability, write the subtraction $F(x)-F(x-1)$ explicitly rather than doing it in your head — it's an easy mark to drop silently."
+  ],
+  "calculator_guidance": "On a Casio fx-CG50, enter the $x$-values into List 1 and $P(X=x)$ into List 2, then use STAT > CALC > 1-Var with List 2 as frequency to get $\\bar{x}$ (this is $E(X)$) directly; square List 1 first in List 3 and repeat with List 3/List 2 as frequency to get $E(X^2)$ for $Var(X)=E(X^2)-[E(X)]^2$. This is a fast way to check hand-calculated values before writing them in your final answer.",
+  "memory_trick": "Probabilities SUM to one, the CDF CLIMBS to one: picture $P(X=x)$ as separate steps up a staircase, and $F(x)$ as how high you've climbed so far — by the top step you've always climbed exactly 1 unit.",
+  "quick_practice": {
+    "prompt": "A discrete random variable $X$ has $P(X=x) = k(5-x)$ for $x = 1, 2, 3, 4$. Find $k$, $F(2)$, and $E(X)$.",
+    "answer": "$k = 0.1$ (from $4k+3k+2k+k=10k=1$). $F(2) = P(X=1)+P(X=2) = 0.4+0.3 = 0.7$. $E(X) = 1(0.4)+2(0.3)+3(0.2)+4(0.1) = 2.0$."
+  },
+  "challenge_question": {
+    "prompt": "A discrete random variable $Y$ takes the values $2, 4, 6, 8, 10$, each with equal probability. By writing $Y = 2X$ where $X$ is discrete uniform on $\\{1,2,3,4,5\\}$, find $E(Y)$ and $Var(Y)$.",
+    "answer": "For $X \\sim$ Discrete Uniform$(1,\\dots,5)$: $E(X) = \\dfrac{5+1}{2} = 3$ and $Var(X) = \\dfrac{(5+1)(5-1)}{12} = \\dfrac{24}{12} = 2$. Since $Y = 2X$: $E(Y) = 2(3) = 6$ and $Var(Y) = 2^2(2) = 8$."
+  },
+  "verified": true,
+  "verification_notes": []
+}

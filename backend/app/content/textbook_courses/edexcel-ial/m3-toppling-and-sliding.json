@@ -1,0 +1,901 @@
+{
+  "topic_title": "Toppling and Sliding of a Rigid Body",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 3 (WME03)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "challenging",
+  "why_it_matters": "This is the classic M3 'statics of rigid bodies' exam question: a crate on a ramp, a filing cabinet being pushed, a vehicle on a slope — will it slide, will it tip over, or neither? You need both the friction condition AND the geometry condition, then compare them, which is exactly what a 8-10 mark exam question tests.",
+  "key_ideas": [
+    "A rigid body stays in equilibrium only while the weight's line of action falls within the base in contact with the surface.",
+    "Sliding is a friction limit: $F=\\mu R$ gives $\\tan\\alpha=\\mu$ on an incline.",
+    "Toppling is a geometry limit: the centre of mass tips over the pivot edge when $\\tan\\alpha=\\dfrac{a}{h}$.",
+    "Increase the angle (or force) from zero: whichever critical value is reached first — smaller angle, or smaller force — is what actually happens.",
+    "The instant toppling is imminent, $R$ acts exactly at the pivot edge, not at the centre of the base — moments must use that edge."
+  ],
+  "formulas": [
+    "$F \\le \\mu R$, with $F=\\mu R$ in limiting equilibrium",
+    "$\\tan\\alpha=\\mu$ — on the point of sliding down an incline at angle $\\alpha$",
+    "$\\tan\\alpha=\\dfrac{a}{h}$ — on the point of toppling on an incline ($a$ = half the base width, $h$ = height of the centre of mass above the base)",
+    "$P=\\mu W$ — on the point of sliding, horizontal push $P$ on weight $W$ on rough horizontal ground",
+    "$Ph=Wa$ — on the point of toppling about the far edge, push $P$ applied at height $h$ (moments about that edge)"
+  ],
+  "visual_explanation": "The first picture freezes the crate at its critical toppling angle, $18.4°$. Point $G$ is the centre of mass and $E$ is the lower (downhill) corner of the base; the dashed line from $G$ down to $E$ is exactly vertical — that's the toppling condition drawn literally, with $G$'s weight line falling precisely on the pivot corner $E$ and nowhere else. The red arrow $W$ acts straight down from $G$, while the blue arrow $R$ and green arrow $F$ both act at $E$ rather than under the middle of the base, because the crate is on the point of rotating about that corner. The second picture shows a cabinet on flat ground with the push $P$ applied high up its left face at the labelled point $P$; $W$ still acts at the centre of mass $G$, but now $R$ and $F$ act at the far-bottom corner $E$ — the edge the cabinet would spin about if $P$ keeps increasing. Comparing $P=\\mu W$ with $Ph=Wa$ is exactly comparing the lengths of the green arrow's limit against the turning effect about $E$.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Crate on the verge of toppling (α = 18.4°)",
+      "caption": "At the critical angle, $G$ sits directly above the pivot corner $E$; $R$ and $F$ both act at $E$, not at the base centre.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "E",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "E",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "G",
+          "x": 0.0,
+          "y": 1.265,
+          "label": "G",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "C1",
+          "x": -0.759,
+          "y": 0.253,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "C2",
+          "x": 0.0,
+          "y": 2.53,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "C3",
+          "x": 0.759,
+          "y": 2.277,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "D",
+          "x": 0.949,
+          "y": -0.316,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "U",
+          "x": -1.708,
+          "y": 0.569,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Rtip",
+          "x": 0.19,
+          "y": 0.569,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Ftip",
+          "x": -0.569,
+          "y": 0.19,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Wtip",
+          "x": 0.0,
+          "y": 0.565,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "D",
+          "end": "U",
+          "label": "slope",
+          "style": "solid",
+          "colour": "slate"
+        },
+        {
+          "start": "G",
+          "end": "E",
+          "label": "W's line",
+          "style": "dashed",
+          "colour": "ink"
+        },
+        {
+          "start": "E",
+          "end": "Rtip",
+          "label": "R",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "E",
+          "end": "Ftip",
+          "label": "F",
+          "style": "arrow",
+          "colour": "green"
+        },
+        {
+          "start": "G",
+          "end": "Wtip",
+          "label": "W",
+          "style": "arrow",
+          "colour": "red"
+        }
+      ],
+      "polygons": [
+        {
+          "points": [
+            "E",
+            "C1",
+            "C2",
+            "C3"
+          ],
+          "colour": "teal"
+        }
+      ],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": true,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "E",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "E",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "G",
+            "x": 0.0,
+            "y": 1.265,
+            "label": "G",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "C1",
+            "x": -0.759,
+            "y": 0.253,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "C2",
+            "x": 0.0,
+            "y": 2.53,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "C3",
+            "x": 0.759,
+            "y": 2.277,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "D",
+            "x": 0.949,
+            "y": -0.316,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "U",
+            "x": -1.708,
+            "y": 0.569,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Rtip",
+            "x": 0.19,
+            "y": 0.569,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Ftip",
+            "x": -0.569,
+            "y": 0.19,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Wtip",
+            "x": 0.0,
+            "y": 0.565,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.949,
+            "y1": -0.316,
+            "x2": -1.708,
+            "y2": 0.569,
+            "label": "slope",
+            "style": "solid",
+            "colour": "slate",
+            "length": 2.8005131672606005,
+            "name": "DU"
+          },
+          {
+            "x1": 0.0,
+            "y1": 1.265,
+            "x2": 0.0,
+            "y2": 0.0,
+            "label": "W's line",
+            "style": "dashed",
+            "colour": "ink",
+            "length": 1.265,
+            "name": "GE"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.19,
+            "y2": 0.569,
+            "label": "R",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 0.5998841554833733,
+            "name": "ERtip"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": -0.569,
+            "y2": 0.19,
+            "label": "F",
+            "style": "arrow",
+            "colour": "green",
+            "length": 0.5998841554833733,
+            "name": "EFtip"
+          },
+          {
+            "x1": 0.0,
+            "y1": 1.265,
+            "x2": 0.0,
+            "y2": 0.565,
+            "label": "W",
+            "style": "arrow",
+            "colour": "red",
+            "length": 0.7,
+            "name": "GWtip"
+          }
+        ],
+        "polygons": [
+          {
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                -0.759,
+                0.253
+              ],
+              [
+                0.0,
+                2.53
+              ],
+              [
+                0.759,
+                2.277
+              ]
+            ],
+            "colour": "teal"
+          }
+        ],
+        "circles": [],
+        "angles": [],
+        "texts": [],
+        "axes": true,
+        "x_min": -1.708,
+        "x_max": 0.949,
+        "y_min": -0.316,
+        "y_max": 2.53
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "Cabinet pushed on flat ground — sliding vs toppling at edge E",
+      "caption": "$R$ and $F$ act at the far corner $E$: compare $P=\\mu W$ (sliding) with $Ph=Wa$ (toppling about $E$).",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "Bl",
+          "x": -0.5,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "E",
+          "x": 0.5,
+          "y": 0.0,
+          "label": "E",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Tl",
+          "x": -0.5,
+          "y": 2.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Tr",
+          "x": 0.5,
+          "y": 2.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "G",
+          "x": 0.0,
+          "y": 1.0,
+          "label": "G",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "P",
+          "x": -0.5,
+          "y": 1.6,
+          "label": "P",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "G1",
+          "x": -1.5,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "G2",
+          "x": 1.5,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Ptip",
+          "x": 0.1,
+          "y": 1.6,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Wtip",
+          "x": 0.0,
+          "y": 0.3,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Rtip",
+          "x": 0.5,
+          "y": 0.6,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Ftip",
+          "x": 0.1,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "G1",
+          "end": "G2",
+          "label": "ground",
+          "style": "solid",
+          "colour": "slate"
+        },
+        {
+          "start": "P",
+          "end": "Ptip",
+          "label": "P",
+          "style": "arrow",
+          "colour": "purple"
+        },
+        {
+          "start": "G",
+          "end": "Wtip",
+          "label": "W",
+          "style": "arrow",
+          "colour": "red"
+        },
+        {
+          "start": "E",
+          "end": "Rtip",
+          "label": "R",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "E",
+          "end": "Ftip",
+          "label": "F",
+          "style": "arrow",
+          "colour": "green"
+        }
+      ],
+      "polygons": [
+        {
+          "points": [
+            "Bl",
+            "E",
+            "Tr",
+            "Tl"
+          ],
+          "colour": "teal"
+        }
+      ],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": true,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "Bl",
+            "x": -0.5,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "E",
+            "x": 0.5,
+            "y": 0.0,
+            "label": "E",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Tl",
+            "x": -0.5,
+            "y": 2.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Tr",
+            "x": 0.5,
+            "y": 2.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "G",
+            "x": 0.0,
+            "y": 1.0,
+            "label": "G",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "P",
+            "x": -0.5,
+            "y": 1.6,
+            "label": "P",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "G1",
+            "x": -1.5,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "G2",
+            "x": 1.5,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Ptip",
+            "x": 0.1,
+            "y": 1.6,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Wtip",
+            "x": 0.0,
+            "y": 0.3,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Rtip",
+            "x": 0.5,
+            "y": 0.6,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Ftip",
+            "x": 0.1,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": -1.5,
+            "y1": 0.0,
+            "x2": 1.5,
+            "y2": 0.0,
+            "label": "ground",
+            "style": "solid",
+            "colour": "slate",
+            "length": 3.0,
+            "name": "G1G2"
+          },
+          {
+            "x1": -0.5,
+            "y1": 1.6,
+            "x2": 0.1,
+            "y2": 1.6,
+            "label": "P",
+            "style": "arrow",
+            "colour": "purple",
+            "length": 0.6,
+            "name": "PPtip"
+          },
+          {
+            "x1": 0.0,
+            "y1": 1.0,
+            "x2": 0.0,
+            "y2": 0.3,
+            "label": "W",
+            "style": "arrow",
+            "colour": "red",
+            "length": 0.7,
+            "name": "GWtip"
+          },
+          {
+            "x1": 0.5,
+            "y1": 0.0,
+            "x2": 0.5,
+            "y2": 0.6,
+            "label": "R",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 0.6,
+            "name": "ERtip"
+          },
+          {
+            "x1": 0.5,
+            "y1": 0.0,
+            "x2": 0.1,
+            "y2": 0.0,
+            "label": "F",
+            "style": "arrow",
+            "colour": "green",
+            "length": 0.4,
+            "name": "EFtip"
+          }
+        ],
+        "polygons": [
+          {
+            "points": [
+              [
+                -0.5,
+                0.0
+              ],
+              [
+                0.5,
+                0.0
+              ],
+              [
+                0.5,
+                2.0
+              ],
+              [
+                -0.5,
+                2.0
+              ]
+            ],
+            "colour": "teal"
+          }
+        ],
+        "circles": [],
+        "angles": [],
+        "texts": [],
+        "axes": true,
+        "x_min": -1.5,
+        "x_max": 1.5,
+        "y_min": 0.0,
+        "y_max": 2.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "A uniform rigid crate is modelled as a cuboid of half-width $a=0.4\\text{ m}$, with its centre of mass at height $h=1.2\\text{ m}$ above its base. It rests on a rough plane, coefficient of friction $\\mu=0.5$, which is slowly tilted from the horizontal through angle $\\alpha$. Determine whether the crate slides or topples first, and find the angle at which this occurs, giving your answer to 3 s.f.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$R=W\\cos\\alpha,\\quad F=W\\sin\\alpha$",
+        "explanation": "Model the crate as a rigid body in equilibrium on the plane. Resolve the weight $W$ perpendicular and parallel to the plane to find the normal reaction $R$ and the friction force $F$ needed for equilibrium."
+      },
+      {
+        "step_number": 2,
+        "work": "$F=\\mu R \\implies W\\sin\\alpha=\\mu W\\cos\\alpha \\implies \\tan\\alpha=\\mu=0.5$\n$$\\alpha_{\\text{slide}}=\\arctan(0.5)=26.6°$$",
+        "explanation": "Sliding is on the point of occurring when friction reaches its limiting value $F=\\mu R$. Solve for the critical angle."
+      },
+      {
+        "step_number": 3,
+        "work": "$$\\tan\\alpha=\\dfrac{a}{h}=\\dfrac{0.4}{1.2}=\\dfrac{1}{3}$$\n$$\\alpha_{\\text{topple}}=\\arctan\\!\\left(\\tfrac{1}{3}\\right)=18.4°$$",
+        "explanation": "Toppling is on the point of occurring when the weight's line of action passes exactly through the lower edge of the base. For a cuboid tilted at angle $\\alpha$, this happens when $\\tan\\alpha=a/h$."
+      },
+      {
+        "step_number": 4,
+        "work": "$18.4° < 26.6°$",
+        "explanation": "Compare the two critical angles. The smaller one is reached first as the plane is tilted, so that mode of failure happens first."
+      }
+    ],
+    "result": "The crate topples first, at $\\alpha \\approx 18.4°$ (before the $26.6°$ needed to slide)."
+  },
+  "why_the_method_works": "Equilibrium of a rigid body requires both zero resultant force and zero resultant moment. Friction can only grow up to $\\mu R$, so once $F$ must exceed that to hold the body still, it slides — that is a force condition. Toppling, by contrast, is a pure geometry condition: the normal reaction can only act somewhere within the base, so once the weight's vertical line drifts past the edge there is no position left for $R$ to balance the turning effect, and the body rotates about that edge instead.",
+  "common_mistakes": [
+    "Keeping $R$ acting through the centre of the base when finding the toppling moment — at the point of toppling $R$ must act exactly at the pivot edge, which changes the moment arm.",
+    "Using the full base width $2a$ (or full height $2h$) instead of the half-width $a$ and the height of the centre of mass $h$ in $\\tan\\alpha=a/h$.",
+    "Assuming sliding always happens first — you must calculate BOTH critical values (angle or force) and compare; toppling frequently wins, especially for tall, narrow bodies or high push points.",
+    "In the horizontal-push case, taking moments about the wrong edge — it must be the edge in the direction the body would rotate towards (the far edge from where $P$ is applied), not the near edge."
+  ],
+  "exam_tips": [
+    "Draw the force diagram first and physically decide which edge the body would rotate about before setting up any moment equation.",
+    "Always compute both the sliding condition and the toppling condition, then write a sentence comparing them — this comparison step usually carries its own mark.",
+    "Define $a$ (half-width) and $h$ (height of centre of mass above the base) clearly from your diagram before substituting into $\\tan\\alpha=a/h$, to avoid mixing up full and half dimensions.",
+    "Use $g=9.8\\text{ m s}^{-2}$ and round the final angle or force to 3 significant figures, as Edexcel does."
+  ],
+  "calculator_guidance": "Use the calculator's $\\tan^{-1}$ function in degree mode to evaluate both critical angles quickly (e.g. $\\tan^{-1}(0.5)$ and $\\tan^{-1}(1/3)$), and compare the decimals directly rather than comparing the tangents — it avoids sign/rounding slips when the two angles are close.",
+  "memory_trick": "Low and wide stays, tall and narrow sways: toppling depends on shape ($a/h$), sliding depends on grip ($\\mu$) — whichever critical angle or force is SMALLER wins the race to disaster.",
+  "quick_practice": {
+    "prompt": "A block has half-width $a=0.3\\text{ m}$ and centre of mass at height $h=0.9\\text{ m}$ above its base, resting on a rough plane with $\\mu=0.4$. As the plane is tilted from horizontal, does the block slide or topple first, and at what angle (3 s.f.)?",
+    "answer": "Toppling: $\\tan\\alpha=0.3/0.9=1/3 \\Rightarrow \\alpha=18.4°$. Sliding: $\\tan\\alpha=0.4 \\Rightarrow \\alpha=21.8°$. Since $18.4°<21.8°$, the block topples first, at $\\alpha\\approx18.4°$."
+  },
+  "challenge_question": {
+    "prompt": "A uniform cabinet of mass $40\\text{ kg}$, half-width $a=0.5\\text{ m}$ and height $2.0\\text{ m}$, stands on rough horizontal ground with $\\mu=0.3$. A horizontal force $P$ is applied at height $1.6\\text{ m}$ above the floor and slowly increased from zero. Determine whether the cabinet slides or topples first, and find $P$ at that point (3 s.f.), using $g=9.8\\text{ m s}^{-2}$.",
+    "answer": "$W=40\\times9.8=392\\text{ N}$. Sliding: $P=\\mu W=0.3\\times392=117.6\\text{ N}\\approx118\\text{ N}$. Toppling (moments about the front edge): $Ph=Wa \\Rightarrow P=\\dfrac{392\\times0.5}{1.6}=122.5\\text{ N}\\approx123\\text{ N}$. Since $118\\text{ N}<123\\text{ N}$, the cabinet slides first, when $P\\approx118\\text{ N}$."
+  },
+  "verified": true,
+  "verification_notes": []
+}

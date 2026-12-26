@@ -241,4 +241,64 @@ details > summary::-webkit-details-marker {
     break-inside: avoid;
     page-break-inside: avoid; /* legacy alias for engines without break-inside support */
   }
+
+  /* A card that flows across pages redraws its border, padding and
+     background on each page instead of looking sliced off. */
+  .sticky-note {
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+
+  /* Never leave a heading (or a card's title row) alone at the bottom of a
+     page, cut away from what it introduces. */
+  .notes-heading,
+  .keep-with-next {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  /* No single stranded lines at the top or bottom of a page. */
+  p,
+  li {
+    orphans: 3;
+    widows: 3;
+  }
+
+  svg,
+  table,
+  figure {
+    break-inside: avoid;
+  }
+
+  /* A diagram never takes more than about a third of an A4/Letter page, so
+     it fits on the page with its heading and explanation instead of being
+     pushed onto a page of its own. The SVG keeps its proportions (it just
+     draws narrower). */
+  .notes-page figure svg {
+    max-height: 9cm;
+  }
+
+  /* A compact two-page sheet keeps its diagram small (its title repeats
+     Example 1, so it is dropped on paper). */
+  .compact-notes {
+    zoom: 0.92;
+  }
+  .compact-notes figure svg {
+    max-height: 2.6cm;
+  }
+  .compact-notes figure figcaption {
+    display: none;
+  }
+
+  /* A grid of small graphs may break between rows (each panel stays whole). */
+  figure.breakable-figure {
+    break-inside: auto;
+    page-break-inside: auto;
+  }
+
+  /* Paper can't scroll: no scrollbars on formulas (PrintFit shrinks any
+     that would be too wide). */
+  .notes-page .overflow-x-auto {
+    overflow: visible;
+  }
 }

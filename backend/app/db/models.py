@@ -1,7 +1,7 @@
 import datetime
 import uuid
 
-from sqlalchemy import JSON, DateTime, Float, ForeignKey, String, Text
+from sqlalchemy import JSON, DateTime, Float, ForeignKey, Integer, String, Text
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
 
 
@@ -38,6 +38,9 @@ class User(Base):
     stripe_subscription_id: Mapped[str] = mapped_column(String, nullable=True)
     subscription_status: Mapped[str] = mapped_column(String, default="none")  # none|active|past_due|canceled
     subscription_current_period_end: Mapped[datetime.datetime] = mapped_column(DateTime, nullable=True)
+
+    # Logic questions used during the free trial (see app/billing/access.py).
+    solves_used: Mapped[int] = mapped_column(Integer, default=0, nullable=True)
 
     @property
     def has_active_subscription(self) -> bool:

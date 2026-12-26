@@ -1,0 +1,304 @@
+{
+  "topic_title": "Sigma Notation, Recurrence Relations & Increasing/Decreasing/Periodic Sequences",
+  "topic": "Sequences and Series",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Pure Mathematics 2 (WMA12)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Exam papers love a 'show that the sequence is increasing' or 'find the order of the periodic sequence' question because it tests proof, not just plugging into a formula — and sigma notation is the shorthand you'll rely on for every series question from here through statistics and further pure.",
+  "key_ideas": [
+    "$\\sum$ is just compact addition — write out the first couple of terms and the last term if you're unsure what's being summed.",
+    "A recurrence relation $u_{n+1}=f(u_n)$ needs a starting value $u_1$; you build the sequence one term at a time, never by jumping straight to $u_n$.",
+    "To classify a sequence, examine $u_{n+1}-u_n$: positive for all $n$ means increasing, negative means decreasing.",
+    "Periodic of order $k$ means the sequence returns exactly to an earlier value after $k$ steps — keep generating terms until you spot the repeat.",
+    "Counting terms in $\\sum_{r=m}^{n}$ is $n-m+1$, not $n-m$ — a classic lost mark."
+  ],
+  "formulas": [
+    "$\\displaystyle\\sum_{r=1}^{n} f(r) = f(1)+f(2)+\\cdots+f(n)$",
+    "$\\text{number of terms in } \\displaystyle\\sum_{r=m}^{n} f(r) = n-m+1$",
+    "$u_{n+1}=f(u_n), \\quad u_1 \\text{ given}$",
+    "$\\text{increasing: } u_{n+1} > u_n \\ \\text{for all } n$",
+    "$\\text{decreasing: } u_{n+1} < u_n \\ \\text{for all } n$",
+    "$\\text{periodic, order } k: \\ u_{n+k}=u_n \\ \\text{for all } n$",
+    "$S_n = \\dfrac{n}{2}(a+l), \\quad l = a+(n-1)d \\ \\text{(arithmetic)}$",
+    "$S_n = \\dfrac{a(1-r^n)}{1-r}, \\ r\\neq 1 \\ \\text{(geometric)}$"
+  ],
+  "visual_explanation": "The top picture plots $u_n$ against $n$ for a recurrence that keeps growing but levels off — notice the dots climb steeply at first, then the gaps between consecutive dots shrink towards a flat ceiling, which is exactly the algebraic statement $u_{n+1}>u_n$ getting closer to equality. The bottom picture shows a very different shape: the dots bounce between the same three heights forever — once you see the pattern $2, -1, 0.5$ repeat, you can read off the period directly as $k=3$ without computing any more terms.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "scatter",
+      "title": "Increasing sequence from $u_{n+1}=0.5u_n+3$, $u_1=1$",
+      "caption": "Each term is bigger than the last, but the increases shrink — the sequence is increasing and bounded above.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          2.0,
+          3.5
+        ],
+        [
+          3.0,
+          4.75
+        ],
+        [
+          4.0,
+          5.375
+        ],
+        [
+          5.0,
+          5.6875
+        ],
+        [
+          6.0,
+          5.84375
+        ],
+        [
+          7.0,
+          5.921875
+        ],
+        [
+          8.0,
+          5.9609375
+        ]
+      ],
+      "connect": true,
+      "regression": false,
+      "guides": [],
+      "y_label": "uₙ",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "n",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "scatter",
+      "title": "Periodic sequence from $u_{n+1}=\\frac{1}{1-u_n}$, $u_1=2$",
+      "caption": "The values 2, −1, 0.5 repeat forever — periodic of order 3.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [
+        [
+          1.0,
+          2.0
+        ],
+        [
+          2.0,
+          -1.0
+        ],
+        [
+          3.0,
+          0.5
+        ],
+        [
+          4.0,
+          2.0
+        ],
+        [
+          5.0,
+          -1.0
+        ],
+        [
+          6.0,
+          0.5
+        ],
+        [
+          7.0,
+          2.0
+        ]
+      ],
+      "connect": true,
+      "regression": false,
+      "guides": [],
+      "y_label": "uₙ",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "n",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "A sequence is defined by the recurrence relation $u_{n+1}=3u_n-4$, with $u_1=5$. (a) Find $u_2$, $u_3$ and $u_4$. (b) Show that the sequence is increasing. (c) Hence evaluate $\\displaystyle\\sum_{r=1}^{4}u_r$.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$u_2 = 3(5)-4 = 11$$",
+        "explanation": "Substitute $u_1=5$ into $u_{n+1}=3u_n-4$ to get the next term."
+      },
+      {
+        "step_number": 2,
+        "work": "$$u_3 = 3(11)-4 = 29, \\qquad u_4 = 3(29)-4 = 83$$",
+        "explanation": "Repeat the same rule, each time feeding the previous output back in."
+      },
+      {
+        "step_number": 3,
+        "work": "$$u_{n+1}-u_n = (3u_n-4)-u_n = 2u_n-4$$",
+        "explanation": "Form a general expression for the difference between consecutive terms, in terms of $u_n$."
+      },
+      {
+        "step_number": 4,
+        "work": "$$u_1=5>2, \\text{ and if } u_n>2 \\text{ then } u_{n+1}=3u_n-4>3(2)-4=2$$",
+        "explanation": "By induction, $u_n>2$ for every $n$, since staying above 2 keeps the next term above 2 as well."
+      },
+      {
+        "step_number": 5,
+        "work": "$$u_{n+1}-u_n = 2u_n-4 > 2(2)-4 = 0$$",
+        "explanation": "Since $u_n>2$ for all $n$, the difference $2u_n-4$ is always positive, so $u_{n+1}>u_n$ for every $n$."
+      },
+      {
+        "step_number": 6,
+        "work": "$$\\sum_{r=1}^{4}u_r = 5+11+29+83 = 128$$",
+        "explanation": "Since this isn't arithmetic or geometric, simply add the four generated terms directly."
+      }
+    ],
+    "result": "$$u_2=11,\\ u_3=29,\\ u_4=83$$\n$$\\text{sequence is increasing since } u_{n+1}-u_n=2u_n-4>0 \\text{ for all } n$$\n$$\\sum_{r=1}^{4}u_r = 128$$"
+  },
+  "why_the_method_works": "A recurrence relation only ever tells you how to get the next term from the current one, so you must build the sequence term-by-term; classifying it as increasing or decreasing rests on the sign of $u_{n+1}-u_n$, which turns a vague 'does it go up or down' question into solid algebra you can prove by induction.",
+  "common_mistakes": [
+    "Counting $\\sum_{r=5}^{10}$ as 5 terms instead of the correct $10-5+1=6$ terms.",
+    "Declaring a sequence 'increasing' after checking only $u_1$ and $u_2$, instead of proving $u_{n+1}-u_n>0$ holds for every $n$ (needed for full marks on 'show that').",
+    "Treating the recurrence $u_{n+1}=f(u_n)$ like an explicit formula and substituting $n$ directly instead of iterating from $u_1$.",
+    "Stopping a periodic sequence search one term too early and reporting the wrong order $k$ — always check the value genuinely returns to $u_1$, not just to any earlier term."
+  ],
+  "exam_tips": [
+    "For 'show that it is increasing/decreasing', always form $u_{n+1}-u_n$ in terms of $u_n$ first, then justify the sign using a bound on $u_n$ (often by induction) — numeric examples alone don't earn full marks.",
+    "For periodic sequences, generate terms until one exactly repeats an earlier value, then state the order $k$ explicitly as your final answer.",
+    "Before using an AP/GP sum formula on a sigma sum, write out the first 2–3 terms to confirm it's arithmetic or geometric and identify $a$ and $d$ or $r$ clearly.",
+    "When a question says 'give your answer in the form $a+b\\sqrt{c}$' or similar, don't round early — keep exact values through recurrence calculations."
+  ],
+  "calculator_guidance": "On a Casio fx-CG50, use the recursion/table mode: enter $u_{n+1}=3u_n-4$ with $u_1=5$ to generate a table of terms instantly, which lets you check increasing/decreasing behaviour or spot a periodic repeat before writing the algebraic proof, and sum the table's values to verify a sigma calculation.",
+  "memory_trick": "Recurrence relations are a relay race — each runner only needs the baton (value) from the runner just before, never the whole history. And a periodic sequence is a merry-go-round: count the steps it takes to get back to where it started — that's the order $k$.",
+  "quick_practice": {
+    "prompt": "A sequence satisfies $u_{n+1}=2u_n-1$ with $u_1=4$. Find $u_2$, $u_3$ and $u_4$, and state (with a brief reason) whether the sequence is increasing.",
+    "answer": "$u_2=7$, $u_3=13$, $u_4=25$. Since $u_{n+1}-u_n=u_n-1>0$ whenever $u_n>1$ (true for all terms here, starting from $u_1=4$), the sequence is increasing."
+  },
+  "challenge_question": {
+    "prompt": "A sequence is defined by $u_{n+1}=\\dfrac{1}{1-u_n}$ with $u_1=\\dfrac{1}{2}$. Show that the sequence is periodic and state its order. Hence evaluate $\\displaystyle\\sum_{r=1}^{100}u_r$.",
+    "answer": "$u_1=\\frac12,\\ u_2=2,\\ u_3=-1,\\ u_4=\\frac12=u_1$, so the sequence is periodic with order $k=3$ (repeating $\\frac12, 2, -1$). Since $100=3(33)+1$, there are 33 complete cycles (each summing to $\\frac12+2-1=\\frac32$) plus one extra term $u_{100}=u_1=\\frac12$. So $$\\sum_{r=1}^{100}u_r = 33\\left(\\tfrac32\\right)+\\tfrac12 = 49.5+0.5=50.$$"
+  },
+  "verified": true,
+  "verification_notes": []
+}

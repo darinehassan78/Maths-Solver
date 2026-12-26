@@ -1,0 +1,663 @@
+{
+  "topic_title": "Resolving Forces & Inclined Planes (with Friction)",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 1 (WME01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Almost every M1 mechanics paper has a block-on-a-slope question — lorries on ramps, skiers, crates on loading planks. Get the resolving directions and the normal reaction wrong and every later mark (friction, acceleration, tension) collapses, so this is the single most exam-decisive skill in the 'Forces and friction' chapter.",
+  "key_ideas": [
+    "Any force $F$ splits into $F\\cos\\theta$ along a direction and $F\\sin\\theta$ perpendicular to it — choose axes to make the maths easiest (usually along and perpendicular to the plane).",
+    "On a slope, weight splits into $mg\\sin\\alpha$ down the slope and $mg\\cos\\alpha$ into the slope — this second part is what the normal reaction balances.",
+    "$R$ is NOT automatically $mg$: any other force with a component into or out of the surface changes $R$, which changes the friction too.",
+    "Friction satisfies $F\\le\\mu R$; use the limiting value $F=\\mu R$ only when the body is moving or is on the point of moving.",
+    "Before you draw the friction arrow, decide which way the object would move (or tends to move) — friction always opposes that direction."
+  ],
+  "formulas": [
+    "$$F_{\\parallel}=F\\cos\\theta,\\qquad F_{\\perp}=F\\sin\\theta$$",
+    "$$W_{\\parallel}=mg\\sin\\alpha\\ \\text{(down the slope)},\\qquad W_{\\perp}=mg\\cos\\alpha\\ \\text{(into the slope)}$$",
+    "$$F\\le \\mu R,\\qquad F_{\\max}=\\mu R\\ \\text{(limiting friction)}$$",
+    "$$\\text{Equilibrium: } \\sum F_x=0,\\ \\sum F_y=0$$",
+    "$$\\text{Dynamics along slope: } ma = mg\\sin\\alpha - F$$"
+  ],
+  "visual_explanation": "The first picture shows the block as a dot sitting on the 25° slope of a wedge, with three arrows coming off it: $W=49\\text{ N}$ straight down (ink), $R=44.4\\text{ N}$ perpendicular to the sloping surface (blue), and $F=11.1\\text{ N}$ pointing up the slope (green) because the block is sliding down and friction opposes that motion. Notice $R$ tilts with the slope — it is NOT vertical, it is perpendicular to the surface the block rests on. The second picture isolates just the weight and redraws it as a vector triangle: the solid ink arrow is the true weight $49\\text{ N}$, and the two dashed arrows tip-to-tail are its components — $20.7\\text{ N}$ down the slope (blue) and $44.4\\text{ N}$ into the slope (teal), meeting at a right angle. That teal $44.4\\text{ N}$ arrow is exactly the $R$ value from picture one — it's what the normal reaction has to balance when nothing else presses on the surface.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Force diagram: block on the 25° incline",
+      "caption": "Weight $49\\text{ N}$ down, normal reaction $44.4\\text{ N}$ perpendicular to the slope, and friction $11.1\\text{ N}$ acting up the slope to resist the block sliding down.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "A",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 10.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "C",
+          "x": 10.0,
+          "y": 4.66,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "P",
+          "x": 5.0,
+          "y": 2.33,
+          "label": "Block",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "W1",
+          "x": 5.0,
+          "y": -0.94,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "R1",
+          "x": 3.75,
+          "y": 5.01,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "F1",
+          "x": 5.67,
+          "y": 2.64,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "A",
+          "end": "B",
+          "label": "",
+          "style": "solid",
+          "colour": "slate"
+        },
+        {
+          "start": "A",
+          "end": "C",
+          "label": "",
+          "style": "solid",
+          "colour": "slate"
+        },
+        {
+          "start": "P",
+          "end": "W1",
+          "label": "W = 49 N",
+          "style": "arrow",
+          "colour": "ink"
+        },
+        {
+          "start": "P",
+          "end": "R1",
+          "label": "R = 44.4 N",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "P",
+          "end": "F1",
+          "label": "F = 11.1 N",
+          "style": "arrow",
+          "colour": "green"
+        }
+      ],
+      "polygons": [
+        {
+          "points": [
+            "A",
+            "B",
+            "C"
+          ],
+          "colour": "slate"
+        }
+      ],
+      "circles": [],
+      "angles": [
+        {
+          "at": "A",
+          "start": "B",
+          "end": "C",
+          "label": "25°",
+          "right": false,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "A",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 10.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "C",
+            "x": 10.0,
+            "y": 4.66,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "P",
+            "x": 5.0,
+            "y": 2.33,
+            "label": "Block",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "W1",
+            "x": 5.0,
+            "y": -0.94,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "R1",
+            "x": 3.75,
+            "y": 5.01,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "F1",
+            "x": 5.67,
+            "y": 2.64,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 10.0,
+            "y2": 0.0,
+            "label": "",
+            "style": "solid",
+            "colour": "slate",
+            "length": 10.0,
+            "name": "AB"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 10.0,
+            "y2": 4.66,
+            "label": "",
+            "style": "solid",
+            "colour": "slate",
+            "length": 11.032479322437002,
+            "name": "AC"
+          },
+          {
+            "x1": 5.0,
+            "y1": 2.33,
+            "x2": 5.0,
+            "y2": -0.94,
+            "label": "W = 49 N",
+            "style": "arrow",
+            "colour": "ink",
+            "length": 3.27,
+            "name": "PW1"
+          },
+          {
+            "x1": 5.0,
+            "y1": 2.33,
+            "x2": 3.75,
+            "y2": 5.01,
+            "label": "R = 44.4 N",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 2.957177708559294,
+            "name": "PR1"
+          },
+          {
+            "x1": 5.0,
+            "y1": 2.33,
+            "x2": 5.67,
+            "y2": 2.64,
+            "label": "F = 11.1 N",
+            "style": "arrow",
+            "colour": "green",
+            "length": 0.73824115301167,
+            "name": "PF1"
+          }
+        ],
+        "polygons": [
+          {
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                10.0,
+                0.0
+              ],
+              [
+                10.0,
+                4.66
+              ]
+            ],
+            "colour": "slate"
+          }
+        ],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 10.0,
+            "ay": 0.0,
+            "bx": 10.0,
+            "by": 4.66,
+            "label": "25°",
+            "right": false,
+            "colour": "magenta",
+            "size": 24.98551916324602,
+            "name": "BAC"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": 0.0,
+        "x_max": 10.0,
+        "y_min": -0.94,
+        "y_max": 5.01
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "Splitting the weight into slope-aligned components",
+      "caption": "The weight $49\\text{ N}$ (solid) splits into $20.7\\text{ N}$ down the slope and $44.4\\text{ N}$ into the slope — exactly the $R$ value from the force diagram.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "O",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A",
+          "x": -1.53,
+          "y": -0.71,
+          "label": "",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "D",
+          "x": 0.0,
+          "y": -4.0,
+          "label": "",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "O",
+          "end": "D",
+          "label": "W = mg = 49 N",
+          "style": "thick",
+          "colour": "ink"
+        },
+        {
+          "start": "O",
+          "end": "A",
+          "label": "mg sin25° = 20.7 N",
+          "style": "dashed",
+          "colour": "blue"
+        },
+        {
+          "start": "A",
+          "end": "D",
+          "label": "mg cos25° = 44.4 N",
+          "style": "dashed",
+          "colour": "teal"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [
+        {
+          "at": "A",
+          "start": "O",
+          "end": "D",
+          "label": "90°",
+          "right": true,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "O",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A",
+            "x": -1.53,
+            "y": -0.71,
+            "label": "",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "D",
+            "x": 0.0,
+            "y": -4.0,
+            "label": "",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": -4.0,
+            "label": "W = mg = 49 N",
+            "style": "thick",
+            "colour": "ink",
+            "length": 4.0,
+            "name": "OD"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": -1.53,
+            "y2": -0.71,
+            "label": "mg sin25° = 20.7 N",
+            "style": "dashed",
+            "colour": "blue",
+            "length": 1.6867127793433,
+            "name": "OA"
+          },
+          {
+            "x1": -1.53,
+            "y1": -0.71,
+            "x2": 0.0,
+            "y2": -4.0,
+            "label": "mg cos25° = 44.4 N",
+            "style": "dashed",
+            "colour": "teal",
+            "length": 3.628360511305347,
+            "name": "AD"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [
+          {
+            "x": -1.53,
+            "y": -0.71,
+            "ax": 0.0,
+            "ay": 0.0,
+            "bx": 0.0,
+            "by": -4.0,
+            "label": "90°",
+            "right": true,
+            "colour": "magenta",
+            "size": 89.95318973303498,
+            "name": "OAD"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": -1.53,
+        "x_max": 0.0,
+        "y_min": -4.0,
+        "y_max": 0.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "A particle of mass $5\\,\\text{kg}$ is modelled sliding down a rough plane inclined at $25°$ to the horizontal, with coefficient of friction $\\mu = 0.25$ between the particle and the plane. Find the particle's acceleration.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "Model the block as a particle on a rough inclined plane. Take axes along the slope (positive down-slope) and perpendicular to the slope.",
+        "explanation": "Stating the modelling assumption (particle) and choosing slope-aligned axes makes every component either 0 or a clean sine/cosine term."
+      },
+      {
+        "step_number": 2,
+        "work": "$$R = mg\\cos25° = 5(9.8)\\cos25° = 44.4\\ \\text{N}$$",
+        "explanation": "Resolve perpendicular to the plane; since no other force presses on the surface, $R$ balances the perpendicular weight component $mg\\cos\\alpha$."
+      },
+      {
+        "step_number": 3,
+        "work": "$$F = \\mu R = 0.25 \\times 44.409 = 11.1\\ \\text{N (up the slope)}$$",
+        "explanation": "The block is actually sliding, so friction is at its limiting value $\\mu R$, directed up the slope to oppose the downward sliding."
+      },
+      {
+        "step_number": 4,
+        "work": "$$mg\\sin25° - F = ma$$ $$5(9.8)\\sin25° - 11.102 = 5a$$ $$20.708 - 11.102 = 5a$$",
+        "explanation": "Resolve along the slope and apply Newton's second law, taking down the slope as positive."
+      },
+      {
+        "step_number": 5,
+        "work": "$$9.606 = 5a \\implies a = 1.92\\ \\text{m s}^{-2}$$",
+        "explanation": "Divide through; keep extra figures until the final line, then round to 3 significant figures as g = 9.8 limits precision."
+      }
+    ],
+    "result": "$$a = 1.92\\ \\text{m s}^{-2}\\text{, directed down the slope}$$"
+  },
+  "why_the_method_works": "Resolving along perpendicular axes turns one messy 2D force problem into two independent 1D equations, because components in the chosen direction from forces at right angles to it are exactly zero. Choosing axes along/perpendicular to the plane is what makes $R$ and the friction force appear in the simplest possible form.",
+  "common_mistakes": [
+    "Writing $R = mg$ on a slope instead of $R = mg\\cos\\alpha$ — only true on a horizontal surface with no other perpendicular forces.",
+    "Swapping sine and cosine: using $mg\\cos\\alpha$ as the down-the-slope component instead of $mg\\sin\\alpha$.",
+    "Assuming friction is always at its maximum $\\mu R$ even in a static (non-limiting) equilibrium problem, when actually $F$ could be anything up to $\\mu R$.",
+    "Drawing the friction arrow in the wrong direction because the direction of impending motion wasn't decided before the diagram was drawn."
+  ],
+  "exam_tips": [
+    "Draw the force diagram first, labelling every force, before writing any equation — examiners give method marks for a correct diagram even if arithmetic slips later.",
+    "State explicitly whether friction is limiting ($F=\\mu R$) or not; if the question says 'on the point of slipping', that's your cue to use the limiting value.",
+    "When an extra force acts at an angle to the slope, re-derive $R$ by resolving perpendicular to the plane first — don't reuse $mg\\cos\\alpha$ automatically.",
+    "Keep unrounded values (or store them in your calculator) through the working and only round to 2–3 s.f. at the final answer, matching the precision g = 9.8 allows."
+  ],
+  "calculator_guidance": "On a GDC (e.g. Casio fx-CG50), check degree mode is set, then compute $\\cos25°$ and $\\sin25°$ once and store them (or use ANS) to carry full accuracy through $R$, $F$ and $a$ without re-typing rounded values at each step.",
+  "memory_trick": "Sin Slides, Cos Clamps: the sine component of weight slides the block down the slope, the cosine component clamps it to the surface (and that's exactly what $R$ has to balance).",
+  "quick_practice": {
+    "prompt": "A block of mass $3\\,\\text{kg}$ is placed on a rough plane inclined at $20°$ to the horizontal, where $\\mu = 0.3$. Show that the block does not stay at rest, and find its acceleration down the slope.",
+    "answer": "$mg\\sin20° = 10.1\\,\\text{N}$ but the maximum friction is $\\mu mg\\cos20° = 8.29\\,\\text{N}$, and since $10.1 > 8.29$ the block slides. Then $a = \\dfrac{10.055-8.288}{3} = 0.589\\ \\text{m s}^{-2}$ down the slope."
+  },
+  "challenge_question": {
+    "prompt": "A particle of mass $2\\,\\text{kg}$ rests on a rough plane inclined at $30°$ to the horizontal, with $\\mu = 0.4$. A horizontal force $P$, directed into the slope, holds the particle so that it is on the point of sliding UP the slope. Find $P$.",
+    "answer": "Resolving perpendicular to the plane: $R = mg\\cos30° + P\\sin30°$. On the point of sliding up, friction acts down the slope, so $P\\cos30° = mg\\sin30° + \\mu R$. Substituting and solving: $P(\\cos30°-\\mu\\sin30°) = mg(\\sin30°+\\mu\\cos30°)$, giving $P = \\dfrac{19.6(0.5+0.4\\times0.8660)}{0.8660-0.4\\times0.5} = 24.9\\ \\text{N}$."
+  },
+  "verified": true,
+  "verification_notes": []
+}

@@ -5,6 +5,7 @@ from app.auth.context import current_user_var
 from app.config import get_settings
 from app.providers.anthropic_provider import AnthropicProvider
 from app.providers.base import LLMProvider
+from app.providers.claude_cli_provider import ClaudeCliProvider
 from app.providers.gemini_provider import GeminiProvider
 from app.providers.openai_provider import OpenAIProvider
 from app.user_settings import get_user_gemini_api_key
@@ -44,11 +45,15 @@ _MODEL_FIELD_BY_ROLE = {
         AgentRole.NOTES: "gemini_notes_model",
         AgentRole.TUTOR: "gemini_tutor_model",
     },
+    # The local Claude Code CLI on the user's subscription: one model for every role.
+    "claude-cli": {role: "claude_cli_model" for role in AgentRole},
 }
 
 
 @lru_cache
 def _build_provider(provider_name: str, model: str, api_key: str) -> LLMProvider:
+    if provider_name == "claude-cli":
+        return ClaudeCliProvider(model=model)
     if provider_name == "anthropic":
         return AnthropicProvider(api_key=api_key, model=model)
     if provider_name == "openai":
@@ -73,14 +78,26 @@ def get_llm_provider(role: AgentRole) -> LLMProvider:
         # it gets here without threading a `user` param through every
         # service function) > a key saved through the local Settings UI (see
         # app/user_settings.py, the no-account/.exe flow) > `.env`'s own key
-        # for local development.
+        # for local development. When REQUIRE_ACCOUNT is set (the real hosted
+        # deployment students use), that last fallback is disabled entirely —
+        # every student must have their own key on their account, so no
+        # student's usage can ever draw on the developer's own quota. The
+        # route-level get_current_user_for_ai dependency already guarantees
+        # `user` is signed in whenever this branch runs in that mode; this is
+        # what catches "signed in but hasn't added a key yet".
         user = current_user_var.get()
         if user is not None and user.gemini_api_key:
             api_key = user.gemini_api_key
+        elif settings.site_pays_for_ai:
+            api_key = settings.gemini_api_key  # live site: the site covers students' AI use
+        elif settings.require_account:
+            raise ValueError("Add your free Gemini API key in Account settings before using this feature.")
         else:
             api_key = get_user_gemini_api_key() or settings.gemini_api_key
     elif provider_name == "anthropic":
         api_key = settings.anthropic_api_key
+    elif provider_name == "claude-cli":
+        api_key = ""  # the CLI uses the signed-in subscription
     else:
         api_key = settings.openai_api_key
     return _build_provider(provider_name, model, api_key)

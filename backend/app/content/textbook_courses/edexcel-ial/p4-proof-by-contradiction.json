@@ -1,0 +1,285 @@
+{
+  "topic_title": "Proof by Contradiction",
+  "topic": "Proof",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Pure Mathematics 4 (WMA14)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Proof by contradiction is how you prove a 'there is no...' or 'it is impossible that...' statement when you can't just construct an answer directly — it's the standard Edexcel P4 exam tool for classics like 'show $\\sqrt2$ is irrational' and 'show there are infinitely many primes', and examiners specifically mark whether you've stated the assumption and the contradiction in words.",
+  "key_ideas": [
+    "Start by assuming the OPPOSITE (negation) of what you want to prove is true.",
+    "Use normal algebra/number facts to push that assumption forward until something breaks.",
+    "The 'break' (contradiction) can clash with your assumption OR with a known fact (e.g. 'lowest terms', 'finite list').",
+    "Finish with a sentence: this contradiction means the assumption is false, so the original statement is true.",
+    "Negating a statement carefully matters: 'not all X are Y' means 'at least one X is not Y', not 'all X are not Y'."
+  ],
+  "formulas": [
+    "$\\text{Rational: } x=\\dfrac{a}{b},\\ a,b\\in\\mathbb{Z},\\ b\\neq0,\\ \\gcd(a,b)=1$",
+    "$\\text{If } a^2 \\text{ is even} \\Rightarrow a \\text{ is even}$",
+    "$\\text{Structure: Assume } \\lnot P \\Rightarrow \\text{deduce} \\Rightarrow \\text{contradiction} \\Rightarrow P \\text{ true}$",
+    "$N = p_1p_2\\cdots p_n + 1 \\quad \\text{(key trick for infinitely many primes)}$"
+  ],
+  "visual_explanation": "The flowchart shows the fixed four-move shape every contradiction proof follows in this chapter — you'll use exactly this shape whether the question is about surds, primes, or something you've never seen before. The number line underneath shows WHY $\\sqrt2$ needs proving irrational in the first place: it sits snugly between rationals like $1$ and $\\tfrac32$ on the line, looking perfectly normal, but (as the worked example proves) it can never actually be written as $\\tfrac{a}{b}$ — that's the whole point of the proof.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "flowchart",
+      "title": "The shape of a contradiction proof",
+      "caption": "Every 'prove by contradiction' question in P4 follows this same logical skeleton.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [
+        "Assume the opposite of the statement is true",
+        "Use algebra or known facts to deduce logical consequences",
+        "Show the consequences contradict the assumption (or a known fact)",
+        "Conclude the original statement must be true"
+      ],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "number_line",
+      "title": "Rational vs irrational on the number line",
+      "caption": "√2 lives among the rationals but, as the proof shows, can never be written as $\\dfrac{a}{b}$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [
+        {
+          "value": "1",
+          "label": "1 (rational)",
+          "open": false
+        },
+        {
+          "value": "3/2",
+          "label": "3/2 (rational)",
+          "open": false
+        },
+        {
+          "value": "sqrt(2)",
+          "label": "√2 (irrational)",
+          "open": false
+        }
+      ],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [
+        {
+          "value": 1.0,
+          "label": "1 (rational)",
+          "open": false
+        },
+        {
+          "value": 1.5,
+          "label": "3/2 (rational)",
+          "open": false
+        },
+        {
+          "value": 1.4142135623730951,
+          "label": "√2 (irrational)",
+          "open": false
+        }
+      ],
+      "number_line_intervals": [],
+      "line_min": 0.7000000000000001,
+      "line_max": 1.8,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "Prove by contradiction that $\\sqrt2$ is irrational.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$\\text{Assume, for contradiction, that } \\sqrt2 \\text{ is rational.}$",
+        "explanation": "This is the negation of what we want to prove — always state it explicitly, in words."
+      },
+      {
+        "step_number": 2,
+        "work": "$$\\sqrt2=\\frac{a}{b},\\quad a,b\\in\\mathbb{Z},\\ b\\neq0,\\ \\gcd(a,b)=1$$",
+        "explanation": "Any rational number can be written as a fraction in lowest terms — this 'lowest terms' condition is essential, it's what gets contradicted later."
+      },
+      {
+        "step_number": 3,
+        "work": "$$2=\\frac{a^2}{b^2}\\ \\Rightarrow\\ a^2=2b^2$$",
+        "explanation": "Square both sides and rearrange to clear the fraction, giving an equation purely in integers."
+      },
+      {
+        "step_number": 4,
+        "work": "$$a^2=2b^2 \\Rightarrow a^2 \\text{ is even} \\Rightarrow a \\text{ is even}$$",
+        "explanation": "If $a$ were odd, $a^2$ would be odd (odd² is always odd), so for $a^2$ to be even, $a$ itself must be even."
+      },
+      {
+        "step_number": 5,
+        "work": "$$a=2k \\ (k\\in\\mathbb{Z})\\ \\Rightarrow\\ 4k^2=2b^2 \\Rightarrow b^2=2k^2$$",
+        "explanation": "Substitute $a=2k$ into $a^2=2b^2$ and simplify."
+      },
+      {
+        "step_number": 6,
+        "work": "$$b^2=2k^2 \\Rightarrow b^2 \\text{ is even} \\Rightarrow b \\text{ is even}$$",
+        "explanation": "Apply the same even-square argument to $b$."
+      },
+      {
+        "step_number": 7,
+        "work": "$$a \\text{ even and } b \\text{ even} \\ \\Rightarrow\\ \\gcd(a,b)\\geq 2$$",
+        "explanation": "But both $a$ and $b$ even contradicts the assumption that $\\dfrac{a}{b}$ was in lowest terms ($\\gcd(a,b)=1$)."
+      },
+      {
+        "step_number": 8,
+        "work": "$$\\text{Contradiction} \\ \\Rightarrow\\ \\sqrt2 \\text{ is not rational}$$",
+        "explanation": "The assumption is false, so $\\sqrt2$ must be irrational — always finish with this concluding sentence."
+      }
+    ],
+    "result": "$\\sqrt2$ is irrational."
+  },
+  "why_the_method_works": "In logic, a statement $P$ is either true or false, never both — so if assuming $\\lnot P$ (the negation) forces something impossible to be true, $\\lnot P$ itself must be impossible, which leaves $P$ as the only option left standing.",
+  "common_mistakes": [
+    "Omitting 'in lowest terms' (i.e. $\\gcd(a,b)=1$) when setting up $\\sqrt2=\\tfrac{a}{b}$ — without it, the final 'both even' step contradicts nothing, so the proof collapses.",
+    "Writing 'a² is even so a is even' with no justification — you must state that squares of odd integers are odd, otherwise this is an unproven leap, not deduction.",
+    "Negating a statement wrongly, e.g. taking the negation of 'every multiple of 5 is odd' to be 'every multiple of 5 is even' instead of the correct 'at least one multiple of 5 is even'.",
+    "Stopping once a contradiction appears without writing the final concluding sentence that explicitly links it back to the original statement — this loses the final accuracy mark."
+  ],
+  "exam_tips": [
+    "Open with the exact phrase 'Assume, for contradiction, that ...' — Edexcel mark schemes specifically credit this opening statement.",
+    "For lowest-terms proofs, write $\\gcd(a,b)=1$ explicitly so the marker can see exactly what the final contradiction is attacking.",
+    "Always finish with a clear concluding sentence ('This contradicts ..., so the original statement is true') — a dangling contradiction with no conclusion drops marks.",
+    "For the infinitely-many-primes proof, remember $N=p_1p_2\\cdots p_n+1$ is either prime itself or divisible by a prime not in the original list — either way the 'complete list' assumption fails."
+  ],
+  "calculator_guidance": "A GDC can't produce a proof, but you can use it to sanity-check a conjecture before attempting one: compute $\\sqrt2$ to several decimal places and note the digits never terminate or repeat — this is useful intuition, not a substitute for the algebraic contradiction argument required for marks.",
+  "memory_trick": "ADCC — like a courtroom: Assume innocence, Deduce from the evidence, hit a Contradiction, Conclude guilty. That's exactly the four beats of every contradiction proof.",
+  "quick_practice": {
+    "prompt": "Prove by contradiction that there is no largest even integer.",
+    "answer": "Assume, for contradiction, that a largest even integer exists; call it $2n$ for some integer $n$. Then $2n+2$ is also an even integer, and $2n+2>2n$. This contradicts $2n$ being the largest even integer. Therefore no largest even integer exists."
+  },
+  "challenge_question": {
+    "prompt": "Prove by contradiction that there are infinitely many prime numbers.",
+    "answer": "Assume, for contradiction, that there are only finitely many primes, $p_1,p_2,\\dots,p_n$. Let $N=p_1p_2\\cdots p_n+1$. Dividing $N$ by any $p_i$ leaves remainder $1$, so no $p_i$ divides $N$. But every integer greater than $1$ has at least one prime factor, so $N$ must have a prime factor not in the list $p_1,\\dots,p_n$ — contradicting the assumption that this list contained all the primes. Therefore there are infinitely many primes."
+  },
+  "verified": true,
+  "verification_notes": []
+}

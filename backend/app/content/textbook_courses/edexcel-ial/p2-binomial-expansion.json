@@ -1,0 +1,304 @@
+{
+  "topic_title": "The Binomial Expansion: $(a+b)^n$ and Finding Coefficients",
+  "topic": "Algebra",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Pure Mathematics 2 (WMA12)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Edexcel P2 exams routinely ask you to 'find the coefficient of $x^k$' without expanding the whole bracket — the general term lets you grab just one term in seconds. It's also the algebra underneath the binomial probability distribution you meet later in Statistics, and it's how calculators approximate powers like $1.02^8$ without a button for it.",
+  "key_ideas": [
+    "Row $n$ of Pascal's triangle gives the coefficients $\\binom{n}{0}, \\binom{n}{1}, \\dots, \\binom{n}{n}$",
+    "Powers always balance: the power of $a$ plus the power of $b$ in every term equals $n$",
+    "The general term $T_{r+1}=\\binom{n}{r}a^{n-r}b^r$ lets you jump straight to one term without writing the whole expansion",
+    "If $b$ is really $kx$, you must raise the WHOLE bracket $(kx)^r$ — the sign and the constant both get powered",
+    "To find a coefficient in a product of two expansions, pick pairs of terms whose powers of $x$ add to the target, then add the products"
+  ],
+  "formulas": [
+    "$(a+b)^n = \\binom{n}{0}a^n + \\binom{n}{1}a^{n-1}b + \\binom{n}{2}a^{n-2}b^2 + \\dots + \\binom{n}{n}b^n$",
+    "$\\binom{n}{r} = {}^{n}C_r = \\dfrac{n!}{r!(n-r)!}$",
+    "$T_{r+1} = \\binom{n}{r}a^{n-r}b^r$",
+    "$n! = n(n-1)(n-2)\\cdots 3\\times 2\\times 1,\\qquad 0! = 1$"
+  ],
+  "visual_explanation": "The bar chart shows row $n=6$ of Pascal's triangle as the heights $\\binom{6}{r}$ for $r=0$ to $6$ — notice it's perfectly symmetric and peaks in the middle, which is a quick sanity check when you compute a coefficient by hand. The flowchart underneath is the exact method to use whenever a question asks for ONE coefficient: write the general term first, match powers of $x$ to pin down $r$, then substitute back in and evaluate — never expand the whole bracket unless you're asked to.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "bar_chart",
+      "title": "Pascal's Triangle, row $n=6$",
+      "caption": "Heights show $\\binom{6}{r}$ for $r=0,1,\\dots,6$ — symmetric, peaking at $r=3$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "Coefficient, C(6, r)",
+      "categories": [
+        {
+          "label": "r = 0",
+          "value": 1.0
+        },
+        {
+          "label": "r = 1",
+          "value": 6.0
+        },
+        {
+          "label": "r = 2",
+          "value": 15.0
+        },
+        {
+          "label": "r = 3",
+          "value": 20.0
+        },
+        {
+          "label": "r = 4",
+          "value": 15.0
+        },
+        {
+          "label": "r = 5",
+          "value": 6.0
+        },
+        {
+          "label": "r = 6",
+          "value": 1.0
+        }
+      ],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [
+        "r = 3"
+      ],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "r",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [
+        {
+          "label": "r = 0",
+          "value": 1.0
+        },
+        {
+          "label": "r = 1",
+          "value": 6.0
+        },
+        {
+          "label": "r = 2",
+          "value": 15.0
+        },
+        {
+          "label": "r = 3",
+          "value": 20.0
+        },
+        {
+          "label": "r = 4",
+          "value": 15.0
+        },
+        {
+          "label": "r = 5",
+          "value": 6.0
+        },
+        {
+          "label": "r = 6",
+          "value": 1.0
+        }
+      ],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "flowchart",
+      "title": "Method: finding one coefficient",
+      "caption": "Follow these steps instead of expanding the full bracket.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [
+        "Write the general term: ⁿCᵣ · aⁿ⁻ʳ · bʳ",
+        "Simplify to express the power of x in terms of r",
+        "Set that power equal to the target power and solve for r",
+        "Substitute r back into ⁿCᵣ · aⁿ⁻ʳ · bʳ",
+        "Evaluate ⁿCᵣ and the powers to get the coefficient"
+      ],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "Find the coefficient of $x^3$ in the expansion of $(2-5x)^6$.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$T_{r+1} = \\binom{6}{r}(2)^{6-r}(-5x)^r$",
+        "explanation": "Write the general term with $a=2$, $b=-5x$, $n=6$."
+      },
+      {
+        "step_number": 2,
+        "work": "$T_{r+1} = \\binom{6}{r}(2)^{6-r}(-5)^r x^r$",
+        "explanation": "Separate the power of $x$ from the numerical part by splitting $(-5x)^r$."
+      },
+      {
+        "step_number": 3,
+        "work": "$r = 3$",
+        "explanation": "The power of $x$ in the general term is $r$, so match this to the required power 3."
+      },
+      {
+        "step_number": 4,
+        "work": "$\\binom{6}{3}(2)^{3}(-5)^{3}x^3$",
+        "explanation": "Substitute $r=3$ into the general term."
+      },
+      {
+        "step_number": 5,
+        "work": "$\\binom{6}{3} = 20, \\quad 2^3 = 8, \\quad (-5)^3 = -125$",
+        "explanation": "Evaluate each part separately, keeping track of the negative sign on $(-5)^3$."
+      },
+      {
+        "step_number": 6,
+        "work": "$20 \\times 8 \\times (-125) = -20000$",
+        "explanation": "Multiply the three numerical parts together to get the coefficient."
+      }
+    ],
+    "result": "$$-20000x^3$$\n$$\\text{coefficient} = -20000$$"
+  },
+  "why_the_method_works": "Expanding $(a+b)^n$ fully means choosing $a$ from some brackets and $b$ from the rest across all $n$ identical factors $(a+b)(a+b)\\cdots(a+b)$; $\\binom{n}{r}$ simply counts how many ways you can choose $b$ from exactly $r$ of those $n$ factors, which is exactly why it matches Pascal's triangle and why the powers of $a$ and $b$ always sum to $n$.",
+  "common_mistakes": [
+    "Writing $(-5x)^3$ as $-5x^3$ instead of $(-5)^3x^3 = -125x^3$ — the whole bracket, sign included, must be raised to the power $r$.",
+    "Swapping the roles of $a$ and $b$ in the general term, e.g. using $a^r b^{n-r}$ instead of $a^{n-r}b^r$, which gives the wrong powers entirely.",
+    "Confusing the term number with $r$: the 4th term of an expansion corresponds to $r=3$ (since $T_{r+1}$ is the $(r+1)$th term), not $r=4$.",
+    "In a 'coefficient of $x^3$ in a product of two expansions' question, only picking one matching pair of terms instead of adding up ALL pairs whose powers sum to 3."
+  ],
+  "exam_tips": [
+    "Always write the general term $T_{r+1}=\\binom{n}{r}a^{n-r}b^r$ explicitly as your first line of working — it shows method even if arithmetic slips later.",
+    "Double-check which bracket is 'a' and which is 'b': in $(2+3x)^5$, $a=2$ (constant) and $b=3x$ (the whole term with $x$), not just 3.",
+    "If the question says 'find the coefficient', your final answer is just the number — don't leave $x^3$ attached unless asked for the term.",
+    "For product-of-two-expansions questions, list each expansion's relevant low-power terms in a small table before multiplying, so you don't miss a pair."
+  ],
+  "calculator_guidance": "On a Casio fx-CG50, use OPTN > PROB > nCr to check $\\binom{n}{r}$ values instantly instead of computing factorials by hand. You can also verify a full coefficient by typing the general term formula with your chosen $r$ directly into the calculator, or sanity-check an entire expansion by substituting a small value of $x$ into both the original bracket and your expanded answer to see if they match.",
+  "memory_trick": "POWERS SWAP: as you move along the expansion term by term, $a$'s power counts DOWN from $n$ while $b$'s power counts UP from $0$ — and at every single term they add back up to $n$.",
+  "quick_practice": {
+    "prompt": "Find the coefficient of $x^2$ in the expansion of $(1+4x)^5$.",
+    "answer": "$$T_{r+1} = \\binom{5}{r}(1)^{5-r}(4x)^r,\\ r=2$$\n$$\\binom{5}{2}(4)^2 = 10 \\times 16 = 160$$\n$$\\text{coefficient} = 160$$"
+  },
+  "challenge_question": {
+    "prompt": "The expression $(3+x)^4(1-2x)^5$ is expanded in ascending powers of $x$. Find the coefficient of $x^3$.",
+    "answer": "Relevant terms: $(3+x)^4 = 81 + 108x + 54x^2 + 12x^3 + \\dots$ and $(1-2x)^5 = 1 - 10x + 40x^2 - 80x^3 + \\dots$\n$$81(-80) + 108(40) + 54(-10) + 12(1) = -6480+4320-540+12$$\n$$\\text{coefficient of } x^3 = -2688$$"
+  },
+  "verified": true,
+  "verification_notes": []
+}

@@ -1,0 +1,295 @@
+{
+  "topic_title": "Measures of Location and Spread: Mean, Median, Quartiles & Percentiles",
+  "topic": "Statistics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Statistics 1 (WST01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Every S1 paper has a full question on summarising a data set — exam markers specifically check whether you apply the Edexcel rounding rule for quartiles correctly, since 'eyeballing' the middle value loses easy method marks even when your final number looks plausible.",
+  "key_ideas": [
+    "Mean uses every value (sensitive to outliers); median is the middle value (robust to outliers); mode is the most frequent value (only sensible choice for qualitative data).",
+    "For discrete data, quartile position comes from $n/4$ and $3n/4$: round UP if not whole, or average the two values straddling it if it IS whole.",
+    "For grouped/continuous data, ignore the rounding rule — use linear interpolation inside the class boundary containing the required cumulative frequency.",
+    "A fair comparison between two data sets always needs ONE measure of location AND ONE measure of spread, both interpreted in context.",
+    "Outliers are flagged using fences built from the IQR, not from $Q_3$ alone — always multiply $k$ by the IQR."
+  ],
+  "formulas": [
+    "$\\bar{x} = \\dfrac{\\sum x}{n}$",
+    "$\\bar{x} = \\dfrac{\\sum fx}{\\sum f}$",
+    "$\\bar{x} = \\dfrac{n_1\\bar{x}_1 + n_2\\bar{x}_2}{n_1+n_2}$",
+    "$$Q_1 \\text{ at position } \\frac{n}{4}, \\qquad Q_3 \\text{ at position } \\frac{3n}{4}$$",
+    "$$\\text{If the position is a whole number, average it with the next term; otherwise round up to the next whole position.}$$",
+    "$$Q_1 = L + \\frac{\\left(\\frac{n}{4}-F\\right)}{f}\\times w \\quad \\text{(grouped data; similarly for } Q_3 \\text{ with } \\tfrac{3n}{4}\\text{, and any percentile with } \\tfrac{p}{100}n\\text{)}$$",
+    "$\\text{IQR} = Q_3 - Q_1$",
+    "$\\text{Range} = \\text{max} - \\text{min}$",
+    "$$\\text{Outlier if } x < Q_1 - k\\,(\\text{IQR}) \\ \\text{ or } \\ x > Q_3 + k\\,(\\text{IQR})$$"
+  ],
+  "visual_explanation": "Start with the box plot: the box stretches from $Q_1=18$ to $Q_3=31$ with a line at the median $24$, and the whiskers reach out to the smallest ($12$) and largest ($42$) values in the puzzle-times data — notice both whiskers end well inside the fences, which is the visual proof that step 8 of the worked example found no outliers. Then check the number line underneath: it plots the same five key values plus the two outlier fences at $-1.5$ and $50.5$ computed in step 7. Because every data point from $12$ to $42$ sits strictly between the two fence marks, you can see at a glance why the conclusion was 'no outliers' — if any point had fallen outside the fence marks, it would be drawn as an isolated cross beyond the whisker in the box plot.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "box_plot",
+      "title": "Box plot of the 15 puzzle-solving times",
+      "caption": "Box from $Q_1=18$ to $Q_3=31$, median line at $24$, whiskers to $12$ and $42$ — no points lie beyond the fences.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [
+        {
+          "label": "Puzzle times (minutes)",
+          "data": [
+            12.0,
+            15.0,
+            18.0,
+            18.0,
+            20.0,
+            21.0,
+            22.0,
+            24.0,
+            25.0,
+            27.0,
+            29.0,
+            31.0,
+            33.0,
+            36.0,
+            42.0
+          ],
+          "outlier_k": 1.5
+        }
+      ],
+      "data": [],
+      "stem_unit": 10.0,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [
+        {
+          "label": "Puzzle times (minutes)",
+          "low_whisker": 12.0,
+          "q1": 18.0,
+          "median": 24.0,
+          "q3": 31.0,
+          "high_whisker": 42.0,
+          "outliers": []
+        }
+      ],
+      "stem_rows": []
+    },
+    {
+      "kind": "number_line",
+      "title": "Key values vs. the outlier fences",
+      "caption": "$Q_1$, median and $Q_3$ all sit safely inside the fences at $Q_1-1.5(\\text{IQR})=-1.5$ and $Q_3+1.5(\\text{IQR})=50.5$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "panels": [],
+      "line_points": [
+        {
+          "value": "-1.5",
+          "label": "lower fence",
+          "open": false
+        },
+        {
+          "value": "12",
+          "label": "min = 12",
+          "open": false
+        },
+        {
+          "value": "18",
+          "label": "Q₁ = 18",
+          "open": false
+        },
+        {
+          "value": "24",
+          "label": "median = 24",
+          "open": false
+        },
+        {
+          "value": "31",
+          "label": "Q₃ = 31",
+          "open": false
+        },
+        {
+          "value": "42",
+          "label": "max = 42",
+          "open": false
+        },
+        {
+          "value": "50.5",
+          "label": "upper fence",
+          "open": false
+        }
+      ],
+      "intervals": [
+        {
+          "start": "-1.5",
+          "end": "50.5",
+          "include_start": true,
+          "include_end": true,
+          "label": "no-outlier zone"
+        }
+      ],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10.0,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [
+        {
+          "value": -1.5,
+          "label": "lower fence",
+          "open": false
+        },
+        {
+          "value": 12.0,
+          "label": "min = 12",
+          "open": false
+        },
+        {
+          "value": 18.0,
+          "label": "Q₁ = 18",
+          "open": false
+        },
+        {
+          "value": 24.0,
+          "label": "median = 24",
+          "open": false
+        },
+        {
+          "value": 31.0,
+          "label": "Q₃ = 31",
+          "open": false
+        },
+        {
+          "value": 42.0,
+          "label": "max = 42",
+          "open": false
+        },
+        {
+          "value": 50.5,
+          "label": "upper fence",
+          "open": false
+        }
+      ],
+      "number_line_intervals": [
+        {
+          "start": -1.5,
+          "end": 50.5,
+          "include_start": true,
+          "include_end": true,
+          "label": "no-outlier zone"
+        }
+      ],
+      "line_min": -10,
+      "line_max": 59,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "The times (in minutes) taken by 15 students to finish a puzzle, listed in order, are: $12,15,18,18,20,21,22,24,25,27,29,31,33,36,42$. Find the mean, median, $Q_1$, $Q_3$ and the IQR, and state whether there are any outliers using the fence rule with $k=1.5$.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$\\sum x = 12+15+18+18+20+21+22+24+25+27+29+31+33+36+42 = 373$$",
+        "explanation": "Add all 15 values to find the total."
+      },
+      {
+        "step_number": 2,
+        "work": "$$\\bar{x} = \\frac{373}{15} = 24.87 \\text{ (2 d.p.)}$$",
+        "explanation": "Mean = sum of values divided by $n$."
+      },
+      {
+        "step_number": 3,
+        "work": "$$\\text{Median position} = \\frac{15+1}{2} = 8 \\implies \\text{median} = 24$$",
+        "explanation": "With $n=15$ (odd), the median is the 8th value in the ordered list."
+      },
+      {
+        "step_number": 4,
+        "work": "$$\\frac{n}{4} = \\frac{15}{4} = 3.75 \\implies \\text{round up to position } 4 \\implies Q_1 = 18$$",
+        "explanation": "$3.75$ is not a whole number, so round up to the 4th value (Edexcel rule)."
+      },
+      {
+        "step_number": 5,
+        "work": "$$\\frac{3n}{4} = \\frac{45}{4} = 11.25 \\implies \\text{round up to position } 12 \\implies Q_3 = 31$$",
+        "explanation": "Same rounding rule applied to the upper quartile position."
+      },
+      {
+        "step_number": 6,
+        "work": "$$\\text{IQR} = Q_3 - Q_1 = 31 - 18 = 13$$",
+        "explanation": "Subtract the quartiles to get the interquartile range."
+      },
+      {
+        "step_number": 7,
+        "work": "$$Q_1 - 1.5(\\text{IQR}) = 18 - 19.5 = -1.5, \\qquad Q_3 + 1.5(\\text{IQR}) = 31 + 19.5 = 50.5$$",
+        "explanation": "Build the outlier fences using $k=1.5$."
+      },
+      {
+        "step_number": 8,
+        "work": "$$12 > -1.5 \\text{ and } 42 < 50.5$$",
+        "explanation": "Every value lies inside the fences, so there are no outliers in this data set."
+      }
+    ],
+    "result": "$$\\bar{x}=24.87, \\ \\text{median}=24, \\ Q_1=18, \\ Q_3=31, \\ \\text{IQR}=13, \\text{ no outliers}$$"
+  },
+  "why_the_method_works": "The mean works because adding then dividing shares the total 'fairly' across every data point, so one huge value can drag it a long way; the median and quartiles instead rely purely on position in an ordered list, which is why they stay put when a value becomes more extreme — that's exactly why median/IQR are preferred over mean/range whenever outliers are present.",
+  "common_mistakes": [
+    "Using $n/4$ position as $Q_1$ directly without checking if it's a whole number — e.g. with $n=20$, $n/4=5$ is whole, so $Q_1$ must be the MEAN of the 5th and 6th values, not just the 5th value.",
+    "Applying the discrete rounding rule (round up / average) to grouped continuous data instead of interpolating — grouped data always uses $n/4$ exactly inside the interpolation formula, with no rounding.",
+    "Using class limits (e.g. $10$–$19$) instead of class boundaries (e.g. $9.5$–$19.5$) as $L$ and $w$ when interpolating for rounded/continuous data.",
+    "Computing the outlier fence as $k \\times Q_3$ or $k \\times Q_1$ instead of $k \\times \\text{IQR}$ added to or subtracted from the correct quartile."
+  ],
+  "exam_tips": [
+    "Always write the quartile POSITION first (e.g. '$3n/4 = 11.25$') before stating the value — this is a method mark Edexcel awards even if your final value is wrong.",
+    "When asked to 'compare' two data sets, write two sentences in context: one comparing a measure of location, one comparing a measure of spread — isolated numbers without context lose marks.",
+    "For grouped data interpolation, draw the cumulative frequency running total next to the table first so you can instantly spot which class contains the $n/4$, $n/2$ or $3n/4$ value.",
+    "If a question gives you $k$ for outliers, use it exactly as given — don't default to $1.5$ from memory unless the question says so or omits $k$ entirely."
+  ],
+  "calculator_guidance": "On a Casio fx-CG50 (or any statistics-mode calculator), enter the data into List 1, use STAT > CALC > 1-VAR to instantly get $\\bar{x}$, $\\sum x$, and often $Q_1$/median/$Q_3$ — but double check calculator quartiles against the Edexcel rounding rule by hand, since some calculators use a different quartile convention and will not match the mark scheme.",
+  "memory_trick": "\"Round UP like a queue — if you're not exactly at the front, you wait for the next person.\" For quartiles: if $n/4$ isn't whole, round UP to that position; if it IS whole, you're exactly between two people, so average them.",
+  "quick_practice": {
+    "prompt": "The ages (in years) of 10 people in a club, in order, are: $5,7,7,9,11,12,13,15,18,20$. Find $Q_1$, $Q_3$, and the IQR.",
+    "answer": "$n/4 = 2.5 \\rightarrow$ round up to position 3, so $Q_1 = 7$. $3n/4 = 7.5 \\rightarrow$ round up to position 8, so $Q_3 = 15$. $$\\text{IQR} = 15 - 7 = 8$$"
+  },
+  "challenge_question": {
+    "prompt": "Delivery times (minutes) for 40 parcels are grouped as: $0$–$10$ (4 parcels), $10$–$20$ (10 parcels), $20$–$30$ (14 parcels), $30$–$40$ (8 parcels), $40$–$50$ (4 parcels). Using linear interpolation, find the median, $Q_1$, $Q_3$, and the IQR.",
+    "answer": "Cumulative frequencies are $4,14,28,36,40$. Median ($n/2=20$) falls in the $20$–$30$ class: $$\\text{median} = 20 + \\frac{20-14}{14}\\times 10 = 24.29 \\text{ (2 d.p.)}$$ $Q_1$ ($n/4=10$) falls in the $10$–$20$ class: $$Q_1 = 10 + \\frac{10-4}{10}\\times 10 = 16$$ $Q_3$ ($3n/4=30$) falls in the $30$–$40$ class: $$Q_3 = 30 + \\frac{30-28}{8}\\times 10 = 32.5$$ $$\\text{IQR} = 32.5 - 16 = 16.5$$"
+  },
+  "verified": true,
+  "verification_notes": []
+}

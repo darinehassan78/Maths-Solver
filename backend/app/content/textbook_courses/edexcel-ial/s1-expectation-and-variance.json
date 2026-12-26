@@ -1,0 +1,339 @@
+{
+  "topic_title": "Expectation and Variance of a Discrete Random Variable (and of $aX+b$)",
+  "topic": "Statistics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Statistics 1 (WST01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "This is the engine behind every 'fair game', insurance premium and expected-profit question on the S1 paper — examiners love combining it with coding ($aX+b$) because one sign error turns a correct method into a wrong final mark.",
+  "key_ideas": [
+    "$E(X)$ is a probability-weighted average: multiply each value by its own probability and add up.",
+    "$Var(X)=E(X^2)-[E(X)]^2$ — never square the mean before working out $E(X^2)$ separately.",
+    "$E(aX+b)=aE(X)+b$: shifting and scaling both move the mean.",
+    "$Var(aX+b)=a^2Var(X)$: the $+b$ vanishes completely, and $a$ gets squared so a negative $a$ still gives positive variance.",
+    "A table with rows $x$, $P(X=x)$, $xP(X=x)$, $x^2P(X=x)$ keeps the arithmetic organised and easy to check."
+  ],
+  "formulas": [
+    "$E(X) = \\sum xP(X=x)$",
+    "$E(X^2) = \\sum x^2P(X=x)$",
+    "$Var(X) = E(X^2) - [E(X)]^2$",
+    "$E(aX+b) = aE(X)+b$",
+    "$Var(aX+b) = a^2Var(X)$",
+    "$\\sum P(X=x) = 1$",
+    "$F(x) = P(X \\le x)$",
+    "$\\text{Discrete uniform on } 1,2,\\dots,n: \\; E(X) = \\dfrac{n+1}{2}, \\; Var(X) = \\dfrac{(n+1)(n-1)}{12}$"
+  ],
+  "visual_explanation": "First look at the bar chart: each bar height is $P(X=x)$ for $x=0,1,2,3$, and the bars rise steadily from $0.1$ to $0.4$ — that shape is exactly what's being weighted when you compute $E(X)$ and $E(X^2)$ in the table method. Then check the number line underneath: $E(X)=2$ is marked as the balance point of the distribution, and the shaded interval from $1$ to $3$ shows one standard deviation ($\\sigma=\\sqrt{Var(X)}=1$) either side of it — a quick visual check that your variance answer is a sensible 'typical spread', not wildly too big or too small.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "bar_chart",
+      "title": "Probability distribution of X",
+      "caption": "$P(X=x)$ for $x=0,1,2,3$ — these are the weights used to build $E(X)$ and $E(X^2)$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "P(X = x)",
+      "categories": [
+        {
+          "label": "0",
+          "value": 0.1
+        },
+        {
+          "label": "1",
+          "value": 0.2
+        },
+        {
+          "label": "2",
+          "value": 0.3
+        },
+        {
+          "label": "3",
+          "value": 0.4
+        }
+      ],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "x",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [
+        {
+          "label": "0",
+          "value": 0.1
+        },
+        {
+          "label": "1",
+          "value": 0.2
+        },
+        {
+          "label": "2",
+          "value": 0.3
+        },
+        {
+          "label": "3",
+          "value": 0.4
+        }
+      ],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "number_line",
+      "title": "Mean and spread of X",
+      "caption": "E(X) = 2 is the balance point; the shaded interval shows one standard deviation (σ = 1) either side.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [
+        {
+          "value": "0",
+          "label": "x = 0",
+          "open": false
+        },
+        {
+          "value": "1",
+          "label": "x = 1",
+          "open": false
+        },
+        {
+          "value": "2",
+          "label": "E(X) = 2",
+          "open": false
+        },
+        {
+          "value": "3",
+          "label": "x = 3",
+          "open": false
+        }
+      ],
+      "intervals": [
+        {
+          "start": "1",
+          "end": "3",
+          "include_start": false,
+          "include_end": false,
+          "label": "E(X) ± σ"
+        }
+      ],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [
+        {
+          "value": 0.0,
+          "label": "x = 0",
+          "open": false
+        },
+        {
+          "value": 1.0,
+          "label": "x = 1",
+          "open": false
+        },
+        {
+          "value": 2.0,
+          "label": "E(X) = 2",
+          "open": false
+        },
+        {
+          "value": 3.0,
+          "label": "x = 3",
+          "open": false
+        }
+      ],
+      "number_line_intervals": [
+        {
+          "start": 1.0,
+          "end": 3.0,
+          "include_start": false,
+          "include_end": false,
+          "label": "E(X) ± σ"
+        }
+      ],
+      "line_min": -1.0,
+      "line_max": 4.0,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "The discrete random variable $X$ has probability distribution $P(X=x) = k(x+1)$ for $x = 0, 1, 2, 3$. Find $k$, $E(X)$ and $Var(X)$. Hence find $E(4-3X)$ and $Var(4-3X)$.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$k(1+2+3+4)=1 \\implies 10k=1 \\implies k=0.1$$",
+        "explanation": "Probabilities for a discrete random variable must sum to 1, so substitute $x=0,1,2,3$ into $k(x+1)$ and solve for $k$."
+      },
+      {
+        "step_number": 2,
+        "work": "$$P(X=0)=0.1,\\;P(X=1)=0.2,\\;P(X=2)=0.3,\\;P(X=3)=0.4$$",
+        "explanation": "Substitute $k=0.1$ back into $P(X=x)=k(x+1)$ to get the full distribution."
+      },
+      {
+        "step_number": 3,
+        "work": "$$E(X)=\\sum xP(X=x) = 0(0.1)+1(0.2)+2(0.3)+3(0.4) = 2.0$$",
+        "explanation": "Lay out a table with rows $x$, $P(X=x)$, $xP(X=x)$ and sum the last row to get $E(X)$."
+      },
+      {
+        "step_number": 4,
+        "work": "$$E(X^2)=\\sum x^2P(X=x) = 0(0.1)+1(0.2)+4(0.3)+9(0.4) = 5.0$$",
+        "explanation": "Add a row $x^2P(X=x)$ to the same table and sum it to get $E(X^2)$."
+      },
+      {
+        "step_number": 5,
+        "work": "$$Var(X)=E(X^2)-[E(X)]^2 = 5.0-(2.0)^2 = 1.0$$",
+        "explanation": "Apply the variance formula using the two totals just found — do not square the mean before subtracting."
+      },
+      {
+        "step_number": 6,
+        "work": "$$E(4-3X)=4-3E(X)=4-3(2)=-2$$",
+        "explanation": "Use $E(aX+b)=aE(X)+b$ with $a=-3$, $b=4$."
+      },
+      {
+        "step_number": 7,
+        "work": "$$Var(4-3X)=(-3)^2Var(X)=9(1.0)=9$$",
+        "explanation": "Use $Var(aX+b)=a^2Var(X)$ — the constant $4$ plays no role, and squaring $-3$ makes the result positive."
+      }
+    ],
+    "result": "$$k=0.1,\\quad E(X)=2,\\quad Var(X)=1$$\n$$E(4-3X)=-2,\\quad Var(4-3X)=9$$"
+  },
+  "why_the_method_works": "Variance measures average squared distance from the mean, $E[(X-\\mu)^2]$, which expands algebraically to $E(X^2)-[E(X)]^2$ — a shortcut that avoids recomputing $(x-\\mu)^2$ for every value. Shifting all outcomes by $b$ slides the whole distribution without changing how spread out it is, so $b$ drops out of the variance; stretching by $a$ multiplies every deviation from the mean by $a$, and since variance squares deviations, the scale factor becomes $a^2$ (always positive).",
+  "common_mistakes": [
+    "Computing $[E(X)]^2$ as $E(X^2)$ by squaring inside the sum instead of squaring the final mean — these give different numbers.",
+    "Writing $Var(aX+b)=a^2Var(X)+b$, carrying the constant $b$ into the variance when it should vanish entirely.",
+    "Forgetting to square $a$ (or dropping its sign) in $Var(aX+b)$, e.g. leaving $Var(4-3X)=-3Var(X)$ instead of $9Var(X)$.",
+    "Not checking $\\sum P(X=x)=1$ first when $k$ is unknown, leading to an incorrect value of $k$ carried through the whole question."
+  ],
+  "exam_tips": [
+    "Always build the table with rows $x$, $P(X=x)$, $xP(X=x)$, $x^2P(X=x)$ before writing any formula — examiners award method marks for a correctly completed table even if the final answer slips.",
+    "State $E(X)$ and $E(X^2)$ explicitly as separate lines before combining them into $Var(X)$, so a slip in one doesn't cost both method marks.",
+    "When a question says 'hence', use your already-found $E(X)$ and $Var(X)$ in the $aX+b$ formulas rather than restarting from the distribution.",
+    "Quote final answers to 3 s.f. (or exactly, if the arithmetic is exact) and keep variance as a decimal or exact fraction, matching how the question presents probabilities."
+  ],
+  "calculator_guidance": "On a Casio fx-CG50, enter the $x$ values into List 1 and the probabilities into List 2, then run 1-Variable Statistics with List 2 as the frequency list: $\\bar{x}$ gives $E(X)$ and $\\sigma x^2$ gives $Var(X)$ directly, letting you check the table method before applying the $aX+b$ rules by hand.",
+  "memory_trick": "SHIFT doesn't shake it, STRETCH squares it: adding or subtracting a constant (a shift) never changes the variance, but multiplying by $a$ (a stretch) always multiplies the variance by $a^2$.",
+  "quick_practice": {
+    "prompt": "The discrete random variable $X$ has $P(X=1)=0.2$, $P(X=2)=0.5$, $P(X=3)=0.3$. Find $E(X)$ and $Var(X)$.",
+    "answer": "$$E(X) = 1(0.2)+2(0.5)+3(0.3) = 2.1$$\n$$E(X^2) = 1(0.2)+4(0.5)+9(0.3) = 4.9$$\n$$Var(X) = 4.9-(2.1)^2 = 0.49$$"
+  },
+  "challenge_question": {
+    "prompt": "The discrete random variable $X$ has $P(X=x)=k(5-x)$ for $x=1,2,3,4$. Find the value of $k$, then find $E(X)$, $Var(X)$, $E(3-2X)$ and $Var(3-2X)$.",
+    "answer": "$$k(4+3+2+1)=1 \\implies k=0.1$$\n$$P(1)=0.4,\\;P(2)=0.3,\\;P(3)=0.2,\\;P(4)=0.1$$\n$$E(X)=1(0.4)+2(0.3)+3(0.2)+4(0.1)=2.0$$\n$$E(X^2)=1(0.4)+4(0.3)+9(0.2)+16(0.1)=5.0$$\n$$Var(X)=5.0-(2.0)^2=1.0$$\n$$E(3-2X)=3-2(2)=-1,\\qquad Var(3-2X)=(-2)^2(1.0)=4$$"
+  },
+  "verified": true,
+  "verification_notes": []
+}

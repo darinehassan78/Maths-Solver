@@ -1,0 +1,320 @@
+{
+  "topic_title": "Discrete Random Variables & the Discrete Uniform Distribution",
+  "topic": "Statistics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Statistics 1 (WST01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Discrete uniform models crop up the moment a situation is 'equally likely' — a fair die, a raffle ticket number, a random digit — and Edexcel loves combining them with $E(aX+b)$ and $Var(aX+b)$ to test whether you really understand the transformation rules, not just the bare formulas.",
+  "key_ideas": [
+    "Discrete uniform needs $n$ *distinct* values that are *all equally likely* — check both conditions before using the shortcut formulas.",
+    "For $X$ uniform on $1, 2, \\dots, n$: $E(X) = \\frac{n+1}{2}$ and $Var(X) = \\frac{n^2-1}{12}$.",
+    "If the values aren't $1, 2, \\dots, n$ (e.g. multiples of a number), write $Y = aX + b$ to link back to a plain $1$ to $n$ uniform variable.",
+    "$Var(aX+b) = a^2 Var(X)$ — the $b$ vanishes and the sign of $a$ never matters once it's squared.",
+    "Always build the full probability table first ($x$, $P(X=x)$, $xP$, $x^2P$) — it stops silly arithmetic slips and makes $\\sum P(X=x)=1$ easy to check."
+  ],
+  "formulas": [
+    "$P(X=x) = \\dfrac{1}{n}$ for $x = 1, 2, \\dots, n$",
+    "$E(X) = \\dfrac{n+1}{2}$",
+    "$Var(X) = \\dfrac{(n+1)(n-1)}{12} = \\dfrac{n^2-1}{12}$",
+    "$E(X) = \\sum xP(X=x)$, $\\quad E(X^2) = \\sum x^2P(X=x)$",
+    "$Var(X) = E(X^2) - [E(X)]^2$",
+    "$E(aX+b) = aE(X) + b$",
+    "$Var(aX+b) = a^2Var(X)$",
+    "$F(x) = P(X \\le x) = \\sum_{t \\le x} P(X=t)$"
+  ],
+  "visual_explanation": "The bar chart shows a fair die's scores 1 to 6 — notice every bar is exactly the same height, $\\frac{1}{6}$. That flat 'skyline' is the visual signature of a discrete uniform distribution: nothing is favoured. Because the heights are flat, the distribution balances perfectly in the middle, which is exactly why $E(X)$ just lands on the midpoint of the smallest and largest value. The number line underneath marks that midpoint, $E(X)=3.5$, sitting dead centre of the interval from $1$ to $6$ — a quick sanity check you can use on any discrete uniform variable, even after a transformation like $Y=aX+b$.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "bar_chart",
+      "title": "Discrete uniform distribution: fair die scores",
+      "caption": "Every outcome 1–6 has probability $\\frac{1}{6}$ — a perfectly flat distribution.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "P(X = x)",
+      "categories": [
+        {
+          "label": "1",
+          "value": 0.1667
+        },
+        {
+          "label": "2",
+          "value": 0.1667
+        },
+        {
+          "label": "3",
+          "value": 0.1667
+        },
+        {
+          "label": "4",
+          "value": 0.1667
+        },
+        {
+          "label": "5",
+          "value": 0.1667
+        },
+        {
+          "label": "6",
+          "value": 0.1667
+        }
+      ],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "x",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [
+        {
+          "label": "1",
+          "value": 0.1667
+        },
+        {
+          "label": "2",
+          "value": 0.1667
+        },
+        {
+          "label": "3",
+          "value": 0.1667
+        },
+        {
+          "label": "4",
+          "value": 0.1667
+        },
+        {
+          "label": "5",
+          "value": 0.1667
+        },
+        {
+          "label": "6",
+          "value": 0.1667
+        }
+      ],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "number_line",
+      "title": "Where the mean sits",
+      "caption": "$E(X) = 3.5$ falls exactly in the middle of the value range 1 to 6 — true for any discrete uniform variable.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [
+        {
+          "value": "3.5",
+          "label": "E(X) = 3.5",
+          "open": false
+        }
+      ],
+      "intervals": [
+        {
+          "start": "1",
+          "end": "6",
+          "include_start": true,
+          "include_end": true,
+          "label": "X values 1 to 6"
+        }
+      ],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [
+        {
+          "value": 3.5,
+          "label": "E(X) = 3.5",
+          "open": false
+        }
+      ],
+      "number_line_intervals": [
+        {
+          "start": 1.0,
+          "end": 6.0,
+          "include_start": true,
+          "include_end": true,
+          "label": "X values 1 to 6"
+        }
+      ],
+      "line_min": 0.0,
+      "line_max": 7.0,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "A fair spinner has 5 equal sections labelled $3, 6, 9, 12, 15$. Let $Y$ be the score obtained. Find $E(Y)$, $Var(Y)$, and $P(Y > 9)$.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$Y = 3X$ where $X$ is uniform on $\\{1, 2, 3, 4, 5\\}$, so $n = 5$.",
+        "explanation": "Each section is 3 times a value from $1$ to $5$, each equally likely — so link $Y$ to a standard discrete uniform $X$ via $Y = aX+b$ with $a=3, b=0$."
+      },
+      {
+        "step_number": 2,
+        "work": "$$E(X) = \\frac{n+1}{2} = \\frac{6}{2} = 3$$",
+        "explanation": "Apply the discrete uniform mean formula to $X$."
+      },
+      {
+        "step_number": 3,
+        "work": "$$Var(X) = \\frac{n^2-1}{12} = \\frac{24}{12} = 2$$",
+        "explanation": "Apply the discrete uniform variance formula to $X$."
+      },
+      {
+        "step_number": 4,
+        "work": "$$E(Y) = 3E(X) = 3(3) = 9$$",
+        "explanation": "Use $E(aX+b) = aE(X)+b$ with $a=3, b=0$."
+      },
+      {
+        "step_number": 5,
+        "work": "$$Var(Y) = 3^2 Var(X) = 9(2) = 18$$",
+        "explanation": "Use $Var(aX+b) = a^2Var(X)$ — note $b$ plays no role and the scale factor is squared."
+      },
+      {
+        "step_number": 6,
+        "work": "$$P(Y>9) = P(Y \\in \\{12,15\\}) = \\frac{2}{5} = 0.4$$",
+        "explanation": "Of the 5 equally likely outcomes $\\{3,6,9,12,15\\}$, only 12 and 15 exceed 9, each with probability $\\frac{1}{5}$."
+      }
+    ],
+    "result": "$$E(Y) = 9, \\quad Var(Y) = 18, \\quad P(Y>9) = 0.4$$"
+  },
+  "why_the_method_works": "A discrete uniform distribution is perfectly symmetric about the midpoint of its values, which is why the mean is just the average of the first and last term; writing any 'equally likely but not $1..n$' variable as a linear transformation $Y=aX+b$ lets you reuse that symmetry instead of summing from scratch, and the expectation/variance transformation rules follow directly from the definitions $E(aX+b)=\\sum(ax+b)P(X=x)$ and the fact that variance only cares about spread, so shifting by $b$ does nothing while scaling by $a$ stretches the spread by a factor of $a^2$.",
+  "common_mistakes": [
+    "Using $\\frac{n}{2}$ instead of $\\frac{n+1}{2}$ for $E(X)$ — forgetting the $+1$ because it 'looks like' a simple average of $n$ terms.",
+    "Forgetting to square $a$ in $Var(aX+b)=a^2Var(X)$, e.g. writing $Var(3X)=3Var(X)$ instead of $9Var(X)$.",
+    "Including the $+b$ in the variance transformation (e.g. computing $Var(3X+2) = 9Var(X)+2$) when $b$ should disappear entirely.",
+    "Mixing up $P(X<x)$ and $P(X\\le x)$ for integer-valued $X$: for discrete data $P(X<3)=F(2)$, not $F(3)$."
+  ],
+  "exam_tips": [
+    "If the question gives values like $2,4,6,\\dots,20$, immediately define $X$ as uniform on $1,\\dots,n$ and write the given variable as $Y=aX+b$ — this is far faster than summing by hand.",
+    "Lay out a table with rows $x$, $P(X=x)$, $xP(X=x)$, $x^2P(X=x)$ even for 'nice' uniform cases — examiners award method marks for the table and it catches arithmetic slips.",
+    "Give final numeric answers to 3 significant figures (or an exact fraction) unless the question specifies otherwise — Edexcel S1 mark schemes often accept either.",
+    "When asked for $F(x)$, state clearly whether you're using $\\le$ or $<$, since discrete variables are unforgiving of that distinction."
+  ],
+  "calculator_guidance": "On a Casio fx-CG50, enter the $x$ values into List 1 and the probabilities $P(X=x)$ into List 2, then run 1-Variable Statistics with List 2 as the frequency list — this directly returns $\\bar{x}=E(X)$ and lets you compute $Var(X)$ from the displayed $\\sigma^2$ or $\\sigma_x$ (square it), which is a fast way to check hand-calculated answers on non-uniform discrete distributions too.",
+  "memory_trick": "Flat distribution, flat answer: for a discrete uniform variable the mean is just 'first plus last, over 2' — like finding the midpoint of a ruler, because every mark on it weighs exactly the same.",
+  "quick_practice": {
+    "prompt": "A random digit generator produces $X$, uniformly distributed on $\\{1, 2, 3, \\dots, 9\\}$. Find $E(X)$ and $Var(X)$, giving your answers to 3 s.f. where needed.",
+    "answer": "$$E(X) = \\frac{9+1}{2} = 5$$ $$Var(X) = \\frac{9^2-1}{12} = \\frac{80}{12} = 6.67 \\text{ (3 s.f.)}$$"
+  },
+  "challenge_question": {
+    "prompt": "A fair 10-sided die has faces labelled $5, 10, 15, \\dots, 50$. Let $X$ be the score shown. Find $E(X)$, $Var(X)$, and $P(20 < X \\le 40)$.",
+    "answer": "Let $W = \\frac{X}{5}$, uniform on $\\{1,\\dots,10\\}$, so $n=10$: $E(W)=\\frac{11}{2}=5.5$, $Var(W)=\\frac{99}{12}=8.25$. Then $$E(X) = 5E(W) = 27.5$$ $$Var(X) = 5^2 Var(W) = 206.25$$ $$P(20<X\\le 40) = P(X \\in \\{25,30,35,40\\}) = \\frac{4}{10} = 0.4$$"
+  },
+  "verified": true,
+  "verification_notes": []
+}

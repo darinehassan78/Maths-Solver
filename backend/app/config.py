@@ -40,6 +40,11 @@ class Settings(BaseSettings):
     anthropic_notes_model: str = "claude-sonnet-5"
     anthropic_tutor_model: str = "claude-sonnet-5"
 
+    # LLM_PROVIDER=claude-cli: every role runs through the local Claude Code
+    # CLI on the signed-in Claude subscription (no API key). Local use only —
+    # see app/providers/claude_cli_provider.py.
+    claude_cli_model: str = "sonnet"
+
     openai_api_key: str = ""
     openai_solver_model: str = "gpt-4o"
     openai_vision_model: str = "gpt-4o"
@@ -87,6 +92,17 @@ class Settings(BaseSettings):
 
     # App behaviour
     environment: str = "development"
+    # When True, every AI feature (Logic/Newton/Ada) requires a signed-in
+    # account with the student's OWN saved Gemini key — the shared `.env`
+    # key (and the single-file local-settings key used by the standalone
+    # .exe flow, see app/user_settings.py) are never used as a silent
+    # fallback. Off by default so local dev and the .exe distribution keep
+    # working exactly as before; turn on via env var (REQUIRE_ACCOUNT=true)
+    # for the real hosted deployment students use, so no student's usage
+    # can ever draw on the developer's own key/quota — see
+    # app/auth/dependencies.py's get_current_user_for_ai and
+    # app/providers/factory.py's key-resolution guard.
+    require_account: bool = False
     cors_origins: str = "http://localhost:3000"
     max_verification_revisions: int = 2
     knowledge_retrieval_top_k: int = 5
@@ -118,10 +134,41 @@ class Settings(BaseSettings):
     # Where Stripe Checkout/Portal send the browser back to after
     # payment/management — the Next.js dev server or the exe's own origin.
     frontend_url: str = "http://localhost:3000"
+    # Comma-separated account emails that can see private, admin-only
+    # material (the IB past papers tab). Empty = nobody.
+    admin_emails: str = ""
+    # Local use: show the private past papers without logging in. Only set
+    # this on your own machine — the data (private_content/) is never deployed.
+    past_papers_open: bool = False
+    # Where private material lives (kept out of git; see .gitignore).
+    private_content_dir: str = "private_content"
+
+    # ---- Going live (2026-12-26): paywall + site-paid AI -------------------
+    # All OFF by default so local use is unchanged; switched on in the Vercel
+    # backend's Environment Variables.
+    # PAYWALL_ENABLED: notes, past-paper/chapter-review model answers and
+    # Logic need an active $30/month subscription, or the free trial
+    # (TRIAL_DAYS from sign-up, Logic capped at TRIAL_FREE_SOLVES questions).
+    # Logged-out / expired users still see topic lists and the questions.
+    paywall_enabled: bool = False
+    trial_days: int = 7
+    trial_free_solves: int = 5
+    # SITE_PAYS_FOR_AI: signed-in students without their own key use the
+    # site's GEMINI_API_KEY instead of being asked to add one.
+    site_pays_for_ai: bool = False
+    # PAST_PAPER_IMAGE_BASE: when set (e.g. "/pp-img"), past-paper and
+    # chapter-review pictures are returned as URLs under the FRONTEND's
+    # static files instead of being read from disk and base64-encoded, so the
+    # backend only needs the JSON (the PNGs are too big for a Vercel function).
+    past_paper_image_base: str = ""
 
     @property
     def cors_origin_list(self) -> list[str]:
         return [o.strip() for o in self.cors_origins.split(",") if o.strip()]
+
+    @property
+    def admin_email_set(self) -> set[str]:
+        return {e.strip().lower() for e in self.admin_emails.split(",") if e.strip()}
 
 
 @lru_cache

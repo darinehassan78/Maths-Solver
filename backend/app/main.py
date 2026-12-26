@@ -13,9 +13,11 @@ from app.api.routes import (
     assessments,
     auth,
     billing,
+    chapter_reviews,
     health,
     meta,
     notes,
+    past_papers,
     research,
     settings as settings_routes,
     solve,
@@ -25,6 +27,13 @@ from app.api.routes import (
 from app.config import get_settings
 
 settings = get_settings()
+
+try:  # create missing tables (e.g. a fresh hosted database) and add new columns
+    from app.db.init_db import init_db
+
+    init_db()
+except Exception:  # noqa: BLE001 - never block startup on this
+    logging.getLogger(__name__).exception("init_db failed")
 
 app = FastAPI(
     title="AI Maths Tutor API",
@@ -85,6 +94,8 @@ app.include_router(research.router)
 app.include_router(notes.router)
 app.include_router(assessments.router)
 app.include_router(tutor.router)
+app.include_router(past_papers.router)
+app.include_router(chapter_reviews.router)
 
 # Serves the Next.js static export (see frontend/next.config.js `output:
 # "export"`) so the whole app — frontend and backend — is one process, which

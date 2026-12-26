@@ -1,0 +1,974 @@
+{
+  "topic_title": "Connected Particles: Pulleys, Strings and Tow-Bars",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 1 (WME01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Connected-particle questions (lift/counterweight, two masses over a pulley, car towing a trailer) appear almost every Mechanics 1 paper, usually worth 6–10 marks across several sub-parts — they test whether you can set up TWO correct $F=ma$ equations and solve them simultaneously without a sign slip.",
+  "key_ideas": [
+    "Draw a separate force diagram for EACH body, then write $F=ma$ along the direction of motion for each one.",
+    "A light inextensible string means: same tension $T$ throughout, and both bodies have the same magnitude of acceleration $a$.",
+    "A smooth pulley just redirects the string — it doesn't change the tension.",
+    "To get $a$ quickly, you can treat the whole system as one particle moving along the string (internal forces like $T$ cancel); but to find $T$ itself you MUST go back to one body's individual equation.",
+    "Force exerted on the pulley itself is the vector sum of the two tensions pulling on it, not just '$T$'."
+  ],
+  "formulas": [
+    "$$F=ma$$",
+    "$$\\text{Hanging mass } m_1,\\ \\text{mass } m_2 \\text{ on a smooth table, smooth pulley at the edge:}$$\n$$m_1g-T=m_1a$$\n$$T=m_2a$$\n$$a=\\dfrac{m_1g}{m_1+m_2},\\qquad T=\\dfrac{m_1m_2g}{m_1+m_2}$$",
+    "$$\\text{Atwood machine — BOTH masses hanging freely, } m_1>m_2\\text{:}$$\n$$m_1g-T=m_1a$$\n$$T-m_2g=m_2a$$\n$$a=\\dfrac{(m_1-m_2)g}{m_1+m_2},\\qquad T=\\dfrac{2m_1m_2g}{m_1+m_2}$$",
+    "$$\\text{Force on a smooth pulley} = \\text{vector sum of the two string tensions (magnitude } T \\text{ each)}$$\n$$\\text{Strings hanging parallel: resultant}=2T$$\n$$\\text{Strings meeting at angle } \\theta: \\text{resultant}=2T\\cos\\!\\left(\\tfrac{\\theta}{2}\\right)$$",
+    "$$\\text{Car mass } M,\\ \\text{trailer mass } m,\\ \\text{driving force } D,\\ \\text{resistances } R_1\\text{ (car)}, R_2\\text{ (trailer)}:$$\n$$D-R_1-R_2=(M+m)a\\quad\\text{(whole system — tow-bar force cancels)}$$\n$$D-T-R_1=Ma\\quad\\text{and}\\quad T-R_2=ma\\quad\\text{(separately, } T=\\text{tow-bar force)}$$"
+  ],
+  "visual_explanation": "In the first diagram, $m_2=3\\text{ kg}$ sits on the smooth table with three forces drawn to scale: the weight $m_2g$ down and the normal reaction $R$ up are drawn the same length (they cancel — no vertical motion), while the orange tension arrow pulls $m_2$ horizontally towards the pulley. Follow the dashed string over the pulley down to $m_1=5\\text{ kg}$, which only feels its weight $m_1g$ down and an orange tension arrow pulling it back up — drawn exactly the same length as $m_2$'s tension arrow, because $T=18.4\\text{ N}$ really is identical on both sides of a light string over a smooth pulley, even though one arrow is horizontal and the other vertical. In the second diagram, the classic Atwood machine, $m_1=7\\text{ kg}$ and $m_2=5\\text{ kg}$ hang from strings either side of a pulley fixed to a rigid support: again both orange tension arrows are the same length, but $m_1$'s blue weight arrow is clearly longer than $m_2$'s — that imbalance is exactly what makes the system accelerate, with $m_1$ falling and $m_2$ rising at the same rate $a$.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Force diagram: hanging mass + mass on a smooth table",
+      "caption": "Worked example: $m_1=5\\text{ kg}$ hangs below the pulley, $m_2=3\\text{ kg}$ sits on the smooth table — the two orange tension arrows are drawn the same length since $T=18.4\\text{ N}$ throughout.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "TableLeft",
+          "x": -1.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Pulley",
+          "x": 4.0,
+          "y": 0.0,
+          "label": "pulley",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "M2",
+          "x": 2.0,
+          "y": 0.0,
+          "label": "m₂ = 3 kg",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "M1",
+          "x": 4.0,
+          "y": -1.5,
+          "label": "m₁ = 5 kg",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "M2down",
+          "x": 2.0,
+          "y": -0.88,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "M2up",
+          "x": 2.0,
+          "y": 0.88,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "M2right",
+          "x": 2.55,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "M1down",
+          "x": 4.0,
+          "y": -2.97,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "M1up",
+          "x": 4.0,
+          "y": -0.95,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "TableLeft",
+          "end": "Pulley",
+          "label": "smooth table",
+          "style": "thick",
+          "colour": "slate"
+        },
+        {
+          "start": "M2",
+          "end": "Pulley",
+          "label": "string",
+          "style": "dashed",
+          "colour": "ink"
+        },
+        {
+          "start": "Pulley",
+          "end": "M1",
+          "label": "",
+          "style": "dashed",
+          "colour": "ink"
+        },
+        {
+          "start": "M2",
+          "end": "M2down",
+          "label": "m₂g = 29.4 N",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "M2",
+          "end": "M2up",
+          "label": "R = 29.4 N",
+          "style": "arrow",
+          "colour": "green"
+        },
+        {
+          "start": "M2",
+          "end": "M2right",
+          "label": "T = 18.4 N",
+          "style": "arrow",
+          "colour": "orange"
+        },
+        {
+          "start": "M1",
+          "end": "M1down",
+          "label": "m₁g = 49 N",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "M1",
+          "end": "M1up",
+          "label": "T = 18.4 N",
+          "style": "arrow",
+          "colour": "orange"
+        }
+      ],
+      "polygons": [],
+      "circles": [
+        {
+          "center": "Pulley",
+          "radius": 0.3,
+          "through": null,
+          "dashed": false,
+          "colour": "ink"
+        }
+      ],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "TableLeft",
+            "x": -1.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Pulley",
+            "x": 4.0,
+            "y": 0.0,
+            "label": "pulley",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "M2",
+            "x": 2.0,
+            "y": 0.0,
+            "label": "m₂ = 3 kg",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "M1",
+            "x": 4.0,
+            "y": -1.5,
+            "label": "m₁ = 5 kg",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "M2down",
+            "x": 2.0,
+            "y": -0.88,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "M2up",
+            "x": 2.0,
+            "y": 0.88,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "M2right",
+            "x": 2.55,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "M1down",
+            "x": 4.0,
+            "y": -2.97,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "M1up",
+            "x": 4.0,
+            "y": -0.95,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": -1.0,
+            "y1": 0.0,
+            "x2": 4.0,
+            "y2": 0.0,
+            "label": "smooth table",
+            "style": "thick",
+            "colour": "slate",
+            "length": 5.0,
+            "name": "TableLeftPulley"
+          },
+          {
+            "x1": 2.0,
+            "y1": 0.0,
+            "x2": 4.0,
+            "y2": 0.0,
+            "label": "string",
+            "style": "dashed",
+            "colour": "ink",
+            "length": 2.0,
+            "name": "M2Pulley"
+          },
+          {
+            "x1": 4.0,
+            "y1": 0.0,
+            "x2": 4.0,
+            "y2": -1.5,
+            "label": "",
+            "style": "dashed",
+            "colour": "ink",
+            "length": 1.5,
+            "name": "PulleyM1"
+          },
+          {
+            "x1": 2.0,
+            "y1": 0.0,
+            "x2": 2.0,
+            "y2": -0.88,
+            "label": "m₂g = 29.4 N",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 0.88,
+            "name": "M2M2down"
+          },
+          {
+            "x1": 2.0,
+            "y1": 0.0,
+            "x2": 2.0,
+            "y2": 0.88,
+            "label": "R = 29.4 N",
+            "style": "arrow",
+            "colour": "green",
+            "length": 0.88,
+            "name": "M2M2up"
+          },
+          {
+            "x1": 2.0,
+            "y1": 0.0,
+            "x2": 2.55,
+            "y2": 0.0,
+            "label": "T = 18.4 N",
+            "style": "arrow",
+            "colour": "orange",
+            "length": 0.5499999999999998,
+            "name": "M2M2right"
+          },
+          {
+            "x1": 4.0,
+            "y1": -1.5,
+            "x2": 4.0,
+            "y2": -2.97,
+            "label": "m₁g = 49 N",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 1.4700000000000002,
+            "name": "M1M1down"
+          },
+          {
+            "x1": 4.0,
+            "y1": -1.5,
+            "x2": 4.0,
+            "y2": -0.95,
+            "label": "T = 18.4 N",
+            "style": "arrow",
+            "colour": "orange",
+            "length": 0.55,
+            "name": "M1M1up"
+          }
+        ],
+        "polygons": [],
+        "circles": [
+          {
+            "cx": 4.0,
+            "cy": 0.0,
+            "r": 0.3,
+            "dashed": false,
+            "colour": "ink"
+          }
+        ],
+        "angles": [],
+        "texts": [],
+        "axes": false,
+        "x_min": -1.0,
+        "x_max": 4.3,
+        "y_min": -2.97,
+        "y_max": 0.88
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "Atwood machine: two masses hanging either side of a pulley",
+      "caption": "Challenge question: $m_1=7\\text{ kg}$ and $m_2=5\\text{ kg}$ hang freely — the orange tension arrows match exactly, but the blue weight arrows differ, which is why the system accelerates.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "CeilingL",
+          "x": -0.5,
+          "y": 3.3,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "CeilingR",
+          "x": 0.5,
+          "y": 3.3,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "SupportRod",
+          "x": 0.0,
+          "y": 3.3,
+          "label": "rigid support",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "PulleyC",
+          "x": 0.0,
+          "y": 3.0,
+          "label": "pulley",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "LeftTop",
+          "x": -0.3,
+          "y": 3.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "RightTop",
+          "x": 0.3,
+          "y": 3.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "M1",
+          "x": -0.3,
+          "y": 0.0,
+          "label": "m₁ = 7 kg",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "M2",
+          "x": 0.3,
+          "y": 0.0,
+          "label": "m₂ = 5 kg",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "M1down",
+          "x": -0.3,
+          "y": -1.37,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "M1up",
+          "x": -0.3,
+          "y": 1.14,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "M2down",
+          "x": 0.3,
+          "y": -0.98,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "M2up",
+          "x": 0.3,
+          "y": 1.14,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "CeilingL",
+          "end": "CeilingR",
+          "label": "rigid support",
+          "style": "thick",
+          "colour": "slate"
+        },
+        {
+          "start": "SupportRod",
+          "end": "PulleyC",
+          "label": "",
+          "style": "solid",
+          "colour": "slate"
+        },
+        {
+          "start": "LeftTop",
+          "end": "M1",
+          "label": "string",
+          "style": "dashed",
+          "colour": "ink"
+        },
+        {
+          "start": "RightTop",
+          "end": "M2",
+          "label": "string",
+          "style": "dashed",
+          "colour": "ink"
+        },
+        {
+          "start": "M1",
+          "end": "M1down",
+          "label": "m₁g = 68.6 N",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "M1",
+          "end": "M1up",
+          "label": "T = 57.2 N",
+          "style": "arrow",
+          "colour": "orange"
+        },
+        {
+          "start": "M2",
+          "end": "M2down",
+          "label": "m₂g = 49 N",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "M2",
+          "end": "M2up",
+          "label": "T = 57.2 N",
+          "style": "arrow",
+          "colour": "orange"
+        }
+      ],
+      "polygons": [],
+      "circles": [
+        {
+          "center": "PulleyC",
+          "radius": 0.3,
+          "through": null,
+          "dashed": false,
+          "colour": "ink"
+        }
+      ],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "CeilingL",
+            "x": -0.5,
+            "y": 3.3,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "CeilingR",
+            "x": 0.5,
+            "y": 3.3,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "SupportRod",
+            "x": 0.0,
+            "y": 3.3,
+            "label": "rigid support",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "PulleyC",
+            "x": 0.0,
+            "y": 3.0,
+            "label": "pulley",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "LeftTop",
+            "x": -0.3,
+            "y": 3.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "RightTop",
+            "x": 0.3,
+            "y": 3.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "M1",
+            "x": -0.3,
+            "y": 0.0,
+            "label": "m₁ = 7 kg",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "M2",
+            "x": 0.3,
+            "y": 0.0,
+            "label": "m₂ = 5 kg",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "M1down",
+            "x": -0.3,
+            "y": -1.37,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "M1up",
+            "x": -0.3,
+            "y": 1.14,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "M2down",
+            "x": 0.3,
+            "y": -0.98,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "M2up",
+            "x": 0.3,
+            "y": 1.14,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": -0.5,
+            "y1": 3.3,
+            "x2": 0.5,
+            "y2": 3.3,
+            "label": "rigid support",
+            "style": "thick",
+            "colour": "slate",
+            "length": 1.0,
+            "name": "CeilingLCeilingR"
+          },
+          {
+            "x1": 0.0,
+            "y1": 3.3,
+            "x2": 0.0,
+            "y2": 3.0,
+            "label": "",
+            "style": "solid",
+            "colour": "slate",
+            "length": 0.2999999999999998,
+            "name": "SupportRodPulleyC"
+          },
+          {
+            "x1": -0.3,
+            "y1": 3.0,
+            "x2": -0.3,
+            "y2": 0.0,
+            "label": "string",
+            "style": "dashed",
+            "colour": "ink",
+            "length": 3.0,
+            "name": "LeftTopM1"
+          },
+          {
+            "x1": 0.3,
+            "y1": 3.0,
+            "x2": 0.3,
+            "y2": 0.0,
+            "label": "string",
+            "style": "dashed",
+            "colour": "ink",
+            "length": 3.0,
+            "name": "RightTopM2"
+          },
+          {
+            "x1": -0.3,
+            "y1": 0.0,
+            "x2": -0.3,
+            "y2": -1.37,
+            "label": "m₁g = 68.6 N",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 1.37,
+            "name": "M1M1down"
+          },
+          {
+            "x1": -0.3,
+            "y1": 0.0,
+            "x2": -0.3,
+            "y2": 1.14,
+            "label": "T = 57.2 N",
+            "style": "arrow",
+            "colour": "orange",
+            "length": 1.14,
+            "name": "M1M1up"
+          },
+          {
+            "x1": 0.3,
+            "y1": 0.0,
+            "x2": 0.3,
+            "y2": -0.98,
+            "label": "m₂g = 49 N",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 0.98,
+            "name": "M2M2down"
+          },
+          {
+            "x1": 0.3,
+            "y1": 0.0,
+            "x2": 0.3,
+            "y2": 1.14,
+            "label": "T = 57.2 N",
+            "style": "arrow",
+            "colour": "orange",
+            "length": 1.14,
+            "name": "M2M2up"
+          }
+        ],
+        "polygons": [],
+        "circles": [
+          {
+            "cx": 0.0,
+            "cy": 3.0,
+            "r": 0.3,
+            "dashed": false,
+            "colour": "ink"
+          }
+        ],
+        "angles": [],
+        "texts": [],
+        "axes": false,
+        "x_min": -0.5,
+        "x_max": 0.5,
+        "y_min": -1.37,
+        "y_max": 3.3
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "A particle of mass $5\\text{ kg}$ hangs freely and is connected by a light inextensible string, passing over a smooth pulley fixed at the edge of a smooth horizontal table, to a particle of mass $3\\text{ kg}$ resting on the table. The system is released from rest. Find the acceleration of the system and the tension in the string, giving answers to 3 s.f. (take $g=9.8\\text{ m s}^{-2}$).",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$\\text{Model: particles; light inextensible string; smooth pulley; smooth table}$$",
+        "explanation": "State the modelling assumptions first — they're exactly what justify 'same $T$' and 'same $a$' below."
+      },
+      {
+        "step_number": 2,
+        "work": "$$m_1=5\\text{ kg (hanging)},\\quad m_2=3\\text{ kg (table)},\\quad a=\\text{common acceleration}$$",
+        "explanation": "Define the two masses and let $a$ be the single unknown acceleration shared by both (inextensible string)."
+      },
+      {
+        "step_number": 3,
+        "work": "$$m_1g-T=m_1a \\;\\Rightarrow\\; 5(9.8)-T=5a \\;\\Rightarrow\\; 49-T=5a$$",
+        "explanation": "For the hanging mass, only weight down and tension up act along its (vertical) direction of motion."
+      },
+      {
+        "step_number": 4,
+        "work": "$$T=m_2a \\;\\Rightarrow\\; T=3a$$",
+        "explanation": "For the table mass, the table is smooth so weight and normal reaction cancel vertically; the only horizontal force is the tension."
+      },
+      {
+        "step_number": 5,
+        "work": "$$49-3a=5a \\;\\Rightarrow\\; 49=8a \\;\\Rightarrow\\; a=6.125\\text{ m s}^{-2}$$",
+        "explanation": "Substitute $T=3a$ from Step 4 into the equation from Step 3 and solve for $a$."
+      },
+      {
+        "step_number": 6,
+        "work": "$$T=3(6.125)=18.375\\text{ N}$$",
+        "explanation": "Substitute $a$ back into $T=3a$ to find the tension."
+      },
+      {
+        "step_number": 7,
+        "work": "$$a=6.13\\text{ m s}^{-2}\\ (3\\text{ s.f.}),\\qquad T=18.4\\text{ N}\\ (3\\text{ s.f.})$$",
+        "explanation": "Round final answers to 3 significant figures, as the accuracy of $g=9.8$ demands."
+      }
+    ],
+    "result": "$$a=6.13\\text{ m s}^{-2},\\qquad T=18.4\\text{ N}$$"
+  },
+  "why_the_method_works": "Newton's second law applies separately to each particle, so each body gets its own true force equation; the string being light and inextensible forces the two equations to share the same $T$ and the same $a$, which is exactly enough extra information to solve two equations in two unknowns.",
+  "common_mistakes": [
+    "Writing weight as $m_1$ instead of $m_1g$ — e.g. using $5-T=5a$ instead of $5(9.8)-T=5a$.",
+    "Getting the sign of $T$ wrong for the hanging mass (writing $T-m_1g=m_1a$ when $m_1$ is actually the heavier, accelerating-down mass) — always check your equation gives a positive $a$ when the hanging mass is heavier.",
+    "For a mass on a table, including its weight or the normal reaction in the horizontal $F=ma$ equation — they act vertically and don't appear in $T=m_2a$.",
+    "Assuming the force on the pulley is simply $T$ (or $2T$ when the strings aren't actually parallel) instead of taking the proper vector sum of both tensions."
+  ],
+  "exam_tips": [
+    "Always state explicitly 'the string is inextensible so both particles have the same acceleration $a$; the string is light and the pulley smooth so the tension $T$ is the same throughout' — this is a method mark the examiner is looking for.",
+    "Pick ONE positive direction (usually 'the way the system will actually move') and apply it consistently to both bodies' equations — don't let one equation secretly use the opposite sign convention.",
+    "If only $a$ is asked for, add the two equations of motion directly to eliminate $T$ instantly — faster than solving simultaneously from scratch.",
+    "Keep exact fractions (e.g. $\\tfrac{49}{8}$) until the final line, then round to 3 s.f. — rounding early loses marks for accuracy."
+  ],
+  "calculator_guidance": "On a Casio fx-CG50, once you have two linear equations like $49-T=5a$ and $T=3a$, use the Equation (simultaneous equation) solver to check $a$ and $T$ in one step — useful for verifying your algebra rather than as the first method, since you must show the $F=ma$ equations for full marks.",
+  "memory_trick": "SIT down with connected particles: Same string, Inextensible, Tension — same $a$, same $T$ on both sides, every time.",
+  "quick_practice": {
+    "prompt": "A particle of mass $4\\text{ kg}$ hangs freely, connected by a light inextensible string over a smooth pulley at the edge of a smooth horizontal table to a particle of mass $6\\text{ kg}$ on the table. Find the acceleration of the system and the tension in the string (3 s.f., $g=9.8\\text{ m s}^{-2}$).",
+    "answer": "$$a=\\dfrac{4(9.8)}{10}=3.92\\text{ m s}^{-2},\\qquad T=6(3.92)=23.5\\text{ N (3 s.f.)}$$"
+  },
+  "challenge_question": {
+    "prompt": "Two particles of mass $7\\text{ kg}$ and $5\\text{ kg}$ are connected by a light inextensible string over a smooth pulley fixed to a rigid support, both hanging freely (an Atwood machine). The system is released from rest. Find (a) the acceleration, (b) the tension, and (c) the speed of the $7\\text{ kg}$ mass after it has fallen $1.2\\text{ m}$. Give answers to 3 s.f., $g=9.8\\text{ m s}^{-2}$.",
+    "answer": "$$a=\\dfrac{(7-5)(9.8)}{12}=1.63\\text{ m s}^{-2}$$\n$$T=\\dfrac{2(7)(5)(9.8)}{12}=57.2\\text{ N}$$\n$$v^2=0+2(1.6333)(1.2)=3.92 \\;\\Rightarrow\\; v=1.98\\text{ m s}^{-1}$$"
+  },
+  "verified": true,
+  "verification_notes": []
+}

@@ -57,6 +57,39 @@ export interface ExtractedFromImage {
   ambiguities: string[];
 }
 
+export interface GraphPoint {
+  x: number;
+  y: number;
+  label: string;
+}
+
+export interface GraphAsymptote {
+  kind: "vertical" | "horizontal";
+  value: number;
+  label: string;
+}
+
+export interface PlottedCurve {
+  expression: string;
+  expression_latex: string;
+  label: string;
+  segments: number[][][];
+  roots: GraphPoint[];
+  turning_points: GraphPoint[];
+  y_intercept: GraphPoint | null;
+  asymptotes: GraphAsymptote[];
+}
+
+export interface FunctionGraphSpec {
+  variable: string;
+  x_min: number;
+  x_max: number;
+  y_min: number;
+  y_max: number;
+  curves: PlottedCurve[];
+  x_degrees?: boolean; // x is an angle in degrees (ticks every 90°/45°, with a ° sign)
+}
+
 export interface SolveResponse {
   classification: Classification;
   given: string;
@@ -75,6 +108,7 @@ export interface SolveResponse {
   knowledge_citations: KnowledgeCitation[];
   teaching_mode: TeachingMode;
   extracted_from_image: ExtractedFromImage | null;
+  graph: FunctionGraphSpec | null;
 }
 
 export interface ExtractImageResponse extends ExtractedFromImage {}
@@ -110,9 +144,41 @@ export interface SimilarQuestionResponse {
   difficulty: string;
 }
 
+export interface PdfInput {
+  base64_data: string;
+}
+
+export interface PdfExtractResponse {
+  questions: string[];
+  total_questions_found: number;
+}
+
+export interface SolvePdfRequest {
+  pdf: PdfInput;
+  curriculum: string;
+  level?: string | null;
+  topic?: string | null;
+  teaching_mode: TeachingMode;
+}
+
+export interface PdfQuestionResult {
+  question_number: number;
+  question_text: string;
+  solution: SolveResponse | null;
+  error: string | null;
+}
+
+export interface SolvePdfResponse {
+  questions_found: number;
+  total_questions_found: number;
+  results: PdfQuestionResult[];
+}
+
 export interface MetaOptions {
   curricula: string[];
   topics: string[];
   teaching_modes: { value: TeachingMode; label: string }[];
   tutor_modes: { value: string; label: string }[];
+  require_account: boolean;
+  paywall_enabled?: boolean;
 }

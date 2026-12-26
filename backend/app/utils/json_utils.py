@@ -43,6 +43,9 @@ def _is_trusted_escape(text: str, i: int) -> bool:
     return False
 
 
+_STRING_CONTROL_ESCAPES = {"\n": "\\n", "\r": "\\r", "\t": "\\t", "\b": "\\b", "\f": "\\f"}
+
+
 def _repair_json_escapes(text: str) -> str:
     """Turns e.g. `\\sqrt{x}` (invalid: \\s isn't a JSON escape) or
     `\\frac{1}{2}` (valid JSON, but decodes to a form-feed character rather
@@ -55,9 +58,17 @@ def _repair_json_escapes(text: str) -> str:
     misfire on the second backslash of an already-valid `\\\\` pair,
     corrupting it into three backslashes (itself invalid). Hence a plain
     linear scan instead of a regex substitution.
+
+    Also tracks whether the scan is currently inside a JSON string (toggled
+    on each unescaped `"`) so a *raw* control character a provider emitted
+    literally inside a string value (e.g. an actual newline byte instead of
+    the two-character `\\n` escape) gets escaped instead of tripping
+    `json.loads`'s "Invalid control character" error — seen in practice from
+    multi-line worksheet-derived question text round-tripped through an LLM.
     """
     out: list[str] = []
     i, n = 0, len(text)
+    in_string = False
     while i < n:
         ch = text[i]
         if ch == "\\" and i + 1 < n:
@@ -69,9 +80,63 @@ def _repair_json_escapes(text: str) -> str:
             out.append("\\\\")  # escape the otherwise-ambiguous backslash
             i += 1
             continue
+        if ch == '"':
+            in_string = not in_string
+            out.append(ch)
+            i += 1
+            continue
+        if in_string and ch in _STRING_CONTROL_ESCAPES:
+            out.append(_STRING_CONTROL_ESCAPES[ch])
+            i += 1
+            continue
         out.append(ch)
         i += 1
     return "".join(out)
+
+
+def parse_partial_json_object(raw_text: str) -> dict | None:
+    """Parse the finished part of a JSON object that is still being written
+    (for showing Logic's answer live). Cuts the text back to the last complete
+    value (just before a `,` or just after a `}`/`]`), closes whatever is still
+    open, and parses that, so only fully written fields and steps appear.
+    Returns None when nothing complete is there yet.
+    """
+    start = raw_text.find("{")
+    if start == -1:
+        return None
+    text = _repair_json_escapes(raw_text[start:])
+    stack: list[str] = []
+    in_string = escaped = False
+    best: tuple[int, str] | None = None
+    for i, ch in enumerate(text):
+        if in_string:
+            if escaped:
+                escaped = False
+            elif ch == "\\":
+                escaped = True
+            elif ch == '"':
+                in_string = False
+            continue
+        if ch == '"':
+            in_string = True
+        elif ch in "{[":
+            stack.append("}" if ch == "{" else "]")
+        elif ch in "}]":
+            if stack:
+                stack.pop()
+            best = (i + 1, "".join(reversed(stack)))
+            if not stack:
+                break
+        elif ch == ",":
+            best = (i, "".join(reversed(stack)))
+    if best is None:
+        return None
+    cut, closers = best
+    try:
+        obj = json.loads(text[:cut] + closers)
+    except ValueError:
+        return None
+    return obj if isinstance(obj, dict) else None
 
 
 def extract_json_object(raw_text: str) -> dict:

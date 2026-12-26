@@ -1,5 +1,8 @@
 "use client";
 
+import ComingSoon from "@/components/ComingSoon";
+import { ASSESSMENTS_ENABLED } from "@/lib/features";
+
 import { useEffect, useMemo, useState } from "react";
 import QuestionCard from "@/components/assessments/QuestionCard";
 import ResultsSummary from "@/components/assessments/ResultsSummary";
@@ -26,7 +29,11 @@ type SessionType = "revision" | "topic_test" | "mixed_topic_test" | "diagnostic_
 const DIFFICULTY_OPTIONS = [1, 2, 3, 4, 5];
 const DIFFICULTY_LABELS: Record<number, string> = { 1: "Foundation", 2: "Standard", 3: "Challenging", 4: "Exam Style", 5: "Mastery" };
 
-export default function AssessmentsPage() {
+export default function Page() {
+  return ASSESSMENTS_ENABLED ? <AssessmentsPage /> : <ComingSoon name="Assessments" />;
+}
+
+function AssessmentsPage() {
   const [tree, setTree] = useState<VerifiedCurriculumTree | null>(null);
   const [treeError, setTreeError] = useState<string | null>(null);
 

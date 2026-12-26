@@ -1,0 +1,482 @@
+{
+  "topic_title": "The Equation of a Circle",
+  "topic": "Coordinate Geometry",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Pure Mathematics 2 (WMA12)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Circle questions are a guaranteed WMA12 exam topic — usually worth 6–9 marks combining 'show that' algebra with line/circle geometry (tangents, chords, right angles in semicircles). Miss the centre's sign and the whole question collapses.",
+  "key_ideas": [
+    "Standard form $(x-a)^2+(y-b)^2=r^2$ reads off centre $(a,b)$ and radius $r$ directly — but the sign in the bracket is the OPPOSITE of the centre coordinate.",
+    "Expanded form $x^2+y^2+2fx+2gy+c=0$ gives centre $(-f,-g)$ and radius $\\sqrt{f^2+g^2-c}$.",
+    "To go from expanded to standard form: complete the square in $x$ and in $y$ separately, then collect the leftover numbers on the right.",
+    "Classify a point by comparing its distance from the centre to $r$: less = inside, equal = on, greater = outside.",
+    "If the $x^2$ and $y^2$ coefficients aren't 1, divide the whole equation by that coefficient first — a circle must have equal $x^2$ and $y^2$ coefficients."
+  ],
+  "formulas": [
+    "$$(x-a)^2+(y-b)^2=r^2$$",
+    "$$x^2+y^2+2fx+2gy+c=0 \\;\\Rightarrow\\; \\text{centre } (-f,-g),\\; r=\\sqrt{f^2+g^2-c}$$",
+    "$$x^2+bx = \\left(x+\\tfrac{b}{2}\\right)^2-\\left(\\tfrac{b}{2}\\right)^2$$",
+    "$$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$$"
+  ],
+  "visual_explanation": "The first picture shows the circle $(x-3)^2+(y+4)^2=36$ drawn from completing the square: $C$ sits exactly at $(3,-4)$ and the blue radius line runs straight up to $A(3,2)$ — check that this length really is 6. The second picture reuses the same circle to show the inside/on/outside test: $D$ is close to $C$ (distance 3, inside), $A$ is exactly 6 away (on the circle), and $E$ is 7 away (outside) — exactly the comparison you make against $r$ in exam questions.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Centre and radius from completing the square",
+      "caption": "$(x-3)^2+(y+4)^2=36$ gives centre $(3,-4)$ and radius $6$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "C",
+          "x": 3.0,
+          "y": -4.0,
+          "label": "C(3, −4)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A",
+          "x": 3.0,
+          "y": 2.0,
+          "label": "A(3, 2)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "C",
+          "end": "A",
+          "label": "r = 6",
+          "style": "solid",
+          "colour": "blue"
+        }
+      ],
+      "polygons": [],
+      "circles": [
+        {
+          "center": "C",
+          "radius": 6.0,
+          "through": null,
+          "dashed": false,
+          "colour": "ink"
+        }
+      ],
+      "angles": [],
+      "texts": [],
+      "axes": true,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "C",
+            "x": 3.0,
+            "y": -4.0,
+            "label": "C(3, −4)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A",
+            "x": 3.0,
+            "y": 2.0,
+            "label": "A(3, 2)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 3.0,
+            "y1": -4.0,
+            "x2": 3.0,
+            "y2": 2.0,
+            "label": "r = 6",
+            "style": "solid",
+            "colour": "blue",
+            "length": 6.0,
+            "name": "CA"
+          }
+        ],
+        "polygons": [],
+        "circles": [
+          {
+            "cx": 3.0,
+            "cy": -4.0,
+            "r": 6.0,
+            "dashed": false,
+            "colour": "ink"
+          }
+        ],
+        "angles": [],
+        "texts": [],
+        "axes": true,
+        "x_min": -3.0,
+        "x_max": 9.0,
+        "y_min": -10.0,
+        "y_max": 2.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "Inside, on, or outside the circle?",
+      "caption": "Compare each point's distance from $C$ to $r=6$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "C",
+          "x": 3.0,
+          "y": -4.0,
+          "label": "C(3, −4)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "D",
+          "x": 0.0,
+          "y": -4.0,
+          "label": "D: dist 3, inside",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A",
+          "x": 3.0,
+          "y": 2.0,
+          "label": "A: dist 6, on circle",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "E",
+          "x": 10.0,
+          "y": -4.0,
+          "label": "E: dist 7, outside",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "C",
+          "end": "D",
+          "label": "3",
+          "style": "dashed",
+          "colour": "teal"
+        },
+        {
+          "start": "C",
+          "end": "A",
+          "label": "6",
+          "style": "solid",
+          "colour": "blue"
+        },
+        {
+          "start": "C",
+          "end": "E",
+          "label": "7",
+          "style": "dashed",
+          "colour": "red"
+        }
+      ],
+      "polygons": [],
+      "circles": [
+        {
+          "center": "C",
+          "radius": 6.0,
+          "through": null,
+          "dashed": false,
+          "colour": "ink"
+        }
+      ],
+      "angles": [],
+      "texts": [],
+      "axes": true,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "C",
+            "x": 3.0,
+            "y": -4.0,
+            "label": "C(3, −4)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "D",
+            "x": 0.0,
+            "y": -4.0,
+            "label": "D: dist 3, inside",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A",
+            "x": 3.0,
+            "y": 2.0,
+            "label": "A: dist 6, on circle",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "E",
+            "x": 10.0,
+            "y": -4.0,
+            "label": "E: dist 7, outside",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 3.0,
+            "y1": -4.0,
+            "x2": 0.0,
+            "y2": -4.0,
+            "label": "3",
+            "style": "dashed",
+            "colour": "teal",
+            "length": 3.0,
+            "name": "CD"
+          },
+          {
+            "x1": 3.0,
+            "y1": -4.0,
+            "x2": 3.0,
+            "y2": 2.0,
+            "label": "6",
+            "style": "solid",
+            "colour": "blue",
+            "length": 6.0,
+            "name": "CA"
+          },
+          {
+            "x1": 3.0,
+            "y1": -4.0,
+            "x2": 10.0,
+            "y2": -4.0,
+            "label": "7",
+            "style": "dashed",
+            "colour": "red",
+            "length": 7.0,
+            "name": "CE"
+          }
+        ],
+        "polygons": [],
+        "circles": [
+          {
+            "cx": 3.0,
+            "cy": -4.0,
+            "r": 6.0,
+            "dashed": false,
+            "colour": "ink"
+          }
+        ],
+        "angles": [],
+        "texts": [],
+        "axes": true,
+        "x_min": -3.0,
+        "x_max": 10.0,
+        "y_min": -10.0,
+        "y_max": 2.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "The circle $C$ has equation $x^2+y^2-6x+8y-11=0$. Show that $C$ has centre $(3,-4)$ and find its radius, giving your answer as an integer.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$x^2-6x+y^2+8y-11=0$$",
+        "explanation": "Group the $x$ terms together and the $y$ terms together; both coefficients of $x^2$ and $y^2$ are already 1, so no division is needed."
+      },
+      {
+        "step_number": 2,
+        "work": "$$x^2-6x=(x-3)^2-9$$",
+        "explanation": "Complete the square in $x$: halve the coefficient of $x$ ($-6\\div2=-3$), square it, and subtract that square to keep the expression equivalent."
+      },
+      {
+        "step_number": 3,
+        "work": "$$y^2+8y=(y+4)^2-16$$",
+        "explanation": "Complete the square in $y$ the same way: halve $8$ to get $4$, square it to get $16$, and subtract it."
+      },
+      {
+        "step_number": 4,
+        "work": "$$(x-3)^2-9+(y+4)^2-16-11=0$$",
+        "explanation": "Substitute both completed squares back into the original equation."
+      },
+      {
+        "step_number": 5,
+        "work": "$$(x-3)^2+(y+4)^2=36$$",
+        "explanation": "Collect the constants ($-9-16-11=-36$) and move them to the right-hand side."
+      },
+      {
+        "step_number": 6,
+        "work": "$$\\text{centre } (3,-4), \\quad r=\\sqrt{36}=6$$",
+        "explanation": "Compare with $(x-a)^2+(y-b)^2=r^2$: since the brackets are $(x-3)$ and $(y+4)$, the centre is $(3,-4)$ — the sign flips relative to the bracket."
+      }
+    ],
+    "result": "$$\\text{Centre } (3,-4), \\quad \\text{radius } = 6$$"
+  },
+  "why_the_method_works": "A circle's equation comes directly from the distance formula: every point $(x,y)$ on the circle is exactly $r$ from the centre $(a,b)$, i.e. $\\sqrt{(x-a)^2+(y-b)^2}=r$, which squares to the standard form. Completing the square simply undoes the expansion that turned that distance equation into the messy $x^2+y^2+\\dots$ form, recovering $a$, $b$ and $r$.",
+  "common_mistakes": [
+    "Reading the centre straight off the brackets without flipping the sign — from $(x-3)^2+(y+4)^2=36$ writing centre $(-3,4)$ instead of the correct $(3,-4)$.",
+    "Forgetting to subtract the squared term after completing the square in each variable, e.g. writing $x^2-6x=(x-3)^2$ instead of $(x-3)^2-9$, which gives the wrong constant and wrong radius.",
+    "Leaving the answer as $r^2=36$ and not taking the square root to state the actual radius $r=6$.",
+    "When the equation has a coefficient other than 1 on $x^2$ and $y^2$ (e.g. $2x^2+2y^2-\\dots=0$), forgetting to divide every term by that coefficient before completing the square."
+  ],
+  "exam_tips": [
+    "In a 'show that' question, always display the full completed-square line $(x-a)^2+(y-b)^2=r^2$ before stating the centre and radius — the method is what earns the marks, not just the final answer.",
+    "State centre and radius as two separate clear final statements rather than burying them mid-line, since examiners mark-scheme these as distinct facts.",
+    "For 'circle through three points' problems, don't substitute into $x^2+y^2+2fx+2gy+c=0$ unless asked — finding two perpendicular bisectors of chords is usually faster and safer.",
+    "When checking inside/outside, compare $d^2$ with $r^2$ to avoid unnecessary square roots and rounding error."
+  ],
+  "calculator_guidance": "A GDC such as the Casio fx-CG50 can't complete the square symbolically, but you can verify your centre/radius by substituting the coordinates of the centre and a point believed to be on the circle into the original equation, or by graphing the circle in conics/equation mode and reading off the centre and radius from the displayed graph to sanity-check your algebra.",
+  "memory_trick": "\"Bracket signs lie!\" — in $(x-3)^2$ the centre's $x$-coordinate is $+3$, not $-3$. Say it out loud as you read off each coordinate so you never copy the sign straight from the bracket.",
+  "quick_practice": {
+    "prompt": "Find the centre and radius of the circle $x^2+y^2+4x-10y+4=0$.",
+    "answer": "Completing the square: $(x+2)^2-4+(y-5)^2-25+4=0 \\Rightarrow (x+2)^2+(y-5)^2=25$. Centre $(-2,5)$, radius $5$."
+  },
+  "challenge_question": {
+    "prompt": "The circle $C$ has equation $x^2+y^2-2x+6y-15=0$. (a) Find the centre and radius of $C$. (b) Determine, with full justification, whether the point $P(5,-2)$ lies inside, on, or outside $C$.",
+    "answer": "(a) $(x-1)^2+(y+3)^2=25$, so centre $(1,-3)$ and radius $5$. (b) Distance from centre to $P$: $\\sqrt{(5-1)^2+(-2+3)^2}=\\sqrt{16+1}=\\sqrt{17}\\approx4.12$. Since $\\sqrt{17}<5$, the point $P$ lies inside $C$."
+  },
+  "verified": true,
+  "verification_notes": []
+}

@@ -9,5 +9,8 @@ async def generate_similar_question(question_text: str, curriculum: str, level: 
         f"Curriculum: {curriculum}\nLevel: {level or 'unspecified'}\nTopic: {topic or 'unspecified'}\n"
         f"Original question:\n{question_text}"
     )
-    raw = await provider.complete(system=SIMILAR_QUESTION_SYSTEM_PROMPT, user_prompt=prompt, max_tokens=800, temperature=0.6)
+    # See solver_agent.py: 800 was sized for Gemini's terser output; a
+    # multi-part original question can push Claude Sonnet 5's equally
+    # multi-part reply past that and truncate mid-JSON-string.
+    raw = await provider.complete(system=SIMILAR_QUESTION_SYSTEM_PROMPT, user_prompt=prompt, max_tokens=1600, temperature=0.6)
     return extract_json_object(raw)

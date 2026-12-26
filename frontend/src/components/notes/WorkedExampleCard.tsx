@@ -5,8 +5,8 @@ import StickyNote from "./StickyNote";
 
 export default function WorkedExampleCard({ example }: { example: WorkedExample }) {
   return (
-    <StickyNote color="paper" className="border-2 border-notes-ink/10">
-      <div className="mb-4 flex items-start gap-2">
+    <StickyNote color="paper" breakable={!example.print_keep_together} className="border-2 border-notes-ink/10">
+      <div className="avoid-break keep-with-next mb-4 flex items-start gap-2">
         <PencilDoodle className="mt-1 h-5 w-5 shrink-0 text-notes-orange" />
         <p className="text-base font-medium text-notes-ink">
           <MathRenderer text={example.prompt} />
@@ -15,7 +15,7 @@ export default function WorkedExampleCard({ example }: { example: WorkedExample 
 
       <ol className="flex flex-col gap-3">
         {example.steps.map((step) => (
-          <li key={step.step_number} className="rounded-lg bg-notes-blue/5 p-3">
+          <li key={step.step_number} className="avoid-break rounded-lg bg-notes-blue/5 p-3">
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-notes-blue">
               <span className="flex h-5 w-5 items-center justify-center rounded-full bg-notes-blue text-white">
                 {step.step_number}
@@ -32,7 +32,7 @@ export default function WorkedExampleCard({ example }: { example: WorkedExample 
         ))}
       </ol>
 
-      <div className="highlight-box mt-4 inline-block text-lg font-semibold">
+      <div className="highlight-box avoid-break mt-4 inline-block text-lg font-semibold">
         <MathRenderer text={example.result} />
       </div>
     </StickyNote>

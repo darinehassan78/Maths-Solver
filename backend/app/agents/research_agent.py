@@ -46,7 +46,13 @@ async def research_topic(query: str, curriculum: str | None, topic: str | None) 
             user_prompt=context,
             allowed_domains=APPROVED_DOMAINS,
             max_uses=settings.research_max_sources,
-            max_tokens=3000,
+            # See solver_agent.py: 3000 was sized for Gemini's terser output
+            # and was observed truncating mid-JSON-string on Claude Sonnet
+            # 5's more verbose notes (logged as "Research agent skipped
+            # (JSONDecodeError)" — caught gracefully per this function's own
+            # docstring, but it silently drops citation quality rather than
+            # actually failing loudly).
+            max_tokens=4096,
         )
         data = extract_json_object(raw)
     except Exception as exc:  # noqa: BLE001 - deliberately broad, see docstring

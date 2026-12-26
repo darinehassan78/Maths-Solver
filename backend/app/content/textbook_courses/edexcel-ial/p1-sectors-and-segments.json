@@ -1,0 +1,452 @@
+{
+  "topic_title": "Areas of Sectors and Segments",
+  "topic": "Trigonometry",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Pure Mathematics 1 (WMA11)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "WMA11 papers almost always combine sector/segment area with a 'show that' step before asking for a numeric answer — if you can't instantly split a sector into 'triangle + segment', you lose easy method marks even when your calculator answer is right.",
+  "key_ideas": [
+    "These formulas ONLY work when $\\theta$ is in radians — never plug in degrees.",
+    "A sector is the whole pizza slice: $A=\\tfrac12 r^2\\theta$.",
+    "A segment is what's left after you cut off the triangle with a chord: $A=\\tfrac12 r^2(\\theta-\\sin\\theta)$.",
+    "Segment = Sector − Triangle, where the triangle's area is $\\tfrac12 r^2\\sin\\theta$ (from $\\tfrac12 ab\\sin C$ with $a=b=r$).",
+    "'Show that' questions want this subtraction written out explicitly, not just the final decimal."
+  ],
+  "formulas": [
+    "$l = r\\theta$",
+    "$A_{\\text{sector}} = \\dfrac12 r^2\\theta$",
+    "$A_{\\text{triangle } OAB} = \\dfrac12 r^2\\sin\\theta$",
+    "$A_{\\text{segment}} = \\dfrac12 r^2(\\theta-\\sin\\theta)$",
+    "$\\text{Perimeter of sector} = 2r + r\\theta$"
+  ],
+  "visual_explanation": "Start with the circle diagram: $O$ is the centre, and the true curved arc of the circle (radius $10$) runs between $A$ and $B$ at the top. The two solid radii $OA$ and $OB$ meet at $O$ with the angle $\\theta = 1.2$ rad marked between them, and the dashed chord $AB$ cuts straight across. The shaded triangle $OAB$ is exactly the $\\tfrac12 r^2\\sin\\theta$ piece from the formula. The segment itself isn't shaded directly — it's the thin crescent-shaped gap you can see sitting between the dashed chord $AB$ and the curved arc above it, outside the shaded triangle but still inside the circle. That's the picture behind 'segment = sector − triangle'. The bar chart then turns that picture into numbers: the $60\\text{ cm}^2$ sector bar splits into the $46.6\\text{ cm}^2$ triangle bar and the $13.4\\text{ cm}^2$ segment bar, and the triangle and segment bars really do add back up to the sector bar.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Sector OAB split into triangle + segment",
+      "caption": "Radius $10$, angle $\\theta = 1.2$ rad; the segment is the gap between chord $AB$ and the arc.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "O",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "O",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A",
+          "x": -5.664,
+          "y": 8.241,
+          "label": "A",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 5.664,
+          "y": 8.241,
+          "label": "B",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "O",
+          "end": "A",
+          "label": "r = 10",
+          "style": "solid",
+          "colour": "teal"
+        },
+        {
+          "start": "O",
+          "end": "B",
+          "label": "r = 10",
+          "style": "solid",
+          "colour": "teal"
+        },
+        {
+          "start": "A",
+          "end": "B",
+          "label": "chord AB",
+          "style": "dashed",
+          "colour": "ink"
+        }
+      ],
+      "polygons": [
+        {
+          "points": [
+            "O",
+            "A",
+            "B"
+          ],
+          "colour": "teal"
+        }
+      ],
+      "circles": [
+        {
+          "center": "O",
+          "radius": 10.0,
+          "through": null,
+          "dashed": false,
+          "colour": "ink"
+        }
+      ],
+      "angles": [
+        {
+          "at": "O",
+          "start": "A",
+          "end": "B",
+          "label": "θ = 1.2 rad",
+          "right": false,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "O",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "O",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A",
+            "x": -5.664,
+            "y": 8.241,
+            "label": "A",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 5.664,
+            "y": 8.241,
+            "label": "B",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": -5.664,
+            "y2": 8.241,
+            "label": "r = 10",
+            "style": "solid",
+            "colour": "teal",
+            "length": 9.999748846846105,
+            "name": "OA"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 5.664,
+            "y2": 8.241,
+            "label": "r = 10",
+            "style": "solid",
+            "colour": "teal",
+            "length": 9.999748846846105,
+            "name": "OB"
+          },
+          {
+            "x1": -5.664,
+            "y1": 8.241,
+            "x2": 5.664,
+            "y2": 8.241,
+            "label": "chord AB",
+            "style": "dashed",
+            "colour": "ink",
+            "length": 11.328,
+            "name": "AB"
+          }
+        ],
+        "polygons": [
+          {
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                -5.664,
+                8.241
+              ],
+              [
+                5.664,
+                8.241
+              ]
+            ],
+            "colour": "teal"
+          }
+        ],
+        "circles": [
+          {
+            "cx": 0.0,
+            "cy": 0.0,
+            "r": 10.0,
+            "dashed": false,
+            "colour": "ink"
+          }
+        ],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": -5.664,
+            "ay": 8.241,
+            "bx": 5.664,
+            "by": 8.241,
+            "label": "θ = 1.2 rad",
+            "right": false,
+            "colour": "magenta",
+            "size": 69.00111080808422,
+            "name": "AOB"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": -10.0,
+        "x_max": 10.0,
+        "y_min": -10.0,
+        "y_max": 10.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "bar_chart",
+      "title": "Sector area splits into triangle + segment",
+      "caption": "$60 = 46.6 + 13.4$ (to 3 s.f.) — sector area equals triangle area plus segment area.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "Area (cm²)",
+      "categories": [
+        {
+          "label": "Sector",
+          "value": 60.0
+        },
+        {
+          "label": "Triangle",
+          "value": 46.6
+        },
+        {
+          "label": "Segment",
+          "value": 13.4
+        }
+      ],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [
+        "Segment"
+      ],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "Region",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [
+        {
+          "label": "Sector",
+          "value": 60.0
+        },
+        {
+          "label": "Triangle",
+          "value": 46.6
+        },
+        {
+          "label": "Segment",
+          "value": 13.4
+        }
+      ],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "The sector $OAB$ of a circle, centre $O$, has radius $10$ cm and angle $AOB = 1.2$ radians. (a) Find the area of sector $OAB$. (b) Show that the area of the segment cut off by the chord $AB$ is $50(1.2-\\sin 1.2)\\ \\text{cm}^2$. (c) Hence find this segment area, giving your answer to 3 significant figures.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$A_{\\text{sector}} = \\tfrac12 r^2\\theta = \\tfrac12 \\times 10^2 \\times 1.2 = 60\\ \\text{cm}^2$$",
+        "explanation": "Direct substitution into $A=\\tfrac12 r^2\\theta$ with $\\theta$ already in radians — this answers part (a)."
+      },
+      {
+        "step_number": 2,
+        "work": "$$A_{\\triangle OAB} = \\tfrac12 r^2\\sin\\theta = \\tfrac12 \\times 10^2 \\times \\sin 1.2 = 50\\sin 1.2$$",
+        "explanation": "Triangle $OAB$ has two sides $r=10$ with included angle $1.2$ rad, so its area uses $\\tfrac12 ab\\sin C$."
+      },
+      {
+        "step_number": 3,
+        "work": "$$A_{\\text{segment}} = A_{\\text{sector}} - A_{\\triangle OAB} = 60 - 50\\sin 1.2 = 50(1.2) - 50\\sin 1.2 = 50(1.2-\\sin 1.2)$$",
+        "explanation": "The segment is the sector with the triangle sliced off, so subtract; factoring out $50$ gives exactly the required 'show that' expression."
+      },
+      {
+        "step_number": 4,
+        "work": "$$\\sin 1.2 = 0.93204\\ldots \\Rightarrow A_{\\text{segment}} = 50(1.2 - 0.93204) = 50(0.26796) = 13.398\\ldots$$",
+        "explanation": "Evaluate with the calculator in RADIAN mode (never degree mode) and keep full accuracy until rounding."
+      },
+      {
+        "step_number": 5,
+        "work": "$$A_{\\text{segment}} \\approx 13.4\\ \\text{cm}^2\\ (3\\text{ s.f.})$$",
+        "explanation": "Round only at the final step, as instructed by the question."
+      }
+    ],
+    "result": "Sector area $=60\\ \\text{cm}^2$; segment area $=50(1.2-\\sin 1.2) \\approx 13.4\\ \\text{cm}^2$."
+  },
+  "why_the_method_works": "A sector is bounded by two radii and an arc; a chord joining the arc's endpoints slices that sector into a triangle (area $\\tfrac12 r^2\\sin\\theta$ from the SAS triangle-area rule) and a curved leftover piece, the segment. Since the triangle and segment together make the whole sector, subtracting gives the segment formula directly — no new theory, just sector minus triangle.",
+  "common_mistakes": [
+    "Leaving the calculator in degree mode when evaluating $\\sin\\theta$ in the segment formula — $\\theta$ itself must be radians AND the sine must be taken in radian mode.",
+    "Forgetting the leading $\\tfrac12$ and writing $A=r^2\\theta$ or $A=r^2(\\theta-\\sin\\theta)$.",
+    "Computing the segment as $\\tfrac12 r^2\\theta - \\sin\\theta$ (not multiplying $\\sin\\theta$ by $\\tfrac12 r^2$ too) instead of $\\tfrac12 r^2(\\theta-\\sin\\theta)$.",
+    "Rounding $\\sin\\theta$ or $\\theta$ too early in a 'show that' part, so the algebra no longer matches the given expression exactly."
+  ],
+  "exam_tips": [
+    "If the question gives an angle in degrees, convert to radians first — write the conversion explicitly, don't just type degrees into $r\\theta$.",
+    "For 'show that' parts, keep everything symbolic (don't evaluate $\\sin\\theta$) until you reach the exact printed form, then evaluate separately for the numeric part.",
+    "Sketch the sector with $O$, $A$, $B$ and shade the segment — this stops you confusing sector area with segment area under time pressure.",
+    "State 'calculator in radians' to yourself before pressing sin — this single check prevents the most common lost mark in this topic."
+  ],
+  "calculator_guidance": "Set the GDC to RADIAN mode (e.g. on a Casio fx-CG50: MENU → SETUP → Angle Unit → Rad) before evaluating any $\\sin\\theta$ term in these formulas. Store $\\theta$ in a variable and compute $\\tfrac12 r^2\\theta$ and $\\tfrac12 r^2(\\theta-\\sin\\theta)$ as separate calculator lines to double-check the 'show that' algebra numerically before rounding.",
+  "memory_trick": "Picture a pizza slice (sector) with a triangular bite cut straight across by a chord — what's left is the curved crust (segment). So: Segment = Sector − Triangle, always $\\tfrac12 r^2$ times ($\\theta$ minus $\\sin\\theta$) — 'theta loses its sine'.",
+  "quick_practice": {
+    "prompt": "A sector has radius $7$ cm and angle $0.8$ radians at the centre. Find the area of the segment cut off by the chord, giving your answer to 3 significant figures.",
+    "answer": "$A_{\\text{segment}} = \\tfrac12(7)^2(0.8-\\sin 0.8) = 24.5(0.8-0.717356) = 24.5(0.082644) \\approx 2.02\\ \\text{cm}^2$."
+  },
+  "challenge_question": {
+    "prompt": "A sector of a circle with radius $8$ cm has area $40\\ \\text{cm}^2$. (a) Find the angle $\\theta$ at the centre, in radians. (b) Hence find the area of the segment cut off by the corresponding chord, to 3 significant figures.",
+    "answer": "(a) $40=\\tfrac12(8)^2\\theta=32\\theta \\Rightarrow \\theta=1.25$ rad. (b) $A_{\\text{segment}}=\\tfrac12(8)^2(1.25-\\sin1.25)=32(1.25-0.948985)=32(0.301015)\\approx 9.63\\ \\text{cm}^2$."
+  },
+  "verified": true,
+  "verification_notes": []
+}

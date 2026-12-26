@@ -3,7 +3,7 @@ from google.genai import types
 from tenacity import retry, stop_after_attempt, wait_exponential
 
 from app.knowledge.sources import is_approved_source
-from app.providers.base import ImagePayload, LLMProvider
+from app.providers.base import ImagePayload, LLMProvider, call_provider
 
 
 class GeminiProvider(LLMProvider):
@@ -17,8 +17,34 @@ class GeminiProvider(LLMProvider):
         self._client = genai.Client(api_key=api_key)
         self._model = model
 
-    @retry(stop=stop_after_attempt(3), wait=wait_exponential(multiplier=1, min=1, max=8))
-    async def complete(
+    # Each public method below is a thin wrapper: the real work happens in
+    # the matching `_retrying` method (still decorated with @retry as
+    # before), routed through call_provider so a quota/rate-limit 429 that
+    # survives every retry attempt turns into a clean, student-facing
+    # ValueError instead of tenacity's raw RetryError reaching the route as
+    # an unhandled 500. See app/providers/base.py.
+
+    async def complete(self, system: str, user_prompt: str, *, max_tokens: int = 4096, temperature: float = 0.2) -> str:
+        return await call_provider(self._complete_retrying(system, user_prompt, max_tokens=max_tokens, temperature=temperature))
+
+    async def complete_vision(
+        self, system: str, user_prompt: str, images: list[ImagePayload], *, max_tokens: int = 4096, temperature: float = 0.2
+    ) -> str:
+        return await call_provider(
+            self._complete_vision_retrying(system, user_prompt, images, max_tokens=max_tokens, temperature=temperature)
+        )
+
+    async def complete_with_web_search(
+        self, system: str, user_prompt: str, *, allowed_domains: list[str], max_uses: int = 4, max_tokens: int = 4096
+    ) -> tuple[str, list[dict]]:
+        return await call_provider(
+            self._complete_with_web_search_retrying(
+                system, user_prompt, allowed_domains=allowed_domains, max_uses=max_uses, max_tokens=max_tokens
+            )
+        )
+
+    @retry(stop=stop_after_attempt(5), wait=wait_exponential(multiplier=1, min=1, max=20))
+    async def _complete_retrying(
         self,
         system: str,
         user_prompt: str,
@@ -47,8 +73,8 @@ class GeminiProvider(LLMProvider):
         )
         return response.text or ""
 
-    @retry(stop=stop_after_attempt(3), wait=wait_exponential(multiplier=1, min=1, max=8))
-    async def complete_vision(
+    @retry(stop=stop_after_attempt(5), wait=wait_exponential(multiplier=1, min=1, max=20))
+    async def _complete_vision_retrying(
         self,
         system: str,
         user_prompt: str,
@@ -75,8 +101,8 @@ class GeminiProvider(LLMProvider):
         )
         return response.text or ""
 
-    @retry(stop=stop_after_attempt(3), wait=wait_exponential(multiplier=1, min=1, max=8))
-    async def complete_with_web_search(
+    @retry(stop=stop_after_attempt(5), wait=wait_exponential(multiplier=1, min=1, max=20))
+    async def _complete_with_web_search_retrying(
         self,
         system: str,
         user_prompt: str,

@@ -1,0 +1,549 @@
+{
+  "topic_title": "Velocity as a Vector: $\\mathbf r = \\mathbf r_0 + \\mathbf v t$",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 1 (WME01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Every M1 paper has at least one question where ships, aircraft or walkers are given as $\\mathbf i$, $\\mathbf j$ velocities and you must decide if/when they collide, pass closest, or lie due north of each other — it's the vector version of suvat, and the exact same idea (position builds up linearly from a constant velocity) underpins GPS tracking and air-traffic collision software.",
+  "key_ideas": [
+    "Velocity has a size (speed) AND a direction — never just write it as a single number once it's a vector.",
+    "Position at time $t$ is just start position plus velocity times time: $\\mathbf r = \\mathbf r_0 + \\mathbf v t$.",
+    "Two particles meet only when BOTH their $\\mathbf i$-components and $\\mathbf j$-components agree at the same $t$.",
+    "\"Due north/south of\" means the $\\mathbf i$-components are equal; \"due east/west of\" means the $\\mathbf j$-components are equal.",
+    "Distance apart at time $t$ is the magnitude of the vector $\\mathbf r_P(t)-\\mathbf r_Q(t)$, not the difference of two speeds."
+  ],
+  "formulas": [
+    "$$\\mathbf r = \\mathbf r_0 + \\mathbf v t$$",
+    "$$\\text{speed} = |\\mathbf v| = \\sqrt{a^2+b^2} \\text{ for } \\mathbf v = a\\mathbf i + b\\mathbf j$$",
+    "$$\\tan\\theta = \\dfrac{\\text{east component}}{\\text{north component}} \\text{ (bearing, clockwise from } \\mathbf j\\text{)}$$",
+    "$$\\mathbf r_P(t) = \\mathbf r_Q(t) \\iff \\text{collision at time } t$$",
+    "$$\\text{distance apart at } t = |\\mathbf r_P(t) - \\mathbf r_Q(t)|$$",
+    "$$P \\text{ due north of } Q \\iff x_P(t) = x_Q(t)$$"
+  ],
+  "visual_explanation": "In the first picture, P travels in a straight blue line from $P_0(0,15)$ and Q travels in a straight pink line from $Q_0(10,0)$ — these are different vectors ($5(3\\mathbf i-\\mathbf j)$ for P, $5(\\mathbf i+2\\mathbf j)$ for Q, different lengths and directions), but after 5 hours they land on the exact same point $(15,10)$: that shared endpoint is the collision. In the second picture, build the velocity like a right-angled triangle: walk 3 units east then 4 units south (the dashed legs), and the solid blue arrow straight from $O$ to that landing point is the actual velocity vector $\\mathbf v$ — its length is the speed (5) and $\\theta$, measured clockwise from the dashed north line at $O$, is the bearing.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Ships P and Q collide at $t=5$",
+      "caption": "Two different straight-line paths, one shared landing point.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "O",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "O (harbour)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "P0",
+          "x": 0.0,
+          "y": 15.0,
+          "label": "P₀ (t=0)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Q0",
+          "x": 10.0,
+          "y": 0.0,
+          "label": "Q₀ (t=0)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "C",
+          "x": 15.0,
+          "y": 10.0,
+          "label": "Collision (15, 10)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "P0",
+          "end": "C",
+          "label": "5(3i − j)",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "Q0",
+          "end": "C",
+          "label": "5(i + 2j)",
+          "style": "arrow",
+          "colour": "pink"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": true,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "O",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "O (harbour)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "P0",
+            "x": 0.0,
+            "y": 15.0,
+            "label": "P₀ (t=0)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Q0",
+            "x": 10.0,
+            "y": 0.0,
+            "label": "Q₀ (t=0)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "C",
+            "x": 15.0,
+            "y": 10.0,
+            "label": "Collision (15, 10)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 15.0,
+            "x2": 15.0,
+            "y2": 10.0,
+            "label": "5(3i − j)",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 15.811388300841896,
+            "name": "P0C"
+          },
+          {
+            "x1": 10.0,
+            "y1": 0.0,
+            "x2": 15.0,
+            "y2": 10.0,
+            "label": "5(i + 2j)",
+            "style": "arrow",
+            "colour": "pink",
+            "length": 11.180339887498949,
+            "name": "Q0C"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [],
+        "texts": [],
+        "axes": true,
+        "x_min": 0.0,
+        "x_max": 15.0,
+        "y_min": 0.0,
+        "y_max": 15.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "Velocity as a right-angled triangle",
+      "caption": "3 east then 4 south gives a velocity of speed 5 on bearing θ.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "O",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "O",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A",
+          "x": 3.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 3.0,
+          "y": -4.0,
+          "label": "landing point",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "N",
+          "x": 0.0,
+          "y": 4.0,
+          "label": "north",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "O",
+          "end": "A",
+          "label": "3 east",
+          "style": "dashed",
+          "colour": "slate"
+        },
+        {
+          "start": "A",
+          "end": "B",
+          "label": "4 south",
+          "style": "dashed",
+          "colour": "slate"
+        },
+        {
+          "start": "O",
+          "end": "B",
+          "label": "v, speed 5",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "O",
+          "end": "N",
+          "label": "",
+          "style": "dashed",
+          "colour": "ink"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [
+        {
+          "at": "O",
+          "start": "N",
+          "end": "B",
+          "label": "θ",
+          "right": false,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": true,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "O",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "O",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A",
+            "x": 3.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 3.0,
+            "y": -4.0,
+            "label": "landing point",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "N",
+            "x": 0.0,
+            "y": 4.0,
+            "label": "north",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 3.0,
+            "y2": 0.0,
+            "label": "3 east",
+            "style": "dashed",
+            "colour": "slate",
+            "length": 3.0,
+            "name": "OA"
+          },
+          {
+            "x1": 3.0,
+            "y1": 0.0,
+            "x2": 3.0,
+            "y2": -4.0,
+            "label": "4 south",
+            "style": "dashed",
+            "colour": "slate",
+            "length": 4.0,
+            "name": "AB"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 3.0,
+            "y2": -4.0,
+            "label": "v, speed 5",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 5.0,
+            "name": "OB"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 4.0,
+            "label": "",
+            "style": "dashed",
+            "colour": "ink",
+            "length": 4.0,
+            "name": "ON"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 0.0,
+            "ay": 4.0,
+            "bx": 3.0,
+            "by": -4.0,
+            "label": "θ",
+            "right": false,
+            "colour": "magenta",
+            "size": 143.13010235415598,
+            "name": "NOB"
+          }
+        ],
+        "texts": [],
+        "axes": true,
+        "x_min": 0.0,
+        "x_max": 3.0,
+        "y_min": -4.0,
+        "y_max": 4.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "Two ships, P and Q, are modelled as particles. At 12:00 ($t=0$ hours), P has position vector $(15\\mathbf j)$ km from a harbour $O$ and moves with constant velocity $(3\\mathbf i - \\mathbf j)$ km h$^{-1}$. At the same instant, Q has position vector $(10\\mathbf i)$ km and moves with constant velocity $(\\mathbf i + 2\\mathbf j)$ km h$^{-1}$. Show that the ships collide, and find the time and position of the collision.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$\\mathbf r_P(t) = 15\\mathbf j + t(3\\mathbf i - \\mathbf j) = 3t\\,\\mathbf i + (15-t)\\mathbf j$$",
+        "explanation": "Apply $\\mathbf r=\\mathbf r_0+\\mathbf v t$ to ship P (modelled as a particle moving with constant velocity)."
+      },
+      {
+        "step_number": 2,
+        "work": "$$\\mathbf r_Q(t) = 10\\mathbf i + t(\\mathbf i+2\\mathbf j) = (10+t)\\mathbf i + 2t\\,\\mathbf j$$",
+        "explanation": "Apply the same formula to ship Q."
+      },
+      {
+        "step_number": 3,
+        "work": "$$3t = 10+t$$",
+        "explanation": "If the ships collide, their $\\mathbf i$ (east–west) components must be equal at that instant."
+      },
+      {
+        "step_number": 4,
+        "work": "$$2t = 10 \\implies t = 5$$",
+        "explanation": "Solve the $\\mathbf i$-component equation for $t$."
+      },
+      {
+        "step_number": 5,
+        "work": "$$15 - t = 2t \\;\\Rightarrow\\; 15-5 = 10 = 2(5)$$",
+        "explanation": "Check the $\\mathbf j$ (north–south) components also agree at $t=5$ — they do, confirming a genuine collision rather than the paths merely crossing at different times."
+      },
+      {
+        "step_number": 6,
+        "work": "$$\\mathbf r(5) = 3(5)\\mathbf i + (15-5)\\mathbf j = 15\\mathbf i + 10\\mathbf j$$",
+        "explanation": "Substitute $t=5$ into either position vector to find where the collision happens."
+      }
+    ],
+    "result": "The ships collide after $t = 5$ hours, at the point with position vector $(15\\mathbf i + 10\\mathbf j)$ km from $O$."
+  },
+  "why_the_method_works": "Because each ship moves with constant velocity, its east–west and north–south coordinates each change linearly with $t$ independently. Two moving points are in the same place only at an instant where BOTH coordinates agree simultaneously, so you solve one component for a candidate $t$ and must verify the other component with that same $t$.",
+  "common_mistakes": [
+    "Finding $t$ from the $\\mathbf i$-components only and declaring a collision without checking the $\\mathbf j$-components give the SAME $t$ — if they don't match, the paths cross at different times, so there is no collision.",
+    "Collapsing the velocity vector into a single number (e.g. writing \"speed 5\" too early) and losing the direction needed to build $\\mathbf r_0+\\mathbf v t$ correctly.",
+    "Dropping a zero component, e.g. writing $\\mathbf r_0 = 15\\mathbf j$ as just \"15\" and then substituting it into the wrong ($\\mathbf i$) slot.",
+    "Rounding $t$ too early (e.g. to 2 sf) and carrying that rounded value into the final position, giving an inaccurate answer."
+  ],
+  "exam_tips": [
+    "For \"show that they collide\" questions, always substitute your $t$ back into BOTH component equations — the mark scheme specifically rewards this check.",
+    "Keep $t$ as a fraction or exact decimal until the final answer line, then round to 3 sf as the Edexcel mark scheme expects.",
+    "State clearly which direction $\\mathbf i$ and $\\mathbf j$ represent (e.g. east and north) and name the modelling assumption (particle, constant velocity) — this often carries its own mark.",
+    "For \"due north/south of\" questions, only one pair of components needs to be set equal — don't waste time solving both."
+  ],
+  "calculator_guidance": "On a Casio fx-CG50, solve the component equation (e.g. $3t=10+t$) directly in EQUA/linear-solve mode, or use the simultaneous equation solver if both components give equations in $t$; use list/vector mode to evaluate $\\sqrt{a^2+b^2}$ quickly when checking speeds.",
+  "memory_trick": "\"r-nought plus v-t\": where you END UP = where you STARTED + (how fast and which way) × (how long you travelled) — exactly like $v=u+at$, just one level up.",
+  "quick_practice": {
+    "prompt": "A particle A has position vector $(2\\mathbf i + 5\\mathbf j)$ m at $t=0$ and moves with constant velocity $(4\\mathbf i - 3\\mathbf j)$ m s$^{-1}$. Find its position vector after $3$ s, and its speed.",
+    "answer": "$$\\mathbf r(3) = (2+12)\\mathbf i + (5-9)\\mathbf j = 14\\mathbf i - 4\\mathbf j \\text{ (m)}$$ $$\\text{speed} = |\\mathbf v| = \\sqrt{4^2+3^2} = 5 \\text{ m s}^{-1}$$"
+  },
+  "challenge_question": {
+    "prompt": "Particles P and Q move with constant velocity (positions in km, $t$ in hours): $$\\mathbf r_P(t) = (1+2t)\\mathbf i + 3t\\,\\mathbf j, \\qquad \\mathbf r_Q(t) = (7-t)\\mathbf i + (2+t)\\mathbf j.$$ Show that P and Q never collide, and find the minimum distance between them.",
+    "answer": "Relative position: $$\\mathbf r_P-\\mathbf r_Q = (3t-6)\\mathbf i + (2t-2)\\mathbf j$$ Setting each component to zero gives $t=2$ (from $\\mathbf i$) and $t=1$ (from $\\mathbf j$) — different values, so the components are never simultaneously zero and the particles never collide. Distance squared: $$d^2(t) = (3t-6)^2+(2t-2)^2 = 13t^2-44t+40$$ This is minimised at $t = \\dfrac{44}{26} = \\dfrac{22}{13} \\approx 1.69$ hours, giving $$d^2_{min} = 40 - \\frac{44^2}{4(13)} \\approx 2.77 \\implies d_{min} \\approx 1.66 \\text{ km}$$"
+  },
+  "verified": true,
+  "verification_notes": [
+    "The formula tanθ = (east component)/(north component) for bearing is only directly valid when the velocity vector lies in the 'north-east' quadrant (both components positive); if the north-component is negative (vector pointing south) or the east-component is negative (vector pointing west), naively plugging signed components into arctan does not give the correct bearing without an additional quadrant check/sketch. The notes state this as a general formula without flagging that caveat, which could mislead a student applying it mechanically (e.g. it would not directly reproduce the correct bearing for v = 3i − 4j shown in their own diagram without first sketching the quadrant)."
+  ]
+}

@@ -22,3 +22,9 @@ __pycache__/
 tests/
 requirements-dev.txt
 AIMathsTutor.spec
+# Past-paper / chapter-review pictures are served by the frontend instead
+# (frontend/public/pp-img, PAST_PAPER_IMAGE_BASE=/pp-img); only their JSON is
+# needed here, and the PNGs are too big for a Vercel function.
+private_content/**/*.png
+private_content/chapter_reviews/hand_answers/
+*.log

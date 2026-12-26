@@ -1,0 +1,738 @@
+{
+  "topic_title": "Centres of Mass of Laminas and Frameworks",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 2 (WME02)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "challenging",
+  "why_it_matters": "Every M2 paper has a centre-of-mass question — usually a composite lamina (a plate with a hole or a bolted-on piece) or a wire framework, often finished off with a 'hangs freely, find the angle' part. It's also genuinely structural engineering: knowing where G sits tells you whether a bracket, sign or cut metal plate will tip over or hang straight.",
+  "key_ideas": [
+    "Every sub-shape behaves like a single particle sitting at its own centroid, weighted by its area (or length, for a rod).",
+    "A hole or removed piece is just a NEGATIVE-mass particle — same formulas, subtract instead of add.",
+    "Standard shapes (rectangle, triangle, semicircle) have known centroids — learn them, don't re-derive every time.",
+    "Freely suspended, a lamina hangs with G directly below the pivot — this fixes the tilt angle via $\\tan\\theta=\\bar y/\\bar x$.",
+    "Fix your axes and origin FIRST, and measure every piece's centroid from that same point."
+  ],
+  "formulas": [
+    "$$\\sum m_ix_i=\\bar x\\sum m_i \\qquad \\sum m_iy_i=\\bar y\\sum m_i$$",
+    "$$\\sum m_i\\mathbf r_i=\\bar{\\mathbf r}\\sum m_i$$",
+    "$$\\text{Triangle centroid}=\\left(\\frac{x_1+x_2+x_3}{3},\\ \\frac{y_1+y_2+y_3}{3}\\right)$$",
+    "$$\\text{Rectangle/parallelogram: centre of mass at the intersection of the diagonals}$$",
+    "$$\\text{Semicircular lamina, radius } r:\\ \\frac{4r}{3\\pi}\\text{ from the centre of the straight edge}$$",
+    "$$\\text{Semicircular arc (wire), radius } r:\\ \\frac{2r}{\\pi}\\text{ from the centre } O$$",
+    "$$\\text{Rod/wire piece: mass}\\propto\\text{length, acting at its midpoint}$$",
+    "$$\\text{Hole: include its area/length as a NEGATIVE term in every sum}$$",
+    "$$\\tan\\theta=\\frac{\\bar y}{\\bar x}\\quad(\\bar x,\\bar y\\text{ from the pivot};\\ \\theta=\\text{angle the horizontal edge makes with the vertical}$$"
+  ],
+  "visual_explanation": "First picture: the blue rectangle $OABC$ is the whole lamina, with the red triangle $DBE$ cut out of its top-right corner. $G_1=(4,3)$ is the centroid of the rectangle on its own, and $G_2=(6.5,5)$ is the centroid of the removed triangle — notice $G_2$ sits inside the red region, your visual reminder that its mass is subtracted, not added. The true centroid $G=(3.64,2.71)$ sits down and to the left of $G_1$, because mass was taken away from the top-right corner — a quick sanity check that your signs are right. Second picture: the same lamina is now hanging freely from $O$. The dashed line $OG$ points straight down — that's the one thing equilibrium guarantees, since $G$ must hang directly below the pivot. The solid line $OA$ is the same physical edge as before, but it has swung round with the lamina, so it now makes the marked angle $\\theta\\approx36.7°$ with that vertical dashed line at $O$. There's no right angle anywhere in this second picture — $\\theta$ isn't read off as a pair of legs here, it comes from the algebra, $\\tan\\theta=\\bar y/\\bar x$, calculated back in the first picture's coordinates and then drawn as the actual tilt of $OA$ away from vertical.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Composite lamina: rectangle minus notch",
+      "caption": "$G_1=(4,3)$ is the rectangle's own centroid, $G_2=(6.5,5)$ is the notch's centroid, and $G=(3.64,2.71)$ is the true centroid of the net shape.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "O",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "O",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A",
+          "x": 8.0,
+          "y": 0.0,
+          "label": "A",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 8.0,
+          "y": 6.0,
+          "label": "B",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "C",
+          "x": 0.0,
+          "y": 6.0,
+          "label": "C",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "D",
+          "x": 4.0,
+          "y": 6.0,
+          "label": "D",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "E",
+          "x": 7.5,
+          "y": 3.0,
+          "label": "E",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "G1",
+          "x": 4.0,
+          "y": 3.0,
+          "label": "G₁ (4, 3)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "G2",
+          "x": 6.5,
+          "y": 5.0,
+          "label": "G₂ (6.5, 5)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "G",
+          "x": 3.64,
+          "y": 2.71,
+          "label": "G (3.64, 2.71)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "O",
+          "end": "A",
+          "label": "",
+          "style": "solid",
+          "colour": "blue"
+        },
+        {
+          "start": "A",
+          "end": "B",
+          "label": "",
+          "style": "solid",
+          "colour": "blue"
+        },
+        {
+          "start": "B",
+          "end": "C",
+          "label": "",
+          "style": "solid",
+          "colour": "blue"
+        },
+        {
+          "start": "C",
+          "end": "O",
+          "label": "",
+          "style": "solid",
+          "colour": "blue"
+        },
+        {
+          "start": "D",
+          "end": "B",
+          "label": "",
+          "style": "solid",
+          "colour": "red"
+        },
+        {
+          "start": "B",
+          "end": "E",
+          "label": "",
+          "style": "solid",
+          "colour": "red"
+        },
+        {
+          "start": "E",
+          "end": "D",
+          "label": "",
+          "style": "solid",
+          "colour": "red"
+        }
+      ],
+      "polygons": [
+        {
+          "points": [
+            "O",
+            "A",
+            "B",
+            "C"
+          ],
+          "colour": "blue"
+        },
+        {
+          "points": [
+            "D",
+            "B",
+            "E"
+          ],
+          "colour": "pink"
+        }
+      ],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": true,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "O",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "O",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A",
+            "x": 8.0,
+            "y": 0.0,
+            "label": "A",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 8.0,
+            "y": 6.0,
+            "label": "B",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "C",
+            "x": 0.0,
+            "y": 6.0,
+            "label": "C",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "D",
+            "x": 4.0,
+            "y": 6.0,
+            "label": "D",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "E",
+            "x": 7.5,
+            "y": 3.0,
+            "label": "E",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "G1",
+            "x": 4.0,
+            "y": 3.0,
+            "label": "G₁ (4, 3)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "G2",
+            "x": 6.5,
+            "y": 5.0,
+            "label": "G₂ (6.5, 5)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "G",
+            "x": 3.64,
+            "y": 2.71,
+            "label": "G (3.64, 2.71)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 8.0,
+            "y2": 0.0,
+            "label": "",
+            "style": "solid",
+            "colour": "blue",
+            "length": 8.0,
+            "name": "OA"
+          },
+          {
+            "x1": 8.0,
+            "y1": 0.0,
+            "x2": 8.0,
+            "y2": 6.0,
+            "label": "",
+            "style": "solid",
+            "colour": "blue",
+            "length": 6.0,
+            "name": "AB"
+          },
+          {
+            "x1": 8.0,
+            "y1": 6.0,
+            "x2": 0.0,
+            "y2": 6.0,
+            "label": "",
+            "style": "solid",
+            "colour": "blue",
+            "length": 8.0,
+            "name": "BC"
+          },
+          {
+            "x1": 0.0,
+            "y1": 6.0,
+            "x2": 0.0,
+            "y2": 0.0,
+            "label": "",
+            "style": "solid",
+            "colour": "blue",
+            "length": 6.0,
+            "name": "CO"
+          },
+          {
+            "x1": 4.0,
+            "y1": 6.0,
+            "x2": 8.0,
+            "y2": 6.0,
+            "label": "",
+            "style": "solid",
+            "colour": "red",
+            "length": 4.0,
+            "name": "DB"
+          },
+          {
+            "x1": 8.0,
+            "y1": 6.0,
+            "x2": 7.5,
+            "y2": 3.0,
+            "label": "",
+            "style": "solid",
+            "colour": "red",
+            "length": 3.0413812651491097,
+            "name": "BE"
+          },
+          {
+            "x1": 7.5,
+            "y1": 3.0,
+            "x2": 4.0,
+            "y2": 6.0,
+            "label": "",
+            "style": "solid",
+            "colour": "red",
+            "length": 4.6097722286464435,
+            "name": "ED"
+          }
+        ],
+        "polygons": [
+          {
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                8.0,
+                0.0
+              ],
+              [
+                8.0,
+                6.0
+              ],
+              [
+                0.0,
+                6.0
+              ]
+            ],
+            "colour": "blue"
+          },
+          {
+            "points": [
+              [
+                4.0,
+                6.0
+              ],
+              [
+                8.0,
+                6.0
+              ],
+              [
+                7.5,
+                3.0
+              ]
+            ],
+            "colour": "pink"
+          }
+        ],
+        "circles": [],
+        "angles": [],
+        "texts": [],
+        "axes": true,
+        "x_min": 0.0,
+        "x_max": 8.0,
+        "y_min": 0.0,
+        "y_max": 6.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "Freely suspended from O",
+      "caption": "$OG$ hangs vertically (equilibrium); the edge $OA$ has swung round to make angle $\\theta\\approx36.7°$ with that vertical.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "O",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "O (pivot)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "G",
+          "x": 0.0,
+          "y": -4.54,
+          "label": "G",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A",
+          "x": 4.78,
+          "y": -6.42,
+          "label": "A",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "O",
+          "end": "G",
+          "label": "vertical",
+          "style": "dashed",
+          "colour": "slate"
+        },
+        {
+          "start": "O",
+          "end": "A",
+          "label": "OA",
+          "style": "solid",
+          "colour": "blue"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [
+        {
+          "at": "O",
+          "start": "G",
+          "end": "A",
+          "label": "θ ≈ 36.7°",
+          "right": false,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "O",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "O (pivot)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "G",
+            "x": 0.0,
+            "y": -4.54,
+            "label": "G",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A",
+            "x": 4.78,
+            "y": -6.42,
+            "label": "A",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": -4.54,
+            "label": "vertical",
+            "style": "dashed",
+            "colour": "slate",
+            "length": 4.54,
+            "name": "OG"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 4.78,
+            "y2": -6.42,
+            "label": "OA",
+            "style": "solid",
+            "colour": "blue",
+            "length": 8.004048975362407,
+            "name": "OA"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 0.0,
+            "ay": -4.54,
+            "bx": 4.78,
+            "by": -6.42,
+            "label": "θ ≈ 36.7°",
+            "right": false,
+            "colour": "magenta",
+            "size": 36.66946345267275,
+            "name": "GOA"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": 0.0,
+        "x_max": 4.78,
+        "y_min": -6.42,
+        "y_max": 0.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "A uniform lamina $OABC$ is a rectangle with $O=(0,0)$, $A=(8,0)$, $B=(8,6)$, $C=(0,6)$ (lengths in cm), with a triangular notch $DBE$ removed, where $D=(4,6)$, $E=(7.5,3)$ (and $B$ is shared). Find the centre of mass $G$ of the resulting lamina, and the angle that $OA$ makes with the vertical if the lamina is freely suspended from $O$.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$\\text{Axes: origin } O,\\ Ox \\text{ along } OA,\\ Oy \\text{ along } OC$$",
+        "explanation": "Fix the origin and directions before any calculation. Model the lamina as uniform (mass ∝ area), so each piece's centre of mass is at its own centroid."
+      },
+      {
+        "step_number": 2,
+        "work": "$$\\text{Rectangle } OABC:\\ \\text{Area}_1=8\\times6=48,\\quad G_1=(4,3)$$",
+        "explanation": "A rectangle's centre of mass is at the intersection of its diagonals — the midpoint of $OB$."
+      },
+      {
+        "step_number": 3,
+        "work": "$$\\text{Area}_2=\\tfrac12\\left|4(6-3)+8(3-6)+7.5(6-6)\\right|=6$$\n$$G_2=\\left(\\tfrac{4+8+7.5}{3},\\ \\tfrac{6+6+3}{3}\\right)=(6.5,5)$$",
+        "explanation": "The removed triangle $DBE$ has its area found by the shoelace rule and its centroid at the mean of its three vertices."
+      },
+      {
+        "step_number": 4,
+        "work": "$$\\text{Net area}=48-6=42$$",
+        "explanation": "The notch is cut away, so it is a NEGATIVE mass; the total (net) mass is the rectangle's area minus the notch's area."
+      },
+      {
+        "step_number": 5,
+        "work": "$$\\sum m_ix_i=48(4)-6(6.5)=192-39=153$$\n$$\\sum m_iy_i=48(3)-6(5)=144-30=114$$",
+        "explanation": "Apply $\\sum m_ix_i=\\bar x\\sum m_i$ piece by piece, subtracting the notch's contribution."
+      },
+      {
+        "step_number": 6,
+        "work": "$$\\bar x=\\frac{153}{42}=3.64\\ (3\\text{ s.f.})$$\n$$\\bar y=\\frac{114}{42}=2.71\\ (3\\text{ s.f.})$$",
+        "explanation": "Divide each moment sum by the NET mass (42), not by either individual piece's area."
+      },
+      {
+        "step_number": 7,
+        "work": "$$\\tan\\theta=\\frac{\\bar y}{\\bar x}=\\frac{114}{153}=0.745$$\n$$\\theta=36.7°\\ (3\\text{ s.f.})$$",
+        "explanation": "Freely suspended from $O$, G hangs directly below O so $OG$ becomes vertical; the angle between edge $OA$ and the vertical equals the angle $OA$ originally made with $OG$, i.e. $\\arctan(\\bar y/\\bar x)$."
+      }
+    ],
+    "result": "$$G=(3.64,\\,2.71)\\text{ relative to }O$$\n$$\\theta\\approx36.7°$$"
+  },
+  "why_the_method_works": "Centre of mass is defined so the total moment of a whole body about any axis equals the sum of the moments of its parts — splitting a composite shape into simple pieces (and subtracting holes as negative mass) applies that definition directly. A freely-hinged body is in rotational equilibrium only when its weight's line of action, straight down through G, passes through the support — so G must end up vertically below the pivot.",
+  "common_mistakes": [
+    "Adding the notch's area and moment instead of subtracting it — always check the net area is LESS than the outer shape's area when there's a hole.",
+    "Dividing by the wrong total mass, e.g. using the uncut rectangle's area (48) instead of the net area (42) when computing $\\bar x,\\bar y$.",
+    "Swapping $\\bar x$ and $\\bar y$ inside $\\tan\\theta$: using $\\bar x/\\bar y$ instead of $\\bar y/\\bar x$ gives the complementary angle $90°-\\theta$, not $\\theta$ itself.",
+    "In a framework question, weighting each rod by its length correctly but then placing its 'particle' at an endpoint instead of its midpoint."
+  ],
+  "exam_tips": [
+    "Set out a table (shape | area/length | $\\bar x_i$ | $\\bar y_i$ | mass$\\times\\bar x_i$ | mass$\\times\\bar y_i$) before combining — this is exactly how Edexcel awards the method marks.",
+    "State your origin and positive $x$/$y$ directions in words before any arithmetic — this is often its own mark.",
+    "Give $\\bar x,\\bar y$ to 3 s.f. and angles to 1 d.p. (3 s.f.), matching the textbook's rounding convention.",
+    "Sketch G on the shape before computing $\\theta$ — it should visibly lean towards the heavier side, which is a quick sanity check of your sign work."
+  ],
+  "calculator_guidance": "Store each piece's area/length and its moment as separate running totals on the GDC rather than rounding each $\\bar x_i,\\bar y_i$ early — keeping exact fractions (e.g. $153/42$) until the very last step avoids losing accuracy marks.",
+  "memory_trick": "G is a pendulum bob — hung from any point, it always swings to sit DIRECTLY under the pin. And every hole is just a party guest with a MINUS sign on its invitation: same seat (its centroid), opposite sign on the mass.",
+  "quick_practice": {
+    "prompt": "A uniform lamina is a square $OPQR$ of side 4 cm with $O=(0,0)$, $P=(4,0)$, $Q=(4,4)$, $R=(0,4)$, with a right-angled triangular tab attached to its right-hand edge, with vertices $(4,0)$, $(4,4)$ and $(7,0)$. Find the coordinates of the centre of mass of the composite lamina relative to $O$, to 3 s.f.",
+    "answer": "Square: area 16, centroid $(2,2)$. Triangle: area $\\tfrac12(4)(3)=6$, centroid $\\left(\\tfrac{4+4+7}{3},\\tfrac{0+4+0}{3}\\right)=(5,\\tfrac43)$. Total area $=22$. $$\\bar x=\\frac{16(2)+6(5)}{22}=\\frac{62}{22}=2.82$$ $$\\bar y=\\frac{16(2)+6(\\tfrac43)}{22}=\\frac{40}{22}=1.82$$ So $G\\approx(2.82,\\,1.82)$ cm."
+  },
+  "challenge_question": {
+    "prompt": "A framework is made from three uniform rods of the same material, joined to form a right-angled triangle with vertices $O(0,0)$, $A(6,0)$ and $B(0,8)$ (lengths in metres, right angle at $O$). (a) Find the coordinates of the centre of mass $G$ of the framework. (b) The framework is freely suspended from $O$. Find the angle that $OA$ makes with the vertical, to 3 s.f.",
+    "answer": "Masses $\\propto$ length: $OA=6$ (midpoint $(3,0)$), $OB=8$ (midpoint $(0,4)$), $AB=\\sqrt{36+64}=10$ (midpoint $(3,4)$); total $=24$. $$\\sum m_ix_i=6(3)+8(0)+10(3)=48 \\Rightarrow \\bar x=2$$ $$\\sum m_iy_i=6(0)+8(4)+10(4)=72 \\Rightarrow \\bar y=3$$ So $$G=(2,\\,3)$$ (b) $\\tan\\theta=\\bar y/\\bar x = 3/2=1.5$, so $$\\theta=56.3°$$"
+  },
+  "verified": true,
+  "verification_notes": []
+}

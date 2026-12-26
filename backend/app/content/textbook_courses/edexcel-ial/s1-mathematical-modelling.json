@@ -1,0 +1,140 @@
+{
+  "topic_title": "Mathematical Models and the Modelling Cycle",
+  "topic": "Statistics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Statistics 1 (WST01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "foundation",
+  "why_it_matters": "Edexcel S1 exams routinely ask you to describe a stage of the modelling cycle 'in the context of the question' or to give one advantage and one disadvantage tied to a specific real scenario — generic textbook phrases score zero marks, so you need to practise applying the cycle to new situations, not just memorise it.",
+  "key_ideas": [
+    "A mathematical model is a simplified version of a real situation, built from assumptions, used to make predictions.",
+    "The modelling cycle has 7 linked stages: recognise the real problem → devise a model → use it to predict → collect data → compare data with predictions → test the fit statistically → refine the model.",
+    "The cycle is a LOOP, not a line — if the fit is poor, you refine and go round again.",
+    "Advantages (generic): cheap, quick, lets you vary conditions, improves understanding, allows prediction.",
+    "Disadvantages (generic): simplifying assumptions can make it unrealistic; it may only work under the conditions it was built for."
+  ],
+  "formulas": [
+    "$$\\text{Real problem} \\rightarrow \\text{Devise model} \\rightarrow \\text{Make predictions}$$",
+    "$$\\text{Collect data} \\rightarrow \\text{Compare with predictions} \\rightarrow \\text{Test fit}$$",
+    "$$\\text{Refine model} \\rightarrow \\text{(back to Devise model)}$$"
+  ],
+  "visual_explanation": "This topic has no graph or numbers to plot, so the picture is a flowchart of the 6 looping stages that follow the initial real-world question. Read it top-to-bottom: each numbered box leads into the next via a down arrow, exactly in the order 'Devise a model' → 'Make predictions' → 'Collect data' → 'Compare with predictions' → 'Statistical test for fit' → 'Refine the model'. The small 'back to step 1' note under the last box is the detail examiners love to test: it sends you back up to 'Devise a model' (box 1), not back to the original real-world question — refining only edits the assumptions/equation, the practical problem itself never changes. Note that 'Recognise the real-world problem' sits just before this loop starts (it's what first produces the model in box 1) but it isn't itself part of the repeating cycle, so it's only revisited if the whole project is scrapped and restarted.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "flowchart",
+      "title": "The Modelling Cycle (after the real-world problem is identified)",
+      "caption": "Starts once the real-world problem is identified; loops back to 'Devise a model' if the fit is poor.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10.0,
+      "key": "",
+      "steps": [
+        "Devise a model (assumptions → equation)",
+        "Use the model to make predictions",
+        "Collect real data",
+        "Compare data with predictions",
+        "Statistical test for fit",
+        "Refine the model"
+      ],
+      "cyclic": true,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "A fast-food manager wants to predict how long it takes to clear the lunchtime queue, so she can plan staffing. Apply the stages of the modelling cycle to this situation, then give one advantage and one disadvantage of the model, both in context.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "Recognise the real-world problem: the manager needs to predict the time $T$ to clear a queue of $n$ customers so she knows how many staff to schedule.",
+        "explanation": "First stage: state the practical question the model must answer, in the scenario's own terms."
+      },
+      {
+        "step_number": 2,
+        "work": "Devise a model: assume every customer takes the same fixed serving time $t$ and is served one at a time with no gaps, giving $$T = nt.$$",
+        "explanation": "Second stage: turn the real situation into maths by stating simplifying assumptions and writing an equation."
+      },
+      {
+        "step_number": 3,
+        "work": "Use the model to make a prediction: for a queue of $n=40$ customers with $t=1.5$ minutes, $$T = 40 \\times 1.5 = 60 \\text{ minutes}.$$",
+        "explanation": "Third stage: substitute real values into the model to get a testable number."
+      },
+      {
+        "step_number": 4,
+        "work": "Collect experimental data: time how long it actually takes staff to clear queues of about 40 customers on several different lunchtimes.",
+        "explanation": "Fourth stage: gather real observations to test the prediction against."
+      },
+      {
+        "step_number": 5,
+        "work": "Compare data with predictions: suppose the real clearing times range from 50 to 75 minutes, often exceeding the predicted 60 minutes.",
+        "explanation": "Fifth stage: check how close the real results are to what the model predicted."
+      },
+      {
+        "step_number": 6,
+        "work": "Use a statistical test to judge the fit: compare the mean of the observed times to 60 minutes using an appropriate test (e.g. comparing sample mean/variance to the model's prediction) to see if the difference is significant.",
+        "explanation": "Sixth stage: don't just eyeball the comparison — use a formal statistical check."
+      },
+      {
+        "step_number": 7,
+        "work": "Refine the model: since some customers order larger, more complex meals than others, replace the fixed time $t$ with a varying serving time (e.g. different $t$ for simple/complex orders), giving a more realistic model.",
+        "explanation": "Seventh stage: adjust the assumptions that caused the poor fit, then loop back to stage 2."
+      }
+    ],
+    "result": "Advantage (in context): the model $T=nt$ is quick and cheap to use, letting the manager estimate staffing needs instantly without timing every single queue. Disadvantage (in context): assuming every customer takes the same serving time is unrealistic, since complex orders take longer, so the model underestimates $T$ during busy periods with varied orders."
+  },
+  "why_the_method_works": "The cycle works because it treats a model as a testable hypothesis rather than a finished fact: by repeatedly comparing predictions to real data and adjusting assumptions, each loop removes a source of inaccuracy, so the model converges towards one that's 'good enough' for its purpose.",
+  "common_mistakes": [
+    "Giving a generic, context-free answer like 'collect data' instead of saying exactly what data would be collected for that specific scenario — Edexcel mark schemes require context.",
+    "Stopping the description after 'compare data with predictions' and forgetting the final 'refine the model' stage, which is a separate marking point.",
+    "Confusing an advantage with a disadvantage, e.g. calling 'the model is simple' a weakness when simplicity is actually listed as an advantage (cheap/quick) — the disadvantage is that the simplifying assumption reduces realism.",
+    "Writing down the assumptions as if they ARE the model, rather than showing the equation derived from those assumptions (e.g. stating 'customers take the same time' without writing $T=nt$)."
+  ],
+  "exam_tips": [
+    "Whenever a question says 'in the context of...', do not give the textbook-generic phrase — rewrite it using the nouns from the question (e.g. 'queue', 'customers', 'serving time').",
+    "Learn the 7 stages in order so you can identify exactly which stage a question is asking about ('What is the next stage after collecting data?' → compare with predictions).",
+    "For 'one advantage, one disadvantage' questions, give exactly one of each — extra correct points beyond what's asked won't earn extra marks and waste time.",
+    "If asked to 'suggest a refinement', your answer must address the specific flaw you just identified, not propose an unrelated change."
+  ],
+  "calculator_guidance": null,
+  "memory_trick": "\"Ryan's Dog Predicts Cats Chase Squirrels Repeatedly\" — R(ecognise), D(evise), P(redict), C(ollect), C(ompare), S(tatistical test), R(efine): the 7 stages in order, looping back to D after the final R.",
+  "quick_practice": {
+    "prompt": "A gym wants to model the number of visitors arriving per hour so it can decide how many staff to roster. State the first two stages of the modelling cycle as applied to this situation.",
+    "answer": "Stage 1 (recognise the real problem): the gym needs to predict hourly visitor numbers in order to plan staffing levels. Stage 2 (devise a model): assume visitors arrive at a constant average rate $r$ per hour, giving a model such as $\\text{visitors in } h \\text{ hours} = rh$."
+  },
+  "challenge_question": {
+    "prompt": "An engineer models the maximum safe load a footbridge can carry by assuming every pedestrian weighs exactly the same average amount. Identify one way this assumption could make the model's predictions inaccurate, and suggest a refinement.",
+    "answer": "Inaccuracy: real pedestrians have a range of weights (children, adults, people carrying bags), so on a crowded bridge the true total load could be higher than predicted if more heavy individuals are present than the average assumes, making the 'safe load' prediction unreliable. Refinement: replace the single average weight with a distribution of pedestrian weights (e.g. a probability distribution for individual weight) and use this to estimate a range or an upper bound for the total load, rather than a single fixed average."
+  },
+  "verified": true,
+  "verification_notes": [
+    "The 'formulas' field lists stage-flow diagrams (arrows between stage names) rather than actual mathematical formulas; this is unconventional labelling but not mathematically incorrect, since this topic (the modelling cycle) genuinely has no computational formulas beyond the illustrative T = nt equation used in the worked example.",
+    "The breakdown into exactly 7 stages (with a separate 'statistical test for fit' stage) is one valid version of the modelling cycle; some exam boards/textbooks compress this to 6 stages, but the 7-stage version given is internally consistent and matches the standard Edexcel S1 presentation, so it is not an error."
+  ]
+}

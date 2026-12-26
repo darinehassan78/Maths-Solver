@@ -46,6 +46,54 @@ class KnowledgeCitation(BaseModel):
     similarity: float
 
 
+class GraphPoint(BaseModel):
+    x: float
+    y: float
+    label: str
+
+
+class GraphAsymptote(BaseModel):
+    kind: str  # "vertical" | "horizontal"
+    value: float
+    label: str
+
+
+class PlottedCurve(BaseModel):
+    """An exact plot of one y = f(x), built entirely by SymPy from one entry
+    in the solver's `graphs` field (see app/services/graph_service.py) —
+    every number here (the curve's own sample points included) is
+    deterministically derived, never asserted by the LLM, so the picture
+    can never silently disagree with the worked solution's algebra.
+    """
+
+    expression: str
+    expression_latex: str
+    label: str
+    # One list of [x, y] samples per continuous branch, so a function with a
+    # vertical asymptote (e.g. 1/x) renders as separate disconnected curves
+    # instead of one spurious line straight across the discontinuity.
+    segments: list[list[list[float]]]
+    roots: list[GraphPoint] = []
+    turning_points: list[GraphPoint] = []
+    y_intercept: GraphPoint | None = None
+    asymptotes: list[GraphAsymptote] = []
+
+
+class MultiFunctionGraphSpec(BaseModel):
+    """One or more PlottedCurves sharing the same axes/viewing window — a
+    single sketch normally has one curve, but questions that ask to sketch
+    several functions together (e.g. "sketch f(x) and g(x) on the same
+    diagram") produce one entry per function here instead.
+    """
+
+    variable: str = "x"
+    x_min: float
+    x_max: float
+    y_min: float
+    y_max: float
+    curves: list[PlottedCurve]
+
+
 class SolveResponse(BaseModel):
     classification: Classification
     given: str
@@ -64,6 +112,7 @@ class SolveResponse(BaseModel):
     knowledge_citations: list[KnowledgeCitation] = []
     teaching_mode: TeachingMode
     extracted_from_image: dict | None = None
+    graph: MultiFunctionGraphSpec | None = None
 
 
 class ExtractImageRequest(BaseModel):
@@ -108,3 +157,37 @@ class SimilarQuestionResponse(BaseModel):
     topic: str
     tests_concept: str
     difficulty: str
+
+
+class PdfInput(BaseModel):
+    base64_data: str
+
+
+class PdfExtractRequest(BaseModel):
+    pdf: PdfInput
+
+
+class PdfExtractResponse(BaseModel):
+    questions: list[str]
+    total_questions_found: int
+
+
+class SolvePdfRequest(BaseModel):
+    pdf: PdfInput
+    curriculum: Curriculum
+    level: str | None = None
+    topic: str | None = None
+    teaching_mode: TeachingMode = TeachingMode.TEACH_ME
+
+
+class PdfQuestionResult(BaseModel):
+    question_number: int
+    question_text: str
+    solution: SolveResponse | None = None
+    error: str | None = None
+
+
+class SolvePdfResponse(BaseModel):
+    questions_found: int
+    total_questions_found: int
+    results: list[PdfQuestionResult]

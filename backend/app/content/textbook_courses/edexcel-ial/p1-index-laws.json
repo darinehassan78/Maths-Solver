@@ -1,0 +1,197 @@
+{
+  "topic_title": "Index Laws: Negative and Fractional Indices",
+  "topic": "Algebra",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Pure Mathematics 1 (WMA11)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "foundation",
+  "why_it_matters": "Almost every Pure 1 'show that' question — simplifying surd expressions, splitting fractions into $ax^p+bx^q$ before differentiating or integrating later in the course — relies entirely on rewriting roots and fractions as powers first. Get this wrong and every later calculus chapter inherits the error.",
+  "key_ideas": [
+    "Same base only: $a^m \\times a^n = a^{m+n}$, $a^m \\div a^n = a^{m-n}$, $(a^m)^n = a^{mn}$",
+    "$a^0=1$ and $a^{-m}=\\dfrac{1}{a^m}$ — a negative index flips the number upside down, it does NOT make it negative",
+    "$a^{1/m}=\\sqrt[m]{a}$ (root) and $a^{n/m}=(\\sqrt[m]{a})^n$ — always root first, then power, to keep numbers small",
+    "$(ab)^n=a^n b^n$, but $(a+b)^n \\ne a^n+b^n$ — the law only works through multiplication/division",
+    "A fraction over a single power of $x$ splits term by term: $\\dfrac{A}{x^k}+\\dfrac{B}{x^k}$ style rewriting turns messy fractions into clean powers"
+  ],
+  "formulas": [
+    "$a^m \\times a^n = a^{m+n}$",
+    "$a^m \\div a^n = a^{m-n}$",
+    "$(a^m)^n = a^{mn}$",
+    "$(ab)^n = a^n b^n$",
+    "$a^0 = 1$",
+    "$a^{-m} = \\dfrac{1}{a^m}$",
+    "$a^{1/m} = \\sqrt[m]{a}$",
+    "$a^{n/m} = \\left(\\sqrt[m]{a}\\right)^n$"
+  ],
+  "visual_explanation": "Follow the flowchart top to bottom with $8^{-2/3}$ as the running example: each arrow is one index law firing in order — flip for the negative sign, root first (small number!), then power, then evaluate. That 'root before power' order is exactly how you'd tackle $27^{-2/3}$ or $9^{-1/2}$ in the exam. Then check the number line underneath: the two worked results, $\\tfrac14$ and $\\tfrac12$, both sit on the POSITIVE side as filled dots — negative indices never make a number negative. The hollow dot at $-2$ is labelled '✗ NOT a negative value!' to show exactly where a careless student would wrongly plot $8^{-2/3}$ if they thought the negative index flips the sign instead of flipping the fraction. If your own answer to a negative-index question ever lands on the wrong side like that hollow dot, you've made this exact mistake.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "flowchart",
+      "title": "Evaluating $8^{-2/3}$ step by step",
+      "caption": "Flip → Root → Power → Evaluate, in that order, keeps the numbers small.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10.0,
+      "key": "",
+      "steps": [
+        "Start: $8^{-2/3}$",
+        "Flip (negative index): $\\dfrac{1}{8^{2/3}}$",
+        "Root first (cube root of 8): $\\sqrt[3]{8}=2$",
+        "Power it ($2^2$): $2^2=4$",
+        "Evaluate: $8^{-2/3}=\\dfrac{1}{4}$"
+      ],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": []
+    },
+    {
+      "kind": "number_line",
+      "title": "Where negative-index results actually land",
+      "caption": "Negative indices flip the number upside down — they never send it to the negative side of zero.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "panels": [],
+      "line_points": [
+        {
+          "value": "1/4",
+          "label": "8⁻²ᐟ³ = 1/4",
+          "open": false
+        },
+        {
+          "value": "1/2",
+          "label": "4⁻¹ᐟ² = 1/2",
+          "open": false
+        },
+        {
+          "value": "-2",
+          "label": "✗ NOT a negative value!",
+          "open": true
+        }
+      ],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10.0,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [
+        {
+          "value": 0.25,
+          "label": "8⁻²ᐟ³ = 1/4",
+          "open": false
+        },
+        {
+          "value": 0.5,
+          "label": "4⁻¹ᐟ² = 1/2",
+          "open": false
+        },
+        {
+          "value": -2.0,
+          "label": "✗ NOT a negative value!",
+          "open": true
+        }
+      ],
+      "number_line_intervals": [],
+      "line_min": -3,
+      "line_max": 2,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "Show that $\\dfrac{4x^5-3}{\\sqrt{x}}$ can be written in the form $ax^p+bx^q$, stating the values of $a$, $b$, $p$ and $q$.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$\\sqrt{x}=x^{1/2}$",
+        "explanation": "Rewrite the root in the denominator as a fractional index so index laws can be applied."
+      },
+      {
+        "step_number": 2,
+        "work": "$\\dfrac{4x^5-3}{x^{1/2}}=\\dfrac{4x^5}{x^{1/2}}-\\dfrac{3}{x^{1/2}}$",
+        "explanation": "Split the single fraction into two separate fractions term by term over the same denominator."
+      },
+      {
+        "step_number": 3,
+        "work": "$\\dfrac{4x^5}{x^{1/2}}=4x^{5-\\frac12}=4x^{9/2}$",
+        "explanation": "Apply $a^m \\div a^n = a^{m-n}$ to the first term: $5-\\tfrac12=\\tfrac{9}{2}$."
+      },
+      {
+        "step_number": 4,
+        "work": "$\\dfrac{3}{x^{1/2}}=3x^{-1/2}$",
+        "explanation": "Write $\\dfrac{1}{x^{1/2}}$ as $x^{-1/2}$ using the negative index rule, so the second term becomes $3x^{-1/2}$."
+      },
+      {
+        "step_number": 5,
+        "work": "$\\dfrac{4x^5-3}{\\sqrt{x}}=4x^{9/2}-3x^{-1/2}$",
+        "explanation": "Combine the two simplified terms to give the required form, matching $a=4,\\;p=\\tfrac92,\\;b=-3,\\;q=-\\tfrac12$."
+      }
+    ],
+    "result": "$$4x^{9/2}-3x^{-1/2}$$\n$$a=4,\\; p=\\tfrac{9}{2},\\; b=-3,\\; q=-\\tfrac{1}{2}$$"
+  },
+  "why_the_method_works": "Index laws are just shorthand for repeated multiplication and division, so combining powers of the same base (adding, subtracting, multiplying indices) is always valid; splitting a fraction into separate terms over the same denominator is simply the reverse of adding fractions, which doesn't change the value of the expression.",
+  "common_mistakes": [
+    "Writing $(2x)^3=2x^3$ instead of correctly cubing both factors to get $8x^3$ — the power applies to everything inside the bracket.",
+    "Treating a negative index as making the value negative, e.g. writing $4^{-1/2}=-2$ instead of the correct $4^{-1/2}=\\dfrac{1}{\\sqrt{4}}=\\dfrac{1}{2}$.",
+    "Doing the power before the root on large numbers, e.g. computing $8^{2/3}$ as $\\sqrt[3]{64}$ (correct but slow/error-prone) instead of the easier $(\\sqrt[3]{8})^2=2^2=4$.",
+    "Adding indices of different bases, e.g. wrongly simplifying $2^3\\times 3^2$ as $6^5$ — the base must be identical before indices can be combined."
+  ],
+  "exam_tips": [
+    "Before doing anything else, rewrite every root as a fractional power and every 'one over' as a negative power — this turns a messy surd/fraction question into pure index-law algebra.",
+    "For fractional indices, always take the root first (smaller numbers) then apply the power — it avoids huge intermediate numbers and arithmetic slips.",
+    "In 'show that it can be written as $ax^p+bx^q$' questions, split the fraction term by term over the denominator's power of $x$ before simplifying each piece separately.",
+    "These questions are usually non-calculator, so leave fractional/negative indices as exact fractions rather than converting to decimals."
+  ],
+  "calculator_guidance": "On a GDC such as the Casio fx-CG50, type the original fractional/negative index expression directly (using the power button for indices and fraction templates for $p/q$) to numerically check your simplified answer gives the same decimal value — useful for self-checking in practice, but these exam questions are typically marked non-calculator so show full algebraic working.",
+  "memory_trick": "FRP: Flip it (negative index), Root it (denominator of fractional index), Power it (numerator) — always in that order, smallest numbers first.",
+  "quick_practice": {
+    "prompt": "Find the exact value of $27^{-2/3}$.",
+    "answer": "$$27^{-2/3}=\\dfrac{1}{(\\sqrt[3]{27})^2}=\\dfrac{1}{3^2}=\\dfrac{1}{9}$$"
+  },
+  "challenge_question": {
+    "prompt": "Show that $\\dfrac{9x^4-2\\sqrt{x}}{3x^2}$ can be written in the form $ax^p+bx^q$, stating the values of $a$, $b$, $p$ and $q$.",
+    "answer": "Splitting the fraction: $\\dfrac{9x^4}{3x^2}-\\dfrac{2x^{1/2}}{3x^2}=3x^2-\\dfrac{2}{3}x^{1/2-2}$, giving $$3x^2-\\dfrac{2}{3}x^{-3/2}$$ so $a=3,\\;p=2,\\;b=-\\dfrac{2}{3},\\;q=-\\dfrac{3}{2}$."
+  },
+  "verified": true,
+  "verification_notes": []
+}

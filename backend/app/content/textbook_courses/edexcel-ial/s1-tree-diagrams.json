@@ -1,0 +1,236 @@
+{
+  "topic_title": "Tree Diagrams (Conditional Probability)",
+  "topic": "Probability",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Statistics 1 (WST01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "S1 exam papers almost always include a multi-stage probability question (drawing counters/cards without replacement, faulty components, etc.) worth 6-8 marks — a correctly labelled tree diagram is the fastest way to collect every method mark, even if your final arithmetic slips.",
+  "key_ideas": [
+    "Multiply probabilities ALONG a branch to find the probability of one path (an \"AND\").",
+    "Add path probabilities BETWEEN branches that lead to the same final outcome (an \"OR\").",
+    "Branches leaving any single point must always sum to 1 — use this to check your tree.",
+    "\"Without replacement\" changes the second-stage probabilities: both the numerator and the total reduce by 1.",
+    "For \"given that\" questions, use $P(A\\mid B)=\\dfrac{P(A\\cap B)}{P(B)}$, where $P(B)$ is the sum of ALL paths ending in $B$."
+  ],
+  "formulas": [
+    "$P(A\\cap B)=P(A)\\,P(B\\mid A)$",
+    "$P(A\\mid B)=\\dfrac{P(A\\cap B)}{P(B)}$",
+    "$\\text{Sum of branch probabilities at any node}=1$",
+    "$P(B)=\\sum \\text{(all path probabilities ending in } B\\text{)}$"
+  ],
+  "visual_explanation": "Read the tree left to right. The first fork shows the two possible first draws, Red (5/8) and Blue (3/8) — check they add to 1. From the \"1st: Red\" branch, the second fork shows the CONDITIONAL probabilities of the second draw given a red was removed already (4/7 and 3/7, out of only 7 counters left) — again these add to 1. The same happens from \"1st: Blue\", but now 5 red and only 2 blue remain, giving 5/7 and 2/7. To get $P(\\text{Red}\\cap\\text{Red})$, multiply straight along the top path: $\\frac{5}{8}\\times\\frac{4}{7}$. To get $P(\\text{2nd is Red})$, add every path ending in \"2nd: Red\" — that's the top path and the path through \"1st: Blue\".",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "tree",
+      "title": "Drawing two counters without replacement",
+      "caption": "5 red, 3 blue counters; two drawn without replacement. Multiply along, add across.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [
+        {
+          "label": "1st: Red",
+          "prob": "5/8",
+          "children": [
+            {
+              "label": "2nd: Red",
+              "prob": "4/7",
+              "children": []
+            },
+            {
+              "label": "2nd: Blue",
+              "prob": "3/7",
+              "children": []
+            }
+          ]
+        },
+        {
+          "label": "1st: Blue",
+          "prob": "3/8",
+          "children": [
+            {
+              "label": "2nd: Red",
+              "prob": "5/7",
+              "children": []
+            },
+            {
+              "label": "2nd: Blue",
+              "prob": "2/7",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [
+        {
+          "path": [
+            "1st: Red",
+            "2nd: Red"
+          ],
+          "probability": "5/14",
+          "value": 0.35714285714285715
+        },
+        {
+          "path": [
+            "1st: Red",
+            "2nd: Blue"
+          ],
+          "probability": "15/56",
+          "value": 0.26785714285714285
+        },
+        {
+          "path": [
+            "1st: Blue",
+            "2nd: Red"
+          ],
+          "probability": "15/56",
+          "value": 0.26785714285714285
+        },
+        {
+          "path": [
+            "1st: Blue",
+            "2nd: Blue"
+          ],
+          "probability": "3/28",
+          "value": 0.10714285714285714
+        }
+      ],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "A bag contains 5 red counters and 3 blue counters. Two counters are drawn at random, one after the other, without replacement. (a) Find $P(\\text{both counters are red})$. (b) Find $P(\\text{2nd counter is red})$. (c) Given that the 2nd counter is red, find $P(\\text{1st counter was red})$.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$P(\\text{R}_1)=\\dfrac{5}{8},\\quad P(\\text{B}_1)=\\dfrac{3}{8}$",
+        "explanation": "Set up the first-stage branches from the original 8 counters (5 red, 3 blue)."
+      },
+      {
+        "step_number": 2,
+        "work": "$P(\\text{R}_2\\mid \\text{R}_1)=\\dfrac{4}{7},\\quad P(\\text{B}_2\\mid \\text{R}_1)=\\dfrac{3}{7}$",
+        "explanation": "If the first counter removed was red, only 4 red and 3 blue (7 total) remain for the second draw — these are the conditional second-stage branches."
+      },
+      {
+        "step_number": 3,
+        "work": "$P(\\text{R}_2\\mid \\text{B}_1)=\\dfrac{5}{7},\\quad P(\\text{B}_2\\mid \\text{B}_1)=\\dfrac{2}{7}$",
+        "explanation": "If the first counter removed was blue, 5 red and 2 blue (7 total) remain, giving the other pair of second-stage branches."
+      },
+      {
+        "step_number": 4,
+        "work": "$$P(\\text{R}_1\\cap \\text{R}_2)=\\dfrac{5}{8}\\times\\dfrac{4}{7}=\\dfrac{20}{56}=\\dfrac{5}{14}\\approx 0.357$$",
+        "explanation": "(a) Multiply along the top \"Red then Red\" branch."
+      },
+      {
+        "step_number": 5,
+        "work": "$$P(\\text{B}_1\\cap \\text{R}_2)=\\dfrac{3}{8}\\times\\dfrac{5}{7}=\\dfrac{15}{56}$$",
+        "explanation": "This is the other path that also ends with a red second counter (Blue then Red)."
+      },
+      {
+        "step_number": 6,
+        "work": "$$P(\\text{R}_2)=\\dfrac{20}{56}+\\dfrac{15}{56}=\\dfrac{35}{56}=\\dfrac{5}{8}=0.625$$",
+        "explanation": "(b) Add every path that ends in \"2nd counter red\" — there are exactly two such paths."
+      },
+      {
+        "step_number": 7,
+        "work": "$$P(\\text{R}_1\\mid \\text{R}_2)=\\dfrac{P(\\text{R}_1\\cap \\text{R}_2)}{P(\\text{R}_2)}=\\dfrac{20/56}{35/56}=\\dfrac{20}{35}=\\dfrac{4}{7}\\approx 0.571$$",
+        "explanation": "(c) Apply $P(A\\mid B)=P(A\\cap B)/P(B)$ using the values already found in steps 4 and 6."
+      }
+    ],
+    "result": "$$P(\\text{both red})=\\tfrac{5}{14}\\approx 0.357,\\qquad P(\\text{2nd red})=\\tfrac{5}{8}=0.625,\\qquad P(\\text{1st red}\\mid \\text{2nd red})=\\tfrac{4}{7}\\approx 0.571$$"
+  },
+  "why_the_method_works": "Each path through the tree represents one specific, mutually exclusive sequence of outcomes, so multiplying conditional probabilities along a branch (the multiplication law $P(A\\cap B)=P(A)P(B\\mid A)$) gives that exact path's probability; since different paths can't happen together, their probabilities simply add when you want 'this OR that' outcome.",
+  "common_mistakes": [
+    "Reusing the original probabilities (e.g. $\\frac{4}{8}$ instead of $\\frac{4}{7}$) at the second stage when the question says \"without replacement\" — the total must shrink by 1 too.",
+    "Multiplying across a fork instead of along a path, or adding along a path instead of multiplying — remember \"times along, plus across\" to the same leaf.",
+    "In \"given that\" questions, dividing by $P(\\text{1st event})$ instead of $P(\\text{2nd event})$ — the denominator must match whatever is \"given\", and must include ALL paths that produce it, not just one branch.",
+    "Forgetting to check that probabilities from a single node sum to 1, which is the quickest way to catch an arithmetic slip before it costs marks."
+  ],
+  "exam_tips": [
+    "Draw the full tree and label every branch with the event AND its probability, even for parts that only need one outcome — Edexcel awards method marks for a correctly labelled tree.",
+    "Write intermediate path probabilities as fractions with a common denominator (e.g. all /56) so the final addition is exact, then convert to a decimal only at the end.",
+    "For 'given that' parts, write $P(A\\mid B)=\\dfrac{P(A\\cap B)}{P(B)}$ explicitly before substituting — examiners want to see the formula, not just a final fraction.",
+    "Quote final answers to 3 s.f. (or 4 d.p. if the question specifies), but keep exact fractions in your working to avoid rounding errors creeping into later parts."
+  ],
+  "calculator_guidance": "Use the fraction key (or store values as exact fractions) throughout to avoid rounding errors; at the end you can convert to a decimal for the 3 s.f. answer, and quickly check that each set of sibling branch probabilities sums to 1 as a self-check.",
+  "memory_trick": "\"Times along, plus across\" — multiply the probabilities as you travel along one branch of the tree, add them up when several branches (paths) land on the same final leaf.",
+  "quick_practice": {
+    "prompt": "A box contains 4 green pens and 6 yellow pens. Two pens are taken at random, one after the other, without replacement. Find $P(\\text{both pens are yellow})$.",
+    "answer": "$P(\\text{Y}_1)=\\dfrac{6}{10}$ and $P(\\text{Y}_2\\mid \\text{Y}_1)=\\dfrac{5}{9}$, so $P(\\text{both yellow})=\\dfrac{6}{10}\\times\\dfrac{5}{9}=\\dfrac{30}{90}=\\dfrac{1}{3}\\approx 0.333$."
+  },
+  "challenge_question": {
+    "prompt": "A bag contains 4 tokens labelled A and 3 tokens labelled B (7 tokens total). Two tokens are drawn at random without replacement. Given that the second token drawn is labelled A, find the probability that the first token drawn was also labelled A.",
+    "answer": "$P(\\text{A}_1\\cap \\text{A}_2)=\\frac{4}{7}\\times\\frac{3}{6}=\\frac{2}{7}$ and $P(\\text{B}_1\\cap \\text{A}_2)=\\frac{3}{7}\\times\\frac{4}{6}=\\frac{2}{7}$, so $P(\\text{A}_2)=\\frac{4}{7}$. Then $P(\\text{A}_1\\mid \\text{A}_2)=\\dfrac{2/7}{4/7}=\\dfrac{1}{2}=0.5$."
+  },
+  "verified": true,
+  "verification_notes": []
+}

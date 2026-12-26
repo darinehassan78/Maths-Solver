@@ -1,0 +1,791 @@
+{
+  "topic_title": "Direct Impact, Newton's Law of Restitution & Collisions with a Smooth Plane",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 2 (WME02)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "challenging",
+  "why_it_matters": "This is the classic 10-12 mark M2 question: two spheres colliding along a line, or a ball bouncing off a smooth floor/wall at an angle. You always get two unknown speeds, so you need momentum AND restitution together — miss one and you can't solve it. It's also how real bouncing-ball and snooker-type physics gets modelled without friction or spin getting in the way.",
+  "key_ideas": [
+    "Momentum is always conserved in a collision: $m_1u_1+m_2u_2=m_1v_1+m_2v_2$.",
+    "Newton's law of restitution links the *relative* speeds: $e=\\dfrac{\\text{speed of separation}}{\\text{speed of approach}}$, with $0\\le e\\le1$.",
+    "Two unknowns, two equations — always pair momentum with restitution, using ONE consistent positive direction.",
+    "Hitting a smooth plane: only the component of velocity perpendicular to the plane is scaled by $e$; the parallel component is untouched because the plane is smooth (no sideways impulse).",
+    "Kinetic energy is lost unless $e=1$ — always check the sign of $v_1-v_2$ against $u_1-u_2$ to confirm the spheres actually separate."
+  ],
+  "formulas": [
+    "$I=mv-mu$",
+    "$m_1u_1+m_2u_2=m_1v_1+m_2v_2$",
+    "$e=\\dfrac{\\text{speed of separation}}{\\text{speed of approach}}=\\dfrac{v_2-v_1}{u_1-u_2}$",
+    "$0\\le e\\le1$",
+    "\\text{Normal impact on a smooth plane: } $v=eu$",
+    "\\text{Oblique impact at angle }\\theta\\text{ to a smooth plane: } $\\tan\\phi=e\\tan\\theta$",
+    "$\\text{KE lost}=\\left(\\tfrac12m_1u_1^2+\\tfrac12m_2u_2^2\\right)-\\left(\\tfrac12m_1v_1^2+\\tfrac12m_2v_2^2\\right)$"
+  ],
+  "visual_explanation": "First picture: sphere A (3 kg) chasing sphere B (2 kg) along a line — top row shows the speeds going IN, bottom row shows the speeds coming OUT, with arrow lengths drawn to scale. Notice B's arrow gets longer and A's gets shorter: A slows down, B speeds up, exactly as momentum and restitution demand. Second picture: a ball hits a smooth horizontal plane at $\\theta=30°$ and leaves at a shallower angle $\\phi\\approx16.1°$. The parallel (sideways) part of the arrow doesn't change length — only the part pointing into the plane shrinks (multiplied by $e$), which is why the rebound path hugs the plane more than the approach path did.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Direct impact: two spheres before and after collision",
+      "caption": "$A$ (3 kg, $4\\text{ m s}^{-1}$) catches $B$ (2 kg, $1\\text{ m s}^{-1}$); with $e=0.5$ they separate at $2.2\\text{ m s}^{-1}$ and $3.7\\text{ m s}^{-1}$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "A1",
+          "x": -3.0,
+          "y": 2.0,
+          "label": "A (3 kg)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B1",
+          "x": 1.0,
+          "y": 2.0,
+          "label": "B (2 kg)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "uA_tip",
+          "x": -1.4,
+          "y": 2.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "uB_tip",
+          "x": 1.4,
+          "y": 2.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A2",
+          "x": -3.0,
+          "y": 0.0,
+          "label": "A",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B2",
+          "x": 1.0,
+          "y": 0.0,
+          "label": "B",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "vA_tip",
+          "x": -2.12,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "vB_tip",
+          "x": 2.48,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "capBefore",
+          "x": -5.5,
+          "y": 2.0,
+          "label": "Before impact",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "capAfter",
+          "x": -5.5,
+          "y": 0.0,
+          "label": "After impact",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "A1",
+          "end": "uA_tip",
+          "label": "u_A = 4 m s⁻¹",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "B1",
+          "end": "uB_tip",
+          "label": "u_B = 1 m s⁻¹",
+          "style": "arrow",
+          "colour": "teal"
+        },
+        {
+          "start": "A2",
+          "end": "vA_tip",
+          "label": "v_A = 2.2 m s⁻¹",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "B2",
+          "end": "vB_tip",
+          "label": "v_B = 3.7 m s⁻¹",
+          "style": "arrow",
+          "colour": "teal"
+        }
+      ],
+      "polygons": [],
+      "circles": [
+        {
+          "center": "A1",
+          "radius": 0.3,
+          "through": null,
+          "dashed": false,
+          "colour": "ink"
+        },
+        {
+          "center": "B1",
+          "radius": 0.3,
+          "through": null,
+          "dashed": false,
+          "colour": "ink"
+        },
+        {
+          "center": "A2",
+          "radius": 0.3,
+          "through": null,
+          "dashed": false,
+          "colour": "ink"
+        },
+        {
+          "center": "B2",
+          "radius": 0.3,
+          "through": null,
+          "dashed": false,
+          "colour": "ink"
+        }
+      ],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "A1",
+            "x": -3.0,
+            "y": 2.0,
+            "label": "A (3 kg)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B1",
+            "x": 1.0,
+            "y": 2.0,
+            "label": "B (2 kg)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "uA_tip",
+            "x": -1.4,
+            "y": 2.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "uB_tip",
+            "x": 1.4,
+            "y": 2.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A2",
+            "x": -3.0,
+            "y": 0.0,
+            "label": "A",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B2",
+            "x": 1.0,
+            "y": 0.0,
+            "label": "B",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "vA_tip",
+            "x": -2.12,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "vB_tip",
+            "x": 2.48,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "capBefore",
+            "x": -5.5,
+            "y": 2.0,
+            "label": "Before impact",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "capAfter",
+            "x": -5.5,
+            "y": 0.0,
+            "label": "After impact",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": -3.0,
+            "y1": 2.0,
+            "x2": -1.4,
+            "y2": 2.0,
+            "label": "u_A = 4 m s⁻¹",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 1.6,
+            "name": "A1uA_tip"
+          },
+          {
+            "x1": 1.0,
+            "y1": 2.0,
+            "x2": 1.4,
+            "y2": 2.0,
+            "label": "u_B = 1 m s⁻¹",
+            "style": "arrow",
+            "colour": "teal",
+            "length": 0.3999999999999999,
+            "name": "B1uB_tip"
+          },
+          {
+            "x1": -3.0,
+            "y1": 0.0,
+            "x2": -2.12,
+            "y2": 0.0,
+            "label": "v_A = 2.2 m s⁻¹",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 0.8799999999999999,
+            "name": "A2vA_tip"
+          },
+          {
+            "x1": 1.0,
+            "y1": 0.0,
+            "x2": 2.48,
+            "y2": 0.0,
+            "label": "v_B = 3.7 m s⁻¹",
+            "style": "arrow",
+            "colour": "teal",
+            "length": 1.48,
+            "name": "B2vB_tip"
+          }
+        ],
+        "polygons": [],
+        "circles": [
+          {
+            "cx": -3.0,
+            "cy": 2.0,
+            "r": 0.3,
+            "dashed": false,
+            "colour": "ink"
+          },
+          {
+            "cx": 1.0,
+            "cy": 2.0,
+            "r": 0.3,
+            "dashed": false,
+            "colour": "ink"
+          },
+          {
+            "cx": -3.0,
+            "cy": 0.0,
+            "r": 0.3,
+            "dashed": false,
+            "colour": "ink"
+          },
+          {
+            "cx": 1.0,
+            "cy": 0.0,
+            "r": 0.3,
+            "dashed": false,
+            "colour": "ink"
+          }
+        ],
+        "angles": [],
+        "texts": [],
+        "axes": false,
+        "x_min": -5.5,
+        "x_max": 2.48,
+        "y_min": -0.3,
+        "y_max": 2.3
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "Oblique bounce off a smooth plane",
+      "caption": "u = 10 m s⁻¹ at θ = 30° to the plane, e = 0.5: the parallel speed is unchanged but the perpendicular speed halves, so the ball leaves more shallowly, at φ ≈ 16.1°.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "L",
+          "x": -10.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "R",
+          "x": 10.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "O",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "O (impact)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A",
+          "x": -8.66,
+          "y": 5.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 8.66,
+          "y": 2.5,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "L",
+          "end": "R",
+          "label": "smooth plane",
+          "style": "thick",
+          "colour": "slate"
+        },
+        {
+          "start": "A",
+          "end": "O",
+          "label": "u = 10 m s⁻¹",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "O",
+          "end": "B",
+          "label": "v ≈ 9.01 m s⁻¹",
+          "style": "arrow",
+          "colour": "magenta"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [
+        {
+          "at": "O",
+          "start": "A",
+          "end": "L",
+          "label": "θ = 30°",
+          "right": false,
+          "colour": "magenta"
+        },
+        {
+          "at": "O",
+          "start": "B",
+          "end": "R",
+          "label": "φ ≈ 16.1°",
+          "right": false,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "L",
+            "x": -10.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "R",
+            "x": 10.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "O",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "O (impact)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A",
+            "x": -8.66,
+            "y": 5.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 8.66,
+            "y": 2.5,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": -10.0,
+            "y1": 0.0,
+            "x2": 10.0,
+            "y2": 0.0,
+            "label": "smooth plane",
+            "style": "thick",
+            "colour": "slate",
+            "length": 20.0,
+            "name": "LR"
+          },
+          {
+            "x1": -8.66,
+            "y1": 5.0,
+            "x2": 0.0,
+            "y2": 0.0,
+            "label": "u = 10 m s⁻¹",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 9.999779997579948,
+            "name": "AO"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 8.66,
+            "y2": 2.5,
+            "label": "v ≈ 9.01 m s⁻¹",
+            "style": "arrow",
+            "colour": "magenta",
+            "length": 9.013634117269238,
+            "name": "OB"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": -8.66,
+            "ay": 5.0,
+            "bx": -10.0,
+            "by": 0.0,
+            "label": "θ = 30°",
+            "right": false,
+            "colour": "magenta",
+            "size": 30.00072778082736,
+            "name": "AOL"
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 8.66,
+            "ay": 2.5,
+            "bx": 10.0,
+            "by": 0.0,
+            "label": "φ ≈ 16.1°",
+            "right": false,
+            "colour": "magenta",
+            "size": 16.10256161938444,
+            "name": "BOR"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": -10.0,
+        "x_max": 10.0,
+        "y_min": 0.0,
+        "y_max": 5.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "Two smooth spheres $A$ (mass $3\\text{ kg}$) and $B$ (mass $2\\text{ kg}$) move in the same straight line in the same direction, with $A$ behind $B$. Sphere $A$ has speed $4\\text{ m s}^{-1}$ and sphere $B$ has speed $1\\text{ m s}^{-1}$ when $A$ catches up and collides directly with $B$. The coefficient of restitution between the spheres is $e=0.5$. Find the speed of each sphere immediately after impact, and the kinetic energy lost in the collision.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$3(4)+2(1)=3v_A+2v_B$",
+        "explanation": "Taking the common direction of motion as positive, apply conservation of momentum for the system."
+      },
+      {
+        "step_number": 2,
+        "work": "$3v_A+2v_B=14$",
+        "explanation": "Simplify the momentum equation."
+      },
+      {
+        "step_number": 3,
+        "work": "$v_B-v_A=e(u_A-u_B)=0.5(4-1)=1.5$",
+        "explanation": "Apply Newton's law of restitution: separation speed after = $e\\times$ approach speed before, using the same positive direction."
+      },
+      {
+        "step_number": 4,
+        "work": "$v_B=v_A+1.5$",
+        "explanation": "Rearrange the restitution equation to substitute into the momentum equation."
+      },
+      {
+        "step_number": 5,
+        "work": "$3v_A+2(v_A+1.5)=14\\Rightarrow5v_A+3=14\\Rightarrow v_A=2.2$",
+        "explanation": "Solve the simultaneous equations for $v_A$."
+      },
+      {
+        "step_number": 6,
+        "work": "$v_B=2.2+1.5=3.7$",
+        "explanation": "Back-substitute to find $v_B$."
+      },
+      {
+        "step_number": 7,
+        "work": "$\\text{KE}_i=\\tfrac12(3)(4)^2+\\tfrac12(2)(1)^2=24+1=25\\text{ J}$",
+        "explanation": "Calculate the total kinetic energy before impact."
+      },
+      {
+        "step_number": 8,
+        "work": "$\\text{KE}_f=\\tfrac12(3)(2.2)^2+\\tfrac12(2)(3.7)^2=7.26+13.69=20.95\\text{ J}$",
+        "explanation": "Calculate the total kinetic energy after impact."
+      },
+      {
+        "step_number": 9,
+        "work": "$\\text{KE lost}=25-20.95=4.05\\text{ J}$",
+        "explanation": "Subtract to find the energy lost, to 3 significant figures."
+      }
+    ],
+    "result": "$v_A=2.2\\text{ m s}^{-1}$, $v_B=3.7\\text{ m s}^{-1}$ (both forward), kinetic energy lost $\\approx4.05\\text{ J}$."
+  },
+  "why_the_method_works": "During impact the spheres exert equal and opposite impulses on each other (Newton's third law), so the total momentum of the pair is unchanged — that gives one equation. Real collisions aren't perfectly elastic, so Newton's experimental law of restitution models how much the relative separation speed is reduced compared with the relative approach speed, giving the second equation needed to pin down both final velocities.",
+  "common_mistakes": [
+    "Mixing up the order in the restitution equation — it must be $v_2-v_1=e(u_1-u_2)$ (separation of the *second-named* body minus the first), not the reverse; swapping the order flips the sign of $e$.",
+    "Using different sign conventions in the momentum equation and the restitution equation (e.g. treating a velocity as negative in one line but positive in the other).",
+    "On a smooth-plane bounce, applying $e$ to the whole speed instead of only the component perpendicular to the plane — the parallel (along-the-plane) component must stay exactly the same.",
+    "In multi-collision problems, forgetting to check after each impact whether the spheres' new velocities mean a further collision actually happens (e.g. the rear sphere must not end up faster than the one in front)."
+  ],
+  "exam_tips": [
+    "Draw a quick diagram with a positive-direction arrow before writing any equation — examiners give marks for a consistent sign convention.",
+    "Write the restitution equation in the exact form given in the formula booklet: (velocity of second body − velocity of first body) after $=e\\times$(velocity of first − velocity of second) before.",
+    "For oblique impact with a plane, resolve into components parallel and perpendicular to the plane FIRST, solve each independently, then recombine with Pythagoras for the resultant speed.",
+    "Round only your final answer, to 3 s.f. (or 2 s.f. if the data only has 2 s.f.), and keep exact fractions/surds through the working."
+  ],
+  "calculator_guidance": "Use the simultaneous-equation solver (e.g. Casio fx-CG50 EQUA mode, 2 unknowns) to solve the momentum and restitution equations for $v_1,v_2$ instantly and check your algebra. For oblique-plane problems, switch to degree mode and use $\\tan^{-1}$ to find the rebound angle $\\phi=\\tan^{-1}(e\\tan\\theta)$ directly.",
+  "memory_trick": "Restitution is 'SOA' — Speed Of (separation) over Approach, just like SOH-CAH-TOA but for bounces. And for a smooth plane remember: 'parallel's just a passenger' — only the perpendicular speed pays the $e$ toll; the sideways speed rides through unchanged.",
+  "quick_practice": {
+    "prompt": "A ball of mass $0.5\\text{ kg}$ moving at $6\\text{ m s}^{-1}$ collides directly with an identical stationary ball of mass $0.5\\text{ kg}$. Given $e=0.4$, find the speed of each ball immediately after impact.",
+    "answer": "Momentum: $v_1+v_2=6$. Restitution: $v_2-v_1=0.4(6)=2.4$. Solving gives $v_1=1.8\\text{ m s}^{-1}$ and $v_2=4.2\\text{ m s}^{-1}$."
+  },
+  "challenge_question": {
+    "prompt": "A smooth ball strikes a smooth horizontal plane with speed $12\\text{ m s}^{-1}$ at $40°$ to the plane. The coefficient of restitution between the ball and the plane is $e=0.6$. Find the speed of rebound and the angle the rebound path makes with the plane, giving your answers to 3 s.f.",
+    "answer": "Parallel component $=12\\cos40°\\approx9.193\\text{ m s}^{-1}$ (unchanged). Perpendicular component before $=12\\sin40°\\approx7.713\\text{ m s}^{-1}$, after $=0.6(7.713)\\approx4.628\\text{ m s}^{-1}$. Rebound speed $=\\sqrt{9.193^2+4.628^2}\\approx10.3\\text{ m s}^{-1}$, at angle $\\phi=\\tan^{-1}(4.628/9.193)\\approx26.7°$ to the plane."
+  },
+  "verified": false,
+  "verification_notes": [
+    "Minor formatting glitch in the formulas list: the 'Normal impact' and 'Oblique impact' entries mix plain text and inline LaTeX awkwardly (e.g., '\\text{Normal impact on a smooth plane: } $v=eu$'), but the mathematical content itself (v=eu and tanφ=e tanθ) is correct.",
+    "No substantive mathematical errors were found: momentum and restitution formulas, the worked example's algebra and final numbers (v_A=2.2, v_B=3.7, KE lost=4.05 J), the quick-practice answer (v1=1.8, v2=4.2), and the challenge answer (speed ≈10.3 m/s, angle ≈26.7°) all check out against independent recalculation.",
+    "formulas[4] is not wrapped in $...$/$$...$$ at all: '\\\\text{Normal impact on a smooth plane: } $v=eu$'",
+    "formulas[5] is not wrapped in $...$/$$...$$ at all: '\\\\text{Oblique impact at angle }\\\\theta\\\\text{ to a smooth plane: } $\\\\tan\\\\phi=e\\\\tan\\\\theta$'"
+  ]
+}

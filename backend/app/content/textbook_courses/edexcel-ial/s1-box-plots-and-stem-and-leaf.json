@@ -1,0 +1,256 @@
+{
+  "topic_title": "Box Plots and Stem-and-Leaf Diagrams",
+  "topic": "Statistics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Statistics 1 (WST01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "S1 exams almost always include a question where you must read quartiles straight off a stem-and-leaf diagram, then build a box plot and test for outliers — get the Edexcel rounding rule wrong and you lose the quartiles, the fences, AND the comparison marks in one go.",
+  "key_ideas": [
+    "A stem-and-leaf diagram keeps every original data value visible while showing the shape of the distribution — unlike a grouped frequency table.",
+    "Always include a key (e.g. $1|2$ means $12$) — diagrams without one lose marks even if correct.",
+    "A box plot plots five values: minimum, $Q_1$, median, $Q_3$, maximum — but if there are outliers, whiskers stop at the most extreme non-outlier value instead.",
+    "For discrete data use the Edexcel quartile rule on $n/4$ and $3n/4$: round up to the next whole position unless it lands exactly on a whole number, in which case average that term with the next.",
+    "When comparing two data sets, always quote one measure of location AND one measure of spread, both written in context."
+  ],
+  "formulas": [
+    "$Q_1 \\text{ position} = \\dfrac{n}{4}$ (round up; if exact, average with next term)",
+    "$Q_3 \\text{ position} = \\dfrac{3n}{4}$ (round up; if exact, average with next term)",
+    "$\\text{IQR} = Q_3 - Q_1$",
+    "$\\text{Lower fence} = Q_1 - k(Q_3-Q_1)$",
+    "$\\text{Upper fence} = Q_3 + k(Q_3-Q_1)$"
+  ],
+  "visual_explanation": "Look at the stem-and-leaf diagram first: the ages are split by tens digit (stem) and units digit (leaf), each row's leaves climbing in size — e.g. row '1' reads 2, 5, 5, 8, 9, giving 12, 15, 15, 18, 19. Check the key underneath before reading any values. Now look at the box plot built from the SAME data, directly below. The box runs from $Q_1=18$ to $Q_3=24$ with the median line at $21$, matching the middle cluster of leaves you just read off. The left whisker stretches to $12$ (the true minimum, since it's inside the lower fence) and the right whisker stops at $31$ — NOT at the maximum. That's because $45$ failed the upper-fence test ($45>33$), so it's plotted as a separate cross beyond the whisker, flagging it as an outlier rather than folding it into the spread.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "stem_and_leaf",
+      "title": "Ages of 13 cycling club members",
+      "caption": "Stems = tens digit, leaves = units digit, each row ordered smallest to largest.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [
+        21.0,
+        18.0,
+        15.0,
+        29.0,
+        12.0,
+        22.0,
+        45.0,
+        19.0,
+        24.0,
+        21.0,
+        15.0,
+        31.0,
+        23.0
+      ],
+      "stem_unit": 10.0,
+      "key": "1|2 means 12 years",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [
+        {
+          "stem": 1,
+          "leaves": [
+            2,
+            5,
+            5,
+            8,
+            9
+          ]
+        },
+        {
+          "stem": 2,
+          "leaves": [
+            1,
+            1,
+            2,
+            3,
+            4,
+            9
+          ]
+        },
+        {
+          "stem": 3,
+          "leaves": [
+            1
+          ]
+        },
+        {
+          "stem": 4,
+          "leaves": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "box_plot",
+      "title": "Box plot of club member ages",
+      "caption": "Box from $Q_1=18$ to $Q_3=24$, median at $21$; whiskers stop at $12$ and $31$; $45$ is plotted as an outlier cross.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [
+        {
+          "label": "Ages",
+          "data": [
+            21.0,
+            18.0,
+            15.0,
+            29.0,
+            12.0,
+            22.0,
+            45.0,
+            19.0,
+            24.0,
+            21.0,
+            15.0,
+            31.0,
+            23.0
+          ],
+          "outlier_k": 1.5
+        }
+      ],
+      "data": [],
+      "stem_unit": 10.0,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [
+        {
+          "label": "Ages",
+          "low_whisker": 12.0,
+          "q1": 18.0,
+          "median": 21.0,
+          "q3": 24.0,
+          "high_whisker": 31.0,
+          "outliers": [
+            45.0
+          ]
+        }
+      ],
+      "stem_rows": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "The ages (years) of 13 members of a cycling club are: 21, 18, 15, 29, 12, 22, 45, 19, 24, 21, 15, 31, 23. Draw a stem-and-leaf diagram, then find the median, $Q_1$, $Q_3$, and IQR, test for outliers using $k=1.5$, and describe the box plot.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$12,15,15,18,19,21,21,22,23,24,29,31,45$$",
+        "explanation": "Order the 13 values from smallest to largest."
+      },
+      {
+        "step_number": 2,
+        "work": "$$1|2\\;5\\;5\\;8\\;9 \\qquad 2|1\\;1\\;2\\;3\\;4\\;9 \\qquad 3|1 \\qquad 4|5$$",
+        "explanation": "Build the stem-and-leaf diagram with stems = tens digit, leaves in increasing order. Key: $1|2$ means $12$ years."
+      },
+      {
+        "step_number": 3,
+        "work": "$$\\text{median} = 7\\text{th value} = 21$$",
+        "explanation": "With $n=13$ (odd), the median is the exact middle (7th) value in the ordered list."
+      },
+      {
+        "step_number": 4,
+        "work": "$$\\frac{n}{4} = \\frac{13}{4} = 3.25 \\;\\to\\; \\text{round up to 4th value}$$\n$$Q_1 = 18$$",
+        "explanation": "$3.25$ is not a whole number, so round up to the 4th position (Edexcel discrete rule)."
+      },
+      {
+        "step_number": 5,
+        "work": "$$\\frac{3n}{4} = \\frac{39}{4} = 9.75 \\;\\to\\; \\text{round up to 10th value}$$\n$$Q_3 = 24$$",
+        "explanation": "$9.75$ rounds up to the 10th position."
+      },
+      {
+        "step_number": 6,
+        "work": "$$\\text{IQR} = 24 - 18 = 6$$",
+        "explanation": "Subtract $Q_1$ from $Q_3$."
+      },
+      {
+        "step_number": 7,
+        "work": "$$\\text{lower fence} = 18 - 1.5(6) = 9$$\n$$\\text{upper fence} = 24 + 1.5(6) = 33$$",
+        "explanation": "Apply the outlier fence formulas with $k=1.5$."
+      },
+      {
+        "step_number": 8,
+        "work": "$$45 > 33 \\;\\Rightarrow\\; 45 \\text{ is an outlier}$$\n$$12 > 9 \\;\\Rightarrow\\; \\text{no low outliers}$$",
+        "explanation": "Compare the minimum and maximum values to the fences."
+      },
+      {
+        "step_number": 9,
+        "work": "$$\\text{box: } 18 \\text{ to } 24,\\ \\text{median line at } 21$$\n$$\\text{whiskers: } 12 \\text{ to } 31,\\ \\text{cross at } 45$$",
+        "explanation": "Whiskers extend only to the most extreme non-outlier values (12 and 31); 45 is marked separately as an outlier."
+      }
+    ],
+    "result": "$$\\text{median}=21,\\ Q_1=18,\\ Q_3=24,\\ \\text{IQR}=6,\\ \\text{outlier at } 45$$"
+  },
+  "why_the_method_works": "Quartiles split ordered data into four equal-sized groups, so their positions must come from dividing $n$ by 4; the Edexcel rounding rule simply handles the case where that division doesn't land on a single data point. Fences are set a fixed multiple of the IQR (a spread measure resistant to extreme values) beyond the box, so only genuinely unusual points — not just the data range — get flagged.",
+  "common_mistakes": [
+    "Finding $n/4 = 5$ exactly but just taking the 5th value instead of averaging the 5th and 6th values — the 'whole number' case is the one students most often skip.",
+    "Forgetting to write a key under the stem-and-leaf diagram (e.g. '$3|5$ means $35$'), which loses marks even when the diagram itself is correct.",
+    "Drawing the box plot whisker all the way to the true maximum (including the outlier) instead of stopping at the last non-outlier value and marking the outlier separately with a cross.",
+    "Using $k \\times Q_3$ or $k \\times Q_1$ in the fence formula instead of $k \\times \\text{IQR}$."
+  ],
+  "exam_tips": [
+    "Always write the key for a stem-and-leaf diagram, even if not explicitly asked — it's often an implied mark.",
+    "When a question says 'show that' a value is/isn't an outlier, calculate both fences explicitly and compare numerically — don't just state the conclusion.",
+    "For comparison questions, write two full sentences in context: one about location (e.g. 'median X is higher, meaning...') and one about spread (e.g. 'IQR of Y is smaller, meaning more consistent').",
+    "Leaves in a stem-and-leaf diagram must be ordered smallest to largest within each stem — unordered leaves can cost marks."
+  ],
+  "calculator_guidance": "A Casio fx-CG50 can sort a list of raw data (Menu → Statistics → 1-Var, or List → SORTA) to make writing the stem-and-leaf diagram and locating quartile positions much faster, but be aware the calculator's own built-in $Q_1$/$Q_3$ function may use a different convention from the Edexcel rounding rule — always apply the $n/4$ and $3n/4$ method by hand for marks.",
+  "memory_trick": "\"Round up, unless you land right on it — then split the difference.\" Picture climbing stairs in quarters of $n$: if you stop exactly on a stair, you stand between two steps (average them); otherwise you climb to the next whole stair up.",
+  "quick_practice": {
+    "prompt": "The times (minutes) for 9 students to finish a puzzle, in order, are: $5, 7, 8, 8, 9, 10, 12, 13, 20$. Find $Q_1$, $Q_3$, and the IQR.",
+    "answer": "$n=9$: $n/4 = 2.25 \\to$ round up to 3rd value, so $Q_1 = 8$. $3n/4 = 6.75 \\to$ round up to 7th value, so $Q_3 = 12$. $$\\text{IQR} = 12 - 8 = 4$$"
+  },
+  "challenge_question": {
+    "prompt": "14 students' quiz scores (out of 50), in order, are: $18, 22, 25, 25, 27, 29, 30, 31, 33, 34, 35, 38, 40, 52$. Find the median, $Q_1$, $Q_3$ and IQR, then use $k=1.5$ to identify any outliers and state where the box plot whiskers would end.",
+    "answer": "$n=14$. $n/4 = 3.5 \\to$ round up to 4th value, so $Q_1 = 25$. $3n/4 = 10.5 \\to$ round up to 11th value, so $Q_3 = 35$. Median = average of 7th and 8th values $= (30+31)/2 = 30.5$. $$\\text{IQR} = 35 - 25 = 10$$ Fences: lower $= 25 - 15 = 10$, upper $= 35 + 15 = 50$. Since $52 > 50$, $52$ is an outlier (no low outliers, as $18 > 10$). $$\\text{whiskers run from } 18 \\text{ to } 40,\\ \\text{with a cross at } 52$$"
+  },
+  "verified": true,
+  "verification_notes": []
+}

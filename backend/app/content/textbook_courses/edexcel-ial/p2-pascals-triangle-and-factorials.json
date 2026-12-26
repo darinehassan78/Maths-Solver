@@ -1,0 +1,301 @@
+{
+  "topic_title": "Pascal's Triangle, Factorial Notation and nCr",
+  "topic": "Algebra",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Pure Mathematics 2 (WMA12)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "foundation",
+  "why_it_matters": "Every binomial expansion question on WMA12 starts with finding a coefficient quickly — Pascal's triangle and $\\binom{n}{r}$ are the tools that let you jump straight to one term instead of multiplying out a huge bracket, and the same $\\binom{n}{r}$ reappears later in binomial probability.",
+  "key_ideas": [
+    "Row $n$ of Pascal's triangle (counted from row $0$) gives the coefficients of $(a+b)^n$.",
+    "Each entry is the sum of the two entries above it — and each entry equals $\\binom{n}{r}$.",
+    "$\\binom{n}{r}=\\dfrac{n!}{r!(n-r)!}$ lets you calculate any single coefficient directly, with no triangle needed.",
+    "Every row is symmetric: $\\binom{n}{r}=\\binom{n}{n-r}$, so the triangle (and the term list) mirrors itself.",
+    "$0!=1$ by definition — this is the detail that trips people up when $r=0$ or $r=n$."
+  ],
+  "formulas": [
+    "$$n! = n(n-1)(n-2)\\cdots 2 \\cdot 1, \\qquad 0! = 1$$",
+    "$$\\binom{n}{r} = {}^{n}C_r = \\frac{n!}{r!(n-r)!}$$",
+    "$$\\binom{n}{r} = \\binom{n-1}{r-1} + \\binom{n-1}{r} \\quad \\text{(Pascal's rule)}$$",
+    "$$\\binom{n}{r} = \\binom{n}{n-r} \\quad \\text{(symmetry)}$$",
+    "$$\\binom{n}{0}+\\binom{n}{1}+\\cdots+\\binom{n}{n} = 2^n$$",
+    "$$(a+b)^n = \\sum_{r=0}^{n} \\binom{n}{r} a^{n-r}b^r$$"
+  ],
+  "visual_explanation": "The bar chart is row 6 of Pascal's triangle drawn as heights: $1, 6, 15, 20, 15, 6, 1$. Notice the shape is a perfect mirror image left to right — that's the symmetry rule $\\binom{6}{r}=\\binom{6}{6-r}$ showing up visually, with the tallest bar $\\binom{6}{3}=20$ sitting exactly in the middle. The flowchart underneath is the order of operations you should follow every time you're asked for ONE coefficient in an expansion: write the general term first, pick out the right $r$, substitute, then evaluate $\\binom{n}{r}$ by cancelling rather than multiplying everything out.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "bar_chart",
+      "title": "Row 6 of Pascal's Triangle, written as ⁶Cᵣ",
+      "caption": "The heights are $\\binom{6}{0}$ to $\\binom{6}{6}$ — symmetric about the middle.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "value of nCr",
+      "categories": [
+        {
+          "label": "⁶C₀",
+          "value": 1.0
+        },
+        {
+          "label": "⁶C₁",
+          "value": 6.0
+        },
+        {
+          "label": "⁶C₂",
+          "value": 15.0
+        },
+        {
+          "label": "⁶C₃",
+          "value": 20.0
+        },
+        {
+          "label": "⁶C₄",
+          "value": 15.0
+        },
+        {
+          "label": "⁶C₅",
+          "value": 6.0
+        },
+        {
+          "label": "⁶C₆",
+          "value": 1.0
+        }
+      ],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [
+        "⁶C₃"
+      ],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "term",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [
+        {
+          "label": "⁶C₀",
+          "value": 1.0
+        },
+        {
+          "label": "⁶C₁",
+          "value": 6.0
+        },
+        {
+          "label": "⁶C₂",
+          "value": 15.0
+        },
+        {
+          "label": "⁶C₃",
+          "value": 20.0
+        },
+        {
+          "label": "⁶C₄",
+          "value": 15.0
+        },
+        {
+          "label": "⁶C₅",
+          "value": 6.0
+        },
+        {
+          "label": "⁶C₆",
+          "value": 1.0
+        }
+      ],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "flowchart",
+      "title": "Method: finding one term's coefficient",
+      "caption": "Follow this order — never expand the whole bracket for a single term.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [
+        "Write the general term $\\binom{n}{r}a^{n-r}b^r$",
+        "Decide which value of r gives the required power of x",
+        "Substitute n, r, a and b into the general term",
+        "Evaluate nCr by cancelling factorials, not multiplying everything out",
+        "Multiply through to give the final simplified coefficient"
+      ],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "Show that $\\binom{9}{4}$ is equal to the sum of the two entries above it in Pascal's triangle, $\\binom{8}{3}$ and $\\binom{8}{4}$.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$\\binom{9}{4} = \\frac{9!}{4!\\,5!} = \\frac{9\\times8\\times7\\times6}{4\\times3\\times2\\times1}$$",
+        "explanation": "Write the formula and cancel the $5!$ that's common to the top and bottom, leaving only the four factors $9\\times8\\times7\\times6$ on top."
+      },
+      {
+        "step_number": 2,
+        "work": "$$\\binom{9}{4} = \\frac{3024}{24} = 126$$",
+        "explanation": "Evaluate: $9\\times8\\times7\\times6=3024$ and $4\\times3\\times2\\times1=24$, so the quotient is $126$."
+      },
+      {
+        "step_number": 3,
+        "work": "$$\\binom{8}{3} = \\frac{8\\times7\\times6}{3\\times2\\times1} = \\frac{336}{6} = 56$$",
+        "explanation": "Same cancelling method: the $5!$ in $8!/(3!5!)$ cancels, leaving three factors on top over $3!$ on the bottom."
+      },
+      {
+        "step_number": 4,
+        "work": "$$\\binom{8}{4} = \\frac{8\\times7\\times6\\times5}{4\\times3\\times2\\times1} = \\frac{1680}{24} = 70$$",
+        "explanation": "Now the $4!$ in $8!/(4!4!)$ cancels, leaving four factors on top over $4!$ on the bottom."
+      },
+      {
+        "step_number": 5,
+        "work": "$$56 + 70 = 126 = \\binom{9}{4}$$",
+        "explanation": "Add the two values found. They match the value from Step 2, confirming Pascal's rule $\\binom{n}{r}=\\binom{n-1}{r-1}+\\binom{n-1}{r}$."
+      }
+    ],
+    "result": "$$\\binom{9}{4}=126=\\binom{8}{3}+\\binom{8}{4}$$"
+  },
+  "why_the_method_works": "$\\binom{n}{r}$ counts the number of ways to choose $r$ objects from $n$ without caring about order, which is exactly the number of times $a^{n-r}b^r$ appears when $(a+b)^n$ is fully expanded — so building Pascal's triangle by addition and computing $n!/(r!(n-r)!)$ by factorials are just two different routes to the same counting problem, which is why they always agree.",
+  "common_mistakes": [
+    "Counting Pascal's triangle rows from $1$ instead of $0$, so the row used for $(a+b)^7$ is the wrong one by one row.",
+    "Forgetting $0!=1$, which causes errors in $\\binom{n}{0}$ or $\\binom{n}{n}$ (both should equal $1$, not $0$).",
+    "Multiplying out the full factorials (e.g. computing $9!=362880$) instead of cancelling first, leading to large numbers and arithmetic slips.",
+    "Mixing up nCr (order doesn't matter) with nPr (order matters), using $n!/(n-r)!$ when the question actually needs the $r!$ in the denominator too."
+  ],
+  "exam_tips": [
+    "If a question only asks for one specific coefficient or term, write the general term $\\binom{n}{r}a^{n-r}b^r$ and solve for $r$ directly — do not expand the whole bracket.",
+    "Cancel factorials algebraically before multiplying (e.g. write $\\binom{9}{4}$ as $\\frac{9\\times8\\times7\\times6}{4!}$) to avoid large intermediate numbers.",
+    "Check your nCr value using the calculator's nCr function as a final check, especially under time pressure.",
+    "When a 'show that' question gives you a target value, work both sides fully — do not just state that your answer matches without showing the calculation."
+  ],
+  "calculator_guidance": "On a Casio fx-CG50, the nCr function is found via OPTN > PROB > nCr (or similar menu route); enter $n$, press nCr, enter $r$, and press $=$ to instantly check any factorial/combination calculation done by hand.",
+  "memory_trick": "Pascal's triangle is a family tree: every child is the sum of its two parents directly above. And to remember the nCr formula — 'the whole (n!) split by what you keep (r!) times what you leave behind ((n-r)!)'.",
+  "quick_practice": {
+    "prompt": "By cancelling factorials, evaluate $\\binom{7}{3}$, and verify your answer using the symmetry rule $\\binom{7}{3}=\\binom{7}{4}$.",
+    "answer": "$\\binom{7}{3}=\\dfrac{7\\times6\\times5}{3\\times2\\times1}=\\dfrac{210}{6}=35$. Checking: $\\binom{7}{4}=\\dfrac{7\\times6\\times5\\times4}{4\\times3\\times2\\times1}=\\dfrac{840}{24}=35$, confirming the symmetry."
+  },
+  "challenge_question": {
+    "prompt": "Prove algebraically, using factorial notation, that $\\binom{n}{r}+\\binom{n}{r+1}=\\binom{n+1}{r+1}$ for positive integers $n$ and $r$ with $r<n$.",
+    "answer": "$$\\binom{n}{r}+\\binom{n}{r+1}=\\frac{n!}{r!(n-r)!}+\\frac{n!}{(r+1)!(n-r-1)!}$$ Writing both terms over the common denominator $(r+1)!(n-r)!$ gives $$\\frac{n!(r+1)+n!(n-r)}{(r+1)!(n-r)!}=\\frac{n!\\big[(r+1)+(n-r)\\big]}{(r+1)!(n-r)!}=\\frac{n!(n+1)}{(r+1)!(n-r)!}$$ Since $n!(n+1)=(n+1)!$, this equals $$\\frac{(n+1)!}{(r+1)!\\,(n-r)!}=\\binom{n+1}{r+1}$$ as required."
+  },
+  "verified": true,
+  "verification_notes": []
+}

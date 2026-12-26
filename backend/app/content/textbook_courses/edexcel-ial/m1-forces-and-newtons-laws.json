@@ -1,0 +1,468 @@
+{
+  "topic_title": "Force Diagrams, Forces as Vectors & F = ma",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 1 (WME01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Every M1 dynamics question — lifts, trolleys, sledges, pulleys, towbars — is really the same three steps: draw the forces, resolve, apply $F=ma$. Examiners reward a clean force diagram and correctly signed equations more than clever shortcuts, so this is the single most repeatable set of marks on the paper.",
+  "key_ideas": [
+    "$F=ma$ is applied in the direction of the acceleration — forces that way are positive, forces against it are negative.",
+    "Draw a SEPARATE force diagram for each connected body, even if they move as one system.",
+    "Weight is always $mg$ newtons straight down, never just '$m$'.",
+    "A light inextensible string gives equal tension throughout and equal magnitudes of acceleration for both ends.",
+    "A smooth pulley just redirects the string — the tension is the same on both sides of it."
+  ],
+  "formulas": [
+    "$$F = ma$$",
+    "$$\\mathbf{F} = m\\mathbf{a}, \\quad \\mathbf{F} = F_x\\mathbf{i} + F_y\\mathbf{j}$$",
+    "$$W = mg$$",
+    "$$|\\mathbf{F}| = \\sqrt{F_x^2 + F_y^2}$$",
+    "$$m_1 g - T = m_1 a, \\qquad T - m_2 g = m_2 a \\quad (m_1 > m_2)$$",
+    "$$a = \\dfrac{(m_1 - m_2)g}{m_1 + m_2}$$"
+  ],
+  "visual_explanation": "Each picture shows one hanging mass in isolation, exactly as you should draw it in an exam. Mass A (the heavier one) has a bigger downward weight arrow than its upward tension arrow, so the resultant is downward — that's why A accelerates down. Mass B is the mirror image: its tension arrow is longer than its weight arrow, so its resultant pushes it upward. Compare the two arrow lengths in each diagram first, then write $F=ma$ taking the direction of that body's own motion as positive.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Force diagram: mass A (5 kg), accelerating downward",
+      "caption": "Weight $49\\text{ N}$ down beats tension $36.8\\text{ N}$ up, so A accelerates down at $2.45\\text{ m s}^{-2}$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "A",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "A (5 kg)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A_T",
+          "x": 0.0,
+          "y": 1.2,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A_W",
+          "x": 0.0,
+          "y": -1.6,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "A",
+          "end": "A_T",
+          "label": "T = 36.8 N",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "A",
+          "end": "A_W",
+          "label": "W = 49 N",
+          "style": "arrow",
+          "colour": "red"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "A",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "A (5 kg)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A_T",
+            "x": 0.0,
+            "y": 1.2,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A_W",
+            "x": 0.0,
+            "y": -1.6,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 1.2,
+            "label": "T = 36.8 N",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 1.2,
+            "name": "AA_T"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": -1.6,
+            "label": "W = 49 N",
+            "style": "arrow",
+            "colour": "red",
+            "length": 1.6,
+            "name": "AA_W"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [],
+        "texts": [],
+        "axes": false,
+        "x_min": 0.0,
+        "x_max": 0.0,
+        "y_min": -1.6,
+        "y_max": 1.2
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "Force diagram: mass B (3 kg), accelerating upward",
+      "caption": "Tension $36.8\\text{ N}$ up beats weight $29.4\\text{ N}$ down, so B accelerates up at $2.45\\text{ m s}^{-2}$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "B",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "B (3 kg)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B_T",
+          "x": 0.0,
+          "y": 1.5,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B_W",
+          "x": 0.0,
+          "y": -1.2,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "B",
+          "end": "B_T",
+          "label": "T = 36.8 N",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "B",
+          "end": "B_W",
+          "label": "W = 29.4 N",
+          "style": "arrow",
+          "colour": "red"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "B",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "B (3 kg)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B_T",
+            "x": 0.0,
+            "y": 1.5,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B_W",
+            "x": 0.0,
+            "y": -1.2,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 1.5,
+            "label": "T = 36.8 N",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 1.5,
+            "name": "BB_T"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": -1.2,
+            "label": "W = 29.4 N",
+            "style": "arrow",
+            "colour": "red",
+            "length": 1.2,
+            "name": "BB_W"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [],
+        "texts": [],
+        "axes": false,
+        "x_min": 0.0,
+        "x_max": 0.0,
+        "y_min": -1.2,
+        "y_max": 1.5
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "Particles A (mass $5\\text{ kg}$) and B (mass $3\\text{ kg}$) are connected by a light inextensible string that passes over a smooth fixed pulley. The system is released from rest with both particles hanging freely. Find the acceleration of the system and the tension in the string. (Take $g = 9.8\\text{ m s}^{-2}$.)",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "Model: particles, light inextensible string (same $T$ throughout, same $|a|$ for both), smooth pulley (tension equal on both sides).",
+        "explanation": "State the modelling assumptions before setting up equations — they justify using one unknown $T$ and one unknown $a$."
+      },
+      {
+        "step_number": 2,
+        "work": "A is heavier so it accelerates down; B accelerates up with the same magnitude $a$.",
+        "explanation": "Decide the direction of motion for the system first, so each equation's positive direction is consistent."
+      },
+      {
+        "step_number": 3,
+        "work": "$$5(9.8) - T = 5a$$",
+        "explanation": "Newton's second law for A, taking 'downward' (A's direction of motion) as positive: weight down minus tension up."
+      },
+      {
+        "step_number": 4,
+        "work": "$$T - 3(9.8) = 3a$$",
+        "explanation": "Newton's second law for B, taking 'upward' (B's direction of motion) as positive: tension up minus weight down."
+      },
+      {
+        "step_number": 5,
+        "work": "$$49 - T = 5a \\quad (1)$$ $$T - 29.4 = 3a \\quad (2)$$",
+        "explanation": "Simplify the weight terms: $5(9.8)=49$ and $3(9.8)=29.4$."
+      },
+      {
+        "step_number": 6,
+        "work": "$$(1)+(2): \\; 19.6 = 8a$$",
+        "explanation": "Add the two equations so the unknown $T$ cancels out, leaving an equation in $a$ only."
+      },
+      {
+        "step_number": 7,
+        "work": "$$a = 2.45\\text{ m s}^{-2}$$",
+        "explanation": "Solve for the acceleration of the system."
+      },
+      {
+        "step_number": 8,
+        "work": "$$T = 29.4 + 3(2.45) = 36.75$$",
+        "explanation": "Substitute $a$ back into equation (2) to find the tension."
+      },
+      {
+        "step_number": 9,
+        "work": "$$T = 36.8\\text{ N (3 s.f.)}$$",
+        "explanation": "Round to 3 significant figures, as expected when $g=9.8$ has been used."
+      }
+    ],
+    "result": "$$a = 2.45\\text{ m s}^{-2}, \\quad T = 36.8\\text{ N}$$"
+  },
+  "why_the_method_works": "Newton's second law applies separately to every object, so each mass gives its own honest equation of motion; because the string is inextensible the two accelerations must have equal magnitude, and because the pulley is smooth and light the tension is identical on both sides — that's precisely what lets you combine two equations into one with a single unknown $a$.",
+  "common_mistakes": [
+    "Using $g=10$ or forgetting $g$ entirely (writing weight as just '$m$' instead of $mg$ newtons) — Edexcel IAL requires $g=9.8\\text{ m s}^{-2}$.",
+    "Mixing up which direction is positive for each body — e.g. writing $m_1g - T = m_1a$ for the mass that is actually moving upward, flipping the sign of $a$.",
+    "Adding the two $F=ma$ equations incorrectly and losing the $T$ term instead of cancelling it, because the tension direction wasn't opposite in the two equations.",
+    "Forgetting to state 'light inextensible string' / 'smooth pulley' explicitly — these assumptions are often an explicit mark in 'show that' questions."
+  ],
+  "exam_tips": [
+    "Draw two separate force diagrams (one per body) before writing any equation — examiners can award method marks just from a correct diagram.",
+    "Pick 'the direction each body actually moves' as positive for that body's equation; this keeps every $F=ma$ equation looking the same shape.",
+    "Add or subtract the two equations to eliminate $T$ first and solve for $a$, then substitute back into either original equation to get $T$ — never guess $T$ from the combined system alone.",
+    "Always state assumptions in words when asked to 'show that' a given result — e.g. 'string is light and inextensible so tension is equal throughout and the magnitude of acceleration is the same for both particles'.",
+    "Quote final numerical answers to 3 significant figures, matching the precision of $g=9.8$."
+  ],
+  "calculator_guidance": "A GDC's simultaneous-equation solver (or just substitution) can check $a$ and $T$ once you've written the two $F=ma$ equations, but you must still show the equations themselves as working — the calculator only verifies the arithmetic, not the physics setup.",
+  "memory_trick": "WRAT checklist for any force diagram: Weight (always down, $=mg$), Reaction (normal, perpendicular to surface), Applied force(s) (push/pull/friction), Tension (along the string, pulling both ends inward) — if you can't tick off all that apply, your diagram is incomplete.",
+  "quick_practice": {
+    "prompt": "A block of mass $4\\text{ kg}$ rests on a smooth horizontal table and is connected by a light inextensible string, passing over a smooth pulley fixed at the edge of the table, to a particle of mass $2\\text{ kg}$ hanging freely. The system is released from rest. Find the acceleration of the system and the tension in the string.",
+    "answer": "Table mass: $T = 4a$. Hanging mass: $2(9.8) - T = 2a \\Rightarrow 19.6 = 6a \\Rightarrow a = 3.27\\text{ m s}^{-2}$ (3 s.f.). Then $T = 4(3.2\\overline{6}) = 13.1\\text{ N}$ (3 s.f.)."
+  },
+  "challenge_question": {
+    "prompt": "Particle P (mass $3\\text{ kg}$) hangs freely and particle Q (mass $5\\text{ kg}$) lies on a rough horizontal table with coefficient of friction $\\mu = 0.3$. They are connected by a light inextensible string over a smooth pulley fixed at the edge of the table. The system is released from rest, with P descending and Q sliding toward the pulley. Find the acceleration of the system and the tension in the string.",
+    "answer": "Normal reaction on Q: $R = 5(9.8) = 49\\text{ N}$, so friction $= 0.3(49) = 14.7\\text{ N}$, opposing Q's motion. P: $3(9.8) - T = 3a \\Rightarrow 29.4 - T = 3a$. Q: $T - 14.7 = 5a$. Adding: $14.7 = 8a \\Rightarrow a = 1.84\\text{ m s}^{-2}$ (3 s.f.). Then $T = 5(1.8375) + 14.7 = 23.9\\text{ N}$ (3 s.f.)."
+  },
+  "verified": true,
+  "verification_notes": []
+}

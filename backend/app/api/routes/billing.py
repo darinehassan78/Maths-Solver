@@ -2,7 +2,8 @@ import stripe as stripe_lib
 from fastapi import APIRouter, Depends, HTTPException, Request
 from sqlalchemy.orm import Session
 
-from app.auth.dependencies import get_current_user_required
+from app.auth.dependencies import get_current_user_optional, get_current_user_required
+from app.billing.access import access_summary
 from app.billing.stripe_service import (
     apply_webhook_event,
     construct_webhook_event,
@@ -14,6 +15,13 @@ from app.db.session import get_db
 from app.schemas.billing import CheckoutSessionOut, PortalSessionOut, SubscriptionStatusOut
 
 router = APIRouter(prefix="/api/billing", tags=["billing"])
+
+
+@router.get("/access")
+def get_access(user: User | None = Depends(get_current_user_optional)):
+    """What this visitor may use right now (premium / trial / locked), the
+    trial end and free Logic questions left — drives the site's banners."""
+    return access_summary(user)
 
 
 @router.get("/status", response_model=SubscriptionStatusOut)

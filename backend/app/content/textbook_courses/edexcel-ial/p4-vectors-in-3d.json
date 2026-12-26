@@ -1,0 +1,487 @@
+{
+  "topic_title": "Vectors and Coordinates in 3D",
+  "topic": "Vectors",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Pure Mathematics 4 (WMA14)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "This is the toolkit every other P4 vectors question is built on — lines, intersections, skew lines and angles all start with correctly finding $\\overrightarrow{AB}$, a magnitude, or a unit vector, so a slip here costs marks right through the rest of the question.",
+  "key_ideas": [
+    "Every 3D vector is $a_1\\mathbf i+a_2\\mathbf j+a_3\\mathbf k$ — same rules as 2D, just one more independent direction.",
+    "$\\overrightarrow{AB}=\\mathbf b-\\mathbf a$: always 'head minus tail' using position vectors.",
+    "Magnitude is 3D Pythagoras: $|\\mathbf a|=\\sqrt{a_1^2+a_2^2+a_3^2}$.",
+    "A unit vector is the original vector divided by its own magnitude — same direction, length exactly 1.",
+    "The angle with an axis is just a cosine ratio: matching component over magnitude."
+  ],
+  "formulas": [
+    "$\\mathbf a = a_1\\mathbf i+a_2\\mathbf j+a_3\\mathbf k$",
+    "$|\\mathbf a| = \\sqrt{a_1^2+a_2^2+a_3^2}$",
+    "$\\overrightarrow{AB} = \\mathbf b-\\mathbf a$",
+    "$\\hat{\\mathbf a} = \\dfrac{\\mathbf a}{|\\mathbf a|}$",
+    "$\\cos\\theta_x = \\dfrac{a_1}{|\\mathbf a|}$ (similarly $\\theta_y,\\ \\theta_z$ using $a_2,\\ a_3$)",
+    "$\\overrightarrow{OE} = \\mathbf a+\\dfrac{m}{m+n}(\\mathbf b-\\mathbf a)$ for $E$ dividing $AB$ in ratio $m:n$"
+  ],
+  "visual_explanation": "The first picture is the triangle law drawn flat so you can actually see it: walk from $O$ to $A$ along $\\mathbf a$, then from $A$ to $B$, and you've also gone straight from $O$ to $B$ along $\\mathbf b$ — so the missing side must be $\\mathbf b-\\mathbf a$. It's drawn in 2D purely for clarity; in 3D the exact same triangle exists, it just has a $k$-component too. The second picture shows a unit vector in action: the long arrow has length 5, the short parallel arrow has length exactly 1 — dividing every component by 5 shrinks the vector without changing its direction, which is all 'finding $\\hat{\\mathbf a}$' ever means.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Triangle law: $\\overrightarrow{AB}=\\mathbf b-\\mathbf a$",
+      "caption": "Schematic only (drawn flat) — in 3D the same triangle law holds, just with an extra $k$-component.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "O",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "O",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A",
+          "x": 4.0,
+          "y": 1.0,
+          "label": "A",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 1.0,
+          "y": 4.0,
+          "label": "B",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "O",
+          "end": "A",
+          "label": "a",
+          "style": "solid",
+          "colour": "blue"
+        },
+        {
+          "start": "O",
+          "end": "B",
+          "label": "b",
+          "style": "solid",
+          "colour": "purple"
+        },
+        {
+          "start": "A",
+          "end": "B",
+          "label": "AB = b − a",
+          "style": "arrow",
+          "colour": "magenta"
+        }
+      ],
+      "polygons": [
+        {
+          "points": [
+            "O",
+            "A",
+            "B"
+          ],
+          "colour": "teal"
+        }
+      ],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "O",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "O",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A",
+            "x": 4.0,
+            "y": 1.0,
+            "label": "A",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 1.0,
+            "y": 4.0,
+            "label": "B",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 4.0,
+            "y2": 1.0,
+            "label": "a",
+            "style": "solid",
+            "colour": "blue",
+            "length": 4.123105625617661,
+            "name": "OA"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 1.0,
+            "y2": 4.0,
+            "label": "b",
+            "style": "solid",
+            "colour": "purple",
+            "length": 4.123105625617661,
+            "name": "OB"
+          },
+          {
+            "x1": 4.0,
+            "y1": 1.0,
+            "x2": 1.0,
+            "y2": 4.0,
+            "label": "AB = b − a",
+            "style": "arrow",
+            "colour": "magenta",
+            "length": 4.242640687119285,
+            "name": "AB"
+          }
+        ],
+        "polygons": [
+          {
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                4.0,
+                1.0
+              ],
+              [
+                1.0,
+                4.0
+              ]
+            ],
+            "colour": "teal"
+          }
+        ],
+        "circles": [],
+        "angles": [],
+        "texts": [],
+        "axes": false,
+        "x_min": 0.0,
+        "x_max": 4.0,
+        "y_min": 0.0,
+        "y_max": 4.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "Unit vector: same direction, length 1",
+      "caption": "Shown in 2D for clarity (3,4,5 triangle) — in 3D you divide the $k$-component too.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "O",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "O",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A",
+          "x": 4.0,
+          "y": 3.0,
+          "label": "a = (4,3,0), |a| = 5",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "U",
+          "x": 0.8,
+          "y": 0.6,
+          "label": "â = (0.8, 0.6, 0)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "O",
+          "end": "A",
+          "label": "length 5",
+          "style": "solid",
+          "colour": "ink"
+        },
+        {
+          "start": "O",
+          "end": "U",
+          "label": "length 1",
+          "style": "thick",
+          "colour": "blue"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": true,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "O",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "O",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A",
+            "x": 4.0,
+            "y": 3.0,
+            "label": "a = (4,3,0), |a| = 5",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "U",
+            "x": 0.8,
+            "y": 0.6,
+            "label": "â = (0.8, 0.6, 0)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 4.0,
+            "y2": 3.0,
+            "label": "length 5",
+            "style": "solid",
+            "colour": "ink",
+            "length": 5.0,
+            "name": "OA"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.8,
+            "y2": 0.6,
+            "label": "length 1",
+            "style": "thick",
+            "colour": "blue",
+            "length": 1.0,
+            "name": "OU"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [],
+        "texts": [],
+        "axes": true,
+        "x_min": 0.0,
+        "x_max": 4.0,
+        "y_min": 0.0,
+        "y_max": 3.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "Relative to the origin $O$, points $A$ and $B$ have position vectors $\\mathbf a = 3\\mathbf i-\\mathbf j+2\\mathbf k$ and $\\mathbf b = \\mathbf i+3\\mathbf j-2\\mathbf k$. (a) Find $\\overrightarrow{AB}$. (b) Show that $|\\overrightarrow{AB}|=6$. (c) Find the unit vector in the direction of $\\overrightarrow{AB}$. (d) Hence find, in radians to 3 s.f., the angle $\\overrightarrow{AB}$ makes with the positive $x$-axis.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$\\overrightarrow{AB}=\\mathbf b-\\mathbf a = (1-3)\\mathbf i+(3-(-1))\\mathbf j+(-2-2)\\mathbf k$$\n$$\\overrightarrow{AB} = -2\\mathbf i+4\\mathbf j-4\\mathbf k$$",
+        "explanation": "Subtract the position vector of the tail $(A)$ from the position vector of the head $(B)$, component by component."
+      },
+      {
+        "step_number": 2,
+        "work": "$$|\\overrightarrow{AB}| = \\sqrt{(-2)^2+4^2+(-4)^2} = \\sqrt{4+16+16} = \\sqrt{36} = 6$$",
+        "explanation": "Apply 3D Pythagoras to the components found in Step 1 — every term must be shown before it simplifies to the given answer."
+      },
+      {
+        "step_number": 3,
+        "work": "$$\\hat{\\mathbf a}_{AB} = \\dfrac{1}{6}(-2\\mathbf i+4\\mathbf j-4\\mathbf k) = -\\tfrac13\\mathbf i+\\tfrac23\\mathbf j-\\tfrac23\\mathbf k$$",
+        "explanation": "Divide every component of $\\overrightarrow{AB}$ by its own magnitude (6) to get a parallel vector of length exactly 1."
+      },
+      {
+        "step_number": 4,
+        "work": "$$\\cos\\theta = \\dfrac{-2}{6} = -\\tfrac13 \\implies \\theta = \\arccos\\left(-\\tfrac13\\right)$$\n$$\\theta = 1.91\\ \\text{rad (3 s.f.)}$$",
+        "explanation": "The angle with the $x$-axis uses the $i$-component over the magnitude; the negative value correctly gives an obtuse angle since $\\overrightarrow{AB}$ points in the $-x$ direction overall."
+      }
+    ],
+    "result": "$$\\overrightarrow{AB}=-2\\mathbf i+4\\mathbf j-4\\mathbf k,\\quad |\\overrightarrow{AB}|=6$$\n$$\\hat{\\mathbf a}_{AB}=-\\tfrac13\\mathbf i+\\tfrac23\\mathbf j-\\tfrac23\\mathbf k,\\quad \\theta \\approx 1.91\\ \\text{rad}$$"
+  },
+  "why_the_method_works": "Because $\\mathbf i$, $\\mathbf j$ and $\\mathbf k$ are mutually perpendicular unit vectors, a 3D vector behaves like two right-angled triangles stacked together, so lengths combine by applying Pythagoras' theorem twice — this is exactly why magnitude uses three squared terms instead of two. The angle with an axis comes from projecting the vector onto that axis, which is precisely what the dot product with a unit axis vector gives: $\\mathbf a\\cdot\\mathbf i = a_1 = |\\mathbf a|\\cos\\theta_x$.",
+  "common_mistakes": [
+    "Writing $\\overrightarrow{AB}=\\mathbf a-\\mathbf b$ instead of $\\mathbf b-\\mathbf a$ — this reverses the direction of the whole vector.",
+    "Losing a sign when squaring a negative component, e.g. writing $(-4)^2=-16$ under the square root instead of $+16$.",
+    "Dividing only the $\\mathbf i$ and $\\mathbf j$ components by the magnitude when finding a unit vector, and forgetting the $\\mathbf k$ term.",
+    "Using a position vector (e.g. $\\mathbf a$, which fixes where a point is) instead of a direction vector when finding the angle a line makes with an axis or another line."
+  ],
+  "exam_tips": [
+    "In a 'show that $|\\overrightarrow{AB}|=6$' question, write out $\\sqrt{(-2)^2+4^2+(-4)^2}$ in full before simplifying — the working, not just the final 6, carries the marks.",
+    "Give your vector answer in exactly the form asked, e.g. '$p\\mathbf i+q\\mathbf j+r\\mathbf k$' rather than as a column or a decimal triple unless told otherwise.",
+    "Default to radians unless the question states degrees, and round final angles to 3 s.f. — keep fractions exact (thirds, not 0.333) until the very last step.",
+    "If an angle calculation gives $\\cos\\theta<0$, don't 'fix' it to be acute — a negative cosine correctly means the vector leans away from that axis, giving an obtuse angle."
+  ],
+  "calculator_guidance": "On a GDC such as the fx-CG50, store $\\mathbf a$ and $\\mathbf b$ as list entries and use the built-in vector mode (or just $\\sqrt{\\;}$) to check $|\\overrightarrow{AB}|$, and use $\\cos^{-1}$ in RADIAN mode to verify the angle with the $x$-axis. Edexcel IAL still requires the algebraic steps to be shown, so use the calculator only to check, not to replace, the working.",
+  "memory_trick": "Picture a flight FROM A TO B: you always subtract the departure from the arrival — $\\overrightarrow{AB}=\\mathbf b-\\mathbf a$, 'arrival minus departure', never the other way round.",
+  "quick_practice": {
+    "prompt": "Relative to $O$, $C$ has position vector $\\mathbf c=\\mathbf i-\\mathbf j+2\\mathbf k$ and $D$ has position vector $\\mathbf d=3\\mathbf i+2\\mathbf j+8\\mathbf k$. Find $\\overrightarrow{CD}$ and show that $|\\overrightarrow{CD}|=7$.",
+    "answer": "$\\overrightarrow{CD}=\\mathbf d-\\mathbf c=2\\mathbf i+3\\mathbf j+6\\mathbf k$. Then $|\\overrightarrow{CD}|=\\sqrt{2^2+3^2+6^2}=\\sqrt{4+9+36}=\\sqrt{49}=7$, as required."
+  },
+  "challenge_question": {
+    "prompt": "Relative to $O$, $A$ has position vector $\\mathbf i+2\\mathbf j-\\mathbf k$ and $F$ has position vector $4\\mathbf i-2\\mathbf j+11\\mathbf k$. The point $E$ lies on segment $AF$ such that $AE:EF=1:3$. Find $\\overrightarrow{OE}$ in the form $p\\mathbf i+q\\mathbf j+r\\mathbf k$, and hence find $|\\overrightarrow{OE}|$ in exact surd form.",
+    "answer": "$\\overrightarrow{OE}=\\mathbf a+\\tfrac14(\\mathbf f-\\mathbf a)=\\tfrac74\\mathbf i+\\mathbf j+2\\mathbf k$ since $\\mathbf f-\\mathbf a=3\\mathbf i-4\\mathbf j+12\\mathbf k$. Then $|\\overrightarrow{OE}|=\\sqrt{\\left(\\tfrac74\\right)^2+1^2+2^2}=\\sqrt{\\tfrac{49}{16}+5}=\\sqrt{\\tfrac{129}{16}}=\\dfrac{\\sqrt{129}}{4}$."
+  },
+  "verified": true,
+  "verification_notes": []
+}

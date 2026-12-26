@@ -37,6 +37,17 @@ def test_verify_equation_solution_wrong_candidate():
     assert result["all_candidates_valid"] is False
 
 
+def test_verify_equation_solution_accepts_rounded_answer():
+    # 2^x = 50 -> x = 5.6438...; "5.64" (3 s.f.) is right, "5.65" is not.
+    good = sympy_tools.verify_equation_solution("2**x - 50 = 0", "x", ["5.64"])
+    assert good["all_candidates_valid"] is True
+    assert good["candidate_set_matches_sympy"] is True
+    bad = sympy_tools.verify_equation_solution("2**x - 50 = 0", "x", ["5.65"])
+    assert bad["all_candidates_valid"] is False
+    roots = sympy_tools.verify_equation_solution("x**2 - 2 = 0", "x", ["1.414", "-1.414"])
+    assert roots["all_candidates_valid"] is True
+
+
 def test_domain_check_flags_sqrt_negative():
     result = sympy_tools.domain_check("sqrt(x)", "x", "-1")
     assert result["in_domain"] is False

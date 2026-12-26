@@ -12,6 +12,8 @@ __pycache__/
 venv/
 backend/.env
 backend/*.db
+# Private, admin-only material (e.g. IB past papers) — never committed or deployed
+backend/private_content/
 .env.txt
 /.env
 
@@ -31,4 +33,13 @@ Thumbs.db
 .idea/
 
 # Logs
+*.log
+
+# Going live (2026-12-26): private material and its published copies stay out of git
+/private_content/
+frontend/public/pp-img/
+Grade 10 Revision.pdf
+LINKS.txt
+Student Package/
+Student Package.zip
 *.log

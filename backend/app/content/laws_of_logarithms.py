@@ -41,6 +41,10 @@ LAWS_OF_LOGARITHMS = NoteContent(
         "than computing.",
         r"To solve $a^x=b$ for $x$, take $\log$ of both sides and use the power law to bring the "
         r"exponent down: $x=\dfrac{\log b}{\log a}$.",
+        "Harder equations: if both sides are powers of the same number, match the bases and equate the "
+        "exponents. If the bases differ, take logs and collect the $x$ terms. If you see $a^{2x}$ and "
+        "$a^x$ together, substitute $u=a^x$. After solving a log equation, reject any answer that makes "
+        "a log argument zero or negative.",
     ],
     formulas=[
         r"$$\log_a x = y \iff a^y=x$$",
@@ -81,6 +85,110 @@ LAWS_OF_LOGARITHMS = NoteContent(
         ],
         "result": "$$x\\approx2.11 \\text{ (3 s.f.)}$$",
     },
+    # Harder exponential and log equations (added 2026-11-08 for the American
+    # curriculum's Algebra 2 unit; each answer is re-checked in
+    # tests/test_notes_content.py by substituting it back in).
+    extra_worked_examples=[
+        {
+            "prompt": "Solve $8^x=4^{x+1}$ without a calculator.",
+            "steps": [
+                {
+                    "step_number": 1,
+                    "work": "$(2^3)^x=(2^2)^{x+1}$",
+                    "explanation": "Both $8$ and $4$ are powers of $2$, so write them with a common base.",
+                },
+                {
+                    "step_number": 2,
+                    "work": "$2^{3x}=2^{2x+2}$",
+                    "explanation": "Multiply the powers.",
+                },
+                {
+                    "step_number": 3,
+                    "work": "$3x=2x+2$",
+                    "explanation": "Equal powers of the same base have equal exponents.",
+                },
+            ],
+            "result": "$$x=2$$",
+        },
+        {
+            "prompt": "Solve $3^{x+1}=5^{x-2}$, giving your answer to 3 significant figures.",
+            "steps": [
+                {
+                    "step_number": 1,
+                    "work": "$(x+1)\\ln3=(x-2)\\ln5$",
+                    "explanation": "The bases are different, so take logs of both sides and use the power law. Keep the brackets.",
+                },
+                {
+                    "step_number": 2,
+                    "work": "$x\\ln3+\\ln3=x\\ln5-2\\ln5$",
+                    "explanation": "Expand both sides.",
+                },
+                {
+                    "step_number": 3,
+                    "work": "$x(\\ln5-\\ln3)=\\ln3+2\\ln5$",
+                    "explanation": "Collect the $x$ terms on one side and factor out $x$.",
+                },
+                {
+                    "step_number": 4,
+                    "work": "$x=\\dfrac{\\ln3+2\\ln5}{\\ln5-\\ln3}$",
+                    "explanation": "Divide, then evaluate on a calculator.",
+                },
+            ],
+            "result": "$$x\\approx8.45 \\text{ (3 s.f.)}$$",
+        },
+        {
+            "prompt": "Solve $4^x-6\\cdot2^x+8=0$.",
+            "steps": [
+                {
+                    "step_number": 1,
+                    "work": "$4^x=(2^x)^2$",
+                    "explanation": "Spot that $4^x$ is the square of $2^x$: this is a quadratic in disguise.",
+                },
+                {
+                    "step_number": 2,
+                    "work": "Let $u=2^x$: $u^2-6u+8=0$",
+                    "explanation": "Substitute to get an ordinary quadratic.",
+                },
+                {
+                    "step_number": 3,
+                    "work": "$(u-2)(u-4)=0$, so $u=2$ or $u=4$",
+                    "explanation": "Factor and solve for $u$.",
+                },
+                {
+                    "step_number": 4,
+                    "work": "$2^x=2\\Rightarrow x=1$, and $2^x=4\\Rightarrow x=2$",
+                    "explanation": "Go back to $x$. If a value of $u$ were negative or zero, it would give no solution, since $2^x>0$.",
+                },
+            ],
+            "result": "$$x=1 \\text{ or } x=2$$",
+        },
+        {
+            "prompt": "Solve $\\log_2(x+3)+\\log_2(x-3)=4$.",
+            "steps": [
+                {
+                    "step_number": 1,
+                    "work": "$\\log_2\\big[(x+3)(x-3)\\big]=4$",
+                    "explanation": "Product law: combine into a single logarithm.",
+                },
+                {
+                    "step_number": 2,
+                    "work": "$x^2-9=2^4=16$",
+                    "explanation": "Rewrite in exponential form: $\\log_2 N=4$ means $N=2^4$.",
+                },
+                {
+                    "step_number": 3,
+                    "work": "$x^2=25$, so $x=5$ or $x=-5$",
+                    "explanation": "Solve the quadratic.",
+                },
+                {
+                    "step_number": 4,
+                    "work": "Reject $x=-5$",
+                    "explanation": "At $x=-5$, $\\log_2(x-3)=\\log_2(-8)$ is undefined. Always check that every log argument is positive.",
+                },
+            ],
+            "result": "$$x=5$$",
+        },
+    ],
     why_the_method_works=(
         r"Logarithms are defined so that $\log_a(a^k)=k$ for any $k$ — taking a log and raising "
         "to a power undo each other, exactly like square-rooting undoes squaring. Taking log of "

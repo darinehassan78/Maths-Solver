@@ -1,9 +1,11 @@
+import math
 from app.content.algebraic_fractions import ALGEBRAIC_FRACTIONS
 from app.content.algebraic_proof import ALGEBRAIC_PROOF
 from app.content.arithmetic_sequences import ARITHMETIC_SEQUENCES
 from app.content.basic_probability_rules import BASIC_PROBABILITY_RULES
 from app.content.binomial_distribution import BINOMIAL_DISTRIBUTION
 from app.content.binomial_expansion import BINOMIAL_EXPANSION
+from app.content.binomial_theorem import BINOMIAL_THEOREM
 from app.content.box_plots_cumulative_frequency import BOX_PLOTS_CUMULATIVE_FREQUENCY
 from app.content.circle_theorems import CIRCLE_THEOREMS
 from app.content.column_vectors_and_translations import COLUMN_VECTORS_AND_TRANSLATIONS
@@ -16,6 +18,7 @@ from app.content.direct_and_inverse_proportion import DIRECT_AND_INVERSE_PROPORT
 from app.content.equation_of_a_straight_line import EQUATION_OF_A_STRAIGHT_LINE
 from app.content.expanding_and_factorising import EXPANDING_AND_FACTORISING
 from app.content.factorising_methods import FACTORISING_METHODS
+from app.content.financial_maths import FINANCIAL_MATHS
 from app.content.geometric_sequences import GEOMETRIC_SEQUENCES
 from app.content.graph_transformations import GRAPH_TRANSFORMATIONS
 from app.content.histograms import HISTOGRAMS
@@ -41,6 +44,7 @@ from app.content.rearranging_formulae import REARRANGING_FORMULAE
 from app.content.right_angled_trigonometry import RIGHT_ANGLED_TRIGONOMETRY
 from app.content.roots_of_polynomials import ROOTS_OF_POLYNOMIALS
 from app.content.scatter_graphs_and_correlation import SCATTER_GRAPHS_AND_CORRELATION
+from app.content.sequences_and_series_exam_guide import SEQUENCES_AND_SERIES_EXAM_GUIDE
 from app.content.separable_differential_equations import SEPARABLE_DIFFERENTIAL_EQUATIONS
 from app.content.simultaneous_equations import SIMULTANEOUS_EQUATIONS
 from app.content.sine_cosine_rule import SINE_COSINE_RULE
@@ -55,6 +59,10 @@ from app.content.suvat_kinematics import SUVAT_KINEMATICS
 from app.content.three_dimensional_trigonometry import THREE_DIMENSIONAL_TRIGONOMETRY
 from app.content.tree_and_venn_diagrams import TREE_AND_VENN_DIAGRAMS
 from app.content.upper_and_lower_bounds import UPPER_AND_LOWER_BOUNDS
+from app.content.percentage_error import PERCENTAGE_ERROR
+from app.content.definite_integrals import DEFINITE_INTEGRALS
+from app.content.area_between_curves import AREA_BETWEEN_CURVES
+from app.content.trapezoidal_rule import TRAPEZOIDAL_RULE
 from app.content.vector_basics import VECTOR_BASICS
 from app.core.curriculum_data import Curriculum
 from app.schemas.notes import MethodsGuideContent, NoteContent
@@ -92,6 +100,7 @@ def test_all_topics_declare_their_broad_topic_bucket():
         POLYNOMIAL_DIVISION,
         MODULUS_FUNCTION,
         BINOMIAL_EXPANSION,
+        BINOMIAL_THEOREM,
         ARITHMETIC_SEQUENCES,
         GEOMETRIC_SEQUENCES,
         QUADRATIC_FORMULA_AND_DISCRIMINANT,
@@ -133,6 +142,10 @@ def test_all_topics_declare_their_broad_topic_bucket():
         SINUSOIDAL_FUNCTIONS,
         NUMBER_SETS_AND_SET_NOTATION,
         UPPER_AND_LOWER_BOUNDS,
+        PERCENTAGE_ERROR,
+        DEFINITE_INTEGRALS,
+        AREA_BETWEEN_CURVES,
+        TRAPEZOIDAL_RULE,
         THREE_DIMENSIONAL_TRIGONOMETRY,
         COLUMN_VECTORS_AND_TRANSLATIONS,
         STEM_AND_LEAF_DIAGRAMS,
@@ -140,6 +153,7 @@ def test_all_topics_declare_their_broad_topic_bucket():
         STANDARD_DEVIATION_AND_VARIANCE,
         CONDITIONAL_PROBABILITY,
         SKETCHING_STANDARD_GRAPHS,
+        FINANCIAL_MATHS,
     ):
         assert content.topic in TOPICS, f"{content.topic_title!r} has an unrecognised topic {content.topic!r}"
 
@@ -1020,7 +1034,16 @@ def test_standard_form_content_matches_schema_and_is_verified():
 
 
 def test_standard_form_worked_example_is_correct():
+    assert 4.5 * 10**4 == 45000
+
+
+def test_standard_form_extra_worked_examples_are_correct():
+    assert len(STANDARD_FORM.extra_worked_examples) == 5
+    assert abs(7.2e-4 - 0.00072) < 1e-12
     assert abs((3.2e5) * (4e-2) - 1.28e4) < 1e-6
+    assert abs((6e8) / (1.5e3) - 4e5) < 1e-6
+    assert abs((4.2e5) + (3.6e4) - 4.56e5) < 1e-6
+    assert abs((1.5e11) / (3e8) - 5e2) < 1e-6
 
 
 def test_standard_form_quick_practice_is_correct():
@@ -1028,7 +1051,7 @@ def test_standard_form_quick_practice_is_correct():
 
 
 def test_standard_form_challenge_is_correct():
-    assert abs((3e4) + (5e3) - 3.5e4) < 1e-6
+    assert abs((8e-3) - (5e-4) - 7.5e-3) < 1e-12
 
 
 def test_standard_form_applicable_curricula_are_valid():
@@ -2285,18 +2308,28 @@ def test_compound_and_simple_interest_content_matches_schema_and_is_verified():
 
 
 def test_compound_and_simple_interest_worked_example_is_correct():
-    a = 2000 * (1.04) ** 5
-    assert round(a, 2) == 2433.31
+    simple_total = 3000 + 3000 * 5 * 4 / 100
+    compound_total = 3000 * 1.05**4
+    assert simple_total == 3600
+    assert round(compound_total, 2) == 3646.52
+    assert round(round(compound_total, 2) - simple_total, 2) == 46.52
+    # Year-by-year values quoted in visual_explanation
+    assert [round(3000 * 1.05**k, 2) for k in range(1, 5)] == [3150.0, 3307.5, 3472.88, 3646.52]
 
 
 def test_compound_and_simple_interest_quick_practice_is_correct():
-    original = 102 / 0.85
-    assert original == 120.0
+    value = 800 * (1 + 0.03 / 12) ** 24
+    assert round(value, 2) == 849.41
 
 
 def test_compound_and_simple_interest_challenge_is_correct():
-    value = 18000 * (0.88) ** 3
-    assert round(value) == 12266
+    original = 5624.32 / 1.04**3
+    assert round(original, 2) == 5000.00
+
+
+def test_compound_and_simple_interest_all_required_sections_are_non_empty():
+    _required_sections_are_non_empty(COMPOUND_AND_SIMPLE_INTEREST)
+    assert COMPOUND_AND_SIMPLE_INTEREST.calculator_guidance
 
 
 def test_compound_and_simple_interest_applicable_curricula_are_valid():
@@ -2306,6 +2339,54 @@ def test_compound_and_simple_interest_applicable_curricula_are_valid():
 def test_compound_and_simple_interest_has_no_unwrapped_latex():
     result = check_latex_wrapping(COMPOUND_AND_SIMPLE_INTEREST.model_dump())
     assert result["is_correct"] is True, result["issues"]
+
+
+def test_financial_maths_content_matches_schema_and_is_verified():
+    assert isinstance(FINANCIAL_MATHS, NoteContent)
+    assert FINANCIAL_MATHS.verified is True
+
+
+def test_financial_maths_worked_example_is_correct():
+    rate = 0.06 / 12
+    pmt = 15000 * rate / (1 - (1 + rate) ** -60)
+    assert round(pmt, 2) == 289.99
+    assert round(60 * round(pmt, 2) - 15000, 2) == 2399.40
+
+
+def test_financial_maths_quick_practice_is_correct():
+    value = 5000 * (1 + 0.035 / 4) ** 32
+    assert round(value, 2) == 6607.60
+
+
+def test_financial_maths_challenge_is_correct():
+    nominal = 10000 * 1.05**10
+    real = nominal / 1.02**10
+    assert round(nominal) == 16289
+    assert round(real) == 13363
+    # The prompt pins the exact (divide-by-inflation) method because IB's
+    # approximate I% = r - i method gives a different answer.
+    assert round(10000 * 1.03**10, 2) == 13439.16
+
+
+def test_financial_maths_all_required_sections_are_non_empty():
+    _required_sections_are_non_empty(FINANCIAL_MATHS)
+    assert FINANCIAL_MATHS.calculator_guidance
+
+
+def test_financial_maths_applicable_curricula_are_valid():
+    _applicable_curricula_are_valid(FINANCIAL_MATHS)
+
+
+def test_financial_maths_has_no_unwrapped_latex():
+    result = check_latex_wrapping(FINANCIAL_MATHS.model_dump())
+    assert result["is_correct"] is True, result["issues"]
+
+
+def test_money_notes_use_no_dollar_currency_signs():
+    # MathRenderer treats every "$" as a maths delimiter, so an escaped "\$"
+    # currency sign splits the surrounding text into broken maths.
+    for content in (FINANCIAL_MATHS, COMPOUND_AND_SIMPLE_INTEREST):
+        assert r"\$" not in content.model_dump_json()
 
 
 def test_compound_and_simple_interest_all_required_sections_are_non_empty():
@@ -2481,14 +2562,29 @@ def test_upper_and_lower_bounds_worked_example_is_correct():
     assert abs((8.4 + 0.05) - 8.45) < 1e-9
 
 
+def test_upper_and_lower_bounds_extra_worked_examples_are_correct():
+    assert len(UPPER_AND_LOWER_BOUNDS.extra_worked_examples) == 5
+    # 350 g to the nearest 10 g.
+    assert (350 - 5, 350 + 5) == (345, 355)
+    # 2400 to 2 s.f.: unit 100.
+    assert (2400 - 50, 2400 + 50) == (2350, 2450)
+    # LB of a square's area: LB side squared.
+    assert (6 - 0.5) ** 2 == 30.25
+    # Shortest rope left: LB of 9 minus UB of 4.
+    assert (9 - 0.5) - (4 + 0.5) == 4
+    # Max speed: UB distance over LB time.
+    assert abs((120 + 2.5) / (2.5 - 0.05) - 50) < 1e-9
+
+
 def test_upper_and_lower_bounds_quick_practice_is_correct():
     max_area = 12.5 * 5.5
     assert max_area == 68.75
 
 
 def test_upper_and_lower_bounds_challenge_is_correct():
-    max_speed = 255 / 4.25
-    assert max_speed == 60.0
+    # Min density: LB mass over UB volume.
+    min_density = 63.5 / 8.5
+    assert round(min_density, 2) == 7.47
 
 
 def test_upper_and_lower_bounds_applicable_curricula_are_valid():
@@ -2502,6 +2598,194 @@ def test_upper_and_lower_bounds_has_no_unwrapped_latex():
 
 def test_upper_and_lower_bounds_all_required_sections_are_non_empty():
     _required_sections_are_non_empty(UPPER_AND_LOWER_BOUNDS)
+
+
+def test_percentage_error_content_matches_schema_and_is_verified():
+    assert isinstance(PERCENTAGE_ERROR, NoteContent)
+    assert PERCENTAGE_ERROR.verified is True
+    assert PERCENTAGE_ERROR.compact is True
+
+
+def _pct_error(approx, exact):
+    return abs(approx - exact) / abs(exact) * 100
+
+
+def test_percentage_error_worked_examples_are_correct():
+    assert len(PERCENTAGE_ERROR.extra_worked_examples) == 5
+    assert round(_pct_error(5, 4.8), 2) == 4.17
+    assert round(_pct_error(3.14, math.pi), 4) == 0.0507
+    assert round(_pct_error(24, 23.68), 2) == 1.35
+    assert round(_pct_error(1200, 1350), 1) == 11.1
+    assert round(_pct_error(36 * math.pi, 6.4**2 * math.pi), 1) == 12.1
+    # 60 is 20% below the exact value v: (v - 60) / v = 0.2  =>  v = 75.
+    assert abs(_pct_error(60, 75) - 20) < 1e-9
+
+
+def test_percentage_error_practice_is_correct():
+    assert abs(_pct_error(240, 250) - 4) < 1e-9
+    assert round(_pct_error(5.2**2, 5**2), 2) == 8.16
+
+
+def test_percentage_error_applicable_curricula_are_valid():
+    _applicable_curricula_are_valid(PERCENTAGE_ERROR)
+
+
+def test_percentage_error_has_no_unwrapped_latex():
+    result = check_latex_wrapping(PERCENTAGE_ERROR.model_dump())
+    assert result["is_correct"] is True, result["issues"]
+
+
+def test_percentage_error_all_required_sections_are_non_empty():
+    _required_sections_are_non_empty(PERCENTAGE_ERROR)
+
+
+def test_definite_integrals_content_matches_schema_and_is_verified():
+    assert isinstance(DEFINITE_INTEGRALS, NoteContent)
+    assert DEFINITE_INTEGRALS.verified is True
+    assert DEFINITE_INTEGRALS.compact is True
+
+
+def test_definite_integrals_worked_examples_are_correct():
+    import sympy as sp
+
+    x, k = sp.symbols("x k", positive=True)
+    assert len(DEFINITE_INTEGRALS.extra_worked_examples) == 3
+    assert sp.integrate(3 * x**2 - 2 * x + 1, (x, 1, 3)) == 20
+    assert sp.integrate(6 * x**2 + 4 / x**3, (x, 1, 2)) == sp.Rational(31, 2)
+    roots = sp.solve(sp.integrate(1 + 2 / x**2, (x, 1, k)) - 2, k)
+    assert [r for r in roots if r > 1] == [2]
+    # Properties: int f = 9, int g = 4 over [2, 6].
+    assert 2 * 9 - 3 * 4 + (6 - 2) == 10
+    exact = sp.integrate(sp.log(x), (x, 1, 3))
+    assert sp.simplify(exact - (3 * sp.log(3) - 2)) == 0
+    assert round(float(exact), 2) == 1.30
+
+
+def test_definite_integrals_practice_is_correct():
+    import sympy as sp
+
+    x = sp.symbols("x")
+    assert sp.integrate(2 * x + 5, (x, -3, 1)) == 12
+    # Challenge: int_1^4 2f = 10, so int_1^4 f = 5.
+    assert sp.integrate(x, (x, 1, 4)) + 5 == sp.Rational(25, 2)
+
+
+def test_definite_integrals_applicable_curricula_are_valid():
+    _applicable_curricula_are_valid(DEFINITE_INTEGRALS)
+
+
+def test_definite_integrals_has_no_unwrapped_latex():
+    result = check_latex_wrapping(DEFINITE_INTEGRALS.model_dump())
+    assert result["is_correct"] is True, result["issues"]
+
+
+def test_definite_integrals_all_required_sections_are_non_empty():
+    _required_sections_are_non_empty(DEFINITE_INTEGRALS)
+
+
+def test_area_between_curves_content_matches_schema_and_is_verified():
+    assert isinstance(AREA_BETWEEN_CURVES, NoteContent)
+    assert AREA_BETWEEN_CURVES.verified is True
+    assert AREA_BETWEEN_CURVES.compact is True
+
+
+def test_area_between_curves_worked_examples_are_correct():
+    import sympy as sp
+
+    x = sp.symbols("x", real=True)
+    assert len(AREA_BETWEEN_CURVES.extra_worked_examples) == 3
+    assert set(sp.solve(4 * x - x**2, x)) == {0, 4}
+    assert sp.integrate(4 * x - x**2, (x, 0, 4)) == sp.Rational(32, 3)
+    # Crosses the axis at 2: split, add sizes. The unsplit integral is -3.
+    below, above = sp.integrate(x**2 - 4, (x, 0, 2)), sp.integrate(x**2 - 4, (x, 2, 3))
+    assert (below, above) == (sp.Rational(-16, 3), sp.Rational(7, 3))
+    assert -below + above == sp.Rational(23, 3)
+    assert sp.integrate(x**2 - 4, (x, 0, 3)) == -3
+    # Curve and line.
+    assert set(sp.solve(6 * x - x**2 - x, x)) == {0, 5}
+    assert sp.integrate(6 * x - x**2 - x, (x, 0, 5)) == sp.Rational(125, 6)
+    # Two parabolas.
+    assert set(sp.solve(4 - x**2 - (x**2 - 2 * x), x)) == {-1, 2}
+    assert sp.integrate(4 - x**2 - (x**2 - 2 * x), (x, -1, 2)) == 9
+
+
+def test_area_between_curves_practice_is_correct():
+    import sympy as sp
+
+    x = sp.symbols("x", real=True)
+    assert sp.integrate(x**2, (x, 1, 3)) == sp.Rational(26, 3)
+    assert set(sp.solve(x**3 - 3 * x - x, x)) == {-2, 0, 2}
+    assert sp.integrate(sp.Abs(x**3 - 4 * x), (x, -2, 2)) == 8
+
+
+def test_area_between_curves_applicable_curricula_are_valid():
+    _applicable_curricula_are_valid(AREA_BETWEEN_CURVES)
+
+
+def test_area_between_curves_has_no_unwrapped_latex():
+    result = check_latex_wrapping(AREA_BETWEEN_CURVES.model_dump())
+    assert result["is_correct"] is True, result["issues"]
+
+
+def test_area_between_curves_all_required_sections_are_non_empty():
+    _required_sections_are_non_empty(AREA_BETWEEN_CURVES)
+
+
+def test_trapezoidal_rule_content_matches_schema_and_is_verified():
+    assert isinstance(TRAPEZOIDAL_RULE, NoteContent)
+    assert TRAPEZOIDAL_RULE.verified is True
+    assert TRAPEZOIDAL_RULE.compact is True
+
+
+def _trapezoidal(ys, h):
+    return h / 2 * (ys[0] + ys[-1] + 2 * sum(ys[1:-1]))
+
+
+def test_trapezoidal_rule_worked_examples_are_correct():
+    assert len(TRAPEZOIDAL_RULE.extra_worked_examples) == 3
+    ys = [4 * x - x**2 for x in (0, 0.5, 1, 1.5, 2)]
+    assert ys == [0, 1.75, 3, 3.75, 4]
+    assert _trapezoidal(ys, 0.5) == 5.25 < 16 / 3
+    assert abs(_trapezoidal([3, 4.2, 5.1, 5.6, 5.4, 4.6, 3.2], 1) - 28) < 1e-9
+    est = _trapezoidal([1 / x for x in (1, 1.5, 2, 2.5, 3)], 0.5)
+    assert round(est, 2) == 1.12
+    assert round(_pct_error(est, math.log(3)), 2) == 1.64
+    assert _trapezoidal([0, 8, 14, 18, 20], 10) == 500
+
+
+def test_trapezoidal_rule_tables_are_correct():
+    from fractions import Fraction
+
+    xs = (0, 0.5, 1, 1.5, 2)
+    # The "4x - x^2" row shows 4x and x^2 for each x.
+    assert [4 * x for x in xs] == [0, 2, 4, 6, 8]
+    assert [x**2 for x in xs] == [0, 0.25, 1, 2.25, 4]
+    assert [Fraction(1) / Fraction(x) for x in ("1", "1.5", "2", "2.5", "3")] == [
+        1, Fraction(2, 3), Fraction(1, 2), Fraction(2, 5), Fraction(1, 3)
+    ]
+    steps = [s.work for ex in TRAPEZOIDAL_RULE.extra_worked_examples for s in ex.steps]
+    steps += [s.work for s in TRAPEZOIDAL_RULE.worked_example.steps]
+    assert sum("begin{array}" in w for w in steps) == 4  # every example has its x/y table
+
+
+def test_trapezoidal_rule_practice_is_correct():
+    assert _trapezoidal([0, 1, 4, 9], 1) == 9.5
+    est = _trapezoidal([2**x for x in (0, 0.5, 1, 1.5, 2)], 0.5)
+    assert round(est, 2) == 4.37
+    assert round(_pct_error(est, 3 / math.log(2)), 3) == 0.999
+
+
+def test_trapezoidal_rule_applicable_curricula_are_valid():
+    _applicable_curricula_are_valid(TRAPEZOIDAL_RULE)
+
+
+def test_trapezoidal_rule_has_no_unwrapped_latex():
+    result = check_latex_wrapping(TRAPEZOIDAL_RULE.model_dump())
+    assert result["is_correct"] is True, result["issues"]
+
+
+def test_trapezoidal_rule_all_required_sections_are_non_empty():
+    _required_sections_are_non_empty(TRAPEZOIDAL_RULE)
 
 
 def test_3d_trig_content_matches_schema_and_is_verified():
@@ -2803,3 +3087,424 @@ def test_sketching_standard_graphs_has_no_unwrapped_latex():
 
 def test_sketching_standard_graphs_all_required_sections_are_non_empty():
     _required_sections_are_non_empty(SKETCHING_STANDARD_GRAPHS)
+
+
+def test_sequences_guide_matches_schema_and_is_verified():
+    from app.core.curriculum_data import TOPICS
+
+    assert isinstance(SEQUENCES_AND_SERIES_EXAM_GUIDE, MethodsGuideContent)
+    assert SEQUENCES_AND_SERIES_EXAM_GUIDE.verified is True
+    assert SEQUENCES_AND_SERIES_EXAM_GUIDE.topic in TOPICS
+    assert len(SEQUENCES_AND_SERIES_EXAM_GUIDE.decision_guide) >= 3
+    names = [m.name for m in SEQUENCES_AND_SERIES_EXAM_GUIDE.methods]
+    assert len(set(names)) == len(names) >= 6
+
+
+def test_sequences_guide_arithmetic_examples_are_correct():
+    d = (33 - 13) / 5
+    u1 = 13 - 2 * d
+    assert (u1, d, u1 + 19 * d) == (5, 4, 81)
+
+    multiples = [k for k in range(100, 501) if k % 7 == 0]
+    assert (multiples[0], multiples[-1], len(multiples), sum(multiples)) == (105, 497, 57, 17157)
+
+    s = lambda n: n / 2 * (2 * 3 + (n - 1) * 4)
+    assert s(22) == 990 and s(23) == 1081
+    assert min(n for n in range(1, 100) if s(n) > 1000) == 23
+
+
+def test_sequences_guide_geometric_examples_are_correct():
+    r = -2
+    assert 12 / r * r**4 == -96
+    assert (12 / r) * r**9 == 3072
+
+    s = lambda n: 2 * (3**n - 1) / (3 - 1)
+    assert s(8) == 6560 and s(9) == 19682
+    assert min(n for n in range(1, 50) if s(n) > 10000) == 9
+
+    r = 1 - 24 / 96
+    assert r == 0.75 and 24 / (1 - r) == 96
+    assert 24 * r**3 == 10.125
+
+
+def test_sequences_guide_practice_answers_are_correct():
+    assert sum(3 * k + 2 for k in range(1, 21)) == 670
+    r = 2 * 0.8 - 1
+    assert abs(1 / (1 - r) - 2.5) < 1e-12
+
+
+def test_sequences_guide_links_to_existing_topic_pages():
+    from app.api.routes.notes import _AVAILABLE_TOPICS
+
+    for method in SEQUENCES_AND_SERIES_EXAM_GUIDE.methods:
+        assert method.see_also_slug in _AVAILABLE_TOPICS
+
+
+def test_sequences_guide_applicable_curricula_are_valid():
+    _applicable_curricula_are_valid(SEQUENCES_AND_SERIES_EXAM_GUIDE)
+
+
+def test_sequences_guide_has_no_unwrapped_latex():
+    result = check_latex_wrapping(SEQUENCES_AND_SERIES_EXAM_GUIDE.model_dump())
+    assert result["is_correct"] is True, result["issues"]
+
+
+def test_binomial_theorem_content_matches_schema_and_is_verified():
+    assert isinstance(BINOMIAL_THEOREM, NoteContent)
+    assert BINOMIAL_THEOREM.verified is True
+
+
+def test_binomial_theorem_worked_example_is_correct():
+    import sympy as sp
+
+    x = sp.symbols("x")
+    expansion = sp.expand((2 - 3 * x) ** 5)
+    assert [expansion.coeff(x, k) for k in range(4)] == [32, -240, 720, -1080]
+    estimate = sum(expansion.coeff(x, k) * sp.Rational(1, 100) ** k for k in range(4))
+    assert estimate == sp.Rational("29.67092")
+    assert round(float(sp.Rational(197, 100) ** 5), 4) == round(float(estimate), 4) == 29.6709
+
+
+def test_binomial_theorem_quick_practice_is_correct():
+    import sympy as sp
+
+    x = sp.symbols("x")
+    assert sp.expand((1 + 2 * x) ** 7).coeff(x, 3) == 280
+
+
+def test_binomial_theorem_challenge_is_correct():
+    import sympy as sp
+
+    x = sp.symbols("x")
+    expansion = sp.expand((2 * x - 1 / x**2) ** 6)
+    assert expansion.as_independent(x)[0] == 240
+
+
+def test_binomial_theorem_exam_tip_constant_is_correct():
+    import sympy as sp
+
+    k = sp.symbols("k")
+    assert set(sp.solve(sp.binomial(6, 2) * k**2 - 60, k)) == {-2, 2}
+    assert sp.binomial(8, 3) == 56
+
+
+def test_binomial_theorem_all_required_sections_are_non_empty():
+    _required_sections_are_non_empty(BINOMIAL_THEOREM)
+    assert BINOMIAL_THEOREM.calculator_guidance
+
+
+def test_binomial_theorem_applicable_curricula_are_valid():
+    _applicable_curricula_are_valid(BINOMIAL_THEOREM)
+
+
+def test_binomial_theorem_has_no_unwrapped_latex():
+    result = check_latex_wrapping(BINOMIAL_THEOREM.model_dump())
+    assert result["is_correct"] is True, result["issues"]
+
+
+def test_binomial_theorem_diagram_matches_row_n_and_binomial_coefficient():
+    from math import comb
+
+    diagram = BINOMIAL_THEOREM.binomial_diagram
+    assert diagram is not None
+    assert diagram.pascal_rows[diagram.n] == [comb(diagram.n, k) for k in range(diagram.n + 1)]
+    assert len(diagram.choose_selections) == comb(diagram.n, diagram.choose_r)
+
+
+def test_binomial_diagram_rejects_wrong_numbers():
+    import pytest
+    from pydantic import ValidationError
+
+    from app.schemas.notes import BinomialDiagramSpec
+
+    good = BINOMIAL_THEOREM.binomial_diagram.model_dump()
+    wrong_row = {**good, "pascal_rows": [[1], [1, 1], [1, 2, 1], [1, 3, 3, 1], [1, 4, 5, 4, 1]]}
+    missing_choice = {**good, "choose_selections": good["choose_selections"][:-1]}
+    duplicate_choice = {**good, "choose_selections": good["choose_selections"][:-1] + ["bbaa"]}
+    edge_addition = {**good, "addition_example": (4, 0)}
+    for bad in (wrong_row, missing_choice, duplicate_choice, edge_addition):
+        with pytest.raises(ValidationError):
+            BinomialDiagramSpec(**bad)
+
+
+# ---------------------------------------------------------------------------
+# American Algebra 2 polynomial pages + harder log examples (added 2026-11-08)
+# ---------------------------------------------------------------------------
+import pytest
+import sympy as _sp
+
+from app.core.curriculum_data import TOPICS
+
+from app.content.polynomial_functions import POLYNOMIAL_FUNCTIONS
+from app.content.sketching_polynomials import SKETCHING_POLYNOMIALS
+from app.content.synthetic_division import SYNTHETIC_DIVISION
+
+_x = _sp.symbols("x")
+_NEW_POLY_PAGES = (SYNTHETIC_DIVISION, POLYNOMIAL_FUNCTIONS, SKETCHING_POLYNOMIALS)
+
+
+def _synthetic(coeffs, c):
+    row = [coeffs[0]]
+    for a in coeffs[1:]:
+        row.append(a + row[-1] * c)
+    return row
+
+
+@pytest.mark.parametrize("content", _NEW_POLY_PAGES, ids=lambda c: c.topic_title)
+def test_new_polynomial_pages_are_well_formed(content):
+    assert isinstance(content, NoteContent) and content.verified is True
+    assert content.topic in TOPICS
+    _required_sections_are_non_empty(content)
+    _applicable_curricula_are_valid(content)
+    result = check_latex_wrapping(content.model_dump())
+    assert result["is_correct"] is True, result["issues"]
+
+
+def test_synthetic_division_tables_are_correct():
+    assert _synthetic([2, -5, -4, 6], 3) == [2, 1, -1, 3]
+    assert _synthetic([2, 3, -11, -6], 2) == [2, 7, 3, 0]
+    assert _synthetic([1, 0, -3, 5, -2], -2) == [1, -2, 1, 3, -8]
+    assert _synthetic([1, -6, 11, -6], 1) == [1, -5, 6, 0]
+    assert _synthetic([3, -4, -17, 6], 3) == [3, 5, -2, 0]
+    # quotient * divisor + remainder rebuilds each dividend
+    for p, q, d, r in (
+        (2*_x**3 - 5*_x**2 - 4*_x + 6, 2*_x**2 + _x - 1, _x - 3, 3),
+        (_x**4 - 3*_x**2 + 5*_x - 2, _x**3 - 2*_x**2 + _x + 3, _x + 2, -8),
+        (_x**3 - 6*_x**2 + 11*_x - 6, _x**2 - 5*_x + 6, _x - 1, 0),
+    ):
+        assert _sp.expand(q * d + r - p) == 0
+
+
+def test_synthetic_division_zeros_are_correct():
+    assert _sp.expand((_x - 2)*(2*_x + 1)*(_x + 3) - (2*_x**3 + 3*_x**2 - 11*_x - 6)) == 0
+    assert _sp.expand((_x - 3)*(3*_x - 1)*(_x + 2) - (3*_x**3 - 4*_x**2 - 17*_x + 6)) == 0
+    # every rational zero is on the Rational Root Theorem list for 2x^3+3x^2-11x-6
+    candidates = {_sp.Rational(s * p, q) for s in (1, -1) for p in (1, 2, 3, 6) for q in (1, 2)}
+    assert set(_sp.solve(2*_x**3 + 3*_x**2 - 11*_x - 6, _x)) <= candidates
+
+
+def test_polynomial_functions_examples_are_correct():
+    f = 3*_x**2 - 2*_x**5 + 7 + _x
+    poly = _sp.Poly(f, _x)
+    assert (poly.degree(), poly.LC(), poly.eval(0)) == (5, -2, 7)
+    qp = _sp.Poly(_sp.expand((2*_x - 1)*(_x + 3)**2), _x)
+    assert (qp.degree(), qp.LC()) == (3, 2)
+    ch = _sp.Poly(_sp.expand((1 - _x)*(_x + 2)**2*(_x - 4)), _x)
+    assert (ch.degree(), ch.LC()) == (4, -1)
+    assert _sp.expand((_x**2 + 1) / 3).is_polynomial(_x)
+    for not_poly in (4*_x**-2 + 1, _sp.sqrt(_x) + 3, 2**_x):
+        assert not not_poly.is_polynomial(_x)
+    assert (_sp.sqrt(5)*_x**3 - _sp.pi*_x).is_polynomial(_x)
+
+
+def test_sketching_polynomials_examples_are_correct():
+    q = (_x + 2)*(_x - 1)**2*(_x - 3)
+    assert _sp.roots(_sp.Poly(q, _x)) == {-2: 1, 1: 2, 3: 1}
+    assert q.subs(_x, 0) == -6 and q.subs(_x, 2) == -4
+    assert _sp.Poly(_sp.expand(q), _x).LC() == 1
+    for eq, (px, py), zeros in (
+        (-2*(_x + 1)**2*(_x - 3), (0, 6), {-1: 2, 3: 1}),
+        (-(_x + 2)*(_x - 1)*(_x - 4), (2, 8), {-2: 1, 1: 1, 4: 1}),
+        (-_sp.Rational(1, 2)*(_x + 1)**2*(_x - 2)**2, (0, -2), {-1: 2, 2: 2}),
+    ):
+        assert eq.subs(_x, px) == py
+        assert _sp.roots(_sp.Poly(eq, _x)) == zeros
+    assert ((_x - 2)**3*(_x + 1)).subs(_x, 0) == -8
+
+
+def test_laws_of_logarithms_extra_examples_are_correct():
+    ex = LAWS_OF_LOGARITHMS.extra_worked_examples
+    assert len(ex) == 4
+    assert 8**2 == 4**3  # 8^x = 4^(x+1) at x = 2
+    x = (math.log(3) + 2*math.log(5)) / (math.log(5) - math.log(3))
+    assert abs(3**(x + 1) - 5**(x - 2)) < 1e-6 * 5**(x - 2) and round(x, 2) == 8.45
+    for x in (1, 2):
+        assert 4**x - 6*2**x + 8 == 0
+    assert math.log2(5 + 3) + math.log2(5 - 3) == 4
+    assert -5 - 3 < 0  # x = -5 makes log2(x - 3) undefined
+    result = check_latex_wrapping(LAWS_OF_LOGARITHMS.model_dump())
+    assert result["is_correct"] is True, result["issues"]
+
+
+
+# ---------------------------------------------------------------------------
+# AI HL vectors and graph theory pages (added 2026-11-10)
+# ---------------------------------------------------------------------------
+import itertools as _it
+
+import numpy as _np
+
+from app.content.graph_algorithms import GRAPH_ALGORITHMS
+from app.content.graph_theory_and_adjacency_matrices import GRAPH_THEORY_AND_ADJACENCY_MATRICES
+from app.content.vector_equations_of_lines import VECTOR_EQUATIONS_OF_LINES
+from app.content.vector_kinematics import VECTOR_KINEMATICS
+from app.content.vectors_3d_and_products import VECTORS_3D_AND_PRODUCTS
+
+_AHL_PAGES = (VECTORS_3D_AND_PRODUCTS, VECTOR_EQUATIONS_OF_LINES, VECTOR_KINEMATICS,
+              GRAPH_THEORY_AND_ADJACENCY_MATRICES, GRAPH_ALGORITHMS)
+
+
+@pytest.mark.parametrize("content", _AHL_PAGES, ids=lambda c: c.topic_title)
+def test_ahl_vector_and_graph_pages_are_well_formed(content):
+    assert isinstance(content, NoteContent) and content.verified is True
+    assert content.topic in TOPICS
+    assert Curriculum.IB_AI_HL.value in content.applicable_curricula
+    _required_sections_are_non_empty(content)
+    _applicable_curricula_are_valid(content)
+    result = check_latex_wrapping(content.model_dump())
+    assert result["is_correct"] is True, result["issues"]
+
+
+def _deg(u, v):
+    return math.degrees(math.acos(abs(u @ v) / (_np.linalg.norm(u) * _np.linalg.norm(v))))
+
+
+def test_vectors_3d_examples_are_correct():
+    A, B, C = _np.array([1, 2, -1]), _np.array([4, 0, 1]), _np.array([2, 5, 3])
+    ab, ac = B - A, C - A
+    assert list(ab) == [3, -2, 2] and list(ac) == [1, 3, 4] and ab @ ac == 5
+    assert round(math.degrees(math.acos(5 / math.sqrt(17 * 26))), 1) == 76.2
+    cross = _np.cross(ab, ac)
+    assert list(cross) == [-14, -10, 11] and cross @ cross == 417
+    assert cross @ ab == 0 and cross @ ac == 0
+    assert round(math.sqrt(417) / 2, 1) == 10.2
+    assert _np.array([2, -2, -3]) @ _np.array([4, 1, 2]) == 0  # p = -2
+    assert _np.linalg.norm([2, -1, 2]) == 3
+    a, b = _np.array([5, 1, 2]), _np.array([2, -1, 2])
+    assert a @ b == 13 and math.isclose(math.sqrt(30 - (13 / 3) ** 2), math.sqrt(101) / 3)
+    p = _np.cross([2, 1, 0], [1, 3, 2])
+    assert list(p) == [2, -4, 5] and p @ p == 45
+    assert _np.linalg.norm([2, -3, 6]) == 7
+    assert round(_deg(_np.array([1, 1, 0]), _np.array([1, 0, 1])), 6) == 60
+    assert list(_np.cross([1, 1, 0], [1, 0, 1])) == [1, -1, -1]
+
+
+def test_vector_lines_examples_are_correct():
+    lam, mu = _sp.symbols("lam mu")
+    a, d = _sp.Matrix([2, -1, 3]), _sp.Matrix([5, 1, 2]) - _sp.Matrix([2, -1, 3])
+    assert list(d) == [3, 2, -1] and a + 3 * d == _sp.Matrix([11, 5, 0])
+    assert round(_deg(_np.array([3, 2, -1]), _np.array([1, -1, 4])), 1) == 79.1
+
+    def meet(p1, d1, p2, d2):
+        eqs = list(_sp.Matrix(p1) + lam * _sp.Matrix(d1) - _sp.Matrix(p2) - mu * _sp.Matrix(d2))
+        return _sp.solve(eqs, [lam, mu], dict=True)
+
+    assert meet([1, 2, 0], [1, -1, 2], [5, 1, 2], [2, 1, -2]) == [{lam: 2, mu: -1}]
+    assert _sp.Matrix([1, 2, 0]) + 2 * _sp.Matrix([1, -1, 2]) == _sp.Matrix([3, 0, 4])
+    assert meet([1, 2, 0], [1, -1, 2], [0, 1, 1], [1, 1, 1]) == []  # skew
+    assert meet([1, 0, 2], [2, 1, -1], [4, 3, 0], [1, 2, -1]) == [{lam: 1, mu: -1}]
+    assert _sp.Matrix([1, 0, 2]) + _sp.Matrix([2, 1, -1]) == _sp.Matrix([3, 1, 1])
+    assert round(_deg(_np.array([2, 1, -1]), _np.array([1, 2, -1])), 1) == 33.6
+    t = _sp.symbols("t")
+    x, y = 1 + 2 * t, 4 - t
+    assert _sp.expand(x + 2 * y) == 9
+
+
+def test_vector_kinematics_examples_are_correct():
+    t = _sp.symbols("t")
+    rA = _sp.Matrix([1, 2]) + t * _sp.Matrix([3, 4])
+    rB = _sp.Matrix([10, -3]) + t * _sp.Matrix([1, 6])
+    gap = rB - rA
+    d2 = _sp.expand(gap.dot(gap))
+    assert d2 == 8 * t**2 - 56 * t + 106
+    tmin = _sp.solve(_sp.diff(d2, t), t)[0]
+    assert tmin == _sp.Rational(7, 2) and d2.subs(t, tmin) == 8
+    assert rA.subs(t, tmin) == _sp.Matrix([_sp.Rational(23, 2), 16])
+    assert rB.subs(t, tmin) == _sp.Matrix([_sp.Rational(27, 2), 18])
+    rP = _sp.Matrix([2, 5]) + t * _sp.Matrix([3, -1])
+    rQ = _sp.Matrix([-4, 11]) + t * _sp.Matrix([5, -3])
+    assert _sp.solve(list(rP - rQ), t, dict=True) == [{t: 3}]
+    assert rP.subs(t, 3) == _sp.Matrix([11, 2])
+    s, u = _sp.symbols("s u")
+    sol = _sp.solve(list(s * _sp.Matrix([2, 1]) - _sp.Matrix([10, -5]) - u * _sp.Matrix([-2, 4])), [s, u])
+    assert sol == {s: 3, u: 2}
+    r = _sp.Matrix([2 * t, 12 * t - 5 * t**2])
+    v = r.diff(t)
+    assert v == _sp.Matrix([2, 12 - 10 * t]) and v.diff(t) == _sp.Matrix([0, -10])
+    assert v.subs(t, 1).norm() == 2 * _sp.sqrt(2)
+    assert r.subs(t, _sp.Rational(6, 5)) == _sp.Matrix([_sp.Rational(12, 5), _sp.Rational(36, 5)])
+    assert _sp.Matrix([3, -1]) + 2 * _sp.Matrix([2, 5]) == _sp.Matrix([7, 9])
+    gap = _sp.Matrix([20, -5, 4]) + t * _sp.Matrix([-1, 3, 1]) - t * _sp.Matrix([3, 1, 1])
+    d2 = _sp.expand(gap.dot(gap))
+    tmin = _sp.solve(_sp.diff(d2, t), t)[0]
+    assert tmin == _sp.Rational(9, 2) and d2.subs(t, tmin) == 36
+
+
+def test_graph_theory_examples_are_correct():
+    A = _np.array([[0, 1, 1, 0], [1, 0, 1, 1], [1, 1, 0, 1], [0, 1, 1, 0]])
+    assert A.sum() == 10 and list(A.sum(axis=1)) == [2, 3, 3, 2]
+    A2, A3 = A @ A, A @ A @ A
+    assert A2.tolist() == [[2, 1, 1, 2], [1, 3, 2, 1], [1, 2, 3, 1], [2, 1, 1, 2]]
+    assert A3.tolist() == [[2, 5, 5, 2], [5, 4, 5, 5], [5, 5, 4, 5], [2, 5, 5, 2]]
+    assert A3[0, 1] == 5 and (A + A2 + A3)[0, 3] == 4
+    idx = {c: i for i, c in enumerate("ABCD")}
+    for walk in ("ABAB", "ACAB", "ABCB", "ABDB", "ACDB"):
+        assert all(A[idx[x], idx[y]] for x, y in zip(walk, walk[1:]))
+    assert sum([1, 2, 2, 3, 4]) // 2 == 6 and (5 * 3) % 2 == 1
+    T = A / A.sum(axis=0)  # column j: equal chance of each neighbour of j
+    assert _np.allclose(T.sum(axis=0), 1)
+    assert _np.allclose(_np.linalg.matrix_power(T, 2)[:, 0], [1 / 3, 1 / 6, 1 / 6, 1 / 3])
+    assert _np.allclose(_np.linalg.matrix_power(T, 50)[:, 0], [0.2, 0.3, 0.3, 0.2])
+    assert 6 * 5 // 2 == 15
+    K3 = _np.ones((3, 3), dtype=int) - _np.eye(3, dtype=int)
+    assert _np.linalg.matrix_power(K3, 4)[0, 0] == 6
+
+
+def _w(table, x, y):
+    return table.get(x + y, table.get(y + x))
+
+
+def _kruskal(vertices, table):
+    parent = {v: v for v in vertices}
+
+    def find(v):
+        while parent[v] != v:
+            v = parent[v]
+        return v
+
+    chosen = []
+    for e in sorted((e for e in table if e[0] in vertices and e[1] in vertices), key=lambda e: table[e]):
+        a, b = find(e[0]), find(e[1])
+        if a != b:
+            parent[a] = b
+            chosen.append(e)
+    return chosen
+
+
+def test_graph_algorithms_examples_are_correct():
+    G = {"AB": 7, "AC": 4, "BC": 3, "BD": 6, "CD": 8, "CE": 5, "DE": 2, "BE": 9}
+    mst = _kruskal("ABCDE", G)
+    assert mst == ["DE", "BC", "AC", "CE"] and sum(G[e] for e in mst) == 14
+    tree, order = {"A"}, []  # Prim from A
+    while len(tree) < 5:
+        e = min((e for e in G if (e[0] in tree) != (e[1] in tree)), key=lambda e: G[e])
+        order.append(e)
+        tree |= set(e)
+    assert order == ["AC", "BC", "CE", "DE"]
+    deg = {v: sum(v in e for e in G) for v in "ABCDE"}
+    assert deg == {"A": 2, "B": 4, "C": 4, "D": 3, "E": 3} and sum(G.values()) == 44
+    route = "ABDEDCEBCA"
+    legs = sorted("".join(sorted(x + y)) for x, y in zip(route, route[1:]))
+    assert legs == sorted(list(G) + ["DE"]) and sum(_w(G, x, y) for x, y in zip(route, route[1:])) == 46
+    D = {"AB": 8, "AC": 5, "AD": 9, "AE": 10, "BC": 6, "BD": 4, "BE": 9, "CD": 8, "CE": 7, "DE": 5}
+    assert all(_w(D, x, z) <= _w(D, x, y) + _w(D, y, z) for x, y, z in _it.permutations("ABCDE", 3))
+    tour, total = ["A"], 0
+    while len(tour) < 5:
+        options = sorted((_w(D, tour[-1], v), v) for v in "ABCDE" if v not in tour)
+        assert len(options) == 1 or options[0][0] < options[1][0]  # no ties
+        total += options[0][0]
+        tour.append(options[0][1])
+    total += _w(D, tour[-1], "A")
+    assert "".join(tour) == "ACBDE" and total == 30
+    rest = _kruskal("BCDE", D)
+    assert sorted(rest) == ["BC", "BD", "DE"] and sum(D[e] for e in rest) == 15
+    assert 15 + sum(sorted(_w(D, "A", v) for v in "BCDE")[:2]) == 28
+    best = min(_w(D, "A", p[0]) + sum(_w(D, x, y) for x, y in zip(p, p[1:])) + _w(D, p[-1], "A")
+               for p in _it.permutations("BCDE"))
+    assert best == 29
+    assert sum(d % 2 for d in (2, 4, 3, 3, 2)) == 2
+    K4 = {"AB": 5, "AC": 7, "AD": 3, "BC": 4, "BD": 6, "CD": 6}
+    for e, w in K4.items():  # each direct edge is also the shortest path between its ends
+        assert all(w <= _w(K4, e[0], m) + _w(K4, m, e[1]) for m in "ABCD" if m not in e)
+    pairings = [K4["AB"] + K4["CD"], K4["AC"] + K4["BD"], K4["AD"] + K4["BC"]]
+    assert pairings == [11, 13, 7] and sum(K4.values()) + min(pairings) == 38

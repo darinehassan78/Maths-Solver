@@ -1,0 +1,307 @@
+{
+  "topic_title": "Product Moment Correlation Coefficient (PMCC)",
+  "topic": "Regression",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Statistics 1 (WST01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Every S1 correlation question ends with a number r — but the real marks are for calculating $S_{xx}, S_{yy}, S_{xy}$ correctly and then writing a sensible sentence about what r means in context. It's also the exact skill examiners test alongside regression lines, since you can't judge whether a regression equation is worth trusting without first checking how strong the linear correlation actually is.",
+  "key_ideas": [
+    "$r$ only measures LINEAR relationship strength and direction — a curved pattern can give $r \\approx 0$ even with a strong relationship",
+    "$r$ always lies between $-1$ and $1$; outside that range means you've made an arithmetic slip",
+    "The sign of $r$ matches the sign of $S_{xy}$ (and of the gradient $b$ in the regression line)",
+    "Coding the data (e.g. $p = \\frac{x-10}{2}$) never changes $r$ — only the regression line needs decoding",
+    "Always interpret $r$ in words AND in context: strength (weak/moderate/strong) + direction (positive/negative) + 'linear'"
+  ],
+  "formulas": [
+    "$$S_{xx} = \\sum x^2 - \\frac{(\\sum x)^2}{n}$$",
+    "$$S_{yy} = \\sum y^2 - \\frac{(\\sum y)^2}{n}$$",
+    "$$S_{xy} = \\sum xy - \\frac{\\sum x \\sum y}{n}$$",
+    "$$r = \\frac{S_{xy}}{\\sqrt{S_{xx}S_{yy}}}, \\quad -1 \\le r \\le 1$$"
+  ],
+  "visual_explanation": "Look at the scatter diagram first: the points sit very close to the drawn line of best fit and climb steadily from bottom-left to top-right — that visual 'tightness' and upward slope is exactly what a high positive $r$ looks like. Then check the number line underneath: it's the full $-1$ to $1$ scale for $r$, with $-1$ and $1$ marking perfect negative/positive lines, $0$ marking 'no straight-line pattern', and our calculated value plotted right near the $+1$ end — confirming the strong positive correlation you can see in the scatter plot.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "scatter",
+      "title": "Hours of sunshine vs ice creams sold",
+      "caption": "Points lie close to an upward line — matches the strong positive $r \\approx 0.986$ found below.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [
+        [
+          1.0,
+          10.0
+        ],
+        [
+          2.0,
+          12.0
+        ],
+        [
+          3.0,
+          15.0
+        ],
+        [
+          4.0,
+          16.0
+        ],
+        [
+          5.0,
+          20.0
+        ]
+      ],
+      "connect": false,
+      "regression": true,
+      "guides": [],
+      "y_label": "Ice creams sold, tens (y)",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "Hours of sunshine (x)",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": {
+        "a": 7.4,
+        "b": 2.4,
+        "r": 0.9863939238321437,
+        "mean_x": 3.0,
+        "mean_y": 14.6
+      },
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "number_line",
+      "title": "The PMCC scale",
+      "caption": "$r$ always lands somewhere on this $-1$ to $1$ thermometer; our data's $r$ sits close to the strong-positive end.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [
+        {
+          "value": "-1",
+          "label": "r = -1 (perfect negative)",
+          "open": false
+        },
+        {
+          "value": "0",
+          "label": "r = 0 (no linear correlation)",
+          "open": false
+        },
+        {
+          "value": "24/sqrt(592)",
+          "label": "our data r ≈ 0.986",
+          "open": false
+        },
+        {
+          "value": "1",
+          "label": "r = 1 (perfect positive)",
+          "open": false
+        }
+      ],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [
+        {
+          "value": -1.0,
+          "label": "r = -1 (perfect negative)",
+          "open": false
+        },
+        {
+          "value": 0.0,
+          "label": "r = 0 (no linear correlation)",
+          "open": false
+        },
+        {
+          "value": 0.9863939238321437,
+          "label": "our data r ≈ 0.986",
+          "open": false
+        },
+        {
+          "value": 1.0,
+          "label": "r = 1 (perfect positive)",
+          "open": false
+        }
+      ],
+      "number_line_intervals": [],
+      "line_min": -2.0,
+      "line_max": 2.0,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "A shopkeeper records the hours of sunshine ($x$) and the number of ice creams sold, in tens ($y$), over 5 days: $(1,10), (2,12), (3,15), (4,16), (5,20)$. Calculate the product moment correlation coefficient and interpret your result.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$n = 5, \\quad \\sum x = 15, \\quad \\sum y = 73, \\quad \\sum x^2 = 55, \\quad \\sum y^2 = 1125, \\quad \\sum xy = 243$$",
+        "explanation": "First find the five summary totals needed for the formulae, by summing the raw data columns."
+      },
+      {
+        "step_number": 2,
+        "work": "$$S_{xx} = 55 - \\frac{15^2}{5} = 55 - 45 = 10$$",
+        "explanation": "Apply $S_{xx} = \\sum x^2 - \\frac{(\\sum x)^2}{n}$."
+      },
+      {
+        "step_number": 3,
+        "work": "$$S_{yy} = 1125 - \\frac{73^2}{5} = 1125 - 1065.8 = 59.2$$",
+        "explanation": "Apply $S_{yy} = \\sum y^2 - \\frac{(\\sum y)^2}{n}$."
+      },
+      {
+        "step_number": 4,
+        "work": "$$S_{xy} = 243 - \\frac{15 \\times 73}{5} = 243 - 219 = 24$$",
+        "explanation": "Apply $S_{xy} = \\sum xy - \\frac{\\sum x \\sum y}{n}$."
+      },
+      {
+        "step_number": 5,
+        "work": "$$r = \\frac{24}{\\sqrt{10 \\times 59.2}} = \\frac{24}{\\sqrt{592}} = 0.9864\\ (4\\text{ d.p.})$$",
+        "explanation": "Substitute into $r = \\frac{S_{xy}}{\\sqrt{S_{xx}S_{yy}}}$ and evaluate."
+      },
+      {
+        "step_number": 6,
+        "work": "$$r \\approx 0.986\\ (3\\text{ s.f.})$$",
+        "explanation": "Round to 3 s.f. as the final quoted answer, then interpret: since $r$ is close to $1$, there is strong positive linear correlation between hours of sunshine and the number of ice creams sold."
+      }
+    ],
+    "result": "$$r \\approx 0.986 \\text{ — strong positive linear correlation between sunshine hours and ice cream sales}$$"
+  },
+  "why_the_method_works": "$S_{xy}$ measures how $x$ and $y$ vary together (their joint spread), while $\\sqrt{S_{xx}S_{yy}}$ measures the maximum possible joint spread if the two variables were perfectly lined up; dividing one by the other rescales the result into the fixed range $[-1,1]$, so $r$ is a pure, unit-free measure of how close the scatter is to lying exactly on a straight line.",
+  "common_mistakes": [
+    "Swapping $S_{xx}$ and $S_{yy}$ under the square root — always match $S_{xx}$ to the $x$-data and $S_{yy}$ to the $y$-data",
+    "Writing $\\frac{\\sum x \\sum y}{n}$ instead of $\\frac{(\\sum x)^2}{n}$ when finding $S_{xx}$ (using the wrong variable's sum squared)",
+    "Getting $|r| > 1$ from an arithmetic slip and not noticing it's impossible — always sanity-check the final value lies in $[-1,1]$",
+    "Claiming correlation proves causation (e.g. 'sunshine causes ice cream sales to rise') — $r$ only tells you the data trend, not the reason behind it"
+  ],
+  "exam_tips": [
+    "Show $S_{xx}$, $S_{yy}$, $S_{xy}$ as three clearly labelled lines of working — these carry method marks even if the final $r$ is wrong",
+    "Quote $r$ to 3 s.f. (or 4 d.p. if the question demands more precision), and always add a one-line interpretation using 'strong/weak', 'positive/negative' and 'linear'",
+    "If the data has been coded, remember $r$ is identical for the coded and original data — don't waste time decoding just to find $r$ (only decode to recover the regression line)",
+    "Don't confuse an 'interpret $r$' question with a 'is this estimate reliable?' question — the second needs you to discuss interpolation/extrapolation as well as the strength of $r$"
+  ],
+  "calculator_guidance": "On a Casio fx-CG50, enter the $x$ and $y$ data into STAT mode as two lists, then use CALC → Regression (Linear, $ax+b$) which displays $r$ directly — great for checking your hand-calculated value, but you must still show the $S_{xx}, S_{yy}, S_{xy}$ working on paper since method marks are awarded for it.",
+  "memory_trick": "Picture $r$ as a straightness thermometer from $-1$ to $1$: $-1$ is ice-cold (perfect downhill line), $0$ is lukewarm (no straight-line pattern at all), $+1$ is scorching (perfect uphill line) — the closer $|r|$ is to 1, the straighter the trend.",
+  "quick_practice": {
+    "prompt": "For a bivariate data set, $S_{xx} = 16$, $S_{yy} = 36$ and $S_{xy} = -20$. Calculate the product moment correlation coefficient, giving your answer to 3 s.f., and interpret it.",
+    "answer": "$$r = \\frac{-20}{\\sqrt{16 \\times 36}} = \\frac{-20}{24} = -0.833\\ (3\\text{ s.f.})$$ This indicates strong negative linear correlation between the two variables."
+  },
+  "challenge_question": {
+    "prompt": "A household records mean daily temperature $x$ (°C) and weekly heating bill $y$ (in tens of £) over 6 weeks: $(5,38), (10,34), (15,30), (20,25), (25,20), (30,15)$. Calculate $S_{xx}$, $S_{yy}$, $S_{xy}$ and hence the product moment correlation coefficient to 4 d.p. Interpret your answer in context.",
+    "answer": "$$\\sum x = 105,\\ \\sum x^2 = 2275,\\ \\sum y = 162,\\ \\sum y^2 = 4750,\\ \\sum xy = 2430$$ $$S_{xx} = 2275 - \\frac{105^2}{6} = 437.5$$ $$S_{yy} = 4750 - \\frac{162^2}{6} = 376$$ $$S_{xy} = 2430 - \\frac{105 \\times 162}{6} = -405$$ $$r = \\frac{-405}{\\sqrt{437.5 \\times 376}} = \\frac{-405}{\\sqrt{164500}} \\approx -0.9986$$ This is very close to $-1$, showing an almost perfect strong negative linear correlation: as temperature rises, the heating bill falls."
+  },
+  "verified": true,
+  "verification_notes": []
+}

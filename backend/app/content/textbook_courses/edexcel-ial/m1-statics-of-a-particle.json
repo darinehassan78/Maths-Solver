@@ -1,0 +1,550 @@
+{
+  "topic_title": "Statics of a Particle: Equilibrium & Limiting Friction",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 1 (WME01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Every M1 (WME01) paper has a statics question worth 6–10 marks, almost always a particle on a rough incline or held by an extra force — often asking for a *range* of values, which means you must handle friction acting in two different directions in the same question.",
+  "key_ideas": [
+    "Equilibrium means the resultant force is zero — resolve in two perpendicular directions and set each sum to zero.",
+    "Friction obeys $F \\le \\mu R$; only use $F=\\mu R$ when the particle is 'on the point of' slipping (limiting equilibrium).",
+    "Friction opposes the direction of impending sliding — work out which way the particle would move FIRST, then draw $F$ the opposite way.",
+    "On a slope: the weight splits into $mg\\sin\\theta$ along the slope and $mg\\cos\\theta$ perpendicular to it.",
+    "'Find the range of P' questions need TWO separate limiting cases — about to slide up, and about to slide down."
+  ],
+  "formulas": [
+    "$$R = mg\\cos\\theta \\quad \\text{(perpendicular to a slope of angle } \\theta\\text{)}$$",
+    "$$mg\\sin\\theta \\quad \\text{(component of weight along the slope)}$$",
+    "$$F \\le \\mu R, \\qquad F = \\mu R \\ \\text{(limiting equilibrium)}$$",
+    "$$\\sum F_x = 0, \\qquad \\sum F_y = 0 \\quad \\text{(resultant force zero)}$$",
+    "$$W = mg$$"
+  ],
+  "visual_explanation": "Look at the force diagram first: the particle sits on the slope with exactly four forces drawn from it — weight $mg$ straight down, normal reaction $R$ perpendicular to the surface, the applied force $P$ up the slope, and friction $F$ drawn along the surface. The friction arrow is the one that flips direction between the two limiting cases, which is exactly why the number line underneath shows a whole *range* of safe values for $P$, not a single number: below $P_{min}$ the particle would slide down, above $P_{max}$ it would slide up, and the filled dots at both ends show that the boundary values themselves are still equilibrium (limiting) positions.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Force diagram: particle on a rough 30° incline",
+      "caption": "Four forces act on the 6 kg particle: weight $mg$ (down), normal reaction $R$ (perpendicular to the slope), applied force $P$ (up the slope) and limiting friction $F$ (along the slope).",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "O",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "H",
+          "x": 4.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "T",
+          "x": 4.0,
+          "y": 2.3094,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "M",
+          "x": 2.0,
+          "y": 1.1547,
+          "label": "6 kg particle",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "W",
+          "x": 2.0,
+          "y": -0.8453,
+          "label": "mg = 58.8 N",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Rn",
+          "x": 1.1,
+          "y": 2.7137,
+          "label": "R = 50.9 N",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Fr",
+          "x": 0.874,
+          "y": 0.505,
+          "label": "F (limiting)",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Pf",
+          "x": 3.299,
+          "y": 1.905,
+          "label": "P",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "O",
+          "end": "T",
+          "label": "rough incline, 30°",
+          "style": "solid",
+          "colour": "slate"
+        },
+        {
+          "start": "M",
+          "end": "W",
+          "label": "mg = 58.8 N",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "M",
+          "end": "Rn",
+          "label": "R = 50.9 N",
+          "style": "arrow",
+          "colour": "teal"
+        },
+        {
+          "start": "M",
+          "end": "Fr",
+          "label": "F (limiting)",
+          "style": "arrow",
+          "colour": "orange"
+        },
+        {
+          "start": "M",
+          "end": "Pf",
+          "label": "P",
+          "style": "arrow",
+          "colour": "purple"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [
+        {
+          "at": "O",
+          "start": "H",
+          "end": "T",
+          "label": "30°",
+          "right": false,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "O",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "H",
+            "x": 4.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "T",
+            "x": 4.0,
+            "y": 2.3094,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "M",
+            "x": 2.0,
+            "y": 1.1547,
+            "label": "6 kg particle",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "W",
+            "x": 2.0,
+            "y": -0.8453,
+            "label": "mg = 58.8 N",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Rn",
+            "x": 1.1,
+            "y": 2.7137,
+            "label": "R = 50.9 N",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Fr",
+            "x": 0.874,
+            "y": 0.505,
+            "label": "F (limiting)",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Pf",
+            "x": 3.299,
+            "y": 1.905,
+            "label": "P",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 4.0,
+            "y2": 2.3094,
+            "label": "rough incline, 30°",
+            "style": "solid",
+            "colour": "slate",
+            "length": 4.618801615137849,
+            "name": "OT"
+          },
+          {
+            "x1": 2.0,
+            "y1": 1.1547,
+            "x2": 2.0,
+            "y2": -0.8453,
+            "label": "mg = 58.8 N",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 2.0,
+            "name": "MW"
+          },
+          {
+            "x1": 2.0,
+            "y1": 1.1547,
+            "x2": 1.1,
+            "y2": 2.7137,
+            "label": "R = 50.9 N",
+            "style": "arrow",
+            "colour": "teal",
+            "length": 1.8001336061526096,
+            "name": "MRn"
+          },
+          {
+            "x1": 2.0,
+            "y1": 1.1547,
+            "x2": 0.874,
+            "y2": 0.505,
+            "label": "F (limiting)",
+            "style": "arrow",
+            "colour": "orange",
+            "length": 1.2999946499889912,
+            "name": "MFr"
+          },
+          {
+            "x1": 2.0,
+            "y1": 1.1547,
+            "x2": 3.299,
+            "y2": 1.905,
+            "label": "P",
+            "style": "arrow",
+            "colour": "purple",
+            "length": 1.5001170254350158,
+            "name": "MPf"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 4.0,
+            "ay": 0.0,
+            "bx": 4.0,
+            "by": 2.3094,
+            "label": "30°",
+            "right": false,
+            "colour": "magenta",
+            "size": 29.99998843242657,
+            "name": "HOT"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": 0.0,
+        "x_max": 4.0,
+        "y_min": -0.8453,
+        "y_max": 2.7137
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "number_line",
+      "title": "Range of P for equilibrium",
+      "caption": "Below the left dot the particle slides down; above the right dot it slides up — both end values are limiting equilibrium.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [
+        {
+          "value": "58.8*sin(pi/6) - 0.2*58.8*cos(pi/6)",
+          "label": "P_min ≈ 19.2 N",
+          "open": false
+        },
+        {
+          "value": "58.8*sin(pi/6) + 0.2*58.8*cos(pi/6)",
+          "label": "P_max ≈ 39.6 N",
+          "open": false
+        }
+      ],
+      "intervals": [
+        {
+          "start": "58.8*sin(pi/6) - 0.2*58.8*cos(pi/6)",
+          "end": "58.8*sin(pi/6) + 0.2*58.8*cos(pi/6)",
+          "include_start": true,
+          "include_end": true,
+          "label": "equilibrium maintained"
+        }
+      ],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [
+        {
+          "value": 19.215541251495,
+          "label": "P_min ≈ 19.2 N",
+          "open": false
+        },
+        {
+          "value": 39.584458748505,
+          "label": "P_max ≈ 39.6 N",
+          "open": false
+        }
+      ],
+      "number_line_intervals": [
+        {
+          "start": 19.215541251495,
+          "end": 39.584458748505,
+          "include_start": true,
+          "include_end": true,
+          "label": "equilibrium maintained"
+        }
+      ],
+      "line_min": 15,
+      "line_max": 45,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "A particle of mass 6 kg is modelled as resting on a rough plane inclined at $30°$ to the horizontal, where $\\mu = 0.2$. The particle is held in equilibrium by a force of magnitude $P$ newtons acting up a line of greatest slope. Find the range of values of $P$ for which the particle remains in equilibrium. (Take $g = 9.8\\text{ m s}^{-2}$.)",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "Modelling assumptions: the block is a particle; forces acting are weight $mg$, normal reaction $R$, friction $F$, and $P$ up the slope.",
+        "explanation": "State the model before resolving — the mark scheme rewards this."
+      },
+      {
+        "step_number": 2,
+        "work": "$$R = mg\\cos30° = 58.8\\cos30° = 50.9\\ \\text{N (3 s.f.)}$$",
+        "explanation": "Resolve perpendicular to the slope; nothing else acts in this direction."
+      },
+      {
+        "step_number": 3,
+        "work": "$$F_{\\max} = \\mu R = 0.2 \\times 50.9223 = 10.2\\ \\text{N (3 s.f.)}$$",
+        "explanation": "Limiting friction uses the unrounded value of $R$ for accuracy."
+      },
+      {
+        "step_number": 4,
+        "work": "$$mg\\sin30° = 58.8 \\times 0.5 = 29.4\\ \\text{N}$$",
+        "explanation": "This is the fixed down-slope component of weight, needed in both cases."
+      },
+      {
+        "step_number": 5,
+        "work": "Case 1 (about to slide DOWN): friction acts up the slope. $$P_{\\min} + 10.1845 = 29.4 \\Rightarrow P_{\\min} = 19.2\\ \\text{N (3 s.f.)}$$",
+        "explanation": "If $P$ is too small, gravity wins and the particle would slip down, so friction points up to resist this."
+      },
+      {
+        "step_number": 6,
+        "work": "Case 2 (about to slide UP): friction acts down the slope. $$P_{\\max} = 29.4 + 10.1845 = 39.6\\ \\text{N (3 s.f.)}$$",
+        "explanation": "If $P$ is too large, it would push the particle up, so friction reverses to resist this instead."
+      }
+    ],
+    "result": "$$19.2\\ \\text{N} \\le P \\le 39.6\\ \\text{N}$$"
+  },
+  "why_the_method_works": "Newton's first law says a body with zero resultant force has zero acceleration, so for a stationary particle every direction's forces must cancel exactly; resolving perpendicular and parallel to the slope turns one vector equation into two independent scalar equations, and because friction can only resist (not cause) relative sliding, its direction is fixed by whichever way the particle is about to move, not by the direction of $P$.",
+  "common_mistakes": [
+    "Assuming friction always acts down the slope (or always opposes $P$) instead of working out, for each limiting case, which way the particle would actually slide.",
+    "Writing $F = \\mu R$ when the question never says 'on the point of slipping' — without that phrase, friction is unknown and found from the equilibrium equation, with only $F \\le \\mu R$ guaranteed.",
+    "Swapping sine and cosine when resolving on an incline — the along-slope weight component is $mg\\sin\\theta$ and the perpendicular (normal-giving) component is $mg\\cos\\theta$.",
+    "Rounding $R$ too early (e.g. to 50.9 N) before computing $\\mu R$, which can shift the final 3 s.f. answer — keep extra decimal places until the last line."
+  ],
+  "exam_tips": [
+    "Draw a labelled force diagram before writing any equation — Edexcel awards method marks for correctly identifying forces even if later algebra slips.",
+    "In 'range of P' or 'range of $\\mu$' questions, always set up BOTH limiting cases (about to slide up and about to slide down) as two separate sets of equations.",
+    "State in words which way the particle is about to slide and why friction is drawn that way — this justifies your equation to the examiner.",
+    "Keep unrounded values (e.g. $R = 50.9223...$) in your calculator memory and only round the final answer(s) to 3 significant figures, since $g=9.8$ already limits accuracy."
+  ],
+  "calculator_guidance": "Compute $R$ first and store it (e.g. in a GDC memory variable) so $\\mu R$ and both limiting equations reuse the full-precision value rather than a rounded one; a table or equation-solver mode can double-check $P_{\\min}$ and $P_{\\max}$ by substituting back into $F \\le \\mu R$.",
+  "memory_trick": "On a slope: 'Slide with Sine, Cling with Cosine' — the component that tries to slide the particle down the slope is $mg\\sin\\theta$, while the component that presses it into the surface (giving $R$) is $mg\\cos\\theta$. And remember friction is a bodyguard, not a bully: it only ever resists the direction the particle would move, never causes motion itself.",
+  "quick_practice": {
+    "prompt": "A particle of mass 4 kg rests on a rough plane inclined at $20°$ to the horizontal, with $\\mu = 0.25$. It is held in equilibrium by a force $P$ newtons acting up a line of greatest slope, on the point of sliding down. Find $P$ (take $g=9.8\\text{ m s}^{-2}$, give your answer to 3 s.f.).",
+    "answer": "$R = 39.2\\cos20° = 36.8$ N, $F_{\\max}=0.25\\times36.8=9.21$ N, $mg\\sin20°=39.2\\sin20°=13.4$ N. Since friction acts up the slope: $$P = 13.4 - 9.21 = 4.20\\ \\text{N (3 s.f.)}$$"
+  },
+  "challenge_question": {
+    "prompt": "A particle of mass 10 kg rests on a rough plane inclined at $35°$ to the horizontal, with $\\mu = 0.3$. It is held in equilibrium, on the point of sliding down, by a horizontal force $P$ newtons directed into the slope (so $P$ has a component $P\\cos35°$ up the slope and $P\\sin35°$ pressing into the surface). Find $P$ (take $g=9.8\\text{ m s}^{-2}$, 3 s.f.).",
+    "answer": "Perpendicular: $R = mg\\cos35° + P\\sin35°$. Along slope (friction up, limiting): $P\\cos35° + \\mu R = mg\\sin35°$. Substituting and solving: $$P = \\frac{mg(\\sin35° - \\mu\\cos35°)}{\\cos35° + \\mu\\sin35°} = \\frac{98(0.3278)}{0.9912} \\approx 32.4\\ \\text{N}$$"
+  },
+  "verified": true,
+  "verification_notes": []
+}

@@ -1,0 +1,682 @@
+{
+  "topic_title": "Moments and Equilibrium of a Rod",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 1 (WME01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Every see-saw, spanner, diving board and bridge beam balances (or doesn't) because of moments. In the exam this is a guaranteed multi-mark question: you set up unknown reactions, resolve forces, then take moments about a cleverly chosen point to turn two unknowns into one equation at a time.",
+  "key_ideas": [
+    "A moment is a turning effect: $M = Fd$, where $d$ is the PERPENDICULAR distance from the pivot to the force's line of action.",
+    "Rigid body equilibrium needs TWO conditions: resultant force $=0$ AND resultant moment about any point $=0$.",
+    "Take moments about the point where an unknown force acts — its distance to that pivot is zero, so it drops out of the equation.",
+    "A uniform rod's weight acts at its midpoint; a non-uniform rod's weight acts at its (unknown) centre of mass, which you find using the moment equation.",
+    "If a rod is on the point of tilting about one support, the reaction at every other support is exactly zero."
+  ],
+  "formulas": [
+    "$$M = F d$$",
+    "$$M = Fd\\sin\\theta \\quad \\text{(when } d \\text{ is measured along the rod at angle } \\theta \\text{ to } F\\text{)}$$",
+    "$$\\sum F = 0 \\quad \\text{and} \\quad \\sum M_{\\text{about any point}} = 0$$",
+    "$$\\text{Uniform rod: weight acts at the midpoint}$$",
+    "$$\\text{On the point of tilting about a support: reaction at every other support } = 0$$"
+  ],
+  "visual_explanation": "Look at the top picture first: it's the force diagram for the worked example. The rod AB sits horizontally, held up by two upward reactions $R_A$ and $R_B$ drawn to scale — $R_A$'s arrow is a touch longer than $R_B$'s because A ends up carrying more. The rod's own 40 N weight always acts straight down from the midpoint, even though nothing is physically there. The extra 25 N load pulls down from C, closer to A, which is exactly why A takes the bigger share. The bottom picture shows the trickier case: the rod is pivoted at A and a force F pulls at B at an angle $\\theta$ to the rod, not perpendicular to it. The dashed line shows the true perpendicular distance $d$ from A to F's line of action — that's $d = L\\sin\\theta$, not the rod's full length $L$. Whenever a force is slanted, measure the dashed perpendicular, not the length along the rod.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Force diagram for rod AB in equilibrium",
+      "caption": "Reactions $R_A$ and $R_B$ balance the rod's 40 N weight (at its midpoint) and the 25 N load at $C$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "A",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "A",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 5.0,
+          "y": 0.0,
+          "label": "B",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "C",
+          "x": 2.0,
+          "y": 0.0,
+          "label": "C",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "G",
+          "x": 2.5,
+          "y": 0.0,
+          "label": "midpoint",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "RA_tip",
+          "x": 0.0,
+          "y": 3.5,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "RB_tip",
+          "x": 5.0,
+          "y": 3.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "W_tip",
+          "x": 2.5,
+          "y": -4.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Load_tip",
+          "x": 2.0,
+          "y": -2.5,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "A",
+          "end": "B",
+          "label": "rod AB, 5 m",
+          "style": "thick",
+          "colour": "slate"
+        },
+        {
+          "start": "A",
+          "end": "RA_tip",
+          "label": "R_A",
+          "style": "arrow",
+          "colour": "green"
+        },
+        {
+          "start": "B",
+          "end": "RB_tip",
+          "label": "R_B",
+          "style": "arrow",
+          "colour": "green"
+        },
+        {
+          "start": "G",
+          "end": "W_tip",
+          "label": "40 N",
+          "style": "arrow",
+          "colour": "red"
+        },
+        {
+          "start": "C",
+          "end": "Load_tip",
+          "label": "25 N",
+          "style": "arrow",
+          "colour": "orange"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "A",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "A",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 5.0,
+            "y": 0.0,
+            "label": "B",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "C",
+            "x": 2.0,
+            "y": 0.0,
+            "label": "C",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "G",
+            "x": 2.5,
+            "y": 0.0,
+            "label": "midpoint",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "RA_tip",
+            "x": 0.0,
+            "y": 3.5,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "RB_tip",
+            "x": 5.0,
+            "y": 3.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "W_tip",
+            "x": 2.5,
+            "y": -4.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Load_tip",
+            "x": 2.0,
+            "y": -2.5,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 5.0,
+            "y2": 0.0,
+            "label": "rod AB, 5 m",
+            "style": "thick",
+            "colour": "slate",
+            "length": 5.0,
+            "name": "AB"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 3.5,
+            "label": "R_A",
+            "style": "arrow",
+            "colour": "green",
+            "length": 3.5,
+            "name": "ARA_tip"
+          },
+          {
+            "x1": 5.0,
+            "y1": 0.0,
+            "x2": 5.0,
+            "y2": 3.0,
+            "label": "R_B",
+            "style": "arrow",
+            "colour": "green",
+            "length": 3.0,
+            "name": "BRB_tip"
+          },
+          {
+            "x1": 2.5,
+            "y1": 0.0,
+            "x2": 2.5,
+            "y2": -4.0,
+            "label": "40 N",
+            "style": "arrow",
+            "colour": "red",
+            "length": 4.0,
+            "name": "GW_tip"
+          },
+          {
+            "x1": 2.0,
+            "y1": 0.0,
+            "x2": 2.0,
+            "y2": -2.5,
+            "label": "25 N",
+            "style": "arrow",
+            "colour": "orange",
+            "length": 2.5,
+            "name": "CLoad_tip"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [],
+        "texts": [],
+        "axes": false,
+        "x_min": 0.0,
+        "x_max": 5.0,
+        "y_min": -4.0,
+        "y_max": 3.5
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "Moment of a force not perpendicular to the rod",
+      "caption": "The moment of $F$ about $A$ is $Fd$, where $d = L\\sin\\theta$ is the perpendicular distance from $A$ to the line of action of $F$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "A",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "A (pivot)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 4.0,
+          "y": 0.0,
+          "label": "B",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Ext",
+          "x": 6.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Ftip",
+          "x": 5.732,
+          "y": 1.0,
+          "label": "F",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "P",
+          "x": 1.0,
+          "y": -1.732,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "A",
+          "end": "B",
+          "label": "rod, L",
+          "style": "thick",
+          "colour": "slate"
+        },
+        {
+          "start": "B",
+          "end": "Ftip",
+          "label": "F",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "B",
+          "end": "P",
+          "label": "",
+          "style": "dashed",
+          "colour": "blue"
+        },
+        {
+          "start": "A",
+          "end": "P",
+          "label": "d = L sin θ",
+          "style": "dashed",
+          "colour": "magenta"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [
+        {
+          "at": "B",
+          "start": "Ext",
+          "end": "Ftip",
+          "label": "θ",
+          "right": false,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "A",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "A (pivot)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 4.0,
+            "y": 0.0,
+            "label": "B",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Ext",
+            "x": 6.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Ftip",
+            "x": 5.732,
+            "y": 1.0,
+            "label": "F",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "P",
+            "x": 1.0,
+            "y": -1.732,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 4.0,
+            "y2": 0.0,
+            "label": "rod, L",
+            "style": "thick",
+            "colour": "slate",
+            "length": 4.0,
+            "name": "AB"
+          },
+          {
+            "x1": 4.0,
+            "y1": 0.0,
+            "x2": 5.732,
+            "y2": 1.0,
+            "label": "F",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 1.9999559995159895,
+            "name": "BFtip"
+          },
+          {
+            "x1": 4.0,
+            "y1": 0.0,
+            "x2": 1.0,
+            "y2": -1.732,
+            "label": "",
+            "style": "dashed",
+            "colour": "blue",
+            "length": 3.4640762116327637,
+            "name": "BP"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 1.0,
+            "y2": -1.732,
+            "label": "d = L sin θ",
+            "style": "dashed",
+            "colour": "magenta",
+            "length": 1.9999559995159892,
+            "name": "AP"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [
+          {
+            "x": 4.0,
+            "y": 0.0,
+            "ax": 6.0,
+            "ay": 0.0,
+            "bx": 5.732,
+            "by": 1.0,
+            "label": "θ",
+            "right": false,
+            "colour": "magenta",
+            "size": 30.00072778082737,
+            "name": "ExtBFtip"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": 0.0,
+        "x_max": 6.0,
+        "y_min": -1.732,
+        "y_max": 1.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "A uniform rod $AB$ has length $5\\,\\text{m}$ and weight $40\\,\\text{N}$. It rests horizontally in equilibrium on two smooth supports at $A$ and $B$. A particle of weight $25\\,\\text{N}$ is attached to the rod at point $C$, where $AC = 2\\,\\text{m}$. Find the magnitude of the reaction at each support.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$R_A + R_B = 40 + 25 = 65$$",
+        "explanation": "Model the rod as rigid and uniform (weight acts at its midpoint) with smooth supports (reactions purely vertical). Resolving vertically, the resultant force is zero, so the upward reactions balance the total downward weight and load."
+      },
+      {
+        "step_number": 2,
+        "work": "$$5R_B = 40(2.5) + 25(2)$$",
+        "explanation": "Take moments about $A$ to eliminate $R_A$ (it acts through $A$, so has zero perpendicular distance). The rod's weight acts $2.5\\,\\text{m}$ from $A$ (the midpoint); the load acts $2\\,\\text{m}$ from $A$."
+      },
+      {
+        "step_number": 3,
+        "work": "$$5R_B = 100 + 50 = 150$$ $$R_B = 30\\,\\text{N}$$",
+        "explanation": "Simplify and solve the moment equation for $R_B$."
+      },
+      {
+        "step_number": 4,
+        "work": "$$R_A = 65 - 30 = 35\\,\\text{N}$$",
+        "explanation": "Substitute $R_B$ back into the vertical equilibrium equation from Step 1 to find $R_A$."
+      }
+    ],
+    "result": "$$R_A = 35\\,\\text{N}, \\qquad R_B = 30\\,\\text{N}$$"
+  },
+  "why_the_method_works": "A rigid body stays perfectly still only if it neither accelerates (zero resultant force) nor starts to spin (zero resultant moment about every point). Choosing the pivot at an unknown reaction's point of application makes that force's perpendicular distance zero, so it vanishes from the equation and leaves one equation in a single unknown.",
+  "common_mistakes": [
+    "Mixing pivot points mid-solution — writing one moment equation using distances from $A$ and then accidentally substituting a distance measured from $B$.",
+    "Assuming any rod's weight acts at the midpoint, even when the rod is described as non-uniform — in that case the centre of mass position is unknown and must be found from the moment equation itself.",
+    "Using the rod's full length instead of the perpendicular distance when a force acts at an angle $\\theta$ to the rod — forgetting the $\\sin\\theta$ factor in $M = Fd\\sin\\theta$.",
+    "When a rod is 'on the point of tilting' about a support, forgetting to set the reaction at the OTHER support to exactly zero before forming the equations."
+  ],
+  "exam_tips": [
+    "Explicitly write 'Taking moments about A:' before your equation — this secures method marks even if later arithmetic slips.",
+    "Always pivot at the point where the force you don't want (the unknown you're not solving for yet) acts, so it cancels out immediately.",
+    "With two unknowns, write BOTH the resolve-vertically equation and a moments equation — solve simultaneously rather than guessing which is enough.",
+    "Keep exact fractions or extra decimal places through the working and only round the final answer, to 3 significant figures as the mark scheme expects."
+  ],
+  "calculator_guidance": "Once you have two linear equations (e.g. resolving vertically and taking moments), a GDC's simultaneous equation solver (e.g. on a Casio fx-CG50) can quickly check $R_A$ and $R_B$ — useful for verifying your hand working on questions with a non-uniform rod where both a reaction and a centre-of-mass distance are unknown.",
+  "memory_trick": "Think of a spanner: a short grip with a big push turns a bolt just as well as a long grip with a gentle push — that's $Fd$. To make an unknown force disappear from your equation, always pivot exactly where it acts: zero distance, zero moment, zero fuss.",
+  "quick_practice": {
+    "prompt": "A uniform rod $AB$ has length $4\\,\\text{m}$ and weight $18\\,\\text{N}$. It rests horizontally in equilibrium on supports at $A$ and $B$. A particle of weight $12\\,\\text{N}$ is attached to the rod at a point $1\\,\\text{m}$ from $A$. Find the magnitude of the reaction at each support.",
+    "answer": "Taking moments about $A$: $$4R_B = 18(2) + 12(1) = 48 \\Rightarrow R_B = 12\\,\\text{N}$$ Resolving vertically: $$R_A = 18 + 12 - 12 = 18\\,\\text{N}$$"
+  },
+  "challenge_question": {
+    "prompt": "A non-uniform rod $AB$ has length $6\\,\\text{m}$ and weight $40\\,\\text{N}$. It rests horizontally in equilibrium on supports at $A$ and $B$ only, with reactions of $15\\,\\text{N}$ at $A$ and $25\\,\\text{N}$ at $B$. Find the distance of the rod's centre of mass from $A$, and state one modelling assumption you have used.",
+    "answer": "Let $x$ be the distance of the centre of mass from $A$. Taking moments about $A$: $$6(25) = 40x \\Rightarrow x = \\frac{150}{40} = 3.75\\,\\text{m}$$ So the centre of mass is $3.75\\,\\text{m}$ from $A$ (check: $15+25=40\\,\\text{N}$, consistent with vertical equilibrium). Modelling assumption: the rod is rigid and the supports are smooth, so each reaction is purely vertical and the weight can be treated as a single force acting at one point (the centre of mass)."
+  },
+  "verified": true,
+  "verification_notes": [
+    "Minor notational inconsistency: the first formula defines d as the perpendicular distance to the force's line of action, but the second formula (M = Fd sinθ) reuses the same symbol d to mean the distance measured along the rod to the point of application. The physics/maths is correct in both cases, but using the same symbol for two different distances is confusing and could mislead a student."
+  ]
+}

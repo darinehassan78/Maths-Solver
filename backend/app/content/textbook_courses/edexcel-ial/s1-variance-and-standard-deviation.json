@@ -1,0 +1,282 @@
+{
+  "topic_title": "Measures of Spread: Range, IQR, Variance & Standard Deviation",
+  "topic": "Statistics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Statistics 1 (WST01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Two data sets can have identical means but wildly different consistency — spread measures are what actually let you say 'reliable' vs 'all over the place', and S1 exams always pair this with a written comparison that must be in context to score marks.",
+  "key_ideas": [
+    "Range and IQR only need the data's position (order statistics) — no calculation of squares needed.",
+    "IQR ignores the top and bottom quarter, so it's resistant to outliers; range is wrecked by a single extreme value.",
+    "Variance is the mean squared deviation from the mean; SD is its square root, back in the original units.",
+    "Edexcel S1 always divides by $n$, never $n-1$ — match your calculator's $\\sigma_x$ button, not $s_x$.",
+    "The 'IQR/median vs mean/SD' choice matters: use median & IQR when outliers are present, mean & SD when the data is roughly symmetric."
+  ],
+  "formulas": [
+    "$$\\text{Range} = x_{\\max} - x_{\\min}$$",
+    "$$\\text{IQR} = Q_3 - Q_1$$",
+    "$$\\sigma^2 = \\frac{\\sum(x-\\bar{x})^2}{n} = \\frac{\\sum x^2}{n} - \\bar{x}^2 = \\frac{S_{xx}}{n}$$",
+    "$$S_{xx} = \\sum x^2 - \\frac{(\\sum x)^2}{n}$$",
+    "$$\\sigma = \\sqrt{\\sigma^2}$$",
+    "$$\\sigma^2 = \\frac{\\sum fx^2}{\\sum f} - \\left(\\frac{\\sum fx}{\\sum f}\\right)^2 \\quad \\text{(frequency table)}$$",
+    "$$\\text{Discrete quartile rule: for } \\tfrac{n}{4}\\text{ or }\\tfrac{3n}{4},\\text{ if the result is a whole number }k,\\text{ average the }k\\text{th and }(k+1)\\text{th values; otherwise round up to the next whole number and take that value}$$",
+    "$$Q_1 = L + \\frac{\\left(\\frac{n}{4}-F\\right)}{f}\\times w \\quad \\text{(grouped data, linear interpolation)}$$"
+  ],
+  "visual_explanation": "Look at the box plot first: the box runs from $Q_1=6$ to $Q_3=12$ with the median at $9$, and the whiskers stretch out to the extremes, $3$ and $15$ — exactly the ages from the worked example. Underneath, the number line marks those same five values and draws two brackets: a long one from $3$ to $15$ labelled 'Range = 12', and a short one sitting just under the box from $6$ to $12$ labelled 'IQR = 6'. Notice the long bracket is anchored entirely on the two whisker tips (the extremes) — so one freakishly old or young member would stretch it instantly — while the short bracket only depends on the box edges, so it doesn't move even if the oldest or youngest value changes. That's the whole 'range vs IQR' story in one picture.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "box_plot",
+      "title": "Box plot of the chess club ages",
+      "caption": "$Q_1=6$, median $=9$, $Q_3=12$; whiskers reach the min $3$ and max $15$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [
+        {
+          "label": "Chess club ages",
+          "data": [
+            3.0,
+            5.0,
+            6.0,
+            7.0,
+            9.0,
+            10.0,
+            12.0,
+            14.0,
+            15.0
+          ],
+          "outlier_k": null
+        }
+      ],
+      "data": [],
+      "stem_unit": 10.0,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [
+        {
+          "label": "Chess club ages",
+          "low_whisker": 3.0,
+          "q1": 6.0,
+          "median": 9.0,
+          "q3": 12.0,
+          "high_whisker": 15.0,
+          "outliers": []
+        }
+      ],
+      "stem_rows": []
+    },
+    {
+      "kind": "number_line",
+      "title": "Range vs IQR on the same data",
+      "caption": "Range spans the whole data set; IQR only spans the middle box — that's why it resists outliers.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "panels": [],
+      "line_points": [
+        {
+          "value": "3",
+          "label": "min = 3",
+          "open": false
+        },
+        {
+          "value": "6",
+          "label": "Q₁ = 6",
+          "open": false
+        },
+        {
+          "value": "9",
+          "label": "median = 9",
+          "open": false
+        },
+        {
+          "value": "12",
+          "label": "Q₃ = 12",
+          "open": false
+        },
+        {
+          "value": "15",
+          "label": "max = 15",
+          "open": false
+        }
+      ],
+      "intervals": [
+        {
+          "start": "3",
+          "end": "15",
+          "include_start": true,
+          "include_end": true,
+          "label": "Range = 12"
+        },
+        {
+          "start": "6",
+          "end": "12",
+          "include_start": true,
+          "include_end": true,
+          "label": "IQR = 6"
+        }
+      ],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10.0,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [
+        {
+          "value": 3.0,
+          "label": "min = 3",
+          "open": false
+        },
+        {
+          "value": 6.0,
+          "label": "Q₁ = 6",
+          "open": false
+        },
+        {
+          "value": 9.0,
+          "label": "median = 9",
+          "open": false
+        },
+        {
+          "value": 12.0,
+          "label": "Q₃ = 12",
+          "open": false
+        },
+        {
+          "value": 15.0,
+          "label": "max = 15",
+          "open": false
+        }
+      ],
+      "number_line_intervals": [
+        {
+          "start": 3.0,
+          "end": 15.0,
+          "include_start": true,
+          "include_end": true,
+          "label": "Range = 12"
+        },
+        {
+          "start": 6.0,
+          "end": 12.0,
+          "include_start": true,
+          "include_end": true,
+          "label": "IQR = 6"
+        }
+      ],
+      "line_min": 1,
+      "line_max": 17,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "The ages (in years) of 9 members of a chess club are: $3, 5, 6, 7, 9, 10, 12, 14, 15$. Find the range, the interquartile range, the variance and the standard deviation.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$\\text{Range} = 15 - 3 = 12$$",
+        "explanation": "Range is simply the largest value minus the smallest, using the already-ordered list."
+      },
+      {
+        "step_number": 2,
+        "work": "$$n=9,\\quad \\frac{n}{4}=2.25,\\quad \\frac{3n}{4}=6.75$$",
+        "explanation": "Neither $n/4$ nor $3n/4$ is a whole number, so by the Edexcel discrete rule we round each up to the next whole number."
+      },
+      {
+        "step_number": 3,
+        "work": "$$Q_1 = 3\\text{rd value} = 6, \\qquad Q_3 = 7\\text{th value} = 12$$",
+        "explanation": "Rounding $2.25\\to3$ and $6.75\\to7$ gives the positions of $Q_1$ and $Q_3$ in the ordered list."
+      },
+      {
+        "step_number": 4,
+        "work": "$$\\text{IQR} = Q_3 - Q_1 = 12 - 6 = 6$$",
+        "explanation": "IQR is just the difference between the two quartiles found above."
+      },
+      {
+        "step_number": 5,
+        "work": "$$\\sum x = 3+5+6+7+9+10+12+14+15 = 81, \\qquad \\bar{x} = \\frac{81}{9} = 9$$",
+        "explanation": "Sum all 9 values and divide by $n=9$ to get the mean, needed for the variance formula."
+      },
+      {
+        "step_number": 6,
+        "work": "$$\\sum x^2 = 9+25+36+49+81+100+144+196+225 = 865$$",
+        "explanation": "Square every data value individually and add them up."
+      },
+      {
+        "step_number": 7,
+        "work": "$$\\sigma^2 = \\frac{\\sum x^2}{n} - \\bar{x}^2 = \\frac{865}{9} - 9^2 = 96.111... - 81 = 15.11\\;(\\text{3 s.f.})$$",
+        "explanation": "Apply the computational variance formula — much faster than finding every $(x-\\bar{x})^2$ by hand."
+      },
+      {
+        "step_number": 8,
+        "work": "$$\\sigma = \\sqrt{15.111...} = 3.89\\;(\\text{3 s.f.})$$",
+        "explanation": "Standard deviation is the square root of the variance, bringing the units back to 'years'."
+      }
+    ],
+    "result": "$$\\text{Range}=12,\\quad \\text{IQR}=6,\\quad \\sigma^2 \\approx 15.1,\\quad \\sigma \\approx 3.89 \\text{ years}$$"
+  },
+  "why_the_method_works": "Variance measures 'typical squared distance from the mean'; squaring stops positive and negative deviations cancelling to zero and penalises big deviations more heavily, while the square root (SD) converts back to the original units so it's directly comparable to the data. IQR works because trimming off the extreme top and bottom quarters removes the influence of outliers, leaving a spread measure based purely on the 'middle half' of the data.",
+  "common_mistakes": [
+    "Using $\\frac{(\\sum x)^2}{n}$ instead of $\\bar{x}^2 = \\left(\\frac{\\sum x}{n}\\right)^2$ in the variance formula — these are not the same number, and mixing them up gives a wrong, usually huge, variance.",
+    "Forgetting to square-root at the end when the question asks for standard deviation, leaving the variance as the final answer instead.",
+    "Applying the grouped-data interpolation formula to discrete, ungrouped data (or vice versa) — discrete data uses the round-up/average rule on raw positions, grouped continuous data uses $L + \\frac{(n/4-F)}{f}\\times w$ with no rounding.",
+    "When $n/4$ (or $3n/4$) comes out as an exact whole number $k$, forgetting to average the $k$th and $(k+1)$th values and instead just taking the $k$th value alone."
+  ],
+  "exam_tips": [
+    "Always state which quartile rule you used (whole number → average; not whole → round up) — Edexcel mark schemes often award a method mark for showing $n/4$ or $3n/4$ explicitly.",
+    "On the calculator, use the statistics mode and read off $\\sigma_x$ for standard deviation — Edexcel S1 never wants the sample $s_x$ (dividing by $n-1$).",
+    "If a question says 'show that' for $S_{xx}$ or variance, write out $\\sum x$, $\\sum x^2$ and $n$ explicitly before substituting — bald calculator answers lose method marks.",
+    "When comparing two data sets, always give one measure of location and one measure of spread, both written in context (e.g. 'town A's journey times are more consistent because the IQR is smaller')."
+  ],
+  "calculator_guidance": "On a Casio fx-CG50 (or similar), enter the data into STAT mode as a list, run 1-Variable statistics, and read $\\bar{x}$, $\\sigma_x$ (population SD — use this one), $\\Sigma x$, $\\Sigma x^2$ and $n$ directly from the output screen; this is the fastest way to check a hand-calculated variance/SD. For quartiles, most calculators give $Q_1$ and $Q_3$ automatically in the same screen, but always cross-check against the Edexcel rounding rule by hand since the calculator's built-in quartile method may not match the syllabus convention exactly.",
+  "memory_trick": "'Square it, average it, root it' for SD (square deviations, average them = variance, root it = SD); for quartiles remember 'Not whole? Go up a hole' — if $n/4$ isn't a whole number, round UP to the next position.",
+  "quick_practice": {
+    "prompt": "A sample of 8 exam scores, in order, is: $4, 6, 7, 9, 11, 12, 15, 18$. Find the range and the interquartile range.",
+    "answer": "$$\\text{Range} = 18-4 = 14$$\n$$n=8,\\ \\frac{n}{4}=2,\\ \\frac{3n}{4}=6 \\text{ (both whole numbers)}$$\n$$Q_1 = \\frac{6+7}{2} = 6.5, \\qquad Q_3 = \\frac{12+15}{2}=13.5$$\n$$\\text{IQR} = 13.5-6.5 = 7$$"
+  },
+  "challenge_question": {
+    "prompt": "A data set has 6 values with $\\sum x = 54$ and $\\sum x^2 = 522$. Find the variance and standard deviation, then state the new variance if every value in the data set is increased by 3.",
+    "answer": "Mean: $$\\bar{x} = \\frac{54}{6} = 9$$ Variance: $$\\sigma^2 = \\frac{522}{6} - 9^2 = 87 - 81 = 6$$ Standard deviation: $$\\sigma = \\sqrt{6} \\approx 2.45$$ Adding a constant to every value shifts the mean but not the spread, so the variance is unchanged: $$\\sigma^2_{\\text{new}} = 6$$"
+  },
+  "verified": true,
+  "verification_notes": []
+}

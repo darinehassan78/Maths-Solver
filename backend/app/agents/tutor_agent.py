@@ -28,6 +28,8 @@ def _build_user_prompt(
     active_question: RevisionQuestion | None,
     mark_result: MarkResult | None,
     revealed_step_index: int,
+    reference_knowledge: list[dict] | None = None,
+    student_work_check: list[dict] | None = None,
 ) -> str:
     parts = [
         f"Curriculum: {curriculum}",
@@ -66,6 +68,19 @@ def _build_user_prompt(
             + json.dumps(mark_result.model_dump(), ensure_ascii=False)
         )
 
+    if student_work_check:
+        parts.append(
+            "student_work_check (Logic's SymPy/SciPy tools ran on the student's last message — "
+            "computed, not guessed; trust this over your own judgement):\n"
+            + json.dumps(student_work_check, ensure_ascii=False, default=str)
+        )
+    if reference_knowledge:
+        parts.append(
+            "reference_knowledge (verified textbook notes from the same knowledge store Newton uses — "
+            "you may use these methods, definitions and exam tips):\n"
+            + json.dumps(reference_knowledge, ensure_ascii=False)
+        )
+
     if turn_intent == "new_problem":
         parts.append(TUTOR_INTRO_NEW_PROBLEM_ADDENDUM)
     elif turn_intent == "teach_topic":
@@ -89,6 +104,8 @@ async def generate_tutor_turn(
     active_question: RevisionQuestion | None,
     mark_result: MarkResult | None,
     revealed_step_index: int,
+    reference_knowledge: list[dict] | None = None,
+    student_work_check: list[dict] | None = None,
 ) -> dict:
     """Ada's single teaching call: given whatever ground truth Logic/Newton/
     the question bank already produced (or none, for a pure follow-up),
@@ -109,8 +126,13 @@ async def generate_tutor_turn(
         active_question,
         mark_result,
         revealed_step_index,
+        reference_knowledge,
+        student_work_check,
     )
+    # See solver_agent.py: 2048 was sized for Gemini's terser output and
+    # can truncate mid-JSON-string on Claude Sonnet 5, whose turns (speech +
+    # whiteboard nodes + quick_replies) run longer for the same content.
     raw = await provider.complete(
-        system=TUTOR_SYSTEM_PROMPT, user_prompt=user_prompt, max_tokens=2048, temperature=0.5
+        system=TUTOR_SYSTEM_PROMPT, user_prompt=user_prompt, max_tokens=4096, temperature=0.5
     )
     return extract_json_object(raw)

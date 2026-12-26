@@ -1,0 +1,213 @@
+{
+  "topic_title": "Coding Data: Effect on Mean and Standard Deviation",
+  "topic": "Statistics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Statistics 1 (WST01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Exam questions deliberately give you coded data (e.g. temperatures in tens, exam marks shifted and scaled) instead of raw numbers to make arithmetic manageable — if you don't know how to 'decode' the mean and SD back to the original units, you'll get the right coded answer but lose every mark for the real-world one.",
+  "key_ideas": [
+    "Coding is just a linear transformation: $y=\\dfrac{x-a}{b}$",
+    "Subtracting a constant $a$ shifts the mean but NEVER changes the spread",
+    "Dividing by $b$ shrinks both the mean's offset AND the spread — SD scales by $b$",
+    "To decode: reverse the algebra — $\\bar{x}=b\\bar{y}+a$ and $\\sigma_x=b\\sigma_y$",
+    "Variance scales by $b^2$, not $b$ — easy to forget the square"
+  ],
+  "formulas": [
+    "$$y=\\frac{x-a}{b}$$",
+    "$$\\bar{y}=\\frac{\\bar{x}-a}{b}$$",
+    "$$\\sigma_y=\\frac{\\sigma_x}{b}$$",
+    "$$\\bar{x}=b\\bar{y}+a$$",
+    "$$\\sigma_x=b\\sigma_y$$",
+    "$$\\operatorname{Var}(x)=b^2\\operatorname{Var}(y)$$"
+  ],
+  "visual_explanation": "Look at the two number lines together. The top one is the coded data $y$: the mean $\\bar{y}=5.5$ sits in the middle of a shaded interval of width $2\\sigma_y=5$ (from $3$ to $8$), showing the spread. The bottom line is the decoded original data $x$: the mean has jumped to $\\bar{x}=52$, and the shaded interval has stretched to width $2\\sigma_x=20$ (from $42$ to $62$) — exactly $4\\times$ wider, matching $b=4$. Notice the interval didn't just slide, it got fatter: that's the 'multiply by $b$' part of decoding. If only $a$ had been involved, the interval would have slid sideways but stayed exactly the same width.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "number_line",
+      "title": "Coded data, y",
+      "caption": "Mean $\\bar{y}=5.5$ with spread $\\sigma_y=2.5$ (interval shows $\\bar{y}\\pm\\sigma_y$)",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "panels": [],
+      "line_points": [
+        {
+          "value": "5.5",
+          "label": "ȳ = 5.5",
+          "open": false
+        }
+      ],
+      "intervals": [
+        {
+          "start": "3",
+          "end": "8",
+          "include_start": true,
+          "include_end": true,
+          "label": "ȳ ± σy (width 5)"
+        }
+      ],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10.0,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [
+        {
+          "value": 5.5,
+          "label": "ȳ = 5.5",
+          "open": false
+        }
+      ],
+      "number_line_intervals": [
+        {
+          "start": 3.0,
+          "end": 8.0,
+          "include_start": true,
+          "include_end": true,
+          "label": "ȳ ± σy (width 5)"
+        }
+      ],
+      "line_min": 2,
+      "line_max": 9,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": []
+    },
+    {
+      "kind": "number_line",
+      "title": "Decoded original data, x (minutes)",
+      "caption": "Mean $\\bar{x}=52$ with spread $\\sigma_x=10$ — interval is $4\\times$ wider than the coded one",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "panels": [],
+      "line_points": [
+        {
+          "value": "52",
+          "label": "x̄ = 52",
+          "open": false
+        }
+      ],
+      "intervals": [
+        {
+          "start": "42",
+          "end": "62",
+          "include_start": true,
+          "include_end": true,
+          "label": "x̄ ± σx (width 20)"
+        }
+      ],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10.0,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [
+        {
+          "value": 52.0,
+          "label": "x̄ = 52",
+          "open": false
+        }
+      ],
+      "number_line_intervals": [
+        {
+          "start": 42.0,
+          "end": 62.0,
+          "include_start": true,
+          "include_end": true,
+          "label": "x̄ ± σx (width 20)"
+        }
+      ],
+      "line_min": 39,
+      "line_max": 65,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "The times (in minutes) taken by a group of runners to finish a race are coded using $y=\\dfrac{x-30}{4}$. The coded data has mean $\\bar{y}=5.5$ and standard deviation $\\sigma_y=2.5$. Find the mean and standard deviation of the original times $x$.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$y=\\frac{x-30}{4}$$",
+        "explanation": "Write down the coding rule exactly as given — this tells you $a=30$ and $b=4$."
+      },
+      {
+        "step_number": 2,
+        "work": "$$x=4y+30$$",
+        "explanation": "Rearrange the coding equation to express $x$ in terms of $y$ (reverse the operations: multiply by $b$, then add $a$)."
+      },
+      {
+        "step_number": 3,
+        "work": "$$\\bar{x}=4\\bar{y}+30=4(5.5)+30$$",
+        "explanation": "Apply the same rearranged relationship to the means, since the mean obeys the same linear rule as individual data values."
+      },
+      {
+        "step_number": 4,
+        "work": "$$\\bar{x}=22+30=52$$",
+        "explanation": "Simplify to get the mean of the original times."
+      },
+      {
+        "step_number": 5,
+        "work": "$$\\sigma_x=4\\sigma_y=4(2.5)=10$$",
+        "explanation": "For standard deviation, only the multiplier $b$ matters — the subtracted constant $30$ has no effect on spread, so just multiply $\\sigma_y$ by $b=4$."
+      }
+    ],
+    "result": "$$\\bar{x}=52 \\text{ minutes}, \\quad \\sigma_x=10 \\text{ minutes}$$"
+  },
+  "why_the_method_works": "The mean and standard deviation are both linear/scaling statistics: adding a constant to every data value adds the same constant to the mean but leaves every deviation from the mean (and hence the spread) unchanged, while multiplying every value by $b$ multiplies both the mean and every deviation — so the SD — by $b$. Coding and decoding are just applying this linear rule forwards and backwards.",
+  "common_mistakes": [
+    "Subtracting $a$ from $\\sigma_y$ when decoding (e.g. writing $\\sigma_x=4\\sigma_y-30$) — a constant shift NEVER changes spread, so $a$ must not appear in the SD formula at all",
+    "Forgetting to square $b$ when the question gives/asks for VARIANCE instead of SD — e.g. using $\\operatorname{Var}(x)=b\\operatorname{Var}(y)$ instead of $b^2\\operatorname{Var}(y)$",
+    "Decoding in the wrong direction — multiplying by $b$ and subtracting $a$ instead of multiplying by $b$ and ADDING $a$, because the original coding had a minus sign",
+    "Plugging the coded mean/SD straight into the answer without reversing the transformation when the question clearly asks for the ORIGINAL data's mean/SD"
+  ],
+  "exam_tips": [
+    "Always write out the coding formula first (identify $a$ and $b$ explicitly) before doing any arithmetic — it prevents sign errors",
+    "Rearrange to $x=by+a$ before substituting numbers; don't try to decode mentally",
+    "If the question gives variance rather than SD, square root first to get $\\sigma_y$, decode as normal, then square again if variance of $x$ is required",
+    "Check your decoded mean is sensible in context (e.g. a coded 'age' mean of 2.3 decoding to 73 makes sense; decoding to 7300 should ring alarm bells)"
+  ],
+  "calculator_guidance": "Enter the coded $y$-values into the calculator's statistics mode to find $\\bar{y}$ and $\\sigma_y$ (the $\\sigma_x$ key, not $s_x$, since Edexcel S1 divides by $n$) — then decode by hand using $\\bar{x}=b\\bar{y}+a$ and $\\sigma_x=b\\sigma_y$, since the calculator has no way of knowing the original uncoded data.",
+  "memory_trick": "Think 'SHIFT can't lift the spread, but STRETCH affects the rest': adding/subtracting only slides the mean along the line (spread untouched); multiplying/dividing stretches or squashes everything, including the spread.",
+  "quick_practice": {
+    "prompt": "A set of masses $x$ (in grams) is coded using $y=\\dfrac{x-10}{2}$. The coded data has mean $\\bar{y}=3.2$ and standard deviation $\\sigma_y=0.9$. Find $\\bar{x}$ and $\\sigma_x$.",
+    "answer": "$$\\bar{x}=2(3.2)+10=16.4\\text{ g}$$\n$$\\sigma_x=2(0.9)=1.8\\text{ g}$$"
+  },
+  "challenge_question": {
+    "prompt": "Ten test scores $x$ are coded using $y=\\dfrac{x-25}{5}$. For the coded data, $\\sum y=30$ and $\\sum y^2=116$. Find the mean and standard deviation of the original scores $x$.",
+    "answer": "$$\\bar{y}=\\frac{30}{10}=3, \\quad \\sigma_y^2=\\frac{116}{10}-3^2=2.6$$\n$$\\bar{x}=5(3)+25=40$$\n$$\\sigma_x=5\\sqrt{2.6}=\\sqrt{65}\\approx 8.06$$"
+  },
+  "verified": true,
+  "verification_notes": []
+}

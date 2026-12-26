@@ -1,0 +1,566 @@
+{
+  "topic_title": "The Sine Rule and Cosine Rule (including the Ambiguous Case)",
+  "topic": "Trigonometry",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Pure Mathematics 1 (WMA11)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Once a triangle stops having a right angle, SOHCAHTOA is useless — bearings, surveying, and 3D geometry questions all rely on the sine and cosine rules instead. The ambiguous case is a classic Edexcel trap worth several marks: examiners love testing whether you spot that a sine-rule angle could have two valid values.",
+  "key_ideas": [
+    "Know a side AND its opposite angle? Use the sine rule. Know two sides + the included angle, or all three sides? Use the cosine rule.",
+    "Sine rule angle problems are ambiguous: $\\sin\\theta = \\sin(180^\\circ-\\theta)$, so your calculator's answer might have an obtuse twin.",
+    "Only keep the obtuse solution if it still leaves the angles summing to less than $180^\\circ$ with the angle you already know.",
+    "A negative value of $\\cos A$ from the cosine rule just means $A$ is obtuse — don't panic, that's a valid answer.",
+    "Always sketch and label the triangle first; it tells you instantly which rule fits."
+  ],
+  "formulas": [
+    "$$\\dfrac{a}{\\sin A} = \\dfrac{b}{\\sin B} = \\dfrac{c}{\\sin C}$$",
+    "$$\\dfrac{\\sin A}{a} = \\dfrac{\\sin B}{b} = \\dfrac{\\sin C}{c}$$",
+    "$$a^2 = b^2 + c^2 - 2bc\\cos A$$",
+    "$$\\cos A = \\dfrac{b^2+c^2-a^2}{2bc}$$",
+    "$$\\text{Area} = \\tfrac12 ab\\sin C$$"
+  ],
+  "visual_explanation": "Both triangles below share the same side $AB = 11$ cm and the same angle $A = 35^\\circ$ — exactly the information given in the worked example. In the first triangle, angle $C$ came out acute ($64.3^\\circ$), which forces angle $B$ to be large ($80.7^\\circ$) and makes $AC$ stretch out to about $12.0$ cm. In the second triangle, the SAME sine value gives an obtuse $C = 115.7^\\circ$ instead, squashing angle $B$ down to $29.3^\\circ$ and shrinking $AC$ to about $5.98$ cm. Two genuinely different triangles fit the same starting data — that's the ambiguous case in action.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "triangle",
+      "title": "Solution 1: angle C acute",
+      "caption": "Using $A=35^\\circ$, $B=80.7^\\circ$ and $AB=11$ cm gives $C=64.3^\\circ$ and $AC\\approx12.0$ cm.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "cm",
+      "vertices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "side_lengths": {
+        "AB": 11.0
+      },
+      "angle_sizes": {
+        "A": 35.0,
+        "B": 80.7
+      },
+      "side_labels": {
+        "AB": "c = 11 cm",
+        "BC": "a = 7.00 cm",
+        "AC": "b ≈ 12.0 cm"
+      },
+      "angle_labels": {
+        "A": "35°",
+        "B": "80.7°",
+        "C": "64.3°"
+      },
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "A",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "A",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 11.0,
+            "y": 0.0,
+            "label": "B",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "C",
+            "x": 9.868450134923046,
+            "y": 6.909963174919744,
+            "label": "C",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 11.0,
+            "y2": 0.0,
+            "label": "c = 11 cm",
+            "style": "solid",
+            "colour": "ink",
+            "length": 11.0,
+            "name": "AB"
+          },
+          {
+            "x1": 11.0,
+            "y1": 0.0,
+            "x2": 9.868450134923046,
+            "y2": 6.909963174919744,
+            "label": "a = 7.00 cm",
+            "style": "solid",
+            "colour": "ink",
+            "length": 7.001999441295509,
+            "name": "BC"
+          },
+          {
+            "x1": 9.868450134923046,
+            "y1": 6.909963174919744,
+            "x2": 0.0,
+            "y2": 0.0,
+            "label": "b ≈ 12.0 cm",
+            "style": "solid",
+            "colour": "ink",
+            "length": 12.047153155173618,
+            "name": "CA"
+          }
+        ],
+        "polygons": [
+          {
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                11.0,
+                0.0
+              ],
+              [
+                9.868450134923046,
+                6.909963174919744
+              ]
+            ],
+            "colour": "blue"
+          }
+        ],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 11.0,
+            "ay": 0.0,
+            "bx": 9.868450134923046,
+            "by": 6.909963174919744,
+            "label": "35°",
+            "right": false,
+            "colour": "magenta",
+            "size": 35.0,
+            "name": "BAC"
+          },
+          {
+            "x": 11.0,
+            "y": 0.0,
+            "ax": 9.868450134923046,
+            "ay": 6.909963174919744,
+            "bx": 0.0,
+            "by": 0.0,
+            "label": "80.7°",
+            "right": false,
+            "colour": "magenta",
+            "size": 80.69999999999999,
+            "name": "CBA"
+          },
+          {
+            "x": 9.868450134923046,
+            "y": 6.909963174919744,
+            "ax": 0.0,
+            "ay": 0.0,
+            "bx": 11.0,
+            "by": 0.0,
+            "label": "64.3°",
+            "right": false,
+            "colour": "magenta",
+            "size": 64.30000000000001,
+            "name": "ACB"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": 0.0,
+        "x_max": 11.0,
+        "y_min": 0.0,
+        "y_max": 6.909963174919744,
+        "triangle": {
+          "angles": {
+            "A": 35.0,
+            "B": 80.70000000000002,
+            "C": 64.29999999999998
+          },
+          "sides": {
+            "AB": 11.0,
+            "BC": 7.001999441295509,
+            "CA": 12.047153155173618
+          }
+        }
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "triangle",
+      "title": "Solution 2: angle C obtuse",
+      "caption": "The same side and angle, but with $C=115.7^\\circ$ and $AC\\approx5.98$ cm — the ambiguous-case twin.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "cm",
+      "vertices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "side_lengths": {
+        "AB": 11.0
+      },
+      "angle_sizes": {
+        "A": 35.0,
+        "B": 29.3
+      },
+      "side_labels": {
+        "AB": "c = 11 cm",
+        "BC": "a = 7.00 cm",
+        "AC": "b ≈ 5.98 cm"
+      },
+      "angle_labels": {
+        "A": "35°",
+        "B": "29.3°",
+        "C": "115.7°"
+      },
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "A",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "A",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 11.0,
+            "y": 0.0,
+            "label": "B",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "C",
+            "x": 4.893771441659312,
+            "y": 3.4266556537252475,
+            "label": "C",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 11.0,
+            "y2": 0.0,
+            "label": "c = 11 cm",
+            "style": "solid",
+            "colour": "ink",
+            "length": 11.0,
+            "name": "AB"
+          },
+          {
+            "x1": 11.0,
+            "y1": 0.0,
+            "x2": 4.893771441659312,
+            "y2": 3.4266556537252475,
+            "label": "a = 7.00 cm",
+            "style": "solid",
+            "colour": "ink",
+            "length": 7.001999441295507,
+            "name": "BC"
+          },
+          {
+            "x1": 4.893771441659312,
+            "y1": 3.4266556537252475,
+            "x2": 0.0,
+            "y2": 0.0,
+            "label": "b ≈ 5.98 cm",
+            "style": "solid",
+            "colour": "ink",
+            "length": 5.974191819184203,
+            "name": "CA"
+          }
+        ],
+        "polygons": [
+          {
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                11.0,
+                0.0
+              ],
+              [
+                4.893771441659312,
+                3.4266556537252475
+              ]
+            ],
+            "colour": "blue"
+          }
+        ],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 11.0,
+            "ay": 0.0,
+            "bx": 4.893771441659312,
+            "by": 3.4266556537252475,
+            "label": "35°",
+            "right": false,
+            "colour": "magenta",
+            "size": 34.999999999999986,
+            "name": "BAC"
+          },
+          {
+            "x": 11.0,
+            "y": 0.0,
+            "ax": 4.893771441659312,
+            "ay": 3.4266556537252475,
+            "bx": 0.0,
+            "by": 0.0,
+            "label": "29.3°",
+            "right": false,
+            "colour": "magenta",
+            "size": 29.300000000000008,
+            "name": "CBA"
+          },
+          {
+            "x": 4.893771441659312,
+            "y": 3.4266556537252475,
+            "ax": 0.0,
+            "ay": 0.0,
+            "bx": 11.0,
+            "by": 0.0,
+            "label": "115.7°",
+            "right": false,
+            "colour": "magenta",
+            "size": 115.7,
+            "name": "ACB"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": 0.0,
+        "x_max": 11.0,
+        "y_min": 0.0,
+        "y_max": 3.4266556537252475,
+        "triangle": {
+          "angles": {
+            "A": 34.99999999999999,
+            "B": 29.299999999999997,
+            "C": 115.7
+          },
+          "sides": {
+            "AB": 11.0,
+            "BC": 7.001999441295509,
+            "CA": 5.974191819184203
+          }
+        }
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "In triangle $ABC$, $AB = 11$ cm, $BC = 7$ cm and $\\angle BAC = 35^\\circ$. Find the two possible values of $\\angle ACB$, and hence find the two corresponding values of $AC$, giving each answer to 3 significant figures.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$\\dfrac{\\sin C}{AB} = \\dfrac{\\sin A}{BC}$$",
+        "explanation": "Side $AB=11$ is opposite the unknown angle $C$, and side $BC=7$ is opposite the known angle $A=35^\\circ$ — a matching side/angle pair means the sine rule applies."
+      },
+      {
+        "step_number": 2,
+        "work": "$$\\sin C = \\dfrac{11\\sin 35^\\circ}{7} = 0.9013$$",
+        "explanation": "Rearrange with the unknown on top, substitute, and keep full calculator accuracy."
+      },
+      {
+        "step_number": 3,
+        "work": "$$C = 64.3^\\circ \\quad \\text{or} \\quad C = 180^\\circ - 64.3^\\circ = 115.7^\\circ$$",
+        "explanation": "$\\sin\\theta=\\sin(180^\\circ-\\theta)$, so there are two candidate angles. Both are kept provisionally since they correspond to a genuinely different triangle shape."
+      },
+      {
+        "step_number": 4,
+        "work": "$$35^\\circ + 115.7^\\circ = 150.7^\\circ < 180^\\circ$$",
+        "explanation": "Check the obtuse solution is still valid: adding it to the known angle $A$ must give less than $180^\\circ$. It does, so BOTH triangles exist — this confirms the ambiguous case."
+      },
+      {
+        "step_number": 5,
+        "work": "$$B_1 = 180^\\circ-35^\\circ-64.3^\\circ = 80.7^\\circ, \\qquad B_2 = 180^\\circ-35^\\circ-115.7^\\circ = 29.3^\\circ$$",
+        "explanation": "Angle sum of a triangle gives the third angle in each case."
+      },
+      {
+        "step_number": 6,
+        "work": "$$AC = \\dfrac{BC\\sin B}{\\sin A}$$",
+        "explanation": "Apply the sine rule again (side $AC$ is opposite $B$, side $BC=7$ is opposite $A$) to find the final side in each triangle."
+      },
+      {
+        "step_number": 7,
+        "work": "$$AC_1 = \\dfrac{7\\sin 80.7^\\circ}{\\sin 35^\\circ} = 12.0\\text{ cm}, \\qquad AC_2 = \\dfrac{7\\sin 29.3^\\circ}{\\sin 35^\\circ} = 5.98\\text{ cm}$$",
+        "explanation": "Substitute each value of $B$ to get the two possible lengths of $AC$, rounding only at the final step."
+      }
+    ],
+    "result": "$$\\angle ACB = 64.3^\\circ \\text{ or } 115.7^\\circ$$\n$$AC = 12.0\\text{ cm} \\text{ or } 5.98\\text{ cm}$$"
+  },
+  "why_the_method_works": "The sine rule comes from the fact that $\\dfrac{a}{\\sin A}$ equals the diameter of the triangle's circumscribed circle for every side/angle pair, so all three ratios must be equal; because $\\sin\\theta$ is positive for both an acute angle and its obtuse supplement, solving for an angle can genuinely describe two different triangles. The cosine rule is Pythagoras' theorem generalised: dropping a perpendicular inside the triangle and applying Pythagoras to the two right-angled pieces produces the extra $-2bc\\cos A$ correction term for non-right angles.",
+  "common_mistakes": [
+    "Finding an angle with the sine rule and only stating the calculator's acute answer, missing the obtuse angle $180^\\circ - \\theta$ when the question's numbers allow it (always check $A + (180^\\circ-\\theta) < 180^\\circ$).",
+    "Writing the cosine rule as $(b^2+c^2-2bc)\\cos A$ — the $2bc$ must be multiplied by $\\cos A$ only, not subtracted first: it's $b^2+c^2-2bc\\cos A$.",
+    "Mixing up which side is opposite which angle — side $a$ is always directly opposite angle $A$; mislabelling this gives a totally wrong triangle.",
+    "Rounding an intermediate angle (e.g. to the nearest degree) before the final calculation, which throws the last answer out in the 2nd or 3rd significant figure — carry at least 4 s.f. through the working."
+  ],
+  "exam_tips": [
+    "Sketch the triangle first and label every known side/angle — this instantly reveals whether it's a sine-rule or cosine-rule question.",
+    "For any 'find the angle' sine-rule question, write down both candidate angles explicitly and justify in one line whether the obtuse one is kept (angle sum check).",
+    "Keep full calculator accuracy (store values, don't re-type rounded numbers) until the final line, then round to 3 s.f. unless told otherwise.",
+    "'Show that' questions expect every line of substitution shown — don't jump straight from the formula to the final value."
+  ],
+  "calculator_guidance": "Make sure the calculator is in DEGREE mode for this chapter (check the status bar) unless the question explicitly uses radians. Use $\\sin^{-1}$ to get the principal (acute or first-quadrant) value, then compute $180^\\circ$ minus that value for the second possible angle. After solving a triangle, a quick check is to add all three angles — they should total exactly $180^\\circ$.",
+  "memory_trick": "Think of the sine rule's ambiguous case as 'acute twin, obtuse twin': your calculator only ever shows you the acute twin, but $180^\\circ$ minus it is the hidden sibling — always check whether the family (angle sum) still fits under $180^\\circ$ before you let the obtuse twin in.",
+  "quick_practice": {
+    "prompt": "In triangle $PQR$, $PQ = 8$ cm, $QR = 10$ cm and $\\angle PQR = 50^\\circ$. Find $PR$ to 3 significant figures, and find the area of triangle $PQR$ to 3 significant figures.",
+    "answer": "Using the cosine rule, $PR^2 = 8^2+10^2-2(8)(10)\\cos50^\\circ = 61.15$, so $PR \\approx 7.82$ cm. Area $= \\tfrac12(8)(10)\\sin50^\\circ \\approx 30.6\\text{ cm}^2$."
+  },
+  "challenge_question": {
+    "prompt": "In triangle $XYZ$, $XY = 13$ cm, $YZ = 9$ cm and $\\angle YXZ = 40^\\circ$. Find the two possible values of $\\angle XZY$, and hence find the two corresponding values of $XZ$, giving all answers to 3 significant figures.",
+    "answer": "Sine rule gives $\\sin Z = \\dfrac{13\\sin40^\\circ}{9} = 0.9285$, so $Z = 68.2^\\circ$ or $111.8^\\circ$ (both valid, since $40^\\circ+111.8^\\circ=151.8^\\circ<180^\\circ$). The corresponding third angles are $Y_1=71.8^\\circ$ and $Y_2=28.2^\\circ$, giving $XZ_1 = \\dfrac{9\\sin71.8^\\circ}{\\sin40^\\circ} \\approx 13.3$ cm and $XZ_2 = \\dfrac{9\\sin28.2^\\circ}{\\sin40^\\circ} \\approx 6.62$ cm."
+  },
+  "verified": true,
+  "verification_notes": []
+}

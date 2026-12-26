@@ -9,15 +9,17 @@ export default function PracticeQuestionCard({
   question,
   label,
   color = "blue",
+  className = "",
 }: {
   question: PracticeQuestion;
   label: string;
   color?: "blue" | "pink";
+  className?: string;
 }) {
   const [revealed, setRevealed] = useState(false);
 
   return (
-    <StickyNote color={color} tilt={color === "pink" ? "right" : "left"}>
+    <StickyNote color={color} tilt={color === "pink" ? "right" : "left"} className={className}>
       <p className="mb-2 text-xs font-bold uppercase tracking-wide opacity-80">{label}</p>
       <p className="mb-3 text-base font-medium">
         <MathRenderer text={question.prompt} />
@@ -31,16 +33,13 @@ export default function PracticeQuestionCard({
         {revealed ? "Hide answer" : "Reveal answer"}
       </button>
 
+      {/* On paper the answers are printed together at the end of the notes
+          (PrintedAnswers), so they don't give the question away. */}
       {revealed && (
-        <div className="mt-3 rounded-lg bg-white/90 p-3 text-notes-ink">
+        <div className="print-hide mt-3 rounded-lg bg-white/90 p-3 text-notes-ink">
           <MathRenderer text={question.answer} />
         </div>
       )}
-
-      {/* Always visible when printed, regardless of the on-screen toggle state. */}
-      <div className="print-show mt-3 hidden rounded-lg bg-white p-3 text-notes-ink">
-        <MathRenderer text={question.answer} />
-      </div>
     </StickyNote>
   );
 }

@@ -1,5 +1,6 @@
 from fastapi import APIRouter
 
+from app.config import get_settings
 from app.core.curriculum_data import TOPICS, Curriculum, TeachingMode, TutorMode
 
 router = APIRouter(prefix="/api/meta", tags=["meta"])
@@ -19,4 +20,11 @@ def get_options():
         "tutor_modes": [
             {"value": m.value, "label": m.value.replace("_", " ").title()} for m in TutorMode
         ],
+        # Tells the frontend whether it must gate every AI feature behind
+        # sign-in + a personal Gemini key (see app/config.py's
+        # require_account) rather than allowing anonymous use.
+        "require_account": get_settings().require_account,
+        # Live-site paywall (app/billing/access.py): no forced log-in or
+        # personal-key wizard on the frontend; previews for logged-out users.
+        "paywall_enabled": get_settings().paywall_enabled,
     }

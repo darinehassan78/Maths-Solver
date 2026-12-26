@@ -1,0 +1,517 @@
+{
+  "topic_title": "F = ma with Vector Forces: Motion in Two Dimensions",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 1 (WME01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Almost every M1 dynamics question that isn't a pulley is this: forces given as $a\\mathbf i+b\\mathbf j$, asking for acceleration, velocity, speed, bearing or position at a given time — it's a guaranteed 8-10 mark question on WME01, and the same vector-SUVAT machinery resurfaces in M2/M3 for projectiles and circular motion.",
+  "key_ideas": [
+    "$\\mathbf F=m\\mathbf a$ splits into two separate scalar equations — one for the $\\mathbf i$-components, one for the $\\mathbf j$-components — they never mix.",
+    "Add forces component-wise to get the resultant; divide the resultant by mass to get $\\mathbf a$, which is also a vector.",
+    "The constant-acceleration equations ($\\mathbf v=\\mathbf u+\\mathbf a t$, $\\mathbf r=\\mathbf r_0+\\mathbf u t+\\tfrac12\\mathbf a t^2$) are just SUVAT written with vectors instead of signed numbers.",
+    "Speed is the magnitude $|\\mathbf v|$; direction is usually wanted as a three-figure bearing, measured clockwise from north ($\\mathbf j$) — always sketch the vector first.",
+    "On a smooth horizontal plane, weight and normal reaction act vertically and cancel out of the $\\mathbf i$-$\\mathbf j$ equation of motion entirely."
+  ],
+  "formulas": [
+    "$\\mathbf F = m\\mathbf a$ — Newton's second law in vector form",
+    "$\\mathbf F_{\\text{res}}=\\mathbf F_1+\\mathbf F_2+\\cdots+\\mathbf F_n$ (add $\\mathbf i$- and $\\mathbf j$-components separately)",
+    "$|\\mathbf F|=\\sqrt{F_x^{2}+F_y^{2}}$ (magnitude of a vector)",
+    "$\\mathbf v=\\mathbf u+\\mathbf a t$",
+    "$\\mathbf r=\\mathbf r_0+\\mathbf u t+\\tfrac12\\mathbf a t^{2}$",
+    "$\\tan\\theta=\\dfrac{F_x}{F_y}$ gives the bearing $\\theta$ directly only when $F_x>0$ and $F_y>0$ (north-east quadrant); in any other quadrant sketch the vector and adjust the raw arctan value using $180°-\\theta$, $180°+\\theta$ or $360°-\\theta$",
+    "$\\mathbf W=-mg\\mathbf j$ (weight vector, taking $\\mathbf j$ vertically upward)"
+  ],
+  "visual_explanation": "The first picture is the force diagram for the worked example, all drawn from the particle $P$: the blue arrow is $\\mathbf F_1=6\\mathbf i-2\\mathbf j$, the teal arrow is $\\mathbf F_2=-2\\mathbf i+5\\mathbf j$, and the solid magenta arrow is the resultant $4\\mathbf i+3\\mathbf j$ you get by adding their components — that's the vector that goes straight into $\\mathbf a=\\mathbf F/m$. The second picture shows the velocity vector $\\mathbf v=11\\mathbf i+5\\mathbf j$ at $t=4$ s (solid arrow) against the dashed line $ON$, which marks true north (the $\\mathbf j$ direction); the arc at $O$ is the angle $\\theta=65.6°$ between them, and because $\\mathbf v$ points into the north-east quadrant (both components positive) this angle is read straight off as the bearing — the one case where you don't need to adjust the raw $\\tan^{-1}$ value.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Adding the forces at P",
+      "caption": "$\\mathbf F_1+\\mathbf F_2=4\\mathbf i+3\\mathbf j$ N is the resultant that drives $\\mathbf a=\\mathbf F/m$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "P",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "P",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "F1end",
+          "x": 6.0,
+          "y": -2.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "F2end",
+          "x": -2.0,
+          "y": 5.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Rend",
+          "x": 4.0,
+          "y": 3.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "P",
+          "end": "F1end",
+          "label": "F₁ = 6i − 2j N",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "P",
+          "end": "F2end",
+          "label": "F₂ = −2i + 5j N",
+          "style": "arrow",
+          "colour": "teal"
+        },
+        {
+          "start": "P",
+          "end": "Rend",
+          "label": "resultant = 4i + 3j N",
+          "style": "arrow",
+          "colour": "magenta"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": true,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "P",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "P",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "F1end",
+            "x": 6.0,
+            "y": -2.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "F2end",
+            "x": -2.0,
+            "y": 5.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Rend",
+            "x": 4.0,
+            "y": 3.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 6.0,
+            "y2": -2.0,
+            "label": "F₁ = 6i − 2j N",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 6.324555320336759,
+            "name": "PF1end"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": -2.0,
+            "y2": 5.0,
+            "label": "F₂ = −2i + 5j N",
+            "style": "arrow",
+            "colour": "teal",
+            "length": 5.385164807134504,
+            "name": "PF2end"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 4.0,
+            "y2": 3.0,
+            "label": "resultant = 4i + 3j N",
+            "style": "arrow",
+            "colour": "magenta",
+            "length": 5.0,
+            "name": "PRend"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [],
+        "texts": [],
+        "axes": true,
+        "x_min": -2.0,
+        "x_max": 6.0,
+        "y_min": -2.0,
+        "y_max": 5.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "Velocity and bearing at t = 4 s",
+      "caption": "$\\mathbf v=11\\mathbf i+5\\mathbf j$ lies in the north-east quadrant, so $\\theta=\\tan^{-1}(11/5)=65.6°$ is the bearing directly.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "O",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "O",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "N",
+          "x": 0.0,
+          "y": 13.0,
+          "label": "N (north)",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "V",
+          "x": 11.0,
+          "y": 5.0,
+          "label": "",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "O",
+          "end": "N",
+          "label": "",
+          "style": "dashed",
+          "colour": "slate"
+        },
+        {
+          "start": "O",
+          "end": "V",
+          "label": "v = 11i + 5j (t = 4 s)",
+          "style": "arrow",
+          "colour": "magenta"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [
+        {
+          "at": "O",
+          "start": "N",
+          "end": "V",
+          "label": "θ = 65.6°",
+          "right": false,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": true,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "O",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "O",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "N",
+            "x": 0.0,
+            "y": 13.0,
+            "label": "N (north)",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "V",
+            "x": 11.0,
+            "y": 5.0,
+            "label": "",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 13.0,
+            "label": "",
+            "style": "dashed",
+            "colour": "slate",
+            "length": 13.0,
+            "name": "ON"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 11.0,
+            "y2": 5.0,
+            "label": "v = 11i + 5j (t = 4 s)",
+            "style": "arrow",
+            "colour": "magenta",
+            "length": 12.083045973594572,
+            "name": "OV"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 0.0,
+            "ay": 13.0,
+            "bx": 11.0,
+            "by": 5.0,
+            "label": "θ = 65.6°",
+            "right": false,
+            "colour": "magenta",
+            "size": 65.55604521958347,
+            "name": "NOV"
+          }
+        ],
+        "texts": [],
+        "axes": true,
+        "x_min": 0.0,
+        "x_max": 11.0,
+        "y_min": 0.0,
+        "y_max": 13.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "A particle P of mass $2$ kg moves on a smooth horizontal surface under two constant forces $\\mathbf F_1=(6\\mathbf i-2\\mathbf j)$ N and $\\mathbf F_2=(-2\\mathbf i+5\\mathbf j)$ N. At $t=0$, P is at the origin with velocity $\\mathbf u=(3\\mathbf i-\\mathbf j)$ m s$^{-1}$. Find (a) the acceleration of P, (b) the velocity, speed and bearing of P at $t=4$ s, (c) the position vector of P at $t=4$ s.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$\\mathbf F_1+\\mathbf F_2=(6-2)\\mathbf i+(-2+5)\\mathbf j=4\\mathbf i+3\\mathbf j\\ \\text{(N)}$$",
+        "explanation": "Model P as a particle on a smooth horizontal plane, so weight and normal reaction act vertically and cancel; only F₁ and F₂ affect this horizontal motion. Add their i-components and j-components separately to get the resultant force."
+      },
+      {
+        "step_number": 2,
+        "work": "$$\\mathbf a=\\dfrac{\\mathbf F}{m}=\\dfrac{4\\mathbf i+3\\mathbf j}{2}=2\\mathbf i+1.5\\mathbf j\\ \\ (\\text{m s}^{-2})$$",
+        "explanation": "Rearrange Newton's second law $\\mathbf F=m\\mathbf a$ and divide each component of the resultant force by the mass."
+      },
+      {
+        "step_number": 3,
+        "work": "$$\\mathbf v=\\mathbf u+\\mathbf a t=(3\\mathbf i-\\mathbf j)+4(2\\mathbf i+1.5\\mathbf j)=11\\mathbf i+5\\mathbf j\\ \\ (\\text{m s}^{-1})$$",
+        "explanation": "Substitute $t=4$ into the constant-acceleration vector equation $\\mathbf v=\\mathbf u+\\mathbf a t$."
+      },
+      {
+        "step_number": 4,
+        "work": "$$|\\mathbf v|=\\sqrt{11^{2}+5^{2}}=\\sqrt{146}=12.1\\ \\text{m s}^{-1}\\ (3\\text{ s.f.})$$",
+        "explanation": "The speed is the magnitude of the velocity vector, found by Pythagoras on its components."
+      },
+      {
+        "step_number": 5,
+        "work": "$$\\tan\\theta=\\dfrac{11}{5}\\ \\Rightarrow\\ \\theta=65.6°\\ (3\\text{ s.f.})$$",
+        "explanation": "Both components of v are positive (11 east, 5 north), so v lies in the north-east quadrant and the raw arctan value is already the bearing — no adjustment needed."
+      },
+      {
+        "step_number": 6,
+        "work": "$$\\text{bearing}=065.6°$$",
+        "explanation": "Write the angle as a three-figure bearing, measured clockwise from north."
+      },
+      {
+        "step_number": 7,
+        "work": "$$\\mathbf r=\\mathbf u t+\\tfrac12\\mathbf a t^{2}=4(3\\mathbf i-\\mathbf j)+8(2\\mathbf i+1.5\\mathbf j)=(12\\mathbf i-4\\mathbf j)+(16\\mathbf i+12\\mathbf j)=28\\mathbf i+8\\mathbf j\\ \\ (\\text{m})$$",
+        "explanation": "Since P starts at the origin ($\\mathbf r_0=\\mathbf 0$), substitute $t=4$ into $\\mathbf r=\\mathbf r_0+\\mathbf u t+\\tfrac12\\mathbf a t^2$, computing $\\tfrac12 a t^2$ as $8\\times(2\\mathbf i+1.5\\mathbf j)$."
+      }
+    ],
+    "result": "$$\\mathbf a=(2\\mathbf i+1.5\\mathbf j)\\ \\text{m s}^{-2},\\quad \\mathbf v=(11\\mathbf i+5\\mathbf j)\\ \\text{m s}^{-1}\\ (\\text{speed }12.1\\text{ m s}^{-1},\\text{ bearing }065.6°),\\quad \\mathbf r=(28\\mathbf i+8\\mathbf j)\\ \\text{m}$$"
+  },
+  "why_the_method_works": "Newton's second law is a vector equation, and vectors in a plane are uniquely determined by their components along any fixed pair of directions (here $\\mathbf i$ and $\\mathbf j$); because i and j are independent directions, the equation $\\mathbf F=m\\mathbf a$ is equivalent to two completely independent scalar equations, one per direction, which is exactly why you can borrow every 1D SUVAT formula and apply it component-wise (or as a whole vector equation) without any coupling between the two directions.",
+  "common_mistakes": [
+    "Finding $|\\mathbf F_{\\text{res}}|$ (a number) first and dividing by $m$, then trying to reattach i and j afterwards — you must add the i-components together and the j-components together BEFORE dividing by mass, keeping everything as vectors throughout.",
+    "Quoting $\\theta=\\tan^{-1}(F_x/F_y)$ as the final bearing even when $F_y<0$ (vector pointing south) — e.g. for $\\mathbf v=(3\\mathbf i-4\\mathbf j)$ the raw arctan gives a negative/small angle that must be converted to $180°-\\theta$ or similar after sketching which quadrant v is actually in.",
+    "Writing the weight vector as $-mg\\mathbf i$ instead of $-mg\\mathbf j$ when the problem states $\\mathbf j$ is vertically upward — always check which unit vector represents 'up' before writing $\\mathbf W$.",
+    "Rounding $g$, $a$ or intermediate velocity/position components to 2-3 s.f. too early and then carrying that rounded value into the next line — keep exact fractions or at least 4-5 s.f. until the very last line, then round the final answer only."
+  ],
+  "exam_tips": [
+    "Write $\\mathbf F=m\\mathbf a$ as a labelled vector equation before substituting any numbers — examiners give a method mark just for this line.",
+    "When a question asks for 'speed' it wants a single positive number $|\\mathbf v|$; when it asks for 'velocity' it wants the full vector $a\\mathbf i+b\\mathbf j$ — never give one when the other is asked for.",
+    "For any bearing question, sketch the vector on a quick compass cross (N up, E right) before touching your calculator — this instantly tells you whether to use the raw $\\tan^{-1}$ value or adjust it.",
+    "State your modelling assumptions explicitly (particle, smooth surface, light string, etc.) when the question gives marks for 'stating assumptions' — these are easy marks often missed."
+  ],
+  "calculator_guidance": "On a GDC (e.g. Casio fx-CG50), store vectors as lists or matrices to add forces and divide by mass without arithmetic slips; use the rectangular-to-polar (Pol) function to convert a velocity vector straight to magnitude and angle, then manually adjust the angle to a bearing based on the quadrant from your sketch.",
+  "memory_trick": "'Split, then sprint': split every vector into its i-lane and j-lane, run F = ma down each lane completely separately — never let the lanes cross — and only recombine them at the finish line when you need speed or bearing.",
+  "quick_practice": {
+    "prompt": "A particle of mass $0.5$ kg is acted on by a single constant force $\\mathbf F=(3\\mathbf i-4\\mathbf j)$ N. Find its acceleration vector and its magnitude.",
+    "answer": "$$\\mathbf a=\\dfrac{\\mathbf F}{m}=(6\\mathbf i-8\\mathbf j)\\ \\text{m s}^{-2}$$ $$|\\mathbf a|=\\sqrt{6^2+8^2}=10\\ \\text{m s}^{-2}$$"
+  },
+  "challenge_question": {
+    "prompt": "A particle of mass $4$ kg, starting at the origin with velocity $\\mathbf u=(5\\mathbf i+\\mathbf j)$ m s$^{-1}$, is acted on by two constant forces $\\mathbf F_1=(2\\mathbf i+6\\mathbf j)$ N and $\\mathbf F_2=(-6\\mathbf i-2\\mathbf j)$ N (taking $\\mathbf i$ as east, $\\mathbf j$ as north). Find the time $t>0$ at which the particle is due north of its starting point, and its position vector at that instant.",
+    "answer": "Resultant $\\mathbf F=(-4\\mathbf i+4\\mathbf j)$ N, so $\\mathbf a=(-\\mathbf i+\\mathbf j)$ m s$^{-2}$. Position: $\\mathbf r(t)=(5t-0.5t^2)\\mathbf i+(t+0.5t^2)\\mathbf j$. Due north means the i-component is zero: $5t-0.5t^2=0\\Rightarrow t=10$ s (rejecting $t=0$). $$\\mathbf r(10)=60\\mathbf j\\ \\text{m}$$ i.e. the particle is $60$ m due north of its start after $10$ s."
+  },
+  "verified": true,
+  "verification_notes": []
+}

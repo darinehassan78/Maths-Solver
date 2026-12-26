@@ -20,7 +20,7 @@ export default function SignupPage() {
     setError(null);
     try {
       await signup(email, password);
-      router.push("/account");
+      router.push("/");
     } catch (err) {
       if (err instanceof ApiError && err.status === 409) {
         setError("An account with that email already exists.");
@@ -38,8 +38,8 @@ export default function SignupPage() {
     <main className="mx-auto flex max-w-sm flex-col gap-4 px-4 py-16">
       <h1 className="text-xl font-bold text-slate-900">Create an account</h1>
       <p className="text-sm text-slate-600">
-        Save your Gemini key once, use it on any device — and unlock premium features like Ada&apos;s
-        talking-video avatar.
+        Start your free week: all notes and past-paper model answers, plus 5 Logic questions. After that
+        it&apos;s $30/month for everything.
       </p>
       <form onSubmit={handleSubmit} className="flex flex-col gap-3">
         <input

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
+import { ADA_ENABLED, ASSESSMENTS_ENABLED } from "@/lib/features";
 
 // Shared entry point for switching between the app's features: Logic
 // (the Maths Tutor — solves a question), Newton (the Maths Notes
@@ -39,6 +40,7 @@ export default function AppNav() {
       >
         Newton <span className="font-normal opacity-80">· Notes</span>
       </Link>
+      {ASSESSMENTS_ENABLED && (
       <Link
         href="/assessments"
         title="Assessments & Revision — curriculum-aligned practice"
@@ -48,6 +50,8 @@ export default function AppNav() {
       >
         Assessments <span className="font-normal opacity-80">· Revision</span>
       </Link>
+      )}
+      {ADA_ENABLED && (
       <Link
         href="/tutor"
         title="Ada — your private AI maths tutor"
@@ -57,6 +61,7 @@ export default function AppNav() {
       >
         Ada <span className="font-normal opacity-80">· Tutor</span>
       </Link>
+      )}
       <Link
         href={user ? "/account" : "/login"}
         title={user ? "Your account" : "Log in / sign up"}

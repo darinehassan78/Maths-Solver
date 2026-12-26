@@ -1,0 +1,318 @@
+{
+  "topic_title": "Loss of Kinetic Energy & Successive Direct Impacts",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 2 (WME02)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "challenging",
+  "why_it_matters": "M2 exam questions almost never stop at one collision — spheres are set up in a line so that after the first impact, one of them crashes into a third sphere, and sometimes crashes back into the first. You get full marks only if you track every velocity through each stage and correctly spot whether a 'hidden' extra collision happens, plus quote the kinetic energy lost (never zero unless e = 1).",
+  "key_ideas": [
+    "Every collision needs TWO equations: conservation of momentum, and Newton's law of restitution $v_2-v_1=e(u_1-u_2)$ — one equation alone can't fix two unknown velocities.",
+    "Kinetic energy is lost whenever $e<1$; it is NOT conserved like momentum — always compute $\\text{KE before}-\\text{KE after}$ for the whole system.",
+    "In a chain of impacts, solve one collision completely (get both new velocities) before starting the next.",
+    "After each new collision, re-check all current velocities of spheres that collided earlier — if the rear one is now faster than the one ahead, they WILL collide again.",
+    "Keep one positive direction fixed for the whole problem — it must be the same direction in the momentum equation and the restitution equation."
+  ],
+  "formulas": [
+    "$\\mathbf{I} = m\\mathbf{v} - m\\mathbf{u}$",
+    "$m_1u_1 + m_2u_2 = m_1v_1 + m_2v_2$",
+    "$e = \\dfrac{\\text{speed of separation}}{\\text{speed of approach}} = \\dfrac{v_2-v_1}{u_1-u_2}$, $\\;0\\le e\\le 1$",
+    "$v_2 - v_1 = e(u_1-u_2)$",
+    "$\\text{KE lost} = \\left(\\tfrac12m_1u_1^2+\\tfrac12m_2u_2^2\\right)-\\left(\\tfrac12m_1v_1^2+\\tfrac12m_2v_2^2\\right)$"
+  ],
+  "visual_explanation": "Read both number lines as speeds (in m s⁻¹) measured along the single positive direction fixed for the whole problem — A's original direction of travel. In the first picture, look at the two pairs: 9 and 0 are the speeds just *before* Collision 1 (A fast, B still), while 1 and 4 are the speeds just *after* — A has been dramatically slowed and B has shot off faster than A. That swap (A was ahead in speed, now B is) is exactly what a direct impact does: it redistributes speed while keeping total momentum fixed. The second picture is the 'detective' snapshot used to decide if a further collision happens: A's speed is still sitting at 1 (nothing has touched A since Collision 1), while B has just rebounded off C at only 0.4, and C has moved ahead at 2.4. Compare only the two spheres that are adjacent and moving the same way — A at 1 and B at 0.4. Because A's point sits further right than B's on this speed line, A is gaining on B, which is the visual trigger for the third collision described in the result.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "number_line",
+      "title": "Collision 1: speeds before and after (A into B)",
+      "caption": "All speeds in m s⁻¹, measured in A's original direction of travel.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [
+        {
+          "value": "9",
+          "label": "A before: 9",
+          "open": false
+        },
+        {
+          "value": "0",
+          "label": "B before: 0",
+          "open": false
+        },
+        {
+          "value": "1",
+          "label": "A after: 1",
+          "open": false
+        },
+        {
+          "value": "4",
+          "label": "B after: 4",
+          "open": false
+        }
+      ],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [
+        {
+          "value": 9.0,
+          "label": "A before: 9",
+          "open": false
+        },
+        {
+          "value": 0.0,
+          "label": "B before: 0",
+          "open": false
+        },
+        {
+          "value": 1.0,
+          "label": "A after: 1",
+          "open": false
+        },
+        {
+          "value": 4.0,
+          "label": "B after: 4",
+          "open": false
+        }
+      ],
+      "number_line_intervals": [],
+      "line_min": -2,
+      "line_max": 11,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "number_line",
+      "title": "Detective check after Collision 2",
+      "caption": "A is unchanged since Collision 1; compare it with B's new speed to see if a third collision is coming.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [
+        {
+          "value": "0.4",
+          "label": "B after Collision 2: 0.4",
+          "open": false
+        },
+        {
+          "value": "1",
+          "label": "A (untouched): 1",
+          "open": false
+        },
+        {
+          "value": "2.4",
+          "label": "C after Collision 2: 2.4",
+          "open": false
+        }
+      ],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [
+        {
+          "value": 0.4,
+          "label": "B after Collision 2: 0.4",
+          "open": false
+        },
+        {
+          "value": 1.0,
+          "label": "A (untouched): 1",
+          "open": false
+        },
+        {
+          "value": 2.4,
+          "label": "C after Collision 2: 2.4",
+          "open": false
+        }
+      ],
+      "number_line_intervals": [],
+      "line_min": -1.0,
+      "line_max": 3.5,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "Smooth spheres A (1 kg), B (2 kg) and C (3 kg) lie at rest in a straight line on a smooth horizontal plane, with B between A and C. Sphere A is projected directly towards B at $9\\text{ m s}^{-1}$. Collision 1 (A with B) has restitution $e=\\dfrac13$, and the resulting collision between B and C has restitution $e=\\dfrac12$. Find the velocities after each collision, the total kinetic energy lost, and determine whether a further collision occurs.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "Model each sphere as a particle on a smooth plane; collisions are direct (along the line of centres). Take the original direction of A's motion as positive throughout.",
+        "explanation": "Stating assumptions and fixing one consistent positive direction avoids sign errors across both equations in every collision."
+      },
+      {
+        "step_number": 2,
+        "work": "$$m_Au_A = m_Av_A + m_Bv_B \\implies 1(9) = 1v_A + 2v_B$$",
+        "explanation": "Conservation of momentum for Collision 1 (A into B), since B starts at rest."
+      },
+      {
+        "step_number": 3,
+        "work": "$$v_B - v_A = e(u_A-u_B) = \\tfrac13(9) = 3$$ $$\\text{Solving: } v_A = 1,\\; v_B = 4 \\;(\\text{m s}^{-1})$$",
+        "explanation": "Newton's law of restitution gives the second equation; substituting $v_B=v_A+3$ into the momentum equation solves the pair."
+      },
+      {
+        "step_number": 4,
+        "work": "$$\\text{KE lost}_1 = \\tfrac12(1)(9)^2 - \\left[\\tfrac12(1)(1)^2+\\tfrac12(2)(4)^2\\right] = 40.5 - 16.5 = 24\\text{ J}$$",
+        "explanation": "Compute total KE just before and just after Collision 1 and subtract — faster than tracking each sphere's individual loss."
+      },
+      {
+        "step_number": 5,
+        "work": "$$2(4) = 2v_B' + 3v_C', \\qquad v_C'-v_B' = \\tfrac12(4) = 2$$ $$\\text{Solving: } v_B' = 0.4,\\; v_C' = 2.4 \\;(\\text{m s}^{-1})$$",
+        "explanation": "B (now moving at 4 m s⁻¹ from the previous collision) strikes stationary C; apply momentum and restitution again for this new pair."
+      },
+      {
+        "step_number": 6,
+        "work": "$$\\text{KE lost}_2 = \\tfrac12(2)(4)^2 - \\left[\\tfrac12(2)(0.4)^2+\\tfrac12(3)(2.4)^2\\right] = 16 - 8.8 = 7.2\\text{ J}$$ $$\\text{Total KE lost} = 24 + 7.2 = 31.2\\text{ J}$$",
+        "explanation": "Add the losses from both collisions; this matches (initial KE of the whole system) − (final KE of the whole system) = $40.5 - 9.3 = 31.2$ J."
+      },
+      {
+        "step_number": 7,
+        "work": "A's velocity is still $1\\text{ m s}^{-1}$ (untouched since Collision 1); B's new velocity is $0.4\\text{ m s}^{-1}$. Since $1 > 0.4$, A is closing the gap on B.",
+        "explanation": "After every new collision, compare velocities of any pair that collided before — if the rear body is now faster, a further collision is guaranteed."
+      }
+    ],
+    "result": "After the two collisions: $v_A=1$, $v_B=0.4$, $v_C=2.4$ (all in m s$^{-1}$). Total kinetic energy lost $=31.2$ J. Since A's speed (1 m s$^{-1}$) now exceeds B's speed (0.4 m s$^{-1}$), A catches up to B and a third collision occurs."
+  },
+  "why_the_method_works": "Momentum is conserved because the only impulses in a collision act equally and oppositely between the two bodies in contact (Newton's third law), so the total momentum of the pair is unchanged; restitution is an empirical extra rule (found experimentally for real materials) that fixes how much of the approach speed survives as separation speed, which is exactly what's needed to pin down two unknown velocities from one momentum equation.",
+  "common_mistakes": [
+    "Writing the restitution equation as $e\\times(u_A+u_B)$ or using unsigned speeds instead of the signed relative velocity $v_2-v_1=e(u_1-u_2)$ — a sign slip here is the single most common M2 error.",
+    "Switching the positive direction partway through a chain of collisions (e.g. treating B's rebound as negative in the second collision when it was positive in the first) — this corrupts both the momentum and restitution equations.",
+    "Assuming the chain of collisions stops after the number of impacts mentioned in the question, without checking whether the newly found velocities allow a further collision between bodies that met earlier.",
+    "Computing KE loss using the combined mass with a single 'average' velocity (e.g. $\\tfrac12(m_1+m_2)v^2$) instead of summing $\\tfrac12mv^2$ separately for each sphere before and after."
+  ],
+  "exam_tips": [
+    "Before writing any equation, draw a quick arrow diagram with your chosen positive direction labelled — then every subsequent sign follows automatically.",
+    "Always pair the momentum equation with $v_2-v_1=e(u_1-u_2)$, substitute one into the other immediately (e.g. $v_2=v_1+e(u_1-u_2)$), rather than solving two equations simultaneously by elimination — it's faster and less error-prone.",
+    "For KE loss, calculate (total KE before) − (total KE after) for the whole system in one go rather than per-sphere differences, then check it's positive (a negative answer signals a sign or arithmetic mistake).",
+    "In successive-impact questions, after solving each collision, write out every sphere's current velocity in a short table — this makes the 'does another collision happen?' comparison almost automatic."
+  ],
+  "calculator_guidance": "A GDC's simultaneous (linear) equation solver handles the momentum + restitution pair directly: rearrange both to the form $av_1+bv_2=c$ and enter the coefficients (e.g. Casio fx-CG50 Equation mode, 2 unknowns) to get exact decimal values instantly, which is especially useful for checking by-hand substitution in a multi-stage successive-impact problem.",
+  "memory_trick": "\"Mass keeps the momentum, 'e' keeps the manners\" — momentum is ALWAYS conserved (total unchanged), but 'e' controls how politely the spheres separate (speed of separation = e × speed of approach). And after every crash, play detective: compare velocities to see if there's a crime (collision) still to come.",
+  "quick_practice": {
+    "prompt": "Smooth sphere P (2 kg) moving at $5\\text{ m s}^{-1}$ collides directly with stationary smooth sphere Q (3 kg); $e=0.4$. Find the velocities of P and Q after the collision and the kinetic energy lost.",
+    "answer": "$v_P=0.8\\text{ m s}^{-1}$, $v_Q=2.8\\text{ m s}^{-1}$ (same direction as P's original motion); KE lost $=25-12.4=12.6$ J."
+  },
+  "challenge_question": {
+    "prompt": "Spheres X (1 kg), Y (2 kg) and Z (4 kg) lie in a line at rest, with Y between X and Z. X is projected at $8\\text{ m s}^{-1}$ towards Y, and this first collision has $e=0.5$. The resulting collision between Y and Z has $e=0.25$. Find all velocities after both collisions, the total kinetic energy lost, and determine whether X and Y collide again.",
+    "answer": "After collision 1: $v_X=0$, $v_Y=4\\text{ m s}^{-1}$. After collision 2: $v_Y=\\tfrac23\\approx0.667\\text{ m s}^{-1}$, $v_Z=\\tfrac53\\approx1.67\\text{ m s}^{-1}$. Total KE lost $=32-6=26.0$ J. Since X is at rest ($0$) and Y moves away at $0.667\\text{ m s}^{-1}$, X cannot catch up — no further collision between X and Y occurs."
+  },
+  "verified": true,
+  "verification_notes": []
+}

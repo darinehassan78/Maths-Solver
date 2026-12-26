@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import { Kalam } from "next/font/google";
+import AccessGate from "@/components/AccessGate";
 import AppNav from "@/components/AppNav";
-import ApiKeyGate from "@/components/ApiKeyGate";
+import PaywallModal from "@/components/PaywallModal";
+import TrialBanner from "@/components/TrialBanner";
 import { AuthProvider } from "@/components/AuthProvider";
 import "./globals.css";
 
@@ -17,8 +19,8 @@ const kalam = Kalam({
 });
 
 export const metadata: Metadata = {
-  title: "AI Maths Tutor",
-  description: "An AI tutor and study-notes creator for IB Maths, GCSE, A-Level and more.",
+  title: "EcoMaths by Miss Darine",
+  description: "EcoMaths by Miss Darine: step-by-step solutions, study notes and past-paper model answers for IB Maths, GCSE, A-Level and more.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -26,10 +28,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={kalam.variable}>
       <body className="min-h-screen text-slate-900 antialiased">
         <AuthProvider>
-          <ApiKeyGate>
+          <AccessGate>
             <AppNav />
+            <TrialBanner />
+            <PaywallModal />
             {children}
-          </ApiKeyGate>
+          </AccessGate>
         </AuthProvider>
       </body>
     </html>

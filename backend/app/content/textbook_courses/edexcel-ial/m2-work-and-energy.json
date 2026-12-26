@@ -1,0 +1,519 @@
+{
+  "topic_title": "Work, Kinetic Energy and Potential Energy",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 2 (WME02)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Energy methods let you skip messy SUVAT and F=ma working on inclines with friction — in M2 exam questions you'll constantly be asked for a final speed after sliding down a rough slope, and energy conservation (or the work–energy principle when friction is present) gets there in two or three lines instead of ten.",
+  "key_ideas": [
+    "Work done by a force = (component of force along the direction of motion) $\\times$ distance moved: $W = Fd\\cos\\theta$.",
+    "Kinetic energy $\\tfrac12mv^2$ and gravitational PE $mgh$ are both measured relative to a chosen zero level — only changes matter.",
+    "If gravity is the ONLY force doing work, total mechanical energy (KE + PE) is conserved.",
+    "If friction/resistance also acts, use the work–energy principle: energy lost = work done against those resistive forces.",
+    "Power is the rate of working: $P = Fv$ — essential for 'maximum speed' questions where driving force = total resistance."
+  ],
+  "formulas": [
+    "$$W = Fd\\cos\\theta$$",
+    "$$W_{\\text{against gravity}} = mgh$$",
+    "$$\\text{KE} = \\tfrac12 mv^2$$",
+    "$$\\text{PE} = mgh$$",
+    "$$\\text{KE}_{\\text{final}} - \\text{KE}_{\\text{initial}} = \\sum(\\text{work done by all forces})$$",
+    "$$\\text{(gravity only): } \\text{KE}_1+\\text{PE}_1 = \\text{KE}_2+\\text{PE}_2$$",
+    "$$P = Fv$$"
+  ],
+  "visual_explanation": "The force diagram shows a block sliding down a rough 20° slope: weight $mg$ pulls it straight down, the normal reaction $R$ pushes perpendicular to the surface, and friction $F$ drags back up the slope since the block is sliding down. Resolving perpendicular to the slope gives $R$, and $F=\\mu R$ acts over the full 20 m travelled. The bar model underneath shows where the lost gravitational PE actually goes: it splits into two 'boxes' — the kinetic energy the block gains, and the energy burned fighting friction. Those two bars together must add up to the PE-lost bar exactly — that's the work–energy principle drawn as a picture.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Forces on a block sliding down a rough 20° slope",
+      "caption": "Weight $mg\\approx147\\text{ N}$, normal reaction $R\\approx138\\text{ N}$, friction $F\\approx34.5\\text{ N}$ acting up the slope.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "A",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 10.0,
+          "y": 3.64,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "G",
+          "x": 10.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "P",
+          "x": 5.0,
+          "y": 1.82,
+          "label": "15 kg block",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "W",
+          "x": 5.0,
+          "y": -1.18,
+          "label": "mg ≈ 147 N",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "N",
+          "x": 4.04,
+          "y": 4.47,
+          "label": "R ≈ 138 N",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Fr",
+          "x": 5.66,
+          "y": 2.06,
+          "label": "F ≈ 34.5 N",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "A",
+          "end": "B",
+          "label": "slope, 20 m",
+          "style": "thick",
+          "colour": "ink"
+        },
+        {
+          "start": "A",
+          "end": "G",
+          "label": "",
+          "style": "dashed",
+          "colour": "slate"
+        },
+        {
+          "start": "P",
+          "end": "W",
+          "label": "",
+          "style": "arrow",
+          "colour": "red"
+        },
+        {
+          "start": "P",
+          "end": "N",
+          "label": "",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "P",
+          "end": "Fr",
+          "label": "",
+          "style": "arrow",
+          "colour": "green"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [
+        {
+          "at": "A",
+          "start": "G",
+          "end": "B",
+          "label": "20°",
+          "right": false,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "A",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 10.0,
+            "y": 3.64,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "G",
+            "x": 10.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "P",
+            "x": 5.0,
+            "y": 1.82,
+            "label": "15 kg block",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "W",
+            "x": 5.0,
+            "y": -1.18,
+            "label": "mg ≈ 147 N",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "N",
+            "x": 4.04,
+            "y": 4.47,
+            "label": "R ≈ 138 N",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Fr",
+            "x": 5.66,
+            "y": 2.06,
+            "label": "F ≈ 34.5 N",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 10.0,
+            "y2": 3.64,
+            "label": "slope, 20 m",
+            "style": "thick",
+            "colour": "ink",
+            "length": 10.641879533240358,
+            "name": "AB"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 10.0,
+            "y2": 0.0,
+            "label": "",
+            "style": "dashed",
+            "colour": "slate",
+            "length": 10.0,
+            "name": "AG"
+          },
+          {
+            "x1": 5.0,
+            "y1": 1.82,
+            "x2": 5.0,
+            "y2": -1.18,
+            "label": "",
+            "style": "arrow",
+            "colour": "red",
+            "length": 3.0,
+            "name": "PW"
+          },
+          {
+            "x1": 5.0,
+            "y1": 1.82,
+            "x2": 4.04,
+            "y2": 4.47,
+            "label": "",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 2.8185279846047293,
+            "name": "PN"
+          },
+          {
+            "x1": 5.0,
+            "y1": 1.82,
+            "x2": 5.66,
+            "y2": 2.06,
+            "label": "",
+            "style": "arrow",
+            "colour": "green",
+            "length": 0.7022819946431776,
+            "name": "PFr"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 10.0,
+            "ay": 0.0,
+            "bx": 10.0,
+            "by": 3.64,
+            "label": "20°",
+            "right": false,
+            "colour": "magenta",
+            "size": 20.001505936653846,
+            "name": "GAB"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": 0.0,
+        "x_max": 10.0,
+        "y_min": -1.18,
+        "y_max": 4.47
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "bar_model",
+      "title": "Where the lost PE goes",
+      "caption": "PE lost ($\\approx1005\\text{ J}$) splits into KE gained ($\\approx315\\text{ J}$) and work done against friction ($\\approx690\\text{ J}$).",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [
+        {
+          "label": "PE lost ≈ 1005 J",
+          "parts": [
+            {
+              "label": "KE gained ≈ 315 J",
+              "value": 315.0,
+              "colour": "teal"
+            },
+            {
+              "label": "Work vs friction ≈ 690 J",
+              "value": 690.0,
+              "colour": "orange"
+            }
+          ]
+        }
+      ],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": [
+        1005.0
+      ]
+    }
+  ],
+  "worked_example": {
+    "prompt": "A particle (a small crate) of mass $15\\text{ kg}$ is released from rest at the top of a rough slope inclined at $20°$ to the horizontal. The coefficient of friction between the crate and the slope is $0.25$. Find the speed of the crate after it has slid $20\\text{ m}$ down the slope. Take $g=9.8\\text{ m s}^{-2}$ and model the crate as a particle.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$h = 20\\sin20° \\approx 6.84\\text{ m}$$",
+        "explanation": "Vertical height dropped is found from the distance along the slope, since weight only does work equal to $mg$ times the vertical height fallen, not the distance along the slope."
+      },
+      {
+        "step_number": 2,
+        "work": "$$\\text{PE lost} = mgh = 15 \\times 9.8 \\times 6.84 \\approx 1006\\text{ J}$$",
+        "explanation": "Loss in gravitational potential energy as the crate descends."
+      },
+      {
+        "step_number": 3,
+        "work": "$$R = mg\\cos20° = 147\\cos20° \\approx 138\\text{ N}$$",
+        "explanation": "Resolve perpendicular to the slope: the normal reaction balances the weight component perpendicular to the surface (no vertical acceleration relative to the slope)."
+      },
+      {
+        "step_number": 4,
+        "work": "$$F = \\mu R = 0.25 \\times 138 \\approx 34.5\\text{ N}$$",
+        "explanation": "Friction opposes the sliding motion, acting up the slope, with magnitude $\\mu R$."
+      },
+      {
+        "step_number": 5,
+        "work": "$$\\text{Work against friction} = F \\times d = 34.5 \\times 20 \\approx 691\\text{ J}$$",
+        "explanation": "Friction acts over the full 20 m travelled along the slope (the distance along the path, not the vertical height)."
+      },
+      {
+        "step_number": 6,
+        "work": "$$\\text{KE gained} = \\text{PE lost} - \\text{work against friction} \\approx 1006 - 691 = 315\\text{ J}$$",
+        "explanation": "Work–energy principle: the kinetic energy gained equals the PE lost minus whatever energy is used up overcoming resistive forces."
+      },
+      {
+        "step_number": 7,
+        "work": "$$\\tfrac12(15)v^2 \\approx 315 \\implies v = \\sqrt{\\tfrac{2(315)}{15}} \\approx 6.48\\text{ m s}^{-1}$$",
+        "explanation": "Solve for the final speed from the kinetic energy gained, starting from rest."
+      }
+    ],
+    "result": "$$v \\approx 6.48\\text{ m s}^{-1} \\text{ (3 s.f.)}$$"
+  },
+  "why_the_method_works": "Energy is a scalar bookkeeping tool: as the crate moves, gravity converts height into kinetic energy, but friction constantly removes energy from the system by doing negative work on the crate. Adding up all the work done by every force and setting that equal to the change in kinetic energy (the work–energy principle) is really just Newton's second law integrated along the path — it avoids having to track acceleration directly.",
+  "common_mistakes": [
+    "Using the slope distance (20 m) instead of the vertical height ($20\\sin20°$) when calculating PE lost — gravity's work depends only on vertical drop.",
+    "Forgetting to find $R$ by resolving perpendicular to the slope before computing friction — students often use $mg$ instead of $mg\\cos\\theta$ as the normal reaction on an incline.",
+    "Mixing up the direction friction acts: it always opposes the direction of sliding, so on the way down the slope it points up the slope, not down.",
+    "Treating energy as conserved (KE + PE = constant) even when friction is present — once a resistive force does work, you must use the work–energy principle, not simple conservation."
+  ],
+  "exam_tips": [
+    "Always state your energy equation in words first: 'PE lost = KE gained + work done against friction', then substitute — examiners give method marks for this even if a later number is wrong.",
+    "Draw the force diagram first (weight, normal reaction, friction) before writing any equation — it stops you forgetting to resolve perpendicular to the slope for $R$.",
+    "Keep extra decimal places through intermediate steps (like $R$ and $F$) and only round the final answer to 3 s.f., since $g$ limits overall accuracy anyway.",
+    "For 'maximum speed' or 'constant speed' power questions, remember acceleration is zero, so driving force = total resistance; use $P=Fv$ only at that instant."
+  ],
+  "calculator_guidance": "On a Casio fx-CG50, store intermediate values (like $R$ and $F$) in memory (STO→) rather than rounding by hand, then substitute into the final $v=\\sqrt{2(\\text{KE})/m}$ step — this avoids compounding rounding errors across a multi-stage energy problem.",
+  "memory_trick": "PELICAN: \"PE Lost = Increase in (K)inetic + Any Non-conservative work\" — picture a pelican diving downhill, trading height for speed but losing a bit of energy to 'friction feathers' on the way.",
+  "quick_practice": {
+    "prompt": "A $2\\text{ kg}$ particle is released from rest at the top of a smooth slope and descends a vertical height of $3\\text{ m}$. Use energy conservation to find its speed at the bottom. Take $g=9.8\\text{ m s}^{-2}$.",
+    "answer": "$$v=\\sqrt{2gh}=\\sqrt{2(9.8)(3)}=\\sqrt{58.8}\\approx7.67\\text{ m s}^{-1}$$"
+  },
+  "challenge_question": {
+    "prompt": "A cyclist and her bicycle have a combined mass of $80\\text{ kg}$. She rides up a slope of constant gradient with $\\sin\\theta = 0.05$, working at a steady power output of $300\\text{ W}$ against a constant non-gravitational resistance to motion of $40\\text{ N}$. Find her maximum (constant) speed up the slope. Take $g=9.8\\text{ m s}^{-2}$.",
+    "answer": "At maximum constant speed the acceleration is zero, so the driving force equals the total resistance.\n$$\\text{Weight component} = 80\\times9.8\\times0.05 = 39.2\\text{ N}$$\n$$\\text{Total resistance} = 40+39.2 = 79.2\\text{ N}$$\n$$v = \\dfrac{P}{F} = \\dfrac{300}{79.2}\\approx3.79\\text{ m s}^{-1}$$"
+  },
+  "verified": true,
+  "verification_notes": []
+}

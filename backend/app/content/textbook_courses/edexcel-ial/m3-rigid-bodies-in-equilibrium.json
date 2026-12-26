@@ -1,0 +1,530 @@
+{
+  "topic_title": "Rigid Bodies in Equilibrium: Sliding vs Toppling",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 3 (WME03)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "challenging",
+  "why_it_matters": "This is the classic WME03 'crate on a ramp' or 'lorry on a bend' question — examiners love asking you to decide which happens FIRST, sliding or toppling, because it tests moments, resolving forces, AND friction in one go. It's also genuine engineering: whether a filing cabinet, vehicle or storage block tips over or skids depends on exactly this comparison.",
+  "key_ideas": [
+    "A rigid body is in equilibrium only when resultant force = 0 AND resultant moment about ANY point = 0.",
+    "On a rough slope, equilibrium needs the weight's line of action to fall inside the base of contact.",
+    "Sliding starts when friction reaches its limit: $F=\\mu R$, giving $\\tan\\alpha=\\mu$ on a plain incline.",
+    "Toppling starts when the normal reaction has moved to the very edge the body would rotate about — take moments there.",
+    "Whichever critical value (angle or force) is SMALLER happens first as you increase the tilt or push."
+  ],
+  "formulas": [
+    "$\\sum \\mathbf{F} = \\mathbf{0}, \\qquad \\sum M_P = 0 \\text{ about any point } P$",
+    "$F \\le \\mu R \\quad \\text{(limiting equilibrium: } F=\\mu R\\text{)}$",
+    "$\\text{Sliding on a slope (no other force): } \\tan\\alpha=\\mu$",
+    "$\\text{Toppling: } \\tan\\alpha=\\dfrac{\\text{half-width of base}}{\\text{height of centre of mass above base}}$",
+    "$\\text{On the point of toppling, } R \\text{ acts entirely at the tipping edge}$"
+  ],
+  "visual_explanation": "In the force diagram, the block B sits on the rough incline (thick slate line) tilted at $\\alpha$ to the dashed horizontal. Three arrows all start from B: the weight $W$ points straight down, the normal reaction $N$ points perpendicular out of the slope, and friction $F$ points up the slope, stopping the block sliding down. Below that, the number line plots the two critical angles found in the worked example: $26.6°$ (sliding) and $33.7°$ (toppling). Because $26.6°$ is reached first as $\\alpha$ grows, the equilibrium breaks by sliding, not toppling — read the number line left to right exactly as you'd imagine slowly tilting the ramp.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Force diagram: block on a rough incline",
+      "caption": "Weight $W$ acts vertically through the centre of mass; $N$ is perpendicular to the plane; friction $F$ acts up the slope, resisting the tendency to slide down.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "O",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "IncTop",
+          "x": 6.0,
+          "y": 3.464,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "GroundTop",
+          "x": 6.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 3.0,
+          "y": 1.732,
+          "label": "block B",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Wtip",
+          "x": 3.0,
+          "y": 0.232,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Ntip",
+          "x": 2.35,
+          "y": 2.858,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Ftip",
+          "x": 3.866,
+          "y": 2.232,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "O",
+          "end": "IncTop",
+          "label": "incline (rough)",
+          "style": "thick",
+          "colour": "slate"
+        },
+        {
+          "start": "O",
+          "end": "GroundTop",
+          "label": "horizontal",
+          "style": "dashed",
+          "colour": "ink"
+        },
+        {
+          "start": "B",
+          "end": "Wtip",
+          "label": "W (weight)",
+          "style": "arrow",
+          "colour": "red"
+        },
+        {
+          "start": "B",
+          "end": "Ntip",
+          "label": "N (normal reaction)",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "B",
+          "end": "Ftip",
+          "label": "F (friction)",
+          "style": "arrow",
+          "colour": "green"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [
+        {
+          "at": "O",
+          "start": "GroundTop",
+          "end": "IncTop",
+          "label": "α",
+          "right": false,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "O",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "IncTop",
+            "x": 6.0,
+            "y": 3.464,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "GroundTop",
+            "x": 6.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 3.0,
+            "y": 1.732,
+            "label": "block B",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Wtip",
+            "x": 3.0,
+            "y": 0.232,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Ntip",
+            "x": 2.35,
+            "y": 2.858,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Ftip",
+            "x": 3.866,
+            "y": 2.232,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 6.0,
+            "y2": 3.464,
+            "label": "incline (rough)",
+            "style": "thick",
+            "colour": "slate",
+            "length": 6.928152423265527,
+            "name": "OIncTop"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 6.0,
+            "y2": 0.0,
+            "label": "horizontal",
+            "style": "dashed",
+            "colour": "ink",
+            "length": 6.0,
+            "name": "OGroundTop"
+          },
+          {
+            "x1": 3.0,
+            "y1": 1.732,
+            "x2": 3.0,
+            "y2": 0.232,
+            "label": "W (weight)",
+            "style": "arrow",
+            "colour": "red",
+            "length": 1.5,
+            "name": "BWtip"
+          },
+          {
+            "x1": 3.0,
+            "y1": 1.732,
+            "x2": 2.35,
+            "y2": 2.858,
+            "label": "N (normal reaction)",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 1.3001446073418141,
+            "name": "BNtip"
+          },
+          {
+            "x1": 3.0,
+            "y1": 1.732,
+            "x2": 3.866,
+            "y2": 2.232,
+            "label": "F (friction)",
+            "style": "arrow",
+            "colour": "green",
+            "length": 0.9999779997579948,
+            "name": "BFtip"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 6.0,
+            "ay": 0.0,
+            "bx": 6.0,
+            "by": 3.464,
+            "label": "α",
+            "right": false,
+            "colour": "magenta",
+            "size": 29.999272229846984,
+            "name": "GroundTopOIncTop"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": 0.0,
+        "x_max": 6.0,
+        "y_min": 0.0,
+        "y_max": 3.464
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "number_line",
+      "title": "Critical angles: sliding vs toppling",
+      "caption": "As $\\alpha$ increases from $0°$, the smaller critical angle wins the race — here sliding at $26.6°$ beats toppling at $33.7°$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [
+        {
+          "value": "180*atan(1/2)/pi",
+          "label": "slides, 26.6°",
+          "open": false
+        },
+        {
+          "value": "180*atan(2/3)/pi",
+          "label": "topples, 33.7°",
+          "open": false
+        }
+      ],
+      "intervals": [
+        {
+          "start": "0",
+          "end": "180*atan(1/2)/pi",
+          "include_start": true,
+          "include_end": false,
+          "label": "equilibrium holds"
+        }
+      ],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [
+        {
+          "value": 26.56505117707799,
+          "label": "slides, 26.6°",
+          "open": false
+        },
+        {
+          "value": 33.690067525979785,
+          "label": "topples, 33.7°",
+          "open": false
+        }
+      ],
+      "number_line_intervals": [
+        {
+          "start": 0.0,
+          "end": 26.56505117707799,
+          "include_start": true,
+          "include_end": false,
+          "label": "equilibrium holds"
+        }
+      ],
+      "line_min": -10,
+      "line_max": 40,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "A uniform rectangular block (modelled as a rigid body, uniform density) has width $0.8\\text{ m}$ and height $1.2\\text{ m}$. It rests on a rough plane inclined at angle $\\alpha$ to the horizontal, where $\\mu = 0.5$ between block and plane. The angle $\\alpha$ is slowly increased from $0°$. Determine whether the block slides or topples first, and find the angle at which equilibrium is first broken.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "Half-width of base $=0.4\\text{ m}$; height of centre of mass above the base $=0.6\\text{ m}$ (uniform block, so COM at the geometric centre).",
+        "explanation": "State the modelling assumption: uniform rigid block, so the centre of mass is at its geometric centre."
+      },
+      {
+        "step_number": 2,
+        "work": "$$R=W\\cos\\alpha, \\qquad F=W\\sin\\alpha$$",
+        "explanation": "Resolve forces perpendicular and parallel to the plane for the whole block in equilibrium (weight is the only other force besides $R$ and $F$)."
+      },
+      {
+        "step_number": 3,
+        "work": "$$F=\\mu R \\implies W\\sin\\alpha=\\mu W\\cos\\alpha \\implies \\tan\\alpha=\\mu=0.5$$ $$\\alpha_{\\text{slide}}=\\arctan(0.5)=26.6°\\ (3\\text{ s.f.})$$",
+        "explanation": "Limiting friction gives the angle at which sliding begins."
+      },
+      {
+        "step_number": 4,
+        "work": "$$\\tan\\alpha=\\dfrac{\\text{half-width}}{\\text{height of COM}}=\\dfrac{0.4}{0.6}=\\dfrac{2}{3}$$ $$\\alpha_{\\text{topple}}=\\arctan\\!\\left(\\tfrac{2}{3}\\right)=33.7°\\ (3\\text{ s.f.})$$",
+        "explanation": "Take moments about the lower edge: on the point of toppling the whole reaction $R$ acts at this edge, so equilibrium breaks exactly when the vertical line through the centre of mass passes through that edge."
+      },
+      {
+        "step_number": 5,
+        "work": "$$26.6° < 33.7°$$",
+        "explanation": "Compare the two critical angles — the smaller one is reached first as $\\alpha$ increases."
+      }
+    ],
+    "result": "$$\\alpha_{\\text{slide}}=26.6° < \\alpha_{\\text{topple}}=33.7°$$\n$$\\text{The block slides first, at } \\alpha \\approx 26.6°$$"
+  },
+  "why_the_method_works": "Force resolution alone fixes when friction maxes out (sliding), because it only cares about the total weight, not where along the base it acts. Toppling is a rotational effect, so it needs a moments equation about the actual pivot edge: once the weight's line of action falls outside the base, there's nothing left to balance its turning effect and the block rotates about that edge.",
+  "common_mistakes": [
+    "Measuring the 'height' in the toppling formula along the slope instead of perpendicular to the base — it must be the true vertical height of the centre of mass above the base, not a slant length.",
+    "Assuming sliding always happens first without actually comparing both angles — a short, wide block often topples at a huge angle (never reached) while a tall, narrow block topples first instead.",
+    "Taking moments about the centre of mass or the top corner instead of the specific lower edge the block would rotate about.",
+    "Forgetting that at the toppling instant $R$ is NOT at the centre of the base but has shifted entirely to the tipping edge, with zero reaction anywhere else along the base."
+  ],
+  "exam_tips": [
+    "Always compute BOTH the sliding condition ($\\tan\\alpha=\\mu$) and the toppling condition (moments about the edge) even if the question only asks which happens first — the comparison IS the answer.",
+    "Draw a force diagram every time: weight through the centre of mass, normal reaction, and friction (direction decided by which way the body would move).",
+    "State your modelling assumptions explicitly (uniform rigid body, rough plane, particle treatment only where valid) — M3 mark schemes often award a mark for this.",
+    "Keep angles in exact $\\arctan$ form until the final line, then round to 3 s.f. as instructed by the use of $g=9.8$."
+  ],
+  "calculator_guidance": "Use the GDC's $\\tan^{-1}$ function to evaluate both critical angles directly from your fractions (e.g. $\\tan^{-1}(0.5)$ and $\\tan^{-1}(2/3)$), then simply compare the decimals — no need to simplify surds by hand.",
+  "memory_trick": "Fat cats slide, thin cats tip: a short, wide block (low centre of mass, wide base) has a big toppling angle so friction usually loses first; a tall, narrow block has a small toppling angle so gravity tips it before friction even gets tested.",
+  "quick_practice": {
+    "prompt": "A uniform rectangular block has width $1.0\\text{ m}$ and height $0.5\\text{ m}$, resting on a rough plane with $\\mu=0.6$. As the angle of the plane is slowly increased from $0°$, determine whether the block slides or topples first, giving the critical angle to 3 s.f.",
+    "answer": "Half-width $=0.5\\text{ m}$, height of COM $=0.25\\text{ m}$. Toppling: $\\tan\\alpha=0.5/0.25=2 \\Rightarrow \\alpha=63.4°$. Sliding: $\\tan\\alpha=\\mu=0.6 \\Rightarrow \\alpha=31.0°$. Since $31.0°<63.4°$, the block slides first, at $\\alpha\\approx 31.0°$."
+  },
+  "challenge_question": {
+    "prompt": "A uniform solid cube of side $0.6\\text{ m}$ and weight $50\\text{ N}$ rests on rough horizontal ground, with $\\mu=0.4$ between cube and ground. A horizontal force $P$ is applied at height $0.9\\text{ m}$ above the ground and is slowly increased from zero. Determine whether the cube slides or topples first, and find the value of $P$ at which equilibrium first breaks.",
+    "answer": "Half-side (distance from centre of mass to the leading edge) $a=0.3\\text{ m}$. Vertical equilibrium gives $R=50\\text{ N}$, so sliding needs $P=\\mu R=0.4\\times50=20\\text{ N}$. Toppling: taking moments about the front bottom edge, $P\\times0.9=W\\times a=50\\times0.3=15$, so $P=15/0.9\\approx16.7\\text{ N}$. Since $16.7\\text{ N}<20\\text{ N}$, the cube topples first, when $P\\approx16.7\\text{ N}$ (3 s.f.)."
+  },
+  "verified": true,
+  "verification_notes": [
+    "Minor non-mathematical oddity: the exam tip 'round to 3 s.f. as instructed by the use of g=9.8' conflates two unrelated conventions (g=9.8 typically relates to force/weight calculations, not angle rounding), but this does not affect any numerical result.",
+    "The challenge question has an unusual physical setup (force applied at 0.9 m above the ground on a 0.6 m cube, i.e. above the top of the cube), which is unusual but not mathematically invalid — the moment calculation and final answer are still correctly derived under the stated geometry."
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "topic_title": "Constructing a Model: Assumptions & SI Units",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 1 (WME01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "foundation",
+  "why_it_matters": "Almost every M1 paper opens with an easy 'state an assumption' or unit-conversion mark — free marks you lose instantly if you write km h$^{-1}$ into $F=ma$ or can't explain what 'light' and 'smooth' actually remove from the problem.",
+  "key_ideas": [
+    "A 'model' replaces a messy real object with an idealised one (particle, rod, lamina) so Newton's laws apply exactly.",
+    "Light = zero mass; inextensible = fixed length; smooth = no friction; uniform = evenly spread mass — know what each one lets you ignore.",
+    "A light inextensible string gives equal tension throughout and equal magnitude of acceleration for the objects it connects.",
+    "A smooth pulley changes the string's direction but not the tension magnitude — same $T$ on both sides.",
+    "Convert every quantity to base SI units (kg, m, s) before substituting into a formula — mixed units is the #1 silent error."
+  ],
+  "formulas": [
+    "$1\\,\\text{km h}^{-1} = \\dfrac{5}{18}\\,\\text{m s}^{-1}$",
+    "$\\text{Weight} = mg, \\quad g = 9.8\\,\\text{m s}^{-2}$",
+    "$1\\,\\text{N} = 1\\,\\text{kg m s}^{-2}$",
+    "$\\text{Base units: mass } (\\text{kg}),\\ \\text{length } (\\text{m}),\\ \\text{time } (\\text{s})$",
+    "$\\text{Derived units: velocity } (\\text{m s}^{-1}),\\ \\text{acceleration } (\\text{m s}^{-2}),\\ \\text{force } (\\text{N} = \\text{kg m s}^{-2})$"
+  ],
+  "visual_explanation": "Start with the flowchart: it's the modelling cycle every M1 question secretly follows — real situation → assumptions → equations → solve → interpret → refine. It loops back because a bad assumption (like ignoring friction when it clearly matters) sends you round again. Then look at the force diagram: particles A (5 kg) and B (3 kg) hang either side of the smooth pulley, joined by the slate-coloured string. The blue arrows sitting on the string near each particle show the tension $T$, identical on both sides because the string is light and the pulley is smooth — only its direction changes, not its size. The red arrows are the weights, $49.0\\,\\text{N}$ and $29.4\\,\\text{N}$, found from $mg$. Because A is heavier it accelerates downward and B accelerates upward, both with the same magnitude $a = 2.45\\,\\text{m s}^{-2}$.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "flowchart",
+      "title": "The mechanics modelling cycle",
+      "caption": "Every M1 problem is really this loop: assumptions turn a messy real object into one $F=ma$ can handle.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [
+        "Real situation (e.g. two masses, a string, a pulley)",
+        "Make assumptions: particle, light, inextensible, smooth",
+        "Set up equations using F = ma",
+        "Solve the equations",
+        "Interpret the solution in context",
+        "Refine the model if a prediction doesn't match reality"
+      ],
+      "cyclic": true,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "Force diagram: A and B over a smooth pulley",
+      "caption": "Slate string, blue tension (same both sides), red weights $mg$ — this is what the simultaneous equations $5g-T=5a$ and $T-3g=3a$ actually describe.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "Pulley",
+          "x": 0.0,
+          "y": 5.0,
+          "label": "smooth pulley",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A",
+          "x": -2.0,
+          "y": 2.0,
+          "label": "A (5 kg)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 2.0,
+          "y": 2.0,
+          "label": "B (3 kg)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A_T",
+          "x": -1.0,
+          "y": 3.5,
+          "label": "T",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B_T",
+          "x": 1.0,
+          "y": 3.5,
+          "label": "T",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A_W",
+          "x": -2.0,
+          "y": 0.3,
+          "label": "49.0 N",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B_W",
+          "x": 2.0,
+          "y": 0.3,
+          "label": "29.4 N",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "Pulley",
+          "end": "A",
+          "label": "string",
+          "style": "thick",
+          "colour": "slate"
+        },
+        {
+          "start": "Pulley",
+          "end": "B",
+          "label": "string",
+          "style": "thick",
+          "colour": "slate"
+        },
+        {
+          "start": "A",
+          "end": "A_T",
+          "label": "T",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "B",
+          "end": "B_T",
+          "label": "T",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "A",
+          "end": "A_W",
+          "label": "49.0 N",
+          "style": "arrow",
+          "colour": "red"
+        },
+        {
+          "start": "B",
+          "end": "B_W",
+          "label": "29.4 N",
+          "style": "arrow",
+          "colour": "red"
+        }
+      ],
+      "polygons": [],
+      "circles": [
+        {
+          "center": "Pulley",
+          "radius": 0.3,
+          "through": null,
+          "dashed": false,
+          "colour": "ink"
+        }
+      ],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "Pulley",
+            "x": 0.0,
+            "y": 5.0,
+            "label": "smooth pulley",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A",
+            "x": -2.0,
+            "y": 2.0,
+            "label": "A (5 kg)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 2.0,
+            "y": 2.0,
+            "label": "B (3 kg)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A_T",
+            "x": -1.0,
+            "y": 3.5,
+            "label": "T",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B_T",
+            "x": 1.0,
+            "y": 3.5,
+            "label": "T",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A_W",
+            "x": -2.0,
+            "y": 0.3,
+            "label": "49.0 N",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B_W",
+            "x": 2.0,
+            "y": 0.3,
+            "label": "29.4 N",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 5.0,
+            "x2": -2.0,
+            "y2": 2.0,
+            "label": "string",
+            "style": "thick",
+            "colour": "slate",
+            "length": 3.605551275463989,
+            "name": "PulleyA"
+          },
+          {
+            "x1": 0.0,
+            "y1": 5.0,
+            "x2": 2.0,
+            "y2": 2.0,
+            "label": "string",
+            "style": "thick",
+            "colour": "slate",
+            "length": 3.605551275463989,
+            "name": "PulleyB"
+          },
+          {
+            "x1": -2.0,
+            "y1": 2.0,
+            "x2": -1.0,
+            "y2": 3.5,
+            "label": "T",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 1.8027756377319946,
+            "name": "AA_T"
+          },
+          {
+            "x1": 2.0,
+            "y1": 2.0,
+            "x2": 1.0,
+            "y2": 3.5,
+            "label": "T",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 1.8027756377319946,
+            "name": "BB_T"
+          },
+          {
+            "x1": -2.0,
+            "y1": 2.0,
+            "x2": -2.0,
+            "y2": 0.3,
+            "label": "49.0 N",
+            "style": "arrow",
+            "colour": "red",
+            "length": 1.7,
+            "name": "AA_W"
+          },
+          {
+            "x1": 2.0,
+            "y1": 2.0,
+            "x2": 2.0,
+            "y2": 0.3,
+            "label": "29.4 N",
+            "style": "arrow",
+            "colour": "red",
+            "length": 1.7,
+            "name": "BB_W"
+          }
+        ],
+        "polygons": [],
+        "circles": [
+          {
+            "cx": 0.0,
+            "cy": 5.0,
+            "r": 0.3,
+            "dashed": false,
+            "colour": "ink"
+          }
+        ],
+        "angles": [],
+        "texts": [],
+        "axes": false,
+        "x_min": -2.0,
+        "x_max": 2.0,
+        "y_min": 0.3,
+        "y_max": 5.3
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "Particle A, of mass $5000\\,\\text{g}$, and particle B, of mass $3\\,\\text{kg}$, are joined by a light inextensible string that passes over a smooth fixed pulley. The system is released from rest with both parts of the string vertical. (a) State the modelling assumptions used for the string and pulley and what each lets you assume. (b) Find the acceleration of the system and the tension in the string, giving your answers to 3 s.f.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$5000\\,\\text{g} = 5\\,\\text{kg}$",
+        "explanation": "Always work in SI base units before substituting into Newton's second law; mass must be in kilograms."
+      },
+      {
+        "step_number": 2,
+        "work": "A and B are modelled as particles; the string is light (zero mass) and inextensible (fixed length); the pulley is smooth (frictionless).",
+        "explanation": "These assumptions let us ignore rotation and size of A and B, assume the tension $T$ is identical at both ends of the string, and assume A and B have accelerations of equal magnitude $a$."
+      },
+      {
+        "step_number": 3,
+        "work": "$$5g - T = 5a$$\n$$T - 3g = 3a$$",
+        "explanation": "Apply $F=ma$ to each particle separately along its direction of motion: A (5 kg) accelerates downward, B (3 kg) accelerates upward, both with magnitude $a$."
+      },
+      {
+        "step_number": 4,
+        "work": "$$5g - 3g = 5a + 3a$$\n$$2g = 8a$$\n$$a = \\dfrac{2(9.8)}{8} = 2.45\\,\\text{m s}^{-2}$$",
+        "explanation": "Adding the two equations eliminates the unknown tension $T$, leaving an equation purely in $a$."
+      },
+      {
+        "step_number": 5,
+        "work": "$$T = 3(g+a) = 3(9.8+2.45) = 36.75\\,\\text{N}$$",
+        "explanation": "Substitute $a=2.45\\,\\text{m s}^{-2}$ back into the equation for B, then round to 3 significant figures."
+      }
+    ],
+    "result": "$$a = 2.45\\,\\text{m s}^{-2}$$\n$$T = 36.8\\,\\text{N (3 s.f.)}$$"
+  },
+  "why_the_method_works": "Newton's second law applied separately to each connected body, combined with the light-string assumption (equal tension, equal acceleration magnitude) and the smooth-pulley assumption (no friction, so tension magnitude is unchanged by the pulley), turns two unknown forces into a pair of simultaneous equations that solve by simple elimination.",
+  "common_mistakes": [
+    "Writing a speed given in km h$^{-1}$ (e.g. $72\\,\\text{km h}^{-1}$) straight into $v=u+at$ or $F=ma$ without converting — always multiply by $\\frac{5}{18}$ (or divide by 3.6) first.",
+    "Confusing 'light' with 'small' — a light string has exactly zero mass (its weight is never included anywhere), not just a mass that's approximated as small.",
+    "Assuming 'smooth' removes friction everywhere in the system — it only removes friction at that specific contact (e.g. a smooth pulley has no friction at the pulley; the string itself can still be fully taut and carrying tension).",
+    "Thinking a pulley changing the string's direction also changes the tension's magnitude — with a smooth, light pulley the tension is identical on both sides."
+  ],
+  "exam_tips": [
+    "When asked to 'state a modelling assumption', name the object AND the technical term, e.g. 'the string is modelled as light and inextensible' — the bare word alone can lose the mark.",
+    "If a question mixes units (g vs kg, km/h vs m/s, cm vs m), make your first line of working the conversion — examiners give a mark for this step even before you calculate anything.",
+    "Use $g=9.8\\,\\text{m s}^{-2}$ (not $9.81$ or $10$) unless told otherwise, and only round your FINAL answer to 2 or 3 s.f. — keep exact values through the working."
+  ],
+  "calculator_guidance": "Store $g=9.8$ and type formulas like $a=\\dfrac{(m_1-m_2)g}{m_1+m_2}$ in one go on your GDC to check your hand working instantly, and use the fraction/decimal toggle to confirm your 3 s.f. rounding — but always show the algebraic steps on paper, since a calculator-only answer can lose method marks.",
+  "memory_trick": "Remember your assumptions spell PLASTIC: Particle, Light, Air resistance ignored, Smooth, Taut (inextensible string), Identical tension/acceleration, Constant (uniform) mass — a 'plastic' model bends the messy real world into something $F=ma$ can actually handle.",
+  "quick_practice": {
+    "prompt": "A delivery drone of mass $1200\\,\\text{g}$ flies at a steady $54\\,\\text{km h}^{-1}$. (a) Convert its speed to m s$^{-1}$. (b) State one modelling assumption you would use to treat the drone as a mechanics object, and say what it lets you ignore.",
+    "answer": "$54\\,\\text{km h}^{-1} \\times \\frac{5}{18} = 15\\,\\text{m s}^{-1}$. Assumption: the drone is modelled as a particle, so its size, shape and any rotation are ignored and all its weight is treated as acting at a single point."
+  },
+  "challenge_question": {
+    "prompt": "Particles C (mass $7\\,\\text{kg}$) and D (mass $4500\\,\\text{g}$) are joined by a light inextensible string over a smooth fixed pulley and released from rest with the string taut and vertical on both sides. (a) Convert D's mass to kg. (b) State two modelling assumptions about the string and pulley, explaining what each lets you assume about the tensions and accelerations. (c) Find the acceleration of the system and the tension in the string, to 3 s.f.",
+    "answer": "D $=4.5\\,\\text{kg}$. Light inextensible string ⟹ tension equal throughout and both particles have equal magnitude acceleration; smooth pulley ⟹ no friction, so tension is unchanged in magnitude on either side. Equations: $7g-T=7a$ and $T-4.5g=4.5a$; adding gives $2.5g=11.5a$, so $a=2.13\\,\\text{m s}^{-2}$ (3 s.f.). Then $T=4.5(9.8+2.1304)=53.7\\,\\text{N}$ (3 s.f.)."
+  },
+  "verified": true,
+  "verification_notes": []
+}

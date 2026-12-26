@@ -72,24 +72,39 @@ function autoWrapBareLatex(text: string): { type: "text" | "inline"; content: st
 // $$...$$ (block) LaTeX segments, rendering each math segment with KaTeX.
 // Kept deliberately simple (no markdown parser dependency) since solver
 // output only ever needs plain text + LaTeX, never rich markdown.
-function splitMathSegments(text: string): { type: "text" | "inline" | "block"; content: string }[] {
+// An escaped "\$" is a literal dollar sign (e.g. "Share \$360 in the ratio
+// $2:3:4$"), not a maths delimiter — it's swapped for a private-use
+// placeholder before splitting, then turned back into "$" in text (and "\$"
+// inside maths) so it can never pair up with a real delimiter.
+const DOLLAR = "";
+
+function splitMathSegments(raw: string): { type: "text" | "inline" | "block"; content: string }[] {
+  const text = raw.replace(/\\\$/g, DOLLAR);
   const segments: { type: "text" | "inline" | "block"; content: string }[] = [];
   const pattern = /\$\$([^$]+?)\$\$|\$([^$]+?)\$/g;
   let lastIndex = 0;
   let match: RegExpExecArray | null;
 
   const pushText = (content: string) => {
-    if (content) segments.push(...autoWrapBareLatex(content));
+    if (content) {
+      segments.push(
+        ...autoWrapBareLatex(content).map((s) => ({
+          ...s,
+          content: s.content.split(DOLLAR).join(s.type === "text" ? "$" : "\\$"),
+        }))
+      );
+    }
   };
+  const mathText = (content: string) => content.split(DOLLAR).join("\\$");
 
   while ((match = pattern.exec(text)) !== null) {
     if (match.index > lastIndex) {
       pushText(text.slice(lastIndex, match.index));
     }
     if (match[1] !== undefined) {
-      segments.push({ type: "block", content: match[1] });
+      segments.push({ type: "block", content: mathText(match[1]) });
     } else {
-      segments.push({ type: "inline", content: match[2] });
+      segments.push({ type: "inline", content: mathText(match[2]) });
     }
     lastIndex = pattern.lastIndex;
   }
@@ -99,16 +114,80 @@ function splitMathSegments(text: string): { type: "text" | "inline" | "block"; c
   return segments;
 }
 
+// **bold** in the text parts (Logic bolds key words), also across maths:
+// "**Minimum at $(1, 0)$**" bolds the maths too. A "**" squeezed between two
+// word characters is a power written the SymPy way ("x**2"), not bold, so it
+// is left as it is; an unpaired "**" is shown literally.
+type Piece = { type: "text" | "inline" | "block"; content: string; bold: boolean };
+const POWER_BEFORE = /[A-Za-z0-9)]/;
+const POWER_AFTER = /[A-Za-z0-9(]/;
+
+function applyBold(segments: { type: "text" | "inline" | "block"; content: string }[]): Piece[] {
+  const markers: [number, number][] = [];
+  segments.forEach((s, si) => {
+    if (s.type !== "text") return;
+    let p = s.content.indexOf("**");
+    while (p !== -1) {
+      const prev = s.content[p - 1] ?? "";
+      const next = s.content[p + 2] ?? "";
+      if (next !== "*" && !(POWER_BEFORE.test(prev) && POWER_AFTER.test(next))) markers.push([si, p]);
+      p = s.content.indexOf("**", p + 2);
+    }
+  });
+  if (markers.length % 2) markers.pop();
+  if (markers.length === 0) return segments.map((s) => ({ ...s, bold: false }));
+
+  const out: Piece[] = [];
+  let bold = false;
+  let m = 0;
+  segments.forEach((s, si) => {
+    if (s.type !== "text") {
+      out.push({ ...s, bold });
+      return;
+    }
+    let start = 0;
+    while (m < markers.length && markers[m][0] === si) {
+      const pos = markers[m][1];
+      if (pos > start) out.push({ type: "text", content: s.content.slice(start, pos), bold });
+      bold = !bold;
+      start = pos + 2;
+      m += 1;
+    }
+    if (start < s.content.length) out.push({ type: "text", content: s.content.slice(start), bold });
+  });
+  return out;
+}
+
+// *word* -> italics, only when the stars sit at word edges (space or bracket
+// before, space or punctuation after), so "2*x*3" style products stay as is.
+const ITALIC = /(^|[\s(["'“])\*(?![\s*])([^*\n]{0,60}?[^\s*])\*(?=$|[\s)\].,;:!?"'”])/g;
+
+function withItalics(text: string): React.ReactNode {
+  if (!text.includes("*")) return text;
+  const out: React.ReactNode[] = [];
+  let last = 0;
+  let match: RegExpExecArray | null;
+  ITALIC.lastIndex = 0;
+  while ((match = ITALIC.exec(text)) !== null) {
+    const start = match.index + match[1].length;
+    out.push(text.slice(last, start));
+    out.push(<em key={start}>{match[2]}</em>);
+    last = ITALIC.lastIndex;
+  }
+  out.push(text.slice(last));
+  return out;
+}
+
 export default function MathRenderer({ text, className }: { text: string; className?: string }) {
-  const segments = useMemo(() => splitMathSegments(text ?? ""), [text]);
+  const segments = useMemo(() => applyBold(splitMathSegments(text ?? "")), [text]);
 
   return (
     <span className={className}>
       {segments.map((segment, i) => {
         if (segment.type === "text") {
           return (
-            <span key={i} className="whitespace-pre-wrap">
-              {segment.content}
+            <span key={i} className={segment.bold ? "whitespace-pre-wrap font-bold" : "whitespace-pre-wrap"}>
+              {withItalics(segment.content)}
             </span>
           );
         }
@@ -124,7 +203,7 @@ export default function MathRenderer({ text, className }: { text: string; classN
         // invisible content.
         if (segment.type === "block") {
           return (
-            <div key={i} className="overflow-x-auto" dangerouslySetInnerHTML={{ __html: html }} />
+            <div key={i} className={segment.bold ? "overflow-x-auto font-bold" : "overflow-x-auto"} dangerouslySetInnerHTML={{ __html: html }} />
           );
         }
         // Inline KaTeX output isn't automatically treated as one unbreakable
@@ -135,7 +214,9 @@ export default function MathRenderer({ text, className }: { text: string; classN
         // move to the next line together instead, which is what inline
         // math is for (a short symbol/expression, never a long line — long
         // ones use $$ display blocks, which scroll instead of wrapping).
-        return <span key={i} className="whitespace-nowrap" dangerouslySetInnerHTML={{ __html: html }} />;
+        return (
+          <span key={i} className={segment.bold ? "whitespace-nowrap font-bold" : "whitespace-nowrap"} dangerouslySetInnerHTML={{ __html: html }} />
+        );
       })}
     </span>
   );

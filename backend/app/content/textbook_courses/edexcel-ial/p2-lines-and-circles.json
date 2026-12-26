@@ -1,0 +1,691 @@
+{
+  "topic_title": "Coordinate Geometry: Lines Meeting Circles, Tangents & Chords",
+  "topic": "Coordinate Geometry",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Pure Mathematics 2 (WMA12)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "This is one of the most reliably tested topics on WMA12 Paper — nearly every paper has an 8–10 mark circle question combining the equation of a circle, a tangent or chord, and a discriminant argument, so mastering the method here is high-value exam marks.",
+  "key_ideas": [
+    "Substitute the line into the circle equation to get a quadratic — the discriminant tells you how many points of intersection there are.",
+    "A tangent is always perpendicular to the radius at the point of contact: find the radius's gradient, then take the negative reciprocal.",
+    "The perpendicular bisector of any chord passes through the centre — use two chords to pin down the centre of a circle through three points.",
+    "Angle in a semicircle = 90°: if a right angle sits at a point on the circle, the opposite side must be a diameter (and vice versa).",
+    "Always rearrange fully to $ax^2+bx+c=0$ before applying the discriminant — a stray term left on the other side ruins the sign."
+  ],
+  "formulas": [
+    "$$(x-a)^2+(y-b)^2=r^2 \\quad \\text{centre } (a,b),\\ \\text{radius } r$$",
+    "$$x^2+y^2+2fx+2gy+c=0 \\;\\Rightarrow\\; \\text{centre }(-f,-g),\\ r=\\sqrt{f^2+g^2-c}$$",
+    "$$m_{\\text{tangent}}\\times m_{\\text{radius}}=-1$$",
+    "$$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$$",
+    "$$b^2-4ac>0 \\text{ (two intersections)},\\quad =0 \\text{ (tangent)},\\quad <0 \\text{ (no intersection)}$$",
+    "$$M=\\left(\\dfrac{x_1+x_2}{2},\\ \\dfrac{y_1+y_2}{2}\\right)$$",
+    "$$\\text{Perpendicular bisector of } AB: \\text{ passes through } M \\text{ with gradient } -\\dfrac{1}{m_{AB}}$$",
+    "$$\\angle PRQ = 90^{\\circ} \\iff PQ \\text{ is a diameter of the circle through } P,Q,R$$"
+  ],
+  "visual_explanation": "In the first picture, look at the right-angle mark at $P$ first — that square tells you the whole method: the radius $CP$ (blue) and the tangent line (pink) always cross at $90°$, so you can get the tangent's gradient just by flipping and negating the radius's gradient. In the second picture, fix your eye on the circle $x^2+y^2=25$ and compare the three horizontal lines: the blue one slices through at two labelled points (discriminant $>0$), the green one just grazes the top at one point (discriminant $=0$, a tangent), and the red one floats above the circle entirely, never touching it (discriminant $<0$). That ordering — cuts, touches, misses — is exactly what the sign of $b^2-4ac$ is telling you algebraically.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Tangent perpendicular to the radius",
+      "caption": "The radius $CP$ meets the tangent at $P$ at a right angle — that relationship is how the tangent's gradient is found.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "C",
+          "x": 1.0,
+          "y": 4.0,
+          "label": "C(1, 4)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "P",
+          "x": 6.0,
+          "y": -1.0,
+          "label": "P(6, −1)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A",
+          "x": 3.0,
+          "y": -4.0,
+          "label": "",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 9.0,
+          "y": 2.0,
+          "label": "",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "C",
+          "end": "P",
+          "label": "radius",
+          "style": "solid",
+          "colour": "blue"
+        },
+        {
+          "start": "A",
+          "end": "B",
+          "label": "tangent at P",
+          "style": "solid",
+          "colour": "pink"
+        }
+      ],
+      "polygons": [],
+      "circles": [
+        {
+          "center": "C",
+          "radius": 7.0710678,
+          "through": null,
+          "dashed": false,
+          "colour": "ink"
+        }
+      ],
+      "angles": [
+        {
+          "at": "P",
+          "start": "C",
+          "end": "B",
+          "label": "90°",
+          "right": true,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": true,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "C",
+            "x": 1.0,
+            "y": 4.0,
+            "label": "C(1, 4)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "P",
+            "x": 6.0,
+            "y": -1.0,
+            "label": "P(6, −1)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A",
+            "x": 3.0,
+            "y": -4.0,
+            "label": "",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 9.0,
+            "y": 2.0,
+            "label": "",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 1.0,
+            "y1": 4.0,
+            "x2": 6.0,
+            "y2": -1.0,
+            "label": "radius",
+            "style": "solid",
+            "colour": "blue",
+            "length": 7.0710678118654755,
+            "name": "CP"
+          },
+          {
+            "x1": 3.0,
+            "y1": -4.0,
+            "x2": 9.0,
+            "y2": 2.0,
+            "label": "tangent at P",
+            "style": "solid",
+            "colour": "pink",
+            "length": 8.48528137423857,
+            "name": "AB"
+          }
+        ],
+        "polygons": [],
+        "circles": [
+          {
+            "cx": 1.0,
+            "cy": 4.0,
+            "r": 7.0710678,
+            "dashed": false,
+            "colour": "ink"
+          }
+        ],
+        "angles": [
+          {
+            "x": 6.0,
+            "y": -1.0,
+            "ax": 1.0,
+            "ay": 4.0,
+            "bx": 9.0,
+            "by": 2.0,
+            "label": "90°",
+            "right": true,
+            "colour": "magenta",
+            "size": 90.0,
+            "name": "CPB"
+          }
+        ],
+        "texts": [],
+        "axes": true,
+        "x_min": -6.0710678,
+        "x_max": 9.0,
+        "y_min": -4.0,
+        "y_max": 11.0710678
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "How many times does a line meet the circle?",
+      "caption": "For $x^2+y^2=25$: $y=3$ cuts twice (discriminant $>0$), $y=5$ touches once (discriminant $=0$), $y=7$ misses entirely (discriminant $<0$).",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "O",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "O",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "L1",
+          "x": -6.0,
+          "y": 3.0,
+          "label": "",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "L2",
+          "x": 6.0,
+          "y": 3.0,
+          "label": "",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "L3",
+          "x": -6.0,
+          "y": 5.0,
+          "label": "",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "L4",
+          "x": 6.0,
+          "y": 5.0,
+          "label": "",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "L5",
+          "x": -6.0,
+          "y": 7.0,
+          "label": "",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "L6",
+          "x": 6.0,
+          "y": 7.0,
+          "label": "",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A",
+          "x": -4.0,
+          "y": 3.0,
+          "label": "(−4, 3)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 4.0,
+          "y": 3.0,
+          "label": "(4, 3)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "T",
+          "x": 0.0,
+          "y": 5.0,
+          "label": "(0, 5)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "L1",
+          "end": "L2",
+          "label": "secant: y = 3",
+          "style": "solid",
+          "colour": "blue"
+        },
+        {
+          "start": "L3",
+          "end": "L4",
+          "label": "tangent: y = 5",
+          "style": "solid",
+          "colour": "green"
+        },
+        {
+          "start": "L5",
+          "end": "L6",
+          "label": "misses: y = 7",
+          "style": "solid",
+          "colour": "red"
+        }
+      ],
+      "polygons": [],
+      "circles": [
+        {
+          "center": "O",
+          "radius": 5.0,
+          "through": null,
+          "dashed": false,
+          "colour": "ink"
+        }
+      ],
+      "angles": [],
+      "texts": [],
+      "axes": true,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "O",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "O",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "L1",
+            "x": -6.0,
+            "y": 3.0,
+            "label": "",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "L2",
+            "x": 6.0,
+            "y": 3.0,
+            "label": "",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "L3",
+            "x": -6.0,
+            "y": 5.0,
+            "label": "",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "L4",
+            "x": 6.0,
+            "y": 5.0,
+            "label": "",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "L5",
+            "x": -6.0,
+            "y": 7.0,
+            "label": "",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "L6",
+            "x": 6.0,
+            "y": 7.0,
+            "label": "",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A",
+            "x": -4.0,
+            "y": 3.0,
+            "label": "(−4, 3)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 4.0,
+            "y": 3.0,
+            "label": "(4, 3)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "T",
+            "x": 0.0,
+            "y": 5.0,
+            "label": "(0, 5)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": -6.0,
+            "y1": 3.0,
+            "x2": 6.0,
+            "y2": 3.0,
+            "label": "secant: y = 3",
+            "style": "solid",
+            "colour": "blue",
+            "length": 12.0,
+            "name": "L1L2"
+          },
+          {
+            "x1": -6.0,
+            "y1": 5.0,
+            "x2": 6.0,
+            "y2": 5.0,
+            "label": "tangent: y = 5",
+            "style": "solid",
+            "colour": "green",
+            "length": 12.0,
+            "name": "L3L4"
+          },
+          {
+            "x1": -6.0,
+            "y1": 7.0,
+            "x2": 6.0,
+            "y2": 7.0,
+            "label": "misses: y = 7",
+            "style": "solid",
+            "colour": "red",
+            "length": 12.0,
+            "name": "L5L6"
+          }
+        ],
+        "polygons": [],
+        "circles": [
+          {
+            "cx": 0.0,
+            "cy": 0.0,
+            "r": 5.0,
+            "dashed": false,
+            "colour": "ink"
+          }
+        ],
+        "angles": [],
+        "texts": [],
+        "axes": true,
+        "x_min": -6.0,
+        "x_max": 6.0,
+        "y_min": -5.0,
+        "y_max": 7.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "The circle $C$ has equation $(x-1)^2+(y-4)^2=50$. The point $P(6,-1)$ lies on $C$. (a) Find an equation of the tangent to $C$ at $P$, giving your answer in the form $ax+by+c=0$ where $a$, $b$, $c$ are integers. (b) Hence verify, using the discriminant, that this line meets $C$ at exactly one point.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$C=(1,4),\\ r=\\sqrt{50}$$",
+        "explanation": "Compare the given equation with $(x-a)^2+(y-b)^2=r^2$ to read off the centre and radius."
+      },
+      {
+        "step_number": 2,
+        "work": "$$m_{CP}=\\frac{-1-4}{6-1}=-1$$",
+        "explanation": "Find the gradient of the radius $CP$ joining the centre to $P(6,-1)$."
+      },
+      {
+        "step_number": 3,
+        "work": "$$m_{\\text{tangent}}=-\\frac{1}{m_{CP}}=1$$",
+        "explanation": "The tangent at $P$ is perpendicular to the radius $CP$, so its gradient is the negative reciprocal of $-1$."
+      },
+      {
+        "step_number": 4,
+        "work": "$$y+1=1(x-6)$$",
+        "explanation": "Use the point-gradient form through $P(6,-1)$ with gradient $1$."
+      },
+      {
+        "step_number": 5,
+        "work": "$$x-y-7=0$$",
+        "explanation": "Rearrange into the required form $ax+by+c=0$ with integer coefficients — this answers part (a)."
+      },
+      {
+        "step_number": 6,
+        "work": "$$x^2+y^2-2x-8y-33=0$$",
+        "explanation": "Expand $C$'s equation: $(x-1)^2+(y-4)^2=50$ becomes this form, ready for substitution."
+      },
+      {
+        "step_number": 7,
+        "work": "$$x^2+(x-7)^2-2x-8(x-7)-33=0$$",
+        "explanation": "Substitute $y=x-7$ (from the tangent equation) into the expanded circle equation."
+      },
+      {
+        "step_number": 8,
+        "work": "$$2x^2-24x+72=0$$",
+        "explanation": "Expand and collect like terms."
+      },
+      {
+        "step_number": 9,
+        "work": "$$x^2-12x+36=0$$",
+        "explanation": "Divide through by 2 to simplify."
+      },
+      {
+        "step_number": 10,
+        "work": "$$(x-6)^2=0 \\;\\Rightarrow\\; b^2-4ac=144-144=0$$",
+        "explanation": "The quadratic factorises as a perfect square, giving a repeated root — the discriminant is exactly zero, confirming tangency."
+      }
+    ],
+    "result": "The tangent at $P$ is $$x-y-7=0,$$ and since substituting it into $C$ gives a repeated root at $x=6$ (discriminant $=0$), the line touches $C$ at exactly one point, $(6,-1)$."
+  },
+  "why_the_method_works": "A tangent touches a circle at exactly one point, so it can't cut into the circle on either side of that point — the only direction that achieves this is perpendicular to the radius there. Algebraically, substituting any line into the circle's equation always produces a quadratic in $x$ (or $y$); if the line only shares one point with the circle, that quadratic must have a repeated root, which is precisely the condition $b^2-4ac=0$.",
+  "common_mistakes": [
+    "Leaving terms on both sides before applying the discriminant — you must fully rearrange to $ax^2+bx+c=0$ first, or the values of $a$, $b$, $c$ (and the sign) will be wrong.",
+    "Taking the negative of a gradient instead of the negative reciprocal when finding a perpendicular direction, e.g. writing $m=-\\tfrac12$ as the perpendicular to $m=\\tfrac12$ instead of $m=-2$.",
+    "Pairing coordinates inconsistently in the midpoint or gradient formula, e.g. computing $\\frac{x_1+y_2}{2}$ instead of $\\frac{x_1+x_2}{2}$.",
+    "Concluding a line 'doesn't touch the circle' when the discriminant is positive — remembering the direction of the inequality (which sign means what) is essential, not just computing $b^2-4ac$."
+  ],
+  "exam_tips": [
+    "If a question says 'show that a line is tangent to a circle', always finish with an explicit statement that the discriminant equals zero (or exhibit the repeated root) — this is usually a separate accuracy mark on the scheme.",
+    "When asked for an answer 'in the form $ax+by+c=0$ where $a,b,c$ are integers', clear any fractions and move every term to one side — leaving the equation as $y=mx+c$ will lose the final mark.",
+    "For 'circle through three points' problems, choose the two chords that give the simplest perpendicular bisectors (e.g. one chord horizontal or vertical) to minimise algebra.",
+    "Sketch the circle and line roughly before solving — it instantly flags whether your final coordinates are sensible and helps catch sign slips early."
+  ],
+  "calculator_guidance": "On a Casio fx-CG50, after substituting the line into the circle, use the Equation (EQUA) solver to find the roots of the resulting quadratic directly, or graph the circle as two functions $y=b\\pm\\sqrt{r^2-(x-a)^2}$ alongside the line to visually confirm the number of intersection points before committing to algebra.",
+  "memory_trick": "TRAP: Tangent and Radius Always meet Perpendicular — the radius and the tangent line cross at exactly $90°$ at the point of contact, every single time.",
+  "quick_practice": {
+    "prompt": "The circle $C$ has equation $(x+2)^2+(y-3)^2=20$. The point $A(2,5)$ lies on $C$. Find an equation of the tangent to $C$ at $A$, giving your answer in the form $ax+by+c=0$ with integer $a$, $b$, $c$.",
+    "answer": "Centre $(-2,3)$, so $m_{CA}=\\frac{5-3}{2-(-2)}=\\frac12$, giving tangent gradient $-2$. Using $A(2,5)$: $y-5=-2(x-2)$, which rearranges to $$2x+y-9=0.$$"
+  },
+  "challenge_question": {
+    "prompt": "Points $P(-3,2)$ and $Q(5,-4)$ are the endpoints of a diameter of a circle $C$, and the point $R(1,4)$ lies on $C$. (a) Find the equation of $C$. (b) Prove that $\\angle PRQ = 90°$.",
+    "answer": "Midpoint of $PQ$ is $(1,-1)$ and $|PQ|=\\sqrt{8^2+6^2}=10$, so $r=5$, giving $$(x-1)^2+(y+1)^2=25.$$ For (b): $m_{RP}=\\frac{2-4}{-3-1}=\\frac12$ and $m_{RQ}=\\frac{-4-4}{5-1}=-2$; since $\\frac12\\times(-2)=-1$, $RP\\perp RQ$, so $\\angle PRQ=90°$ — consistent with $PQ$ being a diameter (angle in a semicircle)."
+  },
+  "verified": true,
+  "verification_notes": []
+}

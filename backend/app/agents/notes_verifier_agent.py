@@ -63,8 +63,20 @@ async def verify_notes(subtopic: str, content: dict) -> dict:
 
     provider = get_llm_provider(AgentRole.VERIFIER)
     prompt = f"Notes content to verify (JSON):\n{content}"
-    raw = await provider.complete(system=NOTES_VERIFIER_SYSTEM_PROMPT, user_prompt=prompt, max_tokens=2048, temperature=0.0)
-    ai_check = extract_json_object(raw)
+    # See solver_agent.py: 2048 was sized for Gemini's terser output and
+    # truncates mid-JSON-string on Claude Sonnet 5's more verbose issue
+    # explanations.
+    # One retry on an unparseable/truncated reply — an occasional malformed
+    # response shouldn't sink a whole notes page. 16000 leaves room for the
+    # model's thinking (which counts against max_tokens) on long pages.
+    for attempt in range(2):
+        raw = await provider.complete(system=NOTES_VERIFIER_SYSTEM_PROMPT, user_prompt=prompt, max_tokens=16000, temperature=0.0)
+        try:
+            ai_check = extract_json_object(raw)
+            break
+        except ValueError:
+            if attempt == 1:
+                raise
 
     issues = list(ai_check.get("issues", []))
     is_correct = ai_check.get("is_correct", True)
@@ -143,8 +155,10 @@ async def _run_worked_example_check(subtopic: str, content: dict) -> dict | None
         return None  # no deterministic check for this subtopic yet
 
     try:
+        # 4000, not 500: the model's thinking counts against max_tokens, and
+        # 500 left nothing for the reply, so this check was always skipped.
         raw = await provider.complete(
-            system=extraction_prompt, user_prompt=prompt, max_tokens=500, temperature=0.0
+            system=extraction_prompt, user_prompt=prompt, max_tokens=4000, temperature=0.0
         )
         params = extract_json_object(raw)
         return run_check(params)
@@ -181,3 +195,29 @@ def _run_latex_check(content: dict) -> dict:
         return check_latex_wrapping(content)
     except Exception as exc:  # noqa: BLE001
         return {"is_correct": True, "issues": [], "note": f"LaTeX-wrapping check skipped: {exc}"}
+
+
+_PICTURE_CHECK_PROMPT = """You check the "Picture it" text of a maths revision page against the
+EXACT facts of the diagrams the app drew. You did not write it. Flag every statement in the text
+that the drawn data contradicts or does not support: wrong numbers or coordinates, wrong
+comparisons (e.g. calling a bar "widest" when another is wider), features that are not drawn (e.g.
+"dashed lines" or "crosses" that the conventions say aren't there), wrong layout words (e.g.
+"left/right" when diagrams are stacked), and wrong maths. Ignore style.
+
+Respond ONLY with a single JSON object: {"is_correct": boolean, "issues": [string]}"""
+
+
+async def verify_picture(explanation: str, diagram_facts: list[str], conventions: str) -> dict:
+    provider = get_llm_provider(AgentRole.VERIFIER)
+    prompt = (
+        f"{conventions}\n\nDRAWN DIAGRAMS (exact):\n"
+        + "\n".join(f"{i + 1}. {fact}" for i, fact in enumerate(diagram_facts))
+        + f"\n\nTEXT TO CHECK:\n{explanation}"
+    )
+    for attempt in range(2):
+        raw = await provider.complete(system=_PICTURE_CHECK_PROMPT, user_prompt=prompt, max_tokens=16000, temperature=0.0)
+        try:
+            return extract_json_object(raw)
+        except ValueError:
+            if attempt == 1:
+                raise

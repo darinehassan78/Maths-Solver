@@ -1,0 +1,508 @@
+{
+  "topic_title": "Conservation of Mechanical Energy and the Work–Energy Principle",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 2 (WME02)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "This is THE tool for distance/speed problems on slopes and rough surfaces where $F=ma$ gets messy because the acceleration isn't constant — instead of chasing vectors, you just balance energy accounts. It shows up constantly in M2 exam papers combined with friction, inclines and even connected particles.",
+  "key_ideas": [
+    "Mechanical energy (KE + GPE) is conserved only when gravity is the only force doing work — friction, air resistance and applied forces are the energy 'leaks'.",
+    "$KE=\\tfrac12mv^2$ and $GPE=mgh$ — only the *change* in height matters, so pick any convenient zero level.",
+    "Work–energy principle: $\\text{initial total energy} - \\text{work done against resistances} = \\text{final total energy}$.",
+    "Work done against friction uses the distance travelled **along the path**, never the vertical height.",
+    "Normal reaction never does work — it's always perpendicular to the motion."
+  ],
+  "formulas": [
+    "$$KE=\\tfrac12mv^2 \\qquad GPE=mgh$$",
+    "$$W=Fd\\ \\text{(force in direction of motion} \\times \\text{distance)}$$",
+    "$$\\text{Work done against gravity}=mgh$$",
+    "$$\\tfrac12mu^2+mgh_1=\\tfrac12mv^2+mgh_2 \\ \\text{(gravity only — mechanical energy conserved)}$$",
+    "$$\\text{Initial KE (+PE)} - \\text{work done against friction/resistance} = \\text{Final KE (+PE)}$$",
+    "$$P=\\dfrac{W}{t}=Fv$$"
+  ],
+  "visual_explanation": "Look at the slope diagram first: the particle $P$ sits on the incline with three forces drawn in their true directions — the weight straight down, the normal reaction $R$ square to the surface, and friction acting back down the slope because the particle is moving up. Resolving perpendicular to the slope gives $R$, and then $F=\\mu R$. The bar underneath turns the energy equation into a picture: the whole $64\\text{ J}$ bar of starting kinetic energy is sliced into the chunk 'spent' lifting the particle against gravity and the chunk 'lost' to friction — once both chunks are used up, the particle is momentarily at rest.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Forces on the particle on the slope",
+      "caption": "The particle moves up the $30°$ slope; $R$ is perpendicular to the plane and friction $F=\\mu R$ acts down the slope, opposing the motion.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "A",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 5.0,
+          "y": 2.89,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "H",
+          "x": 5.0,
+          "y": 0.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "P",
+          "x": 2.5,
+          "y": 1.44,
+          "label": "P (2 kg)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "W",
+          "x": 2.5,
+          "y": -1.5,
+          "label": "Weight, mg = 19.6 N",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "N",
+          "x": 1.23,
+          "y": 3.65,
+          "label": "Normal reaction, R ≈ 17.0 N",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "Fr",
+          "x": 1.95,
+          "y": 1.12,
+          "label": "Friction, F = μR ≈ 4.24 N",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "A",
+          "end": "B",
+          "label": "incline",
+          "style": "solid",
+          "colour": "slate"
+        },
+        {
+          "start": "A",
+          "end": "H",
+          "label": "",
+          "style": "dashed",
+          "colour": "slate"
+        },
+        {
+          "start": "P",
+          "end": "W",
+          "label": "",
+          "style": "arrow",
+          "colour": "ink"
+        },
+        {
+          "start": "P",
+          "end": "N",
+          "label": "",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "P",
+          "end": "Fr",
+          "label": "",
+          "style": "arrow",
+          "colour": "red"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [
+        {
+          "at": "A",
+          "start": "H",
+          "end": "B",
+          "label": "30°",
+          "right": false,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "A",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 5.0,
+            "y": 2.89,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "H",
+            "x": 5.0,
+            "y": 0.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "P",
+            "x": 2.5,
+            "y": 1.44,
+            "label": "P (2 kg)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "W",
+            "x": 2.5,
+            "y": -1.5,
+            "label": "Weight, mg = 19.6 N",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "N",
+            "x": 1.23,
+            "y": 3.65,
+            "label": "Normal reaction, R ≈ 17.0 N",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "Fr",
+            "x": 1.95,
+            "y": 1.12,
+            "label": "Friction, F = μR ≈ 4.24 N",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 5.0,
+            "y2": 2.89,
+            "label": "incline",
+            "style": "solid",
+            "colour": "slate",
+            "length": 5.775127704215726,
+            "name": "AB"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 5.0,
+            "y2": 0.0,
+            "label": "",
+            "style": "dashed",
+            "colour": "slate",
+            "length": 5.0,
+            "name": "AH"
+          },
+          {
+            "x1": 2.5,
+            "y1": 1.44,
+            "x2": 2.5,
+            "y2": -1.5,
+            "label": "",
+            "style": "arrow",
+            "colour": "ink",
+            "length": 2.94,
+            "name": "PW"
+          },
+          {
+            "x1": 2.5,
+            "y1": 1.44,
+            "x2": 1.23,
+            "y2": 3.65,
+            "label": "",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 2.5489213404889526,
+            "name": "PN"
+          },
+          {
+            "x1": 2.5,
+            "y1": 1.44,
+            "x2": 1.95,
+            "y2": 1.12,
+            "label": "",
+            "style": "arrow",
+            "colour": "red",
+            "length": 0.6363175307973213,
+            "name": "PFr"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 5.0,
+            "ay": 0.0,
+            "bx": 5.0,
+            "by": 2.89,
+            "label": "30°",
+            "right": false,
+            "colour": "magenta",
+            "size": 30.02791226984655,
+            "name": "HAB"
+          }
+        ],
+        "texts": [],
+        "axes": false,
+        "x_min": 0.0,
+        "x_max": 5.0,
+        "y_min": -1.5,
+        "y_max": 3.65
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "bar_model",
+      "title": "Where the initial 64 J of kinetic energy goes",
+      "caption": "The $64\\text{ J}$ of starting KE is used up overcoming gravity and friction before the particle stops.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [
+        {
+          "label": "Initial KE = 64 J",
+          "parts": [
+            {
+              "label": "Work against gravity ≈ 44.7 J",
+              "value": 44.7,
+              "colour": "blue"
+            },
+            {
+              "label": "Work against friction ≈ 19.3 J",
+              "value": 19.3,
+              "colour": "orange"
+            }
+          ]
+        }
+      ],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": [
+        64.0
+      ]
+    }
+  ],
+  "worked_example": {
+    "prompt": "A particle of mass $2\\text{ kg}$ is projected up a line of greatest slope of a rough plane inclined at $30°$ to the horizontal, with initial speed $8\\text{ m s}^{-1}$. The coefficient of friction between the particle and the plane is $0.25$. Modelling the particle as a point mass, use the work–energy principle to find the distance it travels up the plane before it is first instantaneously at rest.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "Forces acting: weight $mg$, normal reaction $R$ perpendicular to the plane, friction $F=\\mu R$ acting down the slope (opposing the upward motion).",
+        "explanation": "Model the particle as a point mass; the plane is rough so friction does negative work as it moves up."
+      },
+      {
+        "step_number": 2,
+        "work": "$$R=mg\\cos30°=2(9.8)(0.8660)=16.97\\text{ N}$$\n$$F=\\mu R=0.25(16.97)=4.244\\text{ N}$$",
+        "explanation": "Resolve perpendicular to the plane (no acceleration in that direction) to find $R$, then use $F=\\mu R$."
+      },
+      {
+        "step_number": 3,
+        "work": "$$KE_{\\text{initial}}=\\tfrac12(2)(8)^2=64\\text{ J}, \\qquad KE_{\\text{final}}=0$$",
+        "explanation": "The particle starts with speed $8\\text{ m s}^{-1}$ and comes to instantaneous rest, so final KE is zero."
+      },
+      {
+        "step_number": 4,
+        "work": "$$KE_{\\text{initial}} = \\big(mg\\sin30°\\big)d + Fd$$\n$$64 = (9.8)d + (4.244)d = 14.04d$$",
+        "explanation": "Work–energy principle: all the initial KE is used doing work against the weight component along the slope and against friction, both acting over the same distance $d$."
+      },
+      {
+        "step_number": 5,
+        "work": "$$d=\\dfrac{64}{14.04}=4.56\\text{ m (3 s.f.)}$$",
+        "explanation": "Solve for $d$ and round to 3 significant figures, matching the accuracy of $g=9.8$."
+      }
+    ],
+    "result": "$$d \\approx 4.56\\text{ m}$$"
+  },
+  "why_the_method_works": "Newton's second law integrated along the path gives $\\int F\\,dx = \\int mv\\,\\frac{dv}{dx}\\,dx = \\tfrac12mv^2\\Big|_{\\text{final}}-\\tfrac12mv^2\\Big|_{\\text{initial}}$, i.e. the total work done by every force equals the change in kinetic energy; splitting that work into the conservative part (gravity, stored as GPE) and the non-conservative part (friction, lost as heat) gives exactly the work–energy statement used above.",
+  "common_mistakes": [
+    "Multiplying the friction force by the vertical height instead of the distance travelled along the slope — friction's work is $F\\times(\\text{path length})$, not $F\\times h$.",
+    "Forgetting the $mg\\sin\\theta$ term entirely on an incline and only accounting for friction, as if the surface were horizontal.",
+    "Getting the sign wrong on gravity's work: going up a slope, the particle does positive work against gravity ($+mgh$ removed from KE); coming down, gravity adds $+mgh$ to the KE.",
+    "Assuming the normal reaction does work because it's a 'force in the problem' — it never does, since it's always perpendicular to the motion."
+  ],
+  "exam_tips": [
+    "Always resolve perpendicular to the direction of motion first to find $R$, then compute $F=\\mu R$ before writing the energy equation.",
+    "Write the energy statement as a sentence first — 'initial KE = work against gravity + work against friction' — before substituting numbers, so sign errors are easier to catch.",
+    "State clearly whether mechanical energy is conserved (smooth surface, gravity only) or whether you need the full work–energy principle (friction/resistance present) — examiners reward this justification.",
+    "Use $g=9.8\\text{ m s}^{-2}$ throughout and round only your final answer, to 2 or 3 significant figures."
+  ],
+  "calculator_guidance": "Once the energy equation is reduced to a single linear equation in the unknown (distance, speed, or height), solve it directly on the GDC rather than by hand; store intermediate values like $R$ and $F$ using the calculator's memory to avoid compounding rounding errors before the final 3 s.f. answer.",
+  "memory_trick": "Think of mechanical energy as money in a joint KE/GPE bank account: gravity just transfers money for free between the two pots, but friction is a thief standing by the account withdrawing energy for good — once your KE pot hits zero, the thief (and gravity) have taken it all.",
+  "quick_practice": {
+    "prompt": "A particle of mass $0.5\\text{ kg}$ is released from rest on a smooth plane inclined at $20°$ to the horizontal. Using conservation of energy, find its speed after it has travelled $3\\text{ m}$ down the slope.",
+    "answer": "Height dropped $h=3\\sin20°=1.026\\text{ m}$. Energy conservation: $mgh=\\tfrac12mv^2 \\Rightarrow v^2=2gh=2(9.8)(1.026)=20.1$, so $$v\\approx4.48\\text{ m s}^{-1}\\ (3\\text{ s.f.})$$"
+  },
+  "challenge_question": {
+    "prompt": "A particle of mass $5\\text{ kg}$ is projected with speed $6\\text{ m s}^{-1}$ along a rough horizontal floor (coefficient of friction $0.3$) and slides $2\\text{ m}$ before reaching the bottom of a smooth plane inclined at $25°$ to the horizontal, up which it continues to move. Find the distance it travels up the incline before coming to instantaneous rest.",
+    "answer": "Initial KE $=\\tfrac12(5)(6)^2=90\\text{ J}$. Work done against friction on the floor $=\\mu mg d=0.3(5)(9.8)(2)=29.4\\text{ J}$, so KE entering the incline $=90-29.4=60.6\\text{ J}$. The incline is smooth, so $mgh=60.6 \\Rightarrow h=\\dfrac{60.6}{5(9.8)}=1.237\\text{ m}$. Distance up the incline $L=\\dfrac{h}{\\sin25°}=\\dfrac{1.237}{0.4226}$, so $$L\\approx2.93\\text{ m}\\ (3\\text{ s.f.})$$"
+  },
+  "verified": true,
+  "verification_notes": []
+}

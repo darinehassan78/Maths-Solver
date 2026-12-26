@@ -1,0 +1,482 @@
+{
+  "topic_title": "Vector Equation of a Line & Intersecting, Parallel, Skew Lines",
+  "topic": "Vectors",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Pure Mathematics 4 (WMA14)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "This is the classic P4 vectors exam question: you're given two 3D lines (often modelling paths of ships, planes or particles) and asked to show they meet, run parallel, or are skew — worth 8-12 marks and testing clean simultaneous-equation technique under pressure.",
+  "key_ideas": [
+    "A line needs just a point and a direction: $\\mathbf r=\\mathbf a+\\lambda\\mathbf b$.",
+    "Any point on the line is found by picking a value of $\\lambda$ — different lines must use DIFFERENT letters ($\\lambda$, $\\mu$).",
+    "To test intersection: equate the two lines, solve any TWO coordinate equations for $\\lambda$ and $\\mu$, then CHECK the third.",
+    "Parallel: direction vectors are scalar multiples. Skew: not parallel AND no consistent solution exists.",
+    "The angle between lines always uses the DIRECTION vectors, never the position vectors."
+  ],
+  "formulas": [
+    "$\\mathbf r=\\mathbf a+\\lambda\\mathbf b$",
+    "$\\mathbf r=\\mathbf c+\\lambda(\\mathbf d-\\mathbf c)$",
+    "$\\mathbf a\\cdot\\mathbf b=a_1b_1+a_2b_2+a_3b_3=|\\mathbf a||\\mathbf b|\\cos\\theta$",
+    "$\\mathbf a\\cdot\\mathbf b=0 \\iff \\mathbf a\\perp\\mathbf b$",
+    "$\\cos\\theta=\\left|\\dfrac{\\mathbf b_1\\cdot\\mathbf b_2}{|\\mathbf b_1||\\mathbf b_2|}\\right|$"
+  ],
+  "visual_explanation": "First picture: start at $A$ and keep adding the direction vector $\\mathbf b$ — at $\\lambda=1$ you land one 'step' along, at $\\lambda=2$ two steps along, all on the same straight line. Second picture: two lines with different directions crossing at a single point $P$ — in 2D this always happens if they're not parallel. That's exactly the algebra you do in 3D (equate, solve two equations, find $P$), except in 3D the leftover third equation can refuse to agree — that's the signature of skew lines.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Vector equation of a line: $\\mathbf r = \\mathbf a + \\lambda\\mathbf b$",
+      "caption": "Starting at $A$, each increase in $\\lambda$ slides you further along the line in steps of the direction vector $\\mathbf b$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "A",
+          "x": 1.0,
+          "y": 1.0,
+          "label": "A (λ = 0)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "R1",
+          "x": 3.0,
+          "y": 2.0,
+          "label": "λ = 1",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "R2",
+          "x": 5.0,
+          "y": 3.0,
+          "label": "λ = 2",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "A",
+          "end": "R2",
+          "label": "r = a + λb",
+          "style": "thick",
+          "colour": "ink"
+        },
+        {
+          "start": "A",
+          "end": "R1",
+          "label": "b",
+          "style": "arrow",
+          "colour": "blue"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": true,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "A",
+            "x": 1.0,
+            "y": 1.0,
+            "label": "A (λ = 0)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "R1",
+            "x": 3.0,
+            "y": 2.0,
+            "label": "λ = 1",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "R2",
+            "x": 5.0,
+            "y": 3.0,
+            "label": "λ = 2",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 1.0,
+            "y1": 1.0,
+            "x2": 5.0,
+            "y2": 3.0,
+            "label": "r = a + λb",
+            "style": "thick",
+            "colour": "ink",
+            "length": 4.47213595499958,
+            "name": "AR2"
+          },
+          {
+            "x1": 1.0,
+            "y1": 1.0,
+            "x2": 3.0,
+            "y2": 2.0,
+            "label": "b",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 2.23606797749979,
+            "name": "AR1"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [],
+        "texts": [],
+        "axes": true,
+        "x_min": 0.0,
+        "x_max": 5.0,
+        "y_min": 0.0,
+        "y_max": 3.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "Two non-parallel lines meeting at a point",
+      "caption": "l₁ and l₂ have different directions, so they cross at P(2, 2) — the 2D picture of exactly the algebra used to test intersection in 3D. If a third (z) equation disagreed, the lines would be skew instead.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "A",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "A (on l₁)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "E",
+          "x": 3.0,
+          "y": 3.0,
+          "label": null,
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "C",
+          "x": 4.0,
+          "y": 0.0,
+          "label": "C (on l₂)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "F",
+          "x": 1.0,
+          "y": 3.0,
+          "label": null,
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "P",
+          "x": 2.0,
+          "y": 2.0,
+          "label": "P(2, 2)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "A",
+          "end": "E",
+          "label": "l₁",
+          "style": "solid",
+          "colour": "blue"
+        },
+        {
+          "start": "C",
+          "end": "F",
+          "label": "l₂",
+          "style": "solid",
+          "colour": "orange"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": true,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "A",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "A (on l₁)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "E",
+            "x": 3.0,
+            "y": 3.0,
+            "label": "E",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "C",
+            "x": 4.0,
+            "y": 0.0,
+            "label": "C (on l₂)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "F",
+            "x": 1.0,
+            "y": 3.0,
+            "label": "F",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "P",
+            "x": 2.0,
+            "y": 2.0,
+            "label": "P(2, 2)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 3.0,
+            "y2": 3.0,
+            "label": "l₁",
+            "style": "solid",
+            "colour": "blue",
+            "length": 4.242640687119285,
+            "name": "AE"
+          },
+          {
+            "x1": 4.0,
+            "y1": 0.0,
+            "x2": 1.0,
+            "y2": 3.0,
+            "label": "l₂",
+            "style": "solid",
+            "colour": "orange",
+            "length": 4.242640687119285,
+            "name": "CF"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [],
+        "texts": [],
+        "axes": true,
+        "x_min": 0.0,
+        "x_max": 4.0,
+        "y_min": 0.0,
+        "y_max": 3.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "Line $l_1$ has equation $\\mathbf r=\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\\\1\\\\2\\end{pmatrix}$ and line $l_2$ has equation $\\mathbf r=\\begin{pmatrix}1\\\\3\\\\4\\end{pmatrix}+\\mu\\begin{pmatrix}1\\\\0\\\\1\\end{pmatrix}$. Show that $l_1$ and $l_2$ intersect, and find the point of intersection.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$\\mathbf b_1=\\begin{pmatrix}1\\\\1\\\\2\\end{pmatrix},\\qquad \\mathbf b_2=\\begin{pmatrix}1\\\\0\\\\1\\end{pmatrix}$$",
+        "explanation": "Neither direction vector is a scalar multiple of the other (the $y$-components $1$ and $0$ rule this out), so $l_1$ and $l_2$ are not parallel — they either intersect or are skew."
+      },
+      {
+        "step_number": 2,
+        "work": "$$1+\\lambda=1+\\mu \\quad (x)$$ $$2+\\lambda=3 \\quad (y)$$ $$3+2\\lambda=4+\\mu \\quad (z)$$",
+        "explanation": "Equating $l_1=l_2$ component by component gives three equations in the two unknowns $\\lambda$ and $\\mu$."
+      },
+      {
+        "step_number": 3,
+        "work": "$$\\lambda=1 \\text{ from } (y)$$ $$\\mu=\\lambda=1 \\text{ from } (x)$$",
+        "explanation": "Use two of the three equations to solve for $\\lambda$ and $\\mu$."
+      },
+      {
+        "step_number": 4,
+        "work": "$$\\text{LHS}=3+2(1)=5, \\qquad \\text{RHS}=4+1=5$$",
+        "explanation": "Substitute $\\lambda=1,\\ \\mu=1$ into the $z$-equation. Both sides agree, so these values satisfy all three equations simultaneously — the lines genuinely intersect."
+      },
+      {
+        "step_number": 5,
+        "work": "$$\\mathbf r=\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix}+1\\begin{pmatrix}1\\\\1\\\\2\\end{pmatrix}=\\begin{pmatrix}2\\\\3\\\\5\\end{pmatrix}$$",
+        "explanation": "Substitute $\\lambda=1$ back into $l_1$ (or $\\mu=1$ into $l_2$ as a check) to find the coordinates of the point of intersection."
+      }
+    ],
+    "result": "$l_1$ and $l_2$ intersect at the point $(2,3,5)$."
+  },
+  "why_the_method_works": "A point lies on a line only if its position vector equals $\\mathbf a+\\lambda\\mathbf b$ for some real $\\lambda$. If the same point is to lie on both lines, one pair of values $(\\lambda,\\mu)$ must satisfy all three coordinate equations at once. Two equations are enough to solve for the two unknowns, so the third equation is an independent check — it has no reason to hold unless the point truly exists in 3D space, which is exactly why a failed check reveals skew lines.",
+  "common_mistakes": [
+    "Solving only two of the three coordinate equations and stopping — forgetting to verify the third, which risks calling skew lines 'intersecting'.",
+    "Using the same letter $\\lambda$ for both lines instead of $\\lambda$ and $\\mu$, which silently (and wrongly) forces the two lines to meet at equal parameter values.",
+    "Finding the angle between two lines using the position vectors $\\mathbf a$ and $\\mathbf c$ instead of the direction vectors $\\mathbf b_1$ and $\\mathbf b_2$.",
+    "Declaring lines 'parallel' from direction vectors that merely look similar, without checking they are an exact scalar multiple (e.g. missing a sign flip)."
+  ],
+  "exam_tips": [
+    "Always label the two lines' parameters differently ($\\lambda$ for $l_1$, $\\mu$ for $l_2$) — this is penalised if missed.",
+    "For 'show that the lines intersect/are skew' questions, write out the verification of the third equation explicitly — this is the mark the examiner is looking for, not just the final answer.",
+    "To show lines are skew you need BOTH facts stated: direction vectors are not parallel, AND the three equations give no consistent $(\\lambda,\\mu)$.",
+    "Take the modulus in $\\cos\\theta=\\left|\\dfrac{\\mathbf b_1\\cdot\\mathbf b_2}{|\\mathbf b_1||\\mathbf b_2|}\\right|$ so you always report the acute angle between the lines."
+  ],
+  "calculator_guidance": "On a Casio fx-CG50, use the equation solver (or matrix/simultaneous equation mode) to solve any two of the three coordinate equations for $\\lambda$ and $\\mu$ as a quick check of your hand working, and use vector mode to verify dot products and magnitudes when finding the angle between lines — but you must still present the full algebraic method for the marks.",
+  "memory_trick": "A point of intersection must satisfy ALL THREE roads ($x$, $y$, $z$) — if the third road disagrees, the lines are ships passing in the night: SKEW, never meeting.",
+  "quick_practice": {
+    "prompt": "Find the vector equation of the line through $A(1,-2,3)$ and $B(4,1,-1)$, and determine whether the point $(7,4,-5)$ lies on this line.",
+    "answer": "$$\\mathbf r=\\begin{pmatrix}1\\\\-2\\\\3\\end{pmatrix}+\\lambda\\begin{pmatrix}3\\\\3\\\\-4\\end{pmatrix}$$ Taking $\\lambda=2$ gives $(7,4,-5)$, so the point DOES lie on the line."
+  },
+  "challenge_question": {
+    "prompt": "Lines $l_1:\\ \\mathbf r=\\begin{pmatrix}2\\\\1\\\\0\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\\\-1\\\\2\\end{pmatrix}$ and $l_2:\\ \\mathbf r=\\begin{pmatrix}0\\\\2\\\\3\\end{pmatrix}+\\mu\\begin{pmatrix}2\\\\1\\\\-1\\end{pmatrix}$ are given. Show that $l_1$ and $l_2$ are skew, then find the acute angle between their direction vectors, giving your answer in degrees to 1 decimal place.",
+    "answer": "Equating components gives $\\lambda-2\\mu=-2$, $\\lambda+\\mu=-1$, $2\\lambda+\\mu=3$. The first two give $\\lambda=-\\tfrac{4}{3},\\ \\mu=\\tfrac{1}{3}$, but substituting into the third gives $-\\tfrac{7}{3}\\neq 3$ — no consistent solution, and the direction vectors are not scalar multiples, so the lines are skew. For the angle: $\\mathbf b_1\\cdot\\mathbf b_2=2-1-2=-1$, $|\\mathbf b_1|=|\\mathbf b_2|=\\sqrt6$, so $\\cos\\theta=\\tfrac{1}{6}$, giving $\\theta\\approx 80.4^{\\circ}$."
+  },
+  "verified": true,
+  "verification_notes": []
+}

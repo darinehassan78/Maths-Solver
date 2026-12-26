@@ -1,0 +1,548 @@
+{
+  "topic_title": "Pulleys: Connected Particles and Newton's Second Law",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 1 (WME01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Pulley problems are a guaranteed M1 exam staple — they test whether you can split one connected system into two separate F=ma equations and solve them simultaneously, a skill that reappears in every 'connected particles' question (strings, cars and trailers, particles on tables).",
+  "key_ideas": [
+    "Light inextensible string ⇒ tension $T$ is the same throughout, and both masses have the same magnitude of acceleration $a$.",
+    "Smooth pulley ⇒ no friction at the pulley, so the tension is equal on both sides of it.",
+    "Treat each mass separately: draw its own force diagram, then apply $F=ma$ in the direction that mass actually moves.",
+    "Add the two equations together to eliminate $T$ and solve for $a$ first; substitute back to find $T$.",
+    "The force on the pulley itself is the vector sum of the two tensions — equal to $2T$ only when both string sections hang vertically and parallel."
+  ],
+  "formulas": [
+    "$F=ma$ (resultant force = mass × acceleration, along the direction of motion)",
+    "$T-m_2g=m_2a$ (lighter mass $m_2$, accelerating upward)",
+    "$m_1g-T=m_1a$ (heavier mass $m_1$, accelerating downward)",
+    "$$a=\\dfrac{(m_1-m_2)g}{m_1+m_2}$$",
+    "$$T=\\dfrac{2m_1m_2g}{m_1+m_2}$$",
+    "$$F_{pulley}=2T \\text{ (when both string sections hang vertically, parallel downward pulls)}$$",
+    "$T=m_{table}a$ and $m_{hang}g-T=m_{hang}a$ (one particle on a smooth horizontal table, string over a pulley at the edge)"
+  ],
+  "visual_explanation": "Look at the pulley at the top first, with the string running down to the 5 kg mass on the left and the 3 kg mass on the right. On each mass there are two force arrows: blue for tension $T$, red for weight. The blue tension arrows are drawn the SAME length on both sides — that's the smooth-pulley rule, $T$ is identical throughout the string. The red weight arrows are NOT the same length: the 5 kg mass's red arrow is longer than the 3 kg mass's, because $5g>3g$. That length difference is exactly why the heavier mass wins the tug-of-war — the green arrows confirm it, showing the 5 kg mass accelerating downward and the 3 kg mass accelerating upward with the same magnitude $a$, just as in the worked example.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Force diagram for the 5 kg – 3 kg pulley system",
+      "caption": "Blue tension arrows are equal length on both sides (smooth pulley ⇒ same $T$); the red weight arrow on the $5\\,\\text{kg}$ mass is longer than on the $3\\,\\text{kg}$ mass since $5g>3g$ — this is why it falls while the lighter mass rises, shown by the green acceleration arrows.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "Pulley",
+          "x": 0.0,
+          "y": 5.0,
+          "label": "smooth pulley",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "M1",
+          "x": -2.0,
+          "y": 2.0,
+          "label": "5 kg",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "M2",
+          "x": 2.0,
+          "y": 2.0,
+          "label": "3 kg",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "T1top",
+          "x": -2.0,
+          "y": 3.47,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "W1bottom",
+          "x": -2.0,
+          "y": 0.04,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "T2top",
+          "x": 2.0,
+          "y": 3.47,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "W2bottom",
+          "x": 2.0,
+          "y": 0.824,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A1start",
+          "x": -2.6,
+          "y": 2.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A1end",
+          "x": -2.6,
+          "y": 1.4,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A2start",
+          "x": 2.6,
+          "y": 2.0,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A2end",
+          "x": 2.6,
+          "y": 2.6,
+          "label": "",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "Pulley",
+          "end": "M1",
+          "label": "string",
+          "style": "thick",
+          "colour": "slate"
+        },
+        {
+          "start": "Pulley",
+          "end": "M2",
+          "label": "string",
+          "style": "thick",
+          "colour": "slate"
+        },
+        {
+          "start": "M1",
+          "end": "T1top",
+          "label": "T",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "M1",
+          "end": "W1bottom",
+          "label": "5g",
+          "style": "arrow",
+          "colour": "red"
+        },
+        {
+          "start": "M2",
+          "end": "T2top",
+          "label": "T",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "M2",
+          "end": "W2bottom",
+          "label": "3g",
+          "style": "arrow",
+          "colour": "red"
+        },
+        {
+          "start": "A1start",
+          "end": "A1end",
+          "label": "a",
+          "style": "arrow",
+          "colour": "green"
+        },
+        {
+          "start": "A2start",
+          "end": "A2end",
+          "label": "a",
+          "style": "arrow",
+          "colour": "green"
+        }
+      ],
+      "polygons": [],
+      "circles": [
+        {
+          "center": "Pulley",
+          "radius": 0.3,
+          "through": null,
+          "dashed": false,
+          "colour": "ink"
+        }
+      ],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "Pulley",
+            "x": 0.0,
+            "y": 5.0,
+            "label": "smooth pulley",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "M1",
+            "x": -2.0,
+            "y": 2.0,
+            "label": "5 kg",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "M2",
+            "x": 2.0,
+            "y": 2.0,
+            "label": "3 kg",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "T1top",
+            "x": -2.0,
+            "y": 3.47,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "W1bottom",
+            "x": -2.0,
+            "y": 0.04,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "T2top",
+            "x": 2.0,
+            "y": 3.47,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "W2bottom",
+            "x": 2.0,
+            "y": 0.824,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A1start",
+            "x": -2.6,
+            "y": 2.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A1end",
+            "x": -2.6,
+            "y": 1.4,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A2start",
+            "x": 2.6,
+            "y": 2.0,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A2end",
+            "x": 2.6,
+            "y": 2.6,
+            "label": "",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 5.0,
+            "x2": -2.0,
+            "y2": 2.0,
+            "label": "string",
+            "style": "thick",
+            "colour": "slate",
+            "length": 3.605551275463989,
+            "name": "PulleyM1"
+          },
+          {
+            "x1": 0.0,
+            "y1": 5.0,
+            "x2": 2.0,
+            "y2": 2.0,
+            "label": "string",
+            "style": "thick",
+            "colour": "slate",
+            "length": 3.605551275463989,
+            "name": "PulleyM2"
+          },
+          {
+            "x1": -2.0,
+            "y1": 2.0,
+            "x2": -2.0,
+            "y2": 3.47,
+            "label": "T",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 1.4700000000000002,
+            "name": "M1T1top"
+          },
+          {
+            "x1": -2.0,
+            "y1": 2.0,
+            "x2": -2.0,
+            "y2": 0.04,
+            "label": "5g",
+            "style": "arrow",
+            "colour": "red",
+            "length": 1.96,
+            "name": "M1W1bottom"
+          },
+          {
+            "x1": 2.0,
+            "y1": 2.0,
+            "x2": 2.0,
+            "y2": 3.47,
+            "label": "T",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 1.4700000000000002,
+            "name": "M2T2top"
+          },
+          {
+            "x1": 2.0,
+            "y1": 2.0,
+            "x2": 2.0,
+            "y2": 0.824,
+            "label": "3g",
+            "style": "arrow",
+            "colour": "red",
+            "length": 1.1760000000000002,
+            "name": "M2W2bottom"
+          },
+          {
+            "x1": -2.6,
+            "y1": 2.0,
+            "x2": -2.6,
+            "y2": 1.4,
+            "label": "a",
+            "style": "arrow",
+            "colour": "green",
+            "length": 0.6000000000000001,
+            "name": "A1startA1end"
+          },
+          {
+            "x1": 2.6,
+            "y1": 2.0,
+            "x2": 2.6,
+            "y2": 2.6,
+            "label": "a",
+            "style": "arrow",
+            "colour": "green",
+            "length": 0.6000000000000001,
+            "name": "A2startA2end"
+          }
+        ],
+        "polygons": [],
+        "circles": [
+          {
+            "cx": 0.0,
+            "cy": 5.0,
+            "r": 0.3,
+            "dashed": false,
+            "colour": "ink"
+          }
+        ],
+        "angles": [],
+        "texts": [],
+        "axes": false,
+        "x_min": -2.6,
+        "x_max": 2.6,
+        "y_min": 0.04,
+        "y_max": 5.3
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "Two particles of mass $5\\,\\text{kg}$ and $3\\,\\text{kg}$ are connected by a light inextensible string which passes over a smooth fixed pulley. The system is released from rest. Find the acceleration of the particles and the tension in the string.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "Model: particles, light inextensible string, smooth pulley $\\Rightarrow$ equal tension $T$ throughout, equal acceleration $a$ for both masses.",
+        "explanation": "State the assumptions before writing any equations — this links the two separate bodies into one system."
+      },
+      {
+        "step_number": 2,
+        "work": "$$5g - T = 5a \\quad (1)$$",
+        "explanation": "For the 5 kg mass (heavier, so it accelerates downward): resultant force = weight down minus tension up."
+      },
+      {
+        "step_number": 3,
+        "work": "$$T - 3g = 3a \\quad (2)$$",
+        "explanation": "For the 3 kg mass (lighter, so it accelerates upward): resultant force = tension up minus weight down."
+      },
+      {
+        "step_number": 4,
+        "work": "$$(1)+(2): \\ 5g-3g=5a+3a \\Rightarrow 2g=8a$$",
+        "explanation": "Adding the two equations eliminates $T$, leaving one equation in $a$ only."
+      },
+      {
+        "step_number": 5,
+        "work": "$$a=\\dfrac{2g}{8}=\\dfrac{2(9.8)}{8}=2.45\\,\\text{m s}^{-2}$$",
+        "explanation": "Solve for $a$ using $g=9.8\\,\\text{m s}^{-2}$."
+      },
+      {
+        "step_number": 6,
+        "work": "$$T=3(g+a)=3(9.8+2.45)=36.75\\,\\text{N} \\approx 36.8\\,\\text{N}$$",
+        "explanation": "Substitute $a$ back into equation (2) to find $T$ (round to 3 s.f.)."
+      },
+      {
+        "step_number": 7,
+        "work": "$$\\text{Check: } 5(g-a)=5(9.8-2.45)=36.75\\,\\text{N} \\ \\checkmark$$",
+        "explanation": "Verify using equation (1) — both give the same $T$, confirming the solution is consistent."
+      }
+    ],
+    "result": "$a=2.45\\,\\text{m s}^{-2}$ and $T\\approx36.8\\,\\text{N}$"
+  },
+  "why_the_method_works": "Newton's second law applies to each particle individually, so each mass gets its own $F=ma$ equation; the string constraint (inextensible, over a smooth pulley) forces the tension and the magnitude of acceleration to be identical in both equations, turning two separate bodies into one solvable pair of simultaneous equations.",
+  "common_mistakes": [
+    "Writing weight as $m$ instead of $mg$ in the force equation — always multiply by $g$.",
+    "Giving both masses the same sign convention without checking which way each one actually moves; the heavier mass's equation should have weight minus tension, the lighter mass's should have tension minus weight.",
+    "Assuming the force on the pulley is always $2T$ — this only holds when both string sections hang vertically and parallel; if the string leaves the pulley at an angle, the forces must be added as vectors.",
+    "Using $g=9.81$: Edexcel IAL requires $g=9.8\\,\\text{m s}^{-2}$, which changes the final rounded answer."
+  ],
+  "exam_tips": [
+    "Draw two separate force diagrams (one per mass) before writing any $F=ma$ equations — markers award method marks for this.",
+    "Explicitly state the modelling assumptions used (light string, inextensible, smooth pulley) when a question asks you to 'explain' or 'show that'.",
+    "Add the two equations first to eliminate $T$ and find $a$ quickly, then substitute back into either original equation — never restart from scratch.",
+    "Always check your tension answer in BOTH original equations; if they disagree, you've made a sign or arithmetic slip.",
+    "Round final answers to 3 significant figures, since $g=9.8$ limits precision."
+  ],
+  "calculator_guidance": "A GDC isn't essential here, but you can solve the two simultaneous linear equations in $a$ and $T$ directly using the equation solver (e.g. on a Casio fx-CG50) as a check; also sanity-check that $0<a<g$ and $T>0$, since both masses must still be below $g$ in acceleration and the tension must be a positive pulling force.",
+  "memory_trick": "\"BIG minus small, over BIG plus small, times g\" — say it as you write $a=\\dfrac{(m_1-m_2)g}{m_1+m_2}$, and picture the heavier mass as the one 'winning' the tug-of-war downward.",
+  "quick_practice": {
+    "prompt": "Particles of mass $4\\,\\text{kg}$ and $2\\,\\text{kg}$ are connected by a light inextensible string over a smooth fixed pulley and released from rest. Find the acceleration and the tension in the string.",
+    "answer": "$$a=\\dfrac{(4-2)(9.8)}{4+2}\\approx3.27\\,\\text{m s}^{-2}$$ $$T=2(9.8+3.27)\\approx26.1\\,\\text{N}$$"
+  },
+  "challenge_question": {
+    "prompt": "A particle of mass $6\\,\\text{kg}$ rests on a smooth horizontal table. It is connected by a light inextensible string, passing over a smooth pulley fixed at the edge of the table, to a particle of mass $4\\,\\text{kg}$ hanging freely. The system is released from rest. Find the acceleration of the system and the tension in the string.",
+    "answer": "Table mass: $T=6a$. Hanging mass: $4g-T=4a$. Adding: $4g=10a \\Rightarrow a=\\dfrac{4(9.8)}{10}=3.92\\,\\text{m s}^{-2}$. Then $T=6(3.92)\\approx23.5\\,\\text{N}$."
+  },
+  "verified": true,
+  "verification_notes": []
+}

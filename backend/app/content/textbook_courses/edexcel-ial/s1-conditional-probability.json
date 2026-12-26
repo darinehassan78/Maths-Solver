@@ -1,0 +1,319 @@
+{
+  "topic_title": "Conditional Probability & Venn Diagrams",
+  "topic": "Probability",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Statistics 1 (WST01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Almost every S1 exam paper has a Venn-diagram or tree question ending in 'find P(A given B)' — it's pure marks if you know WHICH total to divide by, and almost every mark if you don't.",
+  "key_ideas": [
+    "$P(A|B)$ means you've already stepped inside circle $B$ — $B$ becomes your whole sample space.",
+    "On a Venn diagram, conditioning just restricts attention to the given region; the formula divides the overlap by that region's total.",
+    "Fill Venn diagrams from the inside out: intersection first, then the rest of each circle, then 'neither' so everything sums to 1 (or $n$).",
+    "On a tree, the denominator for a 'given' question must include every branch that reaches that outcome, not just one path.",
+    "Mutually exclusive events with non-zero probabilities can NEVER be independent — one happening rules the other one out completely."
+  ],
+  "formulas": [
+    "$$P(A|B)=\\dfrac{P(A\\cap B)}{P(B)}$$",
+    "$$P(A\\cap B)=P(A|B)P(B)=P(B|A)P(A)$$",
+    "$$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$$",
+    "$$\\text{Independent events: } P(A\\cap B)=P(A)P(B) \\iff P(A|B)=P(A)$$",
+    "$$\\text{Mutually exclusive: } P(A\\cap B)=0$$"
+  ],
+  "visual_explanation": "Look at the Venn diagram first: the Pool circle is shaded because $P(\\text{Gym}|\\text{Pool})$ only cares about the 100 members inside that circle — the formula just divides the overlap (40) by that shaded total (100). Then check the tree diagram: the two branches leaving the first node (Red, Blue) sum to 1, and so do the two branches leaving each second node — that's the rule 'each set of branches from a point sums to 1'. Multiply along a path for a joint probability like $P(R_1\\cap R_2)$; for a 'given' question, add up every path ending in the outcome you're told happened, and divide the one path you want by that total.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "venn",
+      "title": "200 gym members: Pool vs Gym use",
+      "caption": "$P(\\text{Gym}|\\text{Pool})=\\dfrac{40/200}{100/200}=\\dfrac{40}{100}=0.4$ — the shaded Pool circle is the new 'whole' you divide by.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [
+        "Pool",
+        "Gym"
+      ],
+      "regions": {
+        "A": "60",
+        "AB": "40",
+        "B": "30",
+        "none": "70"
+      },
+      "shade_regions": [
+        "A",
+        "AB"
+      ],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [
+        {
+          "set": "Pool",
+          "total": 100.0
+        },
+        {
+          "set": "Gym",
+          "total": 70.0
+        },
+        {
+          "set": "everything",
+          "total": 200.0
+        }
+      ],
+      "row_totals": []
+    },
+    {
+      "kind": "tree",
+      "title": "Drawing 2 balls without replacement (5 red, 3 blue)",
+      "caption": "Second-stage branches are conditional on the first draw — e.g. after a red first ball, only 7 balls remain, 4 of them red.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [
+        {
+          "label": "Red (1st)",
+          "prob": "5/8",
+          "children": [
+            {
+              "label": "Red (2nd)",
+              "prob": "4/7",
+              "children": []
+            },
+            {
+              "label": "Blue (2nd)",
+              "prob": "3/7",
+              "children": []
+            }
+          ]
+        },
+        {
+          "label": "Blue (1st)",
+          "prob": "3/8",
+          "children": [
+            {
+              "label": "Red (2nd)",
+              "prob": "5/7",
+              "children": []
+            },
+            {
+              "label": "Blue (2nd)",
+              "prob": "2/7",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [
+        {
+          "path": [
+            "Red (1st)",
+            "Red (2nd)"
+          ],
+          "probability": "5/14",
+          "value": 0.35714285714285715
+        },
+        {
+          "path": [
+            "Red (1st)",
+            "Blue (2nd)"
+          ],
+          "probability": "15/56",
+          "value": 0.26785714285714285
+        },
+        {
+          "path": [
+            "Blue (1st)",
+            "Red (2nd)"
+          ],
+          "probability": "15/56",
+          "value": 0.26785714285714285
+        },
+        {
+          "path": [
+            "Blue (1st)",
+            "Blue (2nd)"
+          ],
+          "probability": "3/28",
+          "value": 0.10714285714285714
+        }
+      ],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "At a sports centre, 200 members were surveyed: 60 use only the pool, 40 use both the pool and the gym, 30 use only the gym, and 70 use neither. A member is selected at random. Find $P(\\text{Gym}|\\text{Pool})$, and determine whether using the pool and using the gym are independent events.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$P(\\text{Pool})=\\dfrac{60+40}{200}=\\dfrac{100}{200}=0.5$$\n$$P(\\text{Pool}\\cap\\text{Gym})=\\dfrac{40}{200}=0.2$$",
+        "explanation": "Read the totals for the Pool circle and the overlap directly from the Venn diagram."
+      },
+      {
+        "step_number": 2,
+        "work": "$$P(\\text{Gym}|\\text{Pool})=\\dfrac{P(\\text{Pool}\\cap\\text{Gym})}{P(\\text{Pool})}=\\dfrac{0.2}{0.5}=0.4$$",
+        "explanation": "Apply the conditional probability formula, dividing the overlap by $P(\\text{Pool})$ since Pool is the given condition."
+      },
+      {
+        "step_number": 3,
+        "work": "$$P(\\text{Gym})=\\dfrac{30+40}{200}=0.35$$\n$$P(\\text{Pool})\\times P(\\text{Gym})=0.5\\times0.35=0.175$$",
+        "explanation": "To test independence, compute $P(\\text{Pool})P(\\text{Gym})$ and compare it to $P(\\text{Pool}\\cap\\text{Gym})$."
+      },
+      {
+        "step_number": 4,
+        "work": "$$0.175\\neq 0.2=P(\\text{Pool}\\cap\\text{Gym})$$",
+        "explanation": "Since the product does not equal the actual intersection probability, the events are not independent — write a conclusion sentence in the exam."
+      }
+    ],
+    "result": "$$P(\\text{Gym}|\\text{Pool})=0.4$$\nUsing the Pool and the Gym are NOT independent events, since $P(\\text{Pool})P(\\text{Gym})=0.175\\neq P(\\text{Pool}\\cap\\text{Gym})=0.2$."
+  },
+  "why_the_method_works": "Conditioning on an event $B$ means you discard every outcome outside $B$ and treat $B$ as your entire sample space; since probabilities within that new space must still sum to 1, you rescale by dividing by $P(B)$ — which is exactly $\\frac{P(A\\cap B)}{P(B)}$.",
+  "common_mistakes": [
+    "Dividing by the wrong event: for $P(A|B)$ you divide by $P(B)$, not $P(A)$ — check which letter comes AFTER the bar.",
+    "On a tree, only using one path's probability for a 'given' question instead of adding ALL paths that reach the given outcome as the denominator.",
+    "Assuming two events are independent just because the question 'feels' like it — independence must always be TESTED by comparing $P(A)P(B)$ with $P(A\\cap B)$.",
+    "Mixing up $A'\\cap B$ (in $B$ but not $A$) with $(A\\cap B)'$ (not in both $A$ and $B$, i.e. in at most one) — these are very different regions."
+  ],
+  "exam_tips": [
+    "Always write $P(A|B)=\\dfrac{P(A\\cap B)}{P(B)}$ as a formula line before substituting numbers — method marks are awarded for showing the correct structure.",
+    "When filling a Venn diagram, label the intersection first, then work outwards, and always include the 'neither' region so your total checks out to 1 or to $n$.",
+    "Round final probability answers to 3 s.f. (or exact fractions if the question demands it), but keep unrounded values in your working to avoid error carried forward.",
+    "For independence 'show that' or 'state whether' questions, always finish with a full comparison sentence (e.g. '$0.175 \\neq 0.2$ so not independent') — a bare decimal doesn't earn the conclusion mark."
+  ],
+  "calculator_guidance": "On a Casio fx-CG50, switch to Math/fraction input mode so divisions like $\\frac{40}{200}\\div\\frac{100}{200}$ display as exact fractions rather than rounding early; store intermediate Venn totals in memory (e.g. using STO) before the final division to keep full accuracy.",
+  "memory_trick": "\"Given\" = you've already walked INSIDE that circle — the thing you're given becomes the whole world (the denominator), and you only ask what fraction of THAT world is also in the other circle.",
+  "quick_practice": {
+    "prompt": "In a class, $P(\\text{studies French})=0.6$, $P(\\text{studies Spanish})=0.3$, and $P(\\text{studies both})=0.15$. Find $P(\\text{French}|\\text{Spanish})$ and determine whether studying French and studying Spanish are independent.",
+    "answer": "$P(\\text{French}|\\text{Spanish})=\\dfrac{0.15}{0.3}=0.5$. Since $P(\\text{French})\\times P(\\text{Spanish})=0.6\\times0.3=0.18\\neq0.15$, the events are NOT independent."
+  },
+  "challenge_question": {
+    "prompt": "$P(A)=0.4$, $P(B|A)=0.25$, and $P(B|A')=0.55$. Using a tree diagram approach, find $P(B)$ and hence find $P(A|B)$, giving your answer to 3 s.f.",
+    "answer": "$P(A\\cap B)=0.4\\times0.25=0.1$, $P(A'\\cap B)=0.6\\times0.55=0.33$, so $P(B)=0.1+0.33=0.43$. Then $P(A|B)=\\dfrac{0.1}{0.43}=0.233$ (3 s.f.)."
+  },
+  "verified": true,
+  "verification_notes": []
+}

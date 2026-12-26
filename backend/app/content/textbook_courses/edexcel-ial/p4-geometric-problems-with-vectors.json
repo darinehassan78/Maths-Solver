@@ -1,0 +1,467 @@
+{
+  "topic_title": "Vectors: Position Vectors & Geometric Problems (2D/3D)",
+  "topic": "Vectors",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Pure Mathematics 4 (WMA14)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "P4 exams reliably include a 2D/3D vector geometry question worth 6–10 marks — proving three points are collinear, finding a point dividing a line in a given ratio, or showing a shape is a parallelogram. It's also the foundation for the harder vector-line and plane questions later in the same chapter, and for resolving forces in Mechanics.",
+  "key_ideas": [
+    "A position vector locates a point relative to the origin $O$; a displacement vector connects two points.",
+    "$\\overrightarrow{AB} = \\mathbf{b} - \\mathbf{a}$ — always 'head minus tail'.",
+    "Two vectors are parallel exactly when one is a scalar multiple of the other.",
+    "Parallel + a shared point = collinear — you need BOTH facts to finish a 'show that' proof.",
+    "Two non-parallel vectors give unique coefficients, so comparing coefficients proves geometric results."
+  ],
+  "formulas": [
+    "$\\overrightarrow{AB} = \\mathbf{b} - \\mathbf{a}$",
+    "$|AB| = |\\mathbf{b}-\\mathbf{a}|$",
+    "$|\\mathbf{a}| = \\sqrt{a_1^2+a_2^2+a_3^2}$",
+    "$\\hat{\\mathbf{a}} = \\dfrac{\\mathbf{a}}{|\\mathbf{a}|}$",
+    "$\\text{If } AP:PB = \\lambda:\\mu,\\ \\overrightarrow{OP} = \\dfrac{\\mu\\mathbf{a}+\\lambda\\mathbf{b}}{\\lambda+\\mu}$",
+    "$\\mathbf{r} = \\mathbf{a} + t\\mathbf{b}$ (line through $A$, direction $\\mathbf{b}$)",
+    "$\\mathbf{a}\\cdot\\mathbf{b} = a_1b_1+a_2b_2+a_3b_3 = |\\mathbf{a}||\\mathbf{b}|\\cos\\theta$",
+    "$\\mathbf{a}\\perp\\mathbf{b} \\iff \\mathbf{a}\\cdot\\mathbf{b}=0$"
+  ],
+  "visual_explanation": "In the first picture, $O$, $A$ and $B$ are plotted as points, with the lines $OA$ and $OB$ drawn dashed and labelled $\\mathbf{a}$ and $\\mathbf{b}$ — these are the position vectors, each one running from the origin out to its point. The solid line $AB$ is the displacement vector: notice it is labelled $\\mathbf{b}-\\mathbf{a}$, 'head minus tail', because travelling from $A$ to $B$ is the same as going back through $O$ then out along $\\mathbf{b}$. In the second picture, $A$, $B$ and $C$ sit on one single straight line — that visual alignment IS the collinearity. The line $BC$ is labelled $2\\cdot\\overrightarrow{AB}$ and is drawn twice as long as $AB$, matching the worked example's result that $AB:BC=1:2$: same direction, shared point $B$, just a different length.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Position vectors a and b, and the displacement vector AB",
+      "caption": "$\\overrightarrow{AB}=\\mathbf{b}-\\mathbf{a}$ — head ($\\mathbf{b}$) minus tail ($\\mathbf{a}$).",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "O",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "O",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "A",
+          "x": 4.0,
+          "y": 1.0,
+          "label": "A",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 1.0,
+          "y": 4.0,
+          "label": "B",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "O",
+          "end": "A",
+          "label": "a",
+          "style": "dashed",
+          "colour": "ink"
+        },
+        {
+          "start": "O",
+          "end": "B",
+          "label": "b",
+          "style": "dashed",
+          "colour": "ink"
+        },
+        {
+          "start": "A",
+          "end": "B",
+          "label": "b − a",
+          "style": "solid",
+          "colour": "blue"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": true,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "O",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "O",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "A",
+            "x": 4.0,
+            "y": 1.0,
+            "label": "A",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 1.0,
+            "y": 4.0,
+            "label": "B",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 4.0,
+            "y2": 1.0,
+            "label": "a",
+            "style": "dashed",
+            "colour": "ink",
+            "length": 4.123105625617661,
+            "name": "OA"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 1.0,
+            "y2": 4.0,
+            "label": "b",
+            "style": "dashed",
+            "colour": "ink",
+            "length": 4.123105625617661,
+            "name": "OB"
+          },
+          {
+            "x1": 4.0,
+            "y1": 1.0,
+            "x2": 1.0,
+            "y2": 4.0,
+            "label": "b − a",
+            "style": "solid",
+            "colour": "blue",
+            "length": 4.242640687119285,
+            "name": "AB"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [],
+        "texts": [],
+        "axes": true,
+        "x_min": 0.0,
+        "x_max": 4.0,
+        "y_min": 0.0,
+        "y_max": 4.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "A, B, C collinear with AB : BC = 1 : 2",
+      "caption": "$B$ lies on the same straight line as $A$ and $C$, with $BC$ exactly twice the length of $AB$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "A",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "A",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "B",
+          "x": 1.0,
+          "y": 2.0,
+          "label": "B",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "C",
+          "x": 3.0,
+          "y": 6.0,
+          "label": "C",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "A",
+          "end": "B",
+          "label": "AB",
+          "style": "solid",
+          "colour": "blue"
+        },
+        {
+          "start": "B",
+          "end": "C",
+          "label": "BC = 2·AB",
+          "style": "thick",
+          "colour": "pink"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": true,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "A",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "A",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "B",
+            "x": 1.0,
+            "y": 2.0,
+            "label": "B",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "C",
+            "x": 3.0,
+            "y": 6.0,
+            "label": "C",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 1.0,
+            "y2": 2.0,
+            "label": "AB",
+            "style": "solid",
+            "colour": "blue",
+            "length": 2.23606797749979,
+            "name": "AB"
+          },
+          {
+            "x1": 1.0,
+            "y1": 2.0,
+            "x2": 3.0,
+            "y2": 6.0,
+            "label": "BC = 2·AB",
+            "style": "thick",
+            "colour": "pink",
+            "length": 4.47213595499958,
+            "name": "BC"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [],
+        "texts": [],
+        "axes": true,
+        "x_min": 0.0,
+        "x_max": 3.0,
+        "y_min": 0.0,
+        "y_max": 6.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "Relative to a fixed origin $O$, points $A$, $B$ and $C$ have position vectors $\\mathbf{a} = 2\\mathbf{i}+\\mathbf{j}-3\\mathbf{k}$, $\\mathbf{b} = 5\\mathbf{i}-\\mathbf{j}+\\mathbf{k}$ and $\\mathbf{c} = 11\\mathbf{i}-5\\mathbf{j}+9\\mathbf{k}$ respectively. Show that $A$, $B$ and $C$ are collinear, and find the ratio $AB:BC$.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$\\overrightarrow{AB} = \\mathbf{b}-\\mathbf{a} = (5-2)\\mathbf{i}+(-1-1)\\mathbf{j}+(1-(-3))\\mathbf{k} = 3\\mathbf{i}-2\\mathbf{j}+4\\mathbf{k}$$",
+        "explanation": "Use $\\overrightarrow{AB} = \\mathbf{b}-\\mathbf{a}$: subtract the start point's position vector from the end point's, component by component."
+      },
+      {
+        "step_number": 2,
+        "work": "$$\\overrightarrow{BC} = \\mathbf{c}-\\mathbf{b} = (11-5)\\mathbf{i}+(-5-(-1))\\mathbf{j}+(9-1)\\mathbf{k} = 6\\mathbf{i}-4\\mathbf{j}+8\\mathbf{k}$$",
+        "explanation": "Same rule applied to $B$ and $C$."
+      },
+      {
+        "step_number": 3,
+        "work": "$$\\overrightarrow{BC} = 2(3\\mathbf{i}-2\\mathbf{j}+4\\mathbf{k}) = 2\\overrightarrow{AB}$$",
+        "explanation": "Factor $\\overrightarrow{BC}$ to reveal it is a scalar multiple of $\\overrightarrow{AB}$, so the two vectors are parallel."
+      },
+      {
+        "step_number": 4,
+        "work": "$$\\overrightarrow{AB}\\parallel\\overrightarrow{BC}\\ \\text{and they share the point } B$$",
+        "explanation": "Parallel vectors through a common point must lie on the same straight line, so $A$, $B$, $C$ are collinear — this is the logical step the 'show that' is actually testing."
+      },
+      {
+        "step_number": 5,
+        "work": "$$|\\overrightarrow{BC}| = 2|\\overrightarrow{AB}| \\implies AB:BC = 1:2$$",
+        "explanation": "The scalar factor found in Step 3 gives the length ratio directly, without computing either magnitude explicitly."
+      }
+    ],
+    "result": "$A$, $B$, $C$ are collinear, with $AB:BC = 1:2$."
+  },
+  "why_the_method_works": "A vector only has magnitude and direction, not a fixed location, so if $\\overrightarrow{BC}$ is a scalar multiple of $\\overrightarrow{AB}$ they point along the same line direction. Since both vectors also start/end at the shared point $B$, that one direction must pass through $A$, $B$ and $C$ simultaneously — which is exactly what 'collinear' means.",
+  "common_mistakes": [
+    "Writing $\\overrightarrow{AB} = \\mathbf{a}-\\mathbf{b}$ instead of $\\mathbf{b}-\\mathbf{a}$ — this reverses the direction and can flip the sign of a ratio.",
+    "Showing $\\overrightarrow{AB}$ and $\\overrightarrow{BC}$ are parallel and stopping there — full marks need the extra sentence that they also share the point $B$, otherwise you've only shown the lines are parallel, not the same line.",
+    "In ratio/section formula questions, putting $\\lambda$ with $\\mathbf{a}$ and $\\mu$ with $\\mathbf{b}$ the wrong way round — remember $\\overrightarrow{OP}=\\dfrac{\\mu\\mathbf{a}+\\lambda\\mathbf{b}}{\\lambda+\\mu}$ when $AP:PB=\\lambda:\\mu$ (the weight nearer $A$ uses $\\mu$, not $\\lambda$).",
+    "Using position vectors (from $O$) instead of direction vectors when later finding an angle with the scalar product — the angle formula needs the vectors ALONG the lines, not to the origin."
+  ],
+  "exam_tips": [
+    "For 'show that ... collinear' questions, always finish with both statements explicitly: '$\\overrightarrow{BC}=k\\overrightarrow{AB}$, so the vectors are parallel, and since they share point $B$, $A$, $B$, $C$ are collinear.'",
+    "Keep fractions exact (e.g. $\\tfrac{2}{3}$) throughout vector geometry — decimals make later 'hence' parts messy and error-prone.",
+    "If asked to 'find the ratio', look for the scalar multiple you already found in the parallel step — don't recompute magnitudes from scratch.",
+    "Draw a quick rough sketch of the points first; it instantly shows you which displacement vectors to form and stops sign errors."
+  ],
+  "calculator_guidance": "A GDC won't do the algebraic proof for you, but you can type each component subtraction into the calculator to double-check $\\overrightarrow{AB}$ and $\\overrightarrow{BC}$ numerically, and use the square-root function to verify magnitudes once you've found a ratio, as a quick sanity check before moving on.",
+  "memory_trick": "\"Where you're going minus where you've been\" — for $\\overrightarrow{AB}$, always take the head ($\\mathbf{b}$) minus the tail ($\\mathbf{a}$), never the other way round.",
+  "quick_practice": {
+    "prompt": "Relative to the origin $O$, points $A$ and $B$ have position vectors $\\mathbf{a} = 3\\mathbf{i}-\\mathbf{j}+2\\mathbf{k}$ and $\\mathbf{b} = -\\mathbf{i}+5\\mathbf{j}-2\\mathbf{k}$. Find $\\overrightarrow{AB}$ in terms of $\\mathbf{i}$, $\\mathbf{j}$, $\\mathbf{k}$, and find $|AB|$, giving your answer in the form $k\\sqrt{17}$.",
+    "answer": "$\\overrightarrow{AB} = -4\\mathbf{i}+6\\mathbf{j}-4\\mathbf{k}$, so $|AB| = \\sqrt{16+36+16} = \\sqrt{68} = 2\\sqrt{17}$."
+  },
+  "challenge_question": {
+    "prompt": "Relative to $O$, points $A$, $B$ and $C$ have position vectors $\\mathbf{a} = 4\\mathbf{i}+2\\mathbf{j}-\\mathbf{k}$, $\\mathbf{b} = 7\\mathbf{i}+p\\mathbf{j}+2\\mathbf{k}$ and $\\mathbf{c} = 13\\mathbf{i}-4\\mathbf{j}+8\\mathbf{k}$, where $p$ is a constant. Given that $A$, $B$ and $C$ are collinear, find the value of $p$, and state the ratio $AB:BC$.",
+    "answer": "$\\overrightarrow{AB} = 3\\mathbf{i}+(p-2)\\mathbf{j}+3\\mathbf{k}$ and $\\overrightarrow{BC} = 6\\mathbf{i}+(-4-p)\\mathbf{j}+6\\mathbf{k}$. Matching the $\\mathbf{i}$ and $\\mathbf{k}$ components shows $\\overrightarrow{BC}=2\\overrightarrow{AB}$, so $-4-p = 2(p-2)$, giving $3p=0$, so $p=0$. Then $\\overrightarrow{AB}=(3,-2,3)$ and $\\overrightarrow{BC}=(6,-4,6)=2\\overrightarrow{AB}$, so $AB:BC = 1:2$."
+  },
+  "verified": true,
+  "verification_notes": []
+}

@@ -27,6 +27,7 @@ _CURRICULA_COVERING_THIS_TOPIC = [
     Curriculum.IB_AI_HL.value,
     Curriculum.GCSE_IGCSE.value,
     Curriculum.A_LEVEL.value,
+    Curriculum.EDEXCEL_IAL.value,
     Curriculum.AMERICAN.value,
 ]
 

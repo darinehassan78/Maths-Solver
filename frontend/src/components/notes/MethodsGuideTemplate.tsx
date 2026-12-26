@@ -5,7 +5,10 @@ import CurriculumBadgeRow from "./CurriculumBadgeRow";
 import MemoryTrickCard from "./MemoryTrickCard";
 import MethodCard from "./MethodCard";
 import PracticeQuestionCard from "./PracticeQuestionCard";
+import PrintedAnswers from "./PrintedAnswers";
+import PrintFit from "./PrintFit";
 import SectionHeading from "./SectionHeading";
+import SectionRibbon from "./SectionRibbon";
 import StickyNote from "./StickyNote";
 
 // Renders a "toolkit" page comparing several methods side by side (see
@@ -18,6 +21,8 @@ export default function MethodsGuideTemplate({ content }: { content: MethodsGuid
     <div className="notes-page min-h-screen">
       <div className="mx-auto flex max-w-3xl flex-col gap-8 px-4 py-10 print:max-w-none print:gap-4 print:px-0 print:py-0">
         <header className="flex flex-col gap-3 print:break-inside-avoid">
+          <SectionRibbon title={content.topic_title} />
+          <PrintFit />
           <div className="flex items-center gap-2 text-notes-magenta">
             <StarDoodle className="h-6 w-6" />
             <span className="text-xs font-bold uppercase tracking-widest">Study notes by Newton</span>
@@ -78,6 +83,13 @@ export default function MethodsGuideTemplate({ content }: { content: MethodsGuid
             <PracticeQuestionCard question={content.challenge_question} label="Challenge" color="pink" />
           </div>
         </section>
+
+        <PrintedAnswers
+          items={[
+            { label: "Quick practice", question: content.quick_practice },
+            { label: "Challenge", question: content.challenge_question },
+          ]}
+        />
 
         {content.verification_notes.length > 0 && (
           <p className="print-hide text-center text-xs text-slate-400">

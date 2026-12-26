@@ -1,0 +1,1427 @@
+{
+ "units": {
+  "4a": [
+   {
+    "topic": "Coordinate Geometry",
+    "subtopic": "Slope from a graph and the slope formula",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "**Slope** measures the steepness, or rate of change, of a line. It is the ratio of **vertical change** (rise) to **horizontal change** (run) between any two points on the line, and it stays the same no matter which two points you pick. Slope is usually written as a simplified fraction and uses the variable $m$. Reading slope off a graph: pick two points that sit exactly on grid intersections, count how many units you move up or down (rise) and how many units you move left or right (run), then write rise over run and simplify. A line that climbs left to right has **positive** slope; one that falls left to right has **negative** slope; a flat line has slope $0$; a straight up-and-down line has **undefined** slope. When you only have coordinates, use the **slope formula**: $m = \\frac{y_2-y_1}{x_2-x_1}$ for two points $(x_1,y_1)$ and $(x_2,y_2)$.",
+    "worked_explanation": "Find the slope between $(2,-3)$ and $(6,5)$. Using the formula: $m=\\frac{5-(-3)}{6-2}=\\frac{8}{4}=2$. The line rises 2 units for every 1 unit it runs right. A 'going backwards' version: the slope between $(3,k)$ and $(7,11)$ is $2$. Set up $\\frac{11-k}{7-3}=2$, so $11-k=8$ and $k=3$. **Common mistakes**: subtracting the $y$-values in one order but the $x$-values in the opposite order (this flips the sign), and forgetting to simplify the final fraction. **Test habit**: after computing slope, swap which point you call $(x_1,y_1)$ and recompute to confirm you get the same value — this catches sign errors immediately.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 4a Linear Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Coordinate Geometry",
+    "subtopic": "Slope-intercept form",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A linear equation written as $y = mx + b$ is in **slope-intercept form**, where $m$ is the slope and $b$ is the **y-intercept**, the value of $y$ where the line crosses the y-axis (the point $(0,b)$). If you're told the slope and y-intercept directly, just substitute them into $y=mx+b$. If you're given a graph, first locate where the line crosses the y-axis to get $b$, then pick a second clearly marked point and use rise over run to find $m$, and substitute both into the form.",
+    "worked_explanation": "Suppose a graphed line crosses the y-axis at $(0,1)$ and also passes through $(3,4)$. The rise is $4-1=3$ and the run is $3-0=3$, so $m=\\frac{3}{3}=1$ and $b=1$, giving $y=x+1$. **Common mistakes**: swapping which number is $m$ and which is $b$, and misreading the y-intercept's sign when the line crosses below the x-axis. **Test habit**: check your equation by substituting the coordinates of a second point from the graph — both sides should balance.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 4a Linear Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Coordinate Geometry",
+    "subtopic": "Standard form and converting to slope-intercept form",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A linear equation written as $Ax + By = C$ (with $A$, $B$, $C$ as integers) is in **standard form**. To graph it or compare it with other equations, it often helps to convert to slope-intercept form by solving for $y$: move the $x$-term to the other side, then divide every term by the coefficient of $y$.",
+    "worked_explanation": "Convert $3x + 4y = 8$ to slope-intercept form. Subtract $3x$: $4y = -3x + 8$. Divide every term by $4$: $y = -\\frac{3}{4}x + 2$, so the slope is $-\\frac{3}{4}$ and the y-intercept is $2$. **Common mistakes**: dividing only the constant term by $B$ instead of every term, and dropping a negative sign when moving the $x$-term across the equal sign. **Test habit**: show every algebra step rather than jumping straight to the answer, and verify by plugging the original equation's x- and y-intercepts into your converted equation.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 4a Linear Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Coordinate Geometry",
+    "subtopic": "Graphing linear equations from slope-intercept form",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To graph an equation using slope-intercept form: (1) rewrite the equation as $y=mx+b$ if it isn't already; (2) plot the y-intercept at $(0,b)$; (3) treat the slope as rise over run and count from that point to plot a second point; (4) use a straightedge to draw a line through the points, extending it past both points with arrows on each end to show it continues infinitely.",
+    "worked_explanation": "Graph $y = -2x + 3$. Plot $(0,3)$. The slope $-2$ means rise $-2$, run $1$, so from $(0,3)$ move down 2 and right 1 to land on $(1,1)$. Draw the line through both points with arrows on each end. **Common mistakes**: treating the slope as run over rise (flipping the ratio), and losing track of the sign so the line tilts the wrong way. **Test habit**: plot a third point from the slope as a check — all three points should line up exactly.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 4a Linear Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Coordinate Geometry",
+    "subtopic": "Finding x- and y-intercepts",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "The **x-intercept** is the point where a line crosses the x-axis, where $y=0$. The **y-intercept** is the point where a line crosses the y-axis, where $x=0$. To find the x-intercept algebraically, substitute $y=0$ into the equation and solve for $x$. To find the y-intercept, substitute $x=0$ and solve for $y$. Once both intercepts are known, a line can be graphed quickly by plotting those two points and connecting them.",
+    "worked_explanation": "Find the intercepts of $2x + 5y = 20$. For the x-intercept, set $y=0$: $2x=20$, so $x=10$, giving $(10,0)$. For the y-intercept, set $x=0$: $5y=20$, so $y=4$, giving $(0,4)$. **Common mistakes**: zeroing out the wrong variable, and forgetting to write the final answer as an ordered pair rather than a single number. **Test habit**: substitute each intercept back into the original equation to confirm it makes the equation true.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 4a Linear Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Coordinate Geometry",
+    "subtopic": "Vertical and horizontal lines",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A **vertical line** has the form $x = a$, where every point on the line shares the same x-coordinate $a$; it is parallel to the y-axis and has **undefined slope**. A **horizontal line** has the form $y = a$, where every point shares the same y-coordinate $a$; it is parallel to the x-axis and has a slope of $0$. A quick rule: if the line only crosses the x-axis, its equation is $x=a$; if it only crosses the y-axis, its equation is $y=a$.",
+    "worked_explanation": "A line passing through $(-5,2)$, $(-5,7)$, and $(-5,-1)$ always has x-coordinate $-5$, so its equation is $x=-5$ — a vertical line. A line through $(1,3)$, $(6,3)$, and $(-4,3)$ always has y-coordinate $3$, so its equation is $y=3$ — a horizontal line, with slope $0$. **Common mistakes**: mixing up which letter stays constant, and assuming a vertical line has slope $0$ (it's actually undefined, since the run is $0$). **Test habit**: check that every listed point shares the same coordinate in the matching position before naming the equation.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 4a Linear Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Coordinate Geometry",
+    "subtopic": "Point-slope form given a point and slope",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "The **point-slope formula** writes the equation of a line through a known point $(x_1, y_1)$ with slope $m$ as $y - y_1 = m(x - x_1)$. To use it: substitute the point and slope into the formula, distribute the $m$ on the right side, then solve for $y$ to express the final answer in slope-intercept form.",
+    "worked_explanation": "Write the equation of the line through $(5, -2)$ with slope $3$. Substitute: $y - (-2) = 3(x - 5)$, so $y + 2 = 3x - 15$, and solving for $y$ gives $y = 3x - 17$. **Common mistakes**: mishandling the double negative when $y_1$ is negative (writing $y-2$ instead of $y+2$), and forgetting to distribute the slope across both terms inside the parentheses. **Test habit**: plug the original point back into the final equation to confirm it checks out.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 4a Linear Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Coordinate Geometry",
+    "subtopic": "Writing an equation of a line through two points",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Given two points $(x_1,y_1)$ and $(x_2,y_2)$ with no slope stated, first use the slope formula $m=\\frac{y_2-y_1}{x_2-x_1}$ to find the slope, then substitute that slope and either one of the two points into the point-slope formula, and solve for $y$.",
+    "worked_explanation": "Write the equation through $(-2, 5)$ and $(4, -7)$. Slope: $m = \\frac{-7-5}{4-(-2)} = \\frac{-12}{6} = -2$. Using point-slope with $(-2,5)$: $y - 5 = -2(x+2)$, which simplifies to $y = -2x + 1$. **Common mistakes**: mismatching an x-coordinate from one point with a y-coordinate from the other when substituting, and sign slips when subtracting negative coordinates. **Test habit**: substitute both original points into the final equation — each should make it true, which also confirms the slope step was correct.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 4a Linear Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Coordinate Geometry",
+    "subtopic": "Determining whether lines are parallel, perpendicular, or neither",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Two distinct lines are **parallel** when they have the exact same slope. Two lines are **perpendicular** when their slopes are **negative reciprocals** of each other — flip the fraction and switch the sign, so the two slopes multiply to $-1$. If neither condition holds, the lines are classified as **neither**. To compare lines given as points, find each slope with the slope formula first; to compare lines given as equations, convert each to slope-intercept form first so the slopes are easy to read.",
+    "worked_explanation": "Segment $AB$ runs from $(1,2)$ to $(3,6)$: slope $=\\frac{6-2}{3-1}=2$. Segment $CD$ runs from $(0,5)$ to $(2,1)$: slope $=\\frac{1-5}{2-0}=-2$. The product $2\\times(-2)=-4$, not $-1$ and not equal, so the segments are neither parallel nor perpendicular. Compare that to $y=2x+1$ and $y=-\\frac{1}{2}x+5$: slopes $2$ and $-\\frac{1}{2}$ multiply to $-1$, so these lines are perpendicular. **Common mistakes**: only flipping the fraction or only switching the sign for perpendicular slopes instead of doing both, and comparing y-intercepts when only slope matters for this classification. **Test habit**: multiply the two slopes together — a product of exactly $-1$ confirms perpendicular, equal values confirm parallel.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 4a Linear Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Coordinate Geometry",
+    "subtopic": "Writing equations of parallel and perpendicular lines",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To write the equation of a line through a given point that is **parallel** to a given line, keep the same slope as the given line and substitute the new point and that slope into point-slope form. To write one that is **perpendicular**, first find the negative reciprocal of the given line's slope, then substitute the new point and that new slope into point-slope form. If the given line is in standard form, convert it to slope-intercept form first so its slope is visible.",
+    "worked_explanation": "Find the line through $(1, -4)$ parallel to $y = 5x - 2$. The slope stays $5$: $y + 4 = 5(x - 1)$, which simplifies to $y = 5x - 9$. Now find the line through $(-3, 2)$ perpendicular to $2x + y = 7$. Rewriting gives $y = -2x + 7$, so the original slope is $-2$ and the perpendicular slope is $\\frac{1}{2}$: $y - 2 = \\frac{1}{2}(x + 3)$, which simplifies to $y = \\frac{1}{2}x + 3.5$. **Common mistakes**: reusing the original slope on a perpendicular problem by accident, and forgetting to convert a standard-form equation before reading off its slope. **Test habit**: before finalizing, confirm the slope relationship (equal for parallel, product of $-1$ for perpendicular) one more time.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 4a Linear Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Linear equation word problems",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To turn a real-world situation into a linear equation, first decide which quantity is the variable and which numbers are fixed. Many situations model as slope-intercept: $y = mx + b$, where $m$ is a rate per unit (per hour, per pound, per mile) and $b$ is a one-time fixed amount (a flat fee or deposit). Others model as standard form when two different quantities each cost a fixed amount per unit and together reach a total: $Ax + By = C$. When two data pairs are given instead of a rate and a fixed fee directly, first compute the rate as a slope between the two pairs, then use point-slope form to find the fixed amount. Once the equation is written, substitute the known information, solve for the unknown, and state the answer in a sentence with correct units.",
+    "worked_explanation": "A trampoline park charges a $6 entry fee plus $4 per hour. If Maria spent $22 total, how many hours did she stay? Model: $6 + 4h = 22$, so $4h = 16$ and $h = 4$ hours. A two-point version: a tutoring service costs $50 for 3 hours and $74 for 5 hours. The hourly rate is $m = \\frac{74-50}{5-3} = 12$ dollars per hour. Using point-slope with $(3,50)$: $cost - 50 = 12(hours - 3)$, which simplifies to $cost = 12(hours) + 14$, so the flat fee is $14. **Common mistakes**: mixing up which number is the rate and which is the fixed fee, and giving a final answer without units or without restating what it means in context. **Test habit**: write the equation first, then substitute back into it at the end to check the answer, and finish with a sentence answering the original question.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 4a Linear Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Regression",
+    "subtopic": "Scatter plots, line of best fit, and linear regression",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A **scatter plot** graphs paired data to reveal a relationship between two variables. The pattern can show **positive correlation** (both variables increase together), **negative correlation** (one increases as the other decreases), or **no correlation** (no visible pattern). A **line of best fit** is a straight line drawn or calculated to approximate the overall trend, roughly balancing points above and below it; it can be used to estimate values within the data's range (**interpolation**, generally reliable) or beyond it (**extrapolation**, less reliable). **Linear regression** is the precise, calculator- or software-based method for computing the best-fit line's exact slope and y-intercept from the data, minimizing the overall gap between the line and every data point.",
+    "worked_explanation": "Consider data pairs of (hours studied, test score): $(1,65), (2,70), (3,78), (4,85), (5,90)$. The scores clearly rise as study hours rise, showing positive correlation, and a reasonable line of best fit is about $y = 6x + 60$. Using it to estimate the score for 6 hours of studying gives $y = 6(6)+60 = 96$ — but since 6 hours falls outside the given data, this is an extrapolation and should be treated as a rough estimate rather than a certainty. A calculator's regression feature might refine this to coefficients like $a = 6.2$ and $b = 59.4$. **Common mistakes**: drawing a best-fit line that hugs only some of the points instead of balancing above and below, and treating a far extrapolation as an exact prediction. **Test habit**: label predictions as estimates, include units, and keep regression coefficients rounded to a sensible number of decimal places.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 4a Linear Equations",
+    "confidence": 0.9
+   }
+  ],
+  "1": [
+   {
+    "topic": "Algebra",
+    "subtopic": "Classifying Real Numbers",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "The **real number system** is built from nested subsets. **Natural numbers** are the counting numbers $1,2,3,...$. **Whole numbers** add $0$ to that list. **Integers** include the negatives of the whole numbers, so $...,-2,-1,0,1,2,...$. **Rational numbers** are any number that can be written as a ratio of integers $\\\\frac{a}{b}$ with $b \\\\neq 0$; this includes terminating decimals and repeating decimals. **Irrational numbers** cannot be written as such a ratio — their decimal expansion never terminates or repeats, such as $\\\\pi$ or $\\\\sqrt{2}$. Every rational and irrational number together makes up the **real numbers**. Because the sets are nested, a single number can belong to several sets at once (an integer is also rational and real).",
+    "worked_explanation": "Classify $-9$, $\\\\sqrt{16}$, and $0.4\\\\overline{7}$. Since $\\\\sqrt{16}=4$, it is a natural number, whole number, integer, rational number, and real number. $-9$ is an integer, rational, and real, but not natural or whole because it is negative. $0.4\\\\overline{7}$ repeats, so it is rational and real only. A common mistake is assuming every square root is irrational — always simplify the radical first. Another is forgetting that negative integers are still rational. On a test, **list every subset that applies**, not just the most specific one, since classification questions usually ask for all correct labels.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 1 Algebra Basics",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Properties of Real Numbers",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "**Commutative Property**: order doesn't matter for addition or multiplication, $a+b=b+a$ and $ab=ba$. **Associative Property**: grouping doesn't matter, $(a+b)+c=a+(b+c)$ and $(ab)c=a(bc)$. **Distributive Property**: $a(b+c)=ab+ac$. **Identity Properties**: adding $0$ or multiplying by $1$ leaves a number unchanged, $a+0=a$ and $a\\\\cdot 1=a$. **Inverse Properties**: every number has an additive inverse making the sum $0$, $a+(-a)=0$, and every nonzero number has a multiplicative inverse making the product $1$, $a\\\\cdot \\\\frac{1}{a}=1$.",
+    "worked_explanation": "Name the property shown in $5+(3+8)=(5+3)+8$ — this is the **Associative Property of Addition**, since the grouping changed but the order of the numbers stayed the same. Compare that to $5+3=3+5$, which is the **Commutative Property** because the order flipped but no grouping changed. A frequent mistake is mixing these two up, or claiming subtraction and division are commutative (they are not: $7-2 \\\\neq 2-7$). On a quiz, **write the exact property name** and show the rewritten expression as proof you applied it correctly.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 1 Algebra Basics",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Order of Operations and Absolute Value",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Evaluate expressions using the standard order: **grouping symbols** (parentheses, brackets, and absolute value bars) first, then **exponents**, then **multiplication and division** left to right, then **addition and subtraction** left to right. Absolute value bars act like a grouping symbol: simplify everything inside them first, then apply $|n|$ to turn the result into its non-negative distance from zero.",
+    "worked_explanation": "Evaluate $|{-6}+2| - 3^2 \\\\div (7-4)$. Inside the bars: $-6+2=-4$, so $|-4|=4$. Then $3^2=9$ and $7-4=3$, so $9 \\\\div 3 = 3$. Finally $4-3=1$. A common mistake is subtracting the terms inside the bars as if the bars were just parentheses and then slapping a negative sign on the whole thing, instead of computing the inside first and then taking the absolute value. Another is writing $-3^2$ as $9$ when it should stay $-9$ unless the negative is inside parentheses. On a test, **show each step on its own line** so a sign error is easy to spot and fix.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 1 Algebra Basics",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Evaluating Algebraic Expressions",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To evaluate an expression for given variable values, **substitute** each variable with its value, placing the value in parentheses to protect its sign, then apply the order of operations to simplify the numeric expression.",
+    "worked_explanation": "Evaluate $3x^2 - 2xy$ when $x=-2$ and $y=5$. Substituting carefully: $3(-2)^2 - 2(-2)(5) = 3(4) - (-20) = 12+20=32$. A common mistake is writing $3(-2)^2$ as $-3(2)^2=-12$ by forgetting the parentheses around the negative value before squaring. Another is dropping a negative sign when multiplying two negative substitutions. On a test, **substitute into parentheses first as a separate step**, then simplify, so the sign handling is visible to a grader.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 1 Algebra Basics",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Matrices",
+    "subtopic": "Matrix Dimensions and Elements",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A **matrix** is a rectangular array of numbers called **elements**, arranged in **rows** (horizontal) and **columns** (vertical). The **dimensions** of a matrix are written as rows $\\\\times$ columns. A specific element is referenced as $a_{ij}$, where $i$ is the row number and $j$ is the column number of that entry.",
+    "worked_explanation": "Given $P = \\\\begin{bmatrix} 6 & -1 & 4 \\\\\\\\ 0 & 9 & -3 \\\\end{bmatrix}$, the dimensions are $2 \\\\times 3$ (2 rows, 3 columns), and element $P_{2,1} = 0$ while $P_{1,3}=4$. A common mistake is reversing the order, calling it $3\\\\times 2$ or reading $P_{2,1}$ as column 2, row 1. Another is miscounting when a row or column has a negative entry. On a test, **state dimensions as rows then columns every time**, and count carefully before naming an element.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 1 Algebra Basics",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Matrices",
+    "subtopic": "Matrix Addition, Subtraction, and Scalar Multiplication",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Matrices can only be **added or subtracted** if they have identical dimensions; the result is found by adding or subtracting the corresponding elements in each position. **Scalar multiplication** multiplies a matrix by a real number by distributing that scalar to every single element.",
+    "worked_explanation": "Let $A = \\\\begin{bmatrix} 2 & -5 \\\\\\\\ 7 & 1 \\\\end{bmatrix}$ and $B = \\\\begin{bmatrix} -3 & 4 \\\\\\\\ 0 & 6 \\\\end{bmatrix}$. Then $A+B = \\\\begin{bmatrix} -1 & -1 \\\\\\\\ 7 & 7 \\\\end{bmatrix}$ and $3A = \\\\begin{bmatrix} 6 & -15 \\\\\\\\ 21 & 3 \\\\end{bmatrix}$. A common mistake is attempting to add matrices with mismatched dimensions, or multiplying the scalar into only the first row instead of every element. On a test, **check that dimensions match before adding**, and multiply the scalar into each entry one at a time to avoid skipping any.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 1 Algebra Basics",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Combining Like Terms",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "**Like terms** share the exact same variable(s) raised to the exact same exponent(s). To simplify an expression, combine like terms by adding or subtracting their **coefficients** while leaving the variable part completely unchanged.",
+    "worked_explanation": "Simplify $5x^2+3x-9+2x^2-7x+4$. Grouping like terms: $(5x^2+2x^2)+(3x-7x)+(-9+4) = 7x^2-4x-5$. A common mistake is combining $x^2$ terms with plain $x$ terms, or changing the exponent when combining (writing $7x^4$ instead of $7x^2$). On a test, **mark each group of like terms with a matching symbol** (circle, box, underline) before combining so none get mixed up.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 1 Algebra Basics",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Distributive Property and Simplifying Expressions",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "An expression is fully simplified when it has **no parentheses and no like terms remaining**. First use the distributive property, $a(b+c)=ab+ac$, to clear any parentheses — distributing a negative sign flips the sign of every term inside. Then combine like terms.",
+    "worked_explanation": "Simplify $-2(3x-5) + 4(x+1)$. Distributing: $-6x+10+4x+4$. Combining like terms: $-2x+14$. A common mistake is distributing only to the first term inside the parentheses, or forgetting that a negative out front changes the sign of both terms inside. On a test, **write out the fully distributed expression as its own line** before combining, so a grader can see each step clearly.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 1 Algebra Basics",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Translating Words into Expressions, Equations, and Inequalities",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Certain key words signal operations: 'sum', 'more than', 'increased by' mean addition; 'difference', 'decreased by' mean subtraction, but 'less than' reverses the order of the quantities mentioned; 'product', 'times' mean multiplication; 'quotient' means division. The word 'is' or 'equals' becomes an equals sign. For inequalities: 'at least' and 'no less than' mean $\\\\ge$; 'at most' and 'no more than' mean $\\\\le$; 'greater than' means $>$; 'less than' means $<$.",
+    "worked_explanation": "Translate 'four less than three times a number is at least twenty' using $n$ for the number: $3n-4 \\\\ge 20$. A common mistake is writing $4-3n$ because 'less than' reverses word order compared to how it's spoken. On a test, **always define the variable in words first** ('let $n$ represent the number'), then build the expression piece by piece to avoid order mistakes.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 1 Algebra Basics",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Solving Two-Step Equations",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To solve a two-step equation, **undo addition or subtraction first** to isolate the variable term, then **undo multiplication or division** to isolate the variable. When the equation has the form $\\\\frac{x+a}{b}=c$, the division is already attached to the whole numerator, so multiply by $b$ first, then undo the addition.",
+    "worked_explanation": "Solve $4x+9=-7$: subtract $9$ to get $4x=-16$, then divide by $4$ to get $x=-4$. For $\\\\frac{x-3}{5}=2$, multiply both sides by $5$ first to get $x-3=10$, then add $3$ to get $x=13$. A common mistake is dividing before subtracting in the first type, or subtracting before multiplying in the second type, which breaks the required order. On a test, **check the answer by substituting it back into the original equation** to confirm both sides match.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 1 Algebra Basics",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Solving and Graphing Two-Step Inequalities",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Solve a two-step inequality the same way as an equation, undoing addition/subtraction then multiplication/division — but **flip the inequality symbol** whenever multiplying or dividing both sides by a negative number. To graph the solution on a number line, use an **open circle** for $<$ or $>$ and a **closed circle** for $\\\\le$ or $\\\\ge$, then shade in the direction the inequality points.",
+    "worked_explanation": "Solve $-3x+5 \\\\le 20$: subtract $5$ to get $-3x \\\\le 15$, then divide by $-3$ and flip the symbol to get $x \\\\ge -5$, graphed with a closed circle at $-5$ shaded to the right. A common mistake is forgetting to flip the symbol after dividing by a negative, or using an open circle for a $\\\\ge$ statement. On a test, **pick a number from the shaded region and substitute it into the original inequality** to verify the solution direction is correct.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 1 Algebra Basics",
+    "confidence": 0.9
+   }
+  ],
+  "2": [
+   {
+    "topic": "Algebra",
+    "subtopic": "Solving Multi-Step Equations",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A **multi-step equation** requires more than one type of operation to isolate the variable. General method: (1) use the **distributive property** to clear any parentheses, (2) **combine like terms** on each side of the equation separately, (3) if the variable appears on only one side, use inverse operations (addition/subtraction, then multiplication/division) to isolate it, moving constants away from the variable first and the coefficient last, (4) always **check** the solution by substituting it back into the original equation.",
+    "worked_explanation": "Solve $6(2x-1)-4x=58$. Distribute: $12x-6-4x=58$. Combine like terms: $8x-6=58$. Add 6: $8x=64$. Divide by 8: $x=8$. Checking: $6(15)-32=90-32=58$, which matches. Common mistakes: forgetting to distribute the 6 into both terms inside the parentheses, subtracting $4x$ incorrectly when combining like terms, and stopping after isolating $8x$ without dividing. On a quiz or test, students should **show all work** line by line and verify the answer by substitution before moving on.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 2 Multi-Step Equations Inequalities",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Variables on Both Sides",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "When the variable appears on both sides of the equation, first simplify each side fully (distribute and combine like terms), then move all variable terms to one side by adding or subtracting, and move all constants to the other side. Finally divide by the remaining coefficient. It helps to move the variable term with the smaller coefficient so the resulting coefficient stays positive.",
+    "worked_explanation": "Solve $7x-4=3x+20$. Subtract $3x$ from both sides: $4x-4=20$. Add 4: $4x=24$. Divide by 4: $x=6$. Check: $7(6)-4=38$ and $3(6)+20=38$, so it balances. A frequent mistake is subtracting the variable term from only one side instead of both, or forgetting to also move the constant, leaving a mixed equation. Students should keep operations lined up vertically to avoid sign slips, and always **check by substituting** into both original expressions.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 2 Multi-Step Equations Inequalities",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Identifying Infinite and No-Solution Equations",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Not every equation has exactly one solution. After fully simplifying both sides: if the variable terms cancel and the remaining statement is **always true** (like $5=5$), the equation has **infinitely many solutions** (every real number works). If the variable terms cancel and the remaining statement is **always false** (like $4=-1$), the equation has **no solution** (the solution set is empty).",
+    "worked_explanation": "Example A: $4(x+3)=4x+12$. Distribute: $4x+12=4x+12$, which is true for every $x$, so the solution is **all real numbers**. Example B: $5(x+2)=5x+6$. Distribute: $5x+10=5x+6$. Subtracting $5x$ gives $10=6$, a false statement, so there is **no solution**. A common mistake is stopping at $5x+10=5x+6$ and concluding $x=0$ by misreading the leftover constants as an equation in $x$; students should recognize that once the variable disappears, the remaining numeric statement alone determines the answer.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 2 Multi-Step Equations Inequalities",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Solving Algebraic Proportions",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A **proportion** is an equation stating that two ratios are equal, $\\frac{a}{b}=\\frac{c}{d}$. To solve, use **cross multiplication**: $ad=bc$. This only applies when each side of the equation is a single fraction (no added or subtracted terms outside the fraction). After cross multiplying, distribute if necessary and solve the resulting linear equation.",
+    "worked_explanation": "Solve $\\frac{x+1}{4}=\\frac{6}{8}$. Cross multiply: $8(x+1)=4(6)$, so $8x+8=24$. Subtract 8: $8x=16$, and divide by 8: $x=2$. Check by plugging back in: $\\frac{3}{4}=\\frac{6}{8}$, which simplifies to $\\frac{3}{4}=\\frac{3}{4}$. A common mistake is cross multiplying before combining terms into a single fraction on each side, or forgetting to distribute across both terms after cross multiplying. Students should always verify their answer by substituting it into the original proportion and simplifying both sides.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 2 Multi-Step Equations Inequalities",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Solving Absolute Value Equations",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "**Absolute value** measures distance from zero, so it is always non-negative. To solve an absolute value equation: (1) **isolate the absolute value expression** on one side using inverse operations, (2) if the isolated value equals a negative number, there is **no solution**, (3) otherwise, split into two cases by setting the inside expression equal to the positive value and to the negative of that value, (4) solve both equations and write the results as a **solution set**.",
+    "worked_explanation": "Solve $3|x-2|+1=19$. Isolate: $3|x-2|=18$, then $|x-2|=6$. Split into two cases: $x-2=6$ gives $x=8$, and $x-2=-6$ gives $x=-4$. The solution set is $\\{-4,8\\}$. A common mistake is trying to distribute the 3 into the absolute value bars before isolating, or forgetting the negative case entirely. If a problem simplifies to something like $|2x+5|=-3$, students must recognize that this has **no solution** rather than trying to split it into cases.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 2 Multi-Step Equations Inequalities",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Solving Literal (Multi-Variable) Equations",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A **literal equation** contains multiple variables, and the goal is to solve for one specified variable in terms of the others. Treat every other letter as if it were a constant, and apply the **same inverse-operation steps** used for numeric equations: distribute, combine like terms involving the target variable, then isolate it using addition, subtraction, multiplication, or division as needed.",
+    "worked_explanation": "Solve $F=\\frac{9}{5}C+32$ for $C$. Subtract 32: $F-32=\\frac{9}{5}C$. Multiply both sides by the reciprocal $\\frac{5}{9}$: $C=\\frac{5}{9}(F-32)$. A common mistake is forgetting to distribute the reciprocal across the entire quantity, or trying to divide by $\\frac{9}{5}$ incorrectly instead of multiplying by its reciprocal. Students should **box the isolated variable** and double-check that every other letter in the final answer is on the opposite side from the one they solved for.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 2 Multi-Step Equations Inequalities",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Translating and Solving Word Problems",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To solve a word problem: (1) read carefully and **define a variable** for the unknown quantity, (2) translate key phrases into algebraic expressions (**sum**/**total** means addition, **difference** means subtraction in the stated order, **product** means multiplication, **of** often means multiplication, **less than** reverses the order of subtraction), (3) write and solve an equation, and (4) **interpret the answer in context**, checking that it is reasonable and includes correct units.",
+    "worked_explanation": "Problem: a rectangle's length is 4 more than twice its width, and its perimeter is 56 cm; find the width. Let $w$ = width, so length $=2w+4$. Perimeter: $2(w+(2w+4))=56$, so $2(3w+4)=56$, giving $6w+8=56$, $6w=48$, and $w=8$ cm (length $=20$ cm). A common mistake is reversing subtraction phrases, such as writing '$x-5$' for 'five less than a number' instead of the correct '$x-5$' versus confusing it with '5 less than x' meaning the same thing but easily flipped by mistake for other phrasings. Students should always restate the answer in a sentence with proper units as a final check.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 2 Multi-Step Equations Inequalities",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Multi-Step Inequalities and Interval Notation",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Multi-step inequalities are solved exactly like equations (distribute, combine like terms, isolate the variable), with one key rule: **flip the inequality symbol** whenever multiplying or dividing both sides by a negative number. Answers can be written in **interval notation**, using parentheses for endpoints that are not included (strict inequalities, or infinity/negative infinity, which are never bracketed) and brackets for endpoints that are included.",
+    "worked_explanation": "Solve $-6x+10\\le22$. Subtract 10: $-6x\\le12$. Divide by $-6$ and flip the symbol: $x\\ge-2$. In interval notation, this is $[-2,\\infty)$. A common mistake is forgetting to flip the inequality sign after dividing by a negative coefficient, or incorrectly placing a bracket next to the infinity symbol. Students should re-check their direction by testing a number from the solution set back in the original inequality.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 2 Multi-Step Equations Inequalities",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Compound Inequalities (AND/OR)",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A **compound inequality** joins two inequalities with **and** or **or**. An 'and' statement means both conditions must be true at once (the graph is a bounded segment, often written as a three-part inequality like $a<x<b$, and the interval is a single interval). An 'or' statement means at least one condition must be true (the graph is two separate rays, and the interval notation uses a **union** symbol $\\cup$ to join the two pieces).",
+    "worked_explanation": "AND example: solve $-5<2x+1\\le9$. Subtract 1 across all three parts: $-6<2x\\le8$, then divide by 2: $-3<x\\le4$, giving interval $(-3,4]$. OR example: solve $3x-2<-11$ or $2x+1\\ge9$, giving $x<-3$ or $x\\ge4$, with interval $(-\\infty,-3)\\cup[4,\\infty)$. A common mistake is writing a union when the problem is actually an 'and' statement (or vice versa), or splitting a three-part inequality incorrectly by not applying each operation to all three sections equally. Students should graph the solution on a number line before writing interval notation to visually confirm whether the pieces overlap or stay separate.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 2 Multi-Step Equations Inequalities",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Absolute Value Inequalities",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "First **isolate the absolute value expression**. If the inequality is a 'less than' type ($<$ or $\\le$), rewrite it as a compound **and** inequality between the negative and positive value: $-k<\\text{expression}<k$. If it is a 'greater than' type ($>$ or $\\ge$), rewrite it as a compound **or** inequality: expression $>k$ or expression $<-k$. If the isolated absolute value is compared to a negative number, a 'less than' statement has **no solution**, while a 'greater than' statement is **all real numbers**.",
+    "worked_explanation": "Solve $2|x+3|-4>10$. Isolate: $2|x+3|>14$, so $|x+3|>7$. Since this is a 'greater than' type, split into an or statement: $x+3>7$ or $x+3<-7$, giving $x>4$ or $x<-10$. Interval notation: $(-\\infty,-10)\\cup(4,\\infty)$. A common mistake is treating a 'greater than' absolute value inequality as an 'and' statement, which produces a backwards and incorrect interval, or forgetting to reverse the inequality direction when writing the negative case. Students should sketch the number line graph first to confirm whether the solution should be one connected piece or two separate rays before finalizing interval notation.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 2 Multi-Step Equations Inequalities",
+    "confidence": 0.9
+   }
+  ],
+  "3": [
+   {
+    "topic": "Functions",
+    "subtopic": "Domain and Range of a Relation",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A **relation** is any set of ordered pairs $(x, y)$. The **domain** is the set of all x-values (the inputs) used in the relation, and the **range** is the set of all y-values (the outputs). A relation can be represented as a list of ordered pairs, a table, a mapping diagram, or a graph. When writing out a domain or range, each distinct value is usually listed only once, often ordered from least to greatest.",
+    "worked_explanation": "Example: consider the relation $\\{(-4, 2), (-1, 5), (0, 2), (3, -6)\\}$. The domain is $\\{-4, -1, 0, 3\\}$ and the range is $\\{-6, 2, 5\\}$, where $2$ is written only once even though it appears twice. A common mistake is repeating a value that shows up more than once, or swapping domain and range by grabbing the wrong coordinate from each pair. A good test habit is to underline all the x-values first, list those as the domain, then separately underline all the y-values for the range, so the two sets never get mixed up.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 3 Relations Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Functions",
+    "subtopic": "Domain and Range from a Continuous Graph",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "For a continuous graph, the **domain** is found by scanning along the x-axis from left to right and recording every x-value where the graph exists above or below it. The **range** is found by scanning along the y-axis from bottom to top and recording every y-value the graph reaches. Domain and range for continuous graphs are usually expressed with inequalities, such as $-3 \\le x \\le 5$, or with interval notation, such as $[-3, 5]$. An arrow at the end of a graph means it continues forever in that direction, so the domain or range extends to $\\infty$ or $-\\infty$.",
+    "worked_explanation": "Example: a parabola opens upward with its lowest point at $(1, -4)$ and has arrows pointing upward on both ends. Its domain is all real numbers, written $(-\\infty, \\infty)$, and its range is $y \\ge -4$, written $[-4, \\infty)$. A common mistake is reporting the range using x-values or the domain using y-values by scanning the wrong axis. A reliable test habit is to trace the graph left to right with a finger for domain, then separately trace it bottom to top for range, checking whether each boundary point is an open or closed circle to decide between $<$ and $\\le$.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 3 Relations Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Functions",
+    "subtopic": "Determining Whether a Relation Is a Function",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A relation is a **function** when every x-value (input) is paired with exactly one y-value (output). If a single x-value is paired with two or more different y-values, the relation is not a function. It is perfectly fine for a function to repeat a y-value, as long as each repeated y-value still comes from a different, non-repeating x-value.",
+    "worked_explanation": "Example: $\\{(2, 5), (3, 5), (4, 7)\\}$ is a function, since no x-value repeats, even though the output $5$ appears twice. In contrast, $\\{(2, 5), (2, 9), (4, 7)\\}$ is not a function, because the input $x = 2$ produces two different outputs. A common mistake is rejecting a relation just because a y-value repeats, when only repeated x-values actually matter. A useful test habit is to list the x-values in order and scan specifically for any duplicates before even looking at the y-values.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 3 Relations Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Functions",
+    "subtopic": "The Vertical Line Test",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "The **vertical line test** checks whether a graph represents a function. Imagine sliding a vertical line across the entire graph from left to right: if that line ever crosses the graph at more than one point, the graph is not a function, since that would mean one x-value gives two different y-values. If every vertical line touches the graph at most once, the graph does represent a function.",
+    "worked_explanation": "Example: a circle fails the vertical line test, since a vertical line through its center crosses both the top and bottom of the circle, giving two y-values for one x-value. A straight line such as $y = 3x + 1$ passes the test, since any vertical line touches it exactly once. A common mistake is testing with a horizontal line instead, which checks a different property, not whether the graph is a function. The best test habit is to mentally sweep the vertical line across the full width of the graph rather than checking just one spot.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 3 Relations Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Functions",
+    "subtopic": "Sketching and Interpreting Real-World Graphs",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Graphs of real-world situations show how one quantity changes compared to another, usually over time, without needing a specific equation. A section that **increases** slopes upward, a section that **decreases** slopes downward, and a **constant** section is flat and horizontal. A sudden break or jump represents an instant change, while a smooth curve represents a gradual change whose rate is speeding up or slowing down rather than staying steady.",
+    "worked_explanation": "Example scenario: a hot cup of tea cools quickly at first, then cools more and more slowly as it nears room temperature; graphing temperature (y-axis) against time (x-axis) should produce a curve that drops steeply at the start and levels off toward the end, not a straight line. A common mistake is drawing straight segments for situations that should curve, such as cooling or growth that speeds up over time, or mixing up which quantity belongs on which axis. A good test habit is to describe each phase of the story in words first (for example, 'rises slowly,' 'stays flat,' 'drops sharply') and then translate each phase into the matching piece of the graph in order.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 3 Relations Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Functions",
+    "subtopic": "Graphing a Function from a Table of Values",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "An equation in $x$ and $y$ can describe a function rule: choose an input value for $x$ (the **independent variable**), substitute it into the equation, and compute the matching output value for $y$ (the **dependent variable**). Building a function table means repeating this substitution for several x-values, then plotting the resulting ordered pairs to see the shape of the graph.",
+    "worked_explanation": "Example: graph $y = 2x - 3$ using $x = -1, 0, 1, 2$. Substituting gives $y = -5, -3, -1, 1$, so the ordered pairs are $(-1, -5)$, $(0, -3)$, $(1, -1)$, $(2, 1)$, which plot as points lying on a straight line. A common mistake is making a sign error when the equation includes subtraction, such as computing $2(-1) - 3$ incorrectly as $2 - 3$ instead of $-2 - 3$. A good test habit is to write out the full substitution step for every row of the table, not just the final y-value, so any arithmetic slip can be caught and corrected.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 3 Relations Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Functions",
+    "subtopic": "Function Notation and Evaluating Functions",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Function notation $f(x)$ replaces $y$ and is read as 'f of x'; it does not mean $f$ multiplied by $x$. The symbol inside the parentheses is the input, and $f(x)$ represents the corresponding output. To **evaluate** a function at a given input, substitute that value everywhere the variable appears in the rule and simplify using order of operations. A function can also be evaluated at an expression, such as $f(c + 2)$, by substituting the entire expression in place of the variable.",
+    "worked_explanation": "Example: given $f(x) = 2x^2 - 5x + 1$, find $f(3)$: substitute to get $f(3) = 2(3)^2 - 5(3) + 1 = 18 - 15 + 1 = 4$. To work backward and find an input from an output, say solve $f(x) = 4$ for $f(x) = 2x - 6$: set $2x - 6 = 4$, so $x = 5$. A common mistake is squaring the coefficient along with the input, writing $2(3)^2$ as $(2 \\cdot 3)^2$, or dropping a negative sign when the input itself is negative. A solid test habit is rewriting the fully substituted expression in parentheses before simplifying, such as $f(-4) = 2(-4)^2 - 5(-4) + 1$, to avoid sign errors.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 3 Relations Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Functions",
+    "subtopic": "Finding the Zeros of a Function",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "The **zeros** of a function (also called its **roots** or x-intercepts) are the input values that make the output equal to zero, that is, the solutions of $f(x) = 0$. Graphically, zeros are the x-coordinates where the graph crosses or touches the x-axis. For a linear function, set the rule equal to zero and solve with inverse operations; for a quadratic or higher-degree function, set the rule equal to zero and solve by factoring or another appropriate method.",
+    "worked_explanation": "Example: find the zero of $f(x) = 3x + 9$ by setting $3x + 9 = 0$, so $3x = -9$ and $x = -3$. For $f(x) = x^2 - 2x - 8$, factor to $(x - 4)(x + 2) = 0$, giving zeros $x = 4$ and $x = -2$. A common mistake is solving for $f(x)$ itself rather than setting the rule equal to zero, or reporting a zero as a full point with a nonzero y-coordinate instead of just the x-value. A good test habit is substituting the solved x-value back into the original rule to confirm the output is truly $0$.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 3 Relations Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Sequences and Series",
+    "subtopic": "Arithmetic Sequences and the nth Term Formula",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "An **arithmetic sequence** is a list of numbers in which the difference between any two consecutive terms is always the same constant, called the **common difference**, $d$. To check whether a sequence is arithmetic, subtract each term from the term right after it and confirm the differences all match. The general rule, or **nth term formula**, for an arithmetic sequence is $a_n = a_1 + (n-1)d$, where $a_1$ is the first term, $d$ is the common difference, and $n$ is the position of the term being found.",
+    "worked_explanation": "Example: the sequence $6, 11, 16, 21, \\ldots$ has common difference $d = 5$, since $11 - 6 = 5$, $16 - 11 = 5$, and $21 - 16 = 5$, with first term $a_1 = 6$. The nth term rule is $a_n = 6 + (n - 1)5$, which simplifies to $a_n = 5n + 1$. To find the 15th term, compute $a_{15} = 5(15) + 1 = 76$. A common mistake is multiplying $d$ by $n$ instead of $(n - 1)$, forgetting that the first term uses zero extra common differences. A good test habit is simplifying the nth term rule into the form $a_n = dn + c$ and checking it by plugging in $n = 1$ to make sure it returns $a_1$.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 3 Relations Functions",
+    "confidence": 0.9
+   }
+  ],
+  "4b": [
+   {
+    "topic": "Algebra",
+    "subtopic": "Direct variation: identifying and writing the equation",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A **direct variation** is a relationship between two variables in which one variable is always a constant multiple of the other: $y = kx$, where $k \\neq 0$ is the **constant of variation**. For any ordered pair $(x,y)$ in the relation with $x \\neq 0$, the ratio $k = \\frac{y}{x}$ must be the same for every pair. To test whether a table, a list of ordered pairs, or an equation represents a direct variation: compute $\\frac{y}{x}$ for each pair and confirm it never changes, or rewrite the equation so it is solved for $y$ and check that it has the form $y = kx$ with no added or subtracted constant and no variable in a denominator. An equation like $y = kx + b$ with $b \\neq 0$ is **not** a direct variation because its graph does not pass through the origin. Every direct variation graphs as a straight line through $(0,0)$ with slope $k$.",
+    "worked_explanation": "Given the pairs $(2,5)$, $(4,10)$, $(6,15)$, find $\\frac{y}{x}$ for each: $\\frac{5}{2}=2.5$, $\\frac{10}{4}=2.5$, $\\frac{15}{6}=2.5$. Since every ratio equals $2.5$, this is a direct variation and the equation is $y = 2.5x$. A common mistake is checking only the first pair and assuming the rest match, or confusing any straight-line equation with a direct variation while forgetting that a nonzero y-intercept disqualifies it. On a test, **show the ratio for every single pair**, not just one, and write the final equation explicitly instead of stopping at the value of $k$.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 4b Direct Inverse Variation",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Direct variation: solving for a missing value",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Once a direct variation's constant $k$ is known from one pair of values using $k = \\frac{y}{x}$, any missing value in a second pair can be found by substituting into $y = kx$. An equivalent shortcut skips finding $k$ entirely and instead sets up a proportion between the two pairs, since the ratio $\\frac{y}{x}$ stays fixed: $\\frac{y_1}{x_1} = \\frac{y_2}{x_2}$. Cross-multiplying this proportion solves directly for the unknown. Both methods give the same answer; the proportion method is faster when $k$ itself is not needed as part of the answer.",
+    "worked_explanation": "Suppose $y = 18$ when $x = 3$, and we need $y$ when $x = 5$. First find $k = \\frac{18}{3} = 6$, so $y = 6x$; then $y = 6(5) = 30$. Checking with the proportion method: $\\frac{18}{3} = \\frac{y}{5}$ gives $3y = 90$, so $y = 30$, matching. A frequent error is setting up the proportion upside down, pairing an $x$-value with the wrong $y$-value, which flips the answer. Always **label which number is $x$ and which is $y$ before substituting**, and double-check the final answer by plugging both pairs back into $y=kx$ to confirm the ratios truly match.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 4b Direct Inverse Variation",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Inverse variation: identifying and writing the equation",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "An **inverse variation** is a relationship in which the product of the two variables is always the same constant: $xy = k$, equivalently written as $y = \\frac{k}{x}$, where $k \\neq 0$ is the constant of variation. To test a table or list of ordered pairs for inverse variation, multiply each $x$ and $y$ together and confirm the product never changes. To test an equation, isolate $y$ and check that $x$ appears only in the denominator with no other terms added, such as $y = \\frac{k}{x}$ rather than $y = \\frac{k}{x} + 2$. Unlike direct variation, as $x$ increases in an inverse variation, $y$ decreases (for positive $k$), and neither variable can equal $0$.",
+    "worked_explanation": "Given the pairs $(2, 18)$, $(3, 12)$, $(6, 6)$, multiply each pair: $2 \\times 18 = 36$, $3 \\times 12 = 36$, $6 \\times 6 = 36$. Since the product is always $36$, this is an inverse variation with equation $y = \\frac{36}{x}$. A common mistake is testing with $\\frac{y}{x}$ instead of $xy$, which is the direct-variation test, leading students to wrongly reject a valid inverse relationship. Another slip is forgetting that $x = 0$ is never allowed in an inverse variation since division by zero is undefined. On an assessment, **compute the product for every pair shown**, and state both the constant and the equation in the answer.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 4b Direct Inverse Variation",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Graphing an inverse variation",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "The graph of an inverse variation $y = \\frac{k}{x}$ is a **hyperbola** made of two separate curved branches that never touch the x-axis or y-axis; these axes act as asymptotes. If $k > 0$, both branches sit in the quadrants where $x$ and $y$ have the same sign (quadrants I and III); if $k < 0$, the branches sit where $x$ and $y$ have opposite signs (quadrants II and IV). To graph it, choose several nonzero $x$-values on both sides of $0$, compute $y = \\frac{k}{x}$ for each, plot the points, and sketch each branch as a smooth curve approaching but never crossing the axes.",
+    "worked_explanation": "For $k = 20$, pick $x = 1, 2, 4, 5, -1, -2, -4, -5$ to get points such as $(1,20)$, $(4,5)$, $(-1,-20)$, $(-4,-5)$; plotting these shows one branch curving through quadrant I and another through quadrant III, both hugging the axes without touching them. A common mistake is drawing a single continuous curve connecting the two branches through the origin, which is impossible since $x=0$ is undefined; another is plotting only positive $x$-values and missing the second branch entirely. On a test, **plot points from both the positive and negative side of $x$** before sketching, and clearly separate the two branches.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 4b Direct Inverse Variation",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Distinguishing direct from inverse variation",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To classify a relationship, rewrite it (if needed) solved for $y$ in terms of $x$: if it simplifies to $y = kx$ (a constant times $x$, nothing added), it is a **direct variation**; if it simplifies to $y = \\frac{k}{x}$ or $xy = k$ (a constant divided by $x$), it is an **inverse variation**; any other form — such as having a nonzero constant added, $x$ raised to a power other than $1$, or $x$ appearing both multiplied and divided — is **neither**. For a table or set of ordered pairs, test both ratios: compute $\\frac{y}{x}$ for direct and $xy$ for inverse; whichever one stays constant across all pairs identifies the type (if neither stays constant, it is neither).",
+    "worked_explanation": "Classify $4y = \\frac{x}{3}$: dividing both sides by $4$ gives $y = \\frac{1}{12}x$, which is direct variation with $k=\\frac{1}{12}$. Now classify $xy = -9$: this already matches $xy=k$, so it is inverse variation with $k=-9$. Finally, $y = x + 7$ is neither, since it has a constant term added to $x$. A common mistake is seeing any equation with $x$ and $y$ multiplied or divided by a number and assuming it must be one of the two variation types without actually isolating $y$ first. Always **fully solve the equation for $y$ before classifying it**, and when working from a table, test both the ratio and the product rather than guessing from the first two columns.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 4b Direct Inverse Variation",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Applications of direct and inverse variation",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Word problems signal **direct variation** with phrases like 'varies directly,' 'is directly proportional to,' or 'increases together,' modeled by $y = kx$. They signal **inverse variation** with phrases like 'varies inversely,' 'is inversely proportional to,' or 'one goes up as the other goes down,' modeled by $y = \\frac{k}{x}$ or $xy = k$. The method: (1) identify the two quantities described and assign one to $x$ and one to $y$; (2) decide direct or inverse from the wording; (3) substitute the given pair of values to solve for $k$; (4) write the specific equation with that $k$; (5) substitute the new known value to solve for the missing quantity.",
+    "worked_explanation": "Example (direct): a tutor's pay varies directly with hours worked; earning $\\$45$ for $3$ hours gives $k = \\frac{45}{3} = 15$, so $y = 15x$, and for $6$ hours the pay is $y = 15(6) = \\$90$. Example (inverse): the time to paint a fence varies inversely with the number of painters; $2$ painters take $10$ hours, so $k = 2 \\times 10 = 20$, giving $y = \\frac{20}{x}$, and for $5$ painters the time is $y = \\frac{20}{5} = 4$ hours. A common mistake is applying the direct-variation formula to an inverse situation (or vice versa) because the wording was skimmed too quickly, and another is forgetting to solve for $k$ first and instead setting up a direct proportion in an inverse problem. On a test, **underline the two quantities in the problem, label them $x$ and $y$, and state which type of variation applies before writing any equation**.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 4b Direct Inverse Variation",
+    "confidence": 0.9
+   }
+  ],
+  "5": [
+   {
+    "topic": "Algebra",
+    "subtopic": "Solving systems of equations by graphing",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A **system of equations** is a set of two or more equations with the same variables. A **solution** to a system of two linear equations is the ordered pair $(x,y)$ that makes both equations true at once. Graphically, that point is exactly where the two lines **intersect**. Method: write each equation in slope-intercept form $y = mx + b$, plot both lines on the same axes using slope and y-intercept, and read off the intersection point. There are three possible outcomes: **one solution** (lines cross at a single point, different slopes), **no solution** (lines are parallel — same slope, different y-intercept, so they never meet), and **infinitely many solutions** (the two equations describe the same line — same slope and same y-intercept).",
+    "worked_explanation": "Example: solve $y = 2x - 1$ and $y = -x + 5$ by graphing. The first line has slope $2$ and y-intercept $-1$; the second has slope $-1$ and y-intercept $5$. Plotting both, they cross at $(2,3)$. Check: $2(2)-1=3$ and $-2+5=3$, so $(2,3)$ is correct. Common mistakes: swapping which number is the slope versus the intercept, plotting points sloppily so the lines appear to cross in the wrong spot, and skipping the algebraic check. On a test, always state the solution as an ordered pair and verify it in **both** original equations, not just the graph.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 5 Systems of Equations Inequalities",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Solving systems of equations by substitution",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "**Substitution** solves a system by replacing a variable in one equation with an equivalent expression from the other. Steps: (1) solve one of the equations for $x$ or $y$ (pick whichever is already isolated or easiest to isolate); (2) substitute that expression into the **other** equation and solve for the remaining variable; (3) substitute the value found back into the expression from step 1 to get the second variable; (4) write the solution as an ordered pair and check it in both original equations.",
+    "worked_explanation": "Example: solve $y = 3x - 2$ and $2x + y = 8$. Substitute $3x-2$ for $y$ in the second equation: $2x + (3x-2) = 8$, so $5x - 2 = 8$, giving $x = 2$. Then $y = 3(2) - 2 = 4$, so the solution is $(2,4)$. Common mistakes: substituting the expression back into the **same** equation it came from instead of the other one, forgetting to distribute a negative sign when substituting, and stopping after finding only one variable. Habit to build: always finish by writing the full ordered pair and checking it in both original equations before moving on.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 5 Systems of Equations Inequalities",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Solving systems of equations by elimination",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "**Elimination** solves a system by adding or subtracting the two equations so that one variable cancels out. Steps: (1) line up like terms so both equations are in standard form $Ax + By = C$; (2) if one variable already has equal or opposite coefficients, add the equations (opposite coefficients) or subtract them (equal coefficients) so that variable disappears; (3) solve the resulting one-variable equation; (4) substitute that value into either original equation and solve for the other variable.",
+    "worked_explanation": "Example: solve $3x + y = 7$ and $x - y = 1$. The $y$-terms are opposites, so add the equations: $4x = 8$, giving $x = 2$. Substitute into the second equation: $2 - y = 1$, so $y = 1$. Solution: $(2,1)$. Common mistakes: adding when subtraction was needed (or vice versa), losing a sign when combining equations, and forgetting that whatever operation is done must be applied to the entire equation, including the constant term. Test habit: rewrite the elimination step clearly (showing the addition or subtraction) so partial credit is earned even if a later step slips, then check the final pair in both equations.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 5 Systems of Equations Inequalities",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Elimination when coefficients don't match",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "When neither variable in a system already has matching or opposite coefficients, multiply one or both equations by a constant so that one variable's coefficients become equal in size (opposite in sign, or exactly equal). Steps: (1) choose a variable to eliminate; (2) find a common multiple of its two coefficients; (3) multiply each equation by whatever factor makes that variable's coefficient reach the common multiple (with opposite signs if needed); (4) add the new equations to eliminate that variable, solve, then back-substitute as usual.",
+    "worked_explanation": "Example: solve $x + 2y = 8$ and $5x - 3y = 14$. To eliminate $y$, use the common multiple $6$: multiply the first equation by $3$ to get $3x + 6y = 24$, and the second by $2$ to get $10x - 6y = 28$. Adding gives $13x = 52$, so $x = 4$; then from $x+2y=8$, $y = 2$. Solution: $(4,2)$. Common mistakes: multiplying only one side of an equation instead of every term, choosing a multiplier that matches signs instead of opposing them, and arithmetic slips when distributing the multiplier. Always rewrite the fully multiplied equations before combining, and check the final answer in the **original**, unmultiplied equations.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 5 Systems of Equations Inequalities",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Number of solutions to a linear system",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "When solving a system by substitution or elimination, the final step can reveal which of the three solution types applies, not just a numeric answer. If the variables cancel and leave a **true** numeric statement (like $0 = 0$), the two equations are really the same line, so there are **infinitely many solutions**. If the variables cancel and leave a **false** statement (like $0 = 6$), the lines are parallel with no shared point, so there is **no solution**. If a single ordered pair is produced, the lines intersect exactly once, giving **one solution**. Checking slopes beforehand (same slope and same intercept = infinite; same slope, different intercept = none; different slopes = one) can predict the outcome before solving.",
+    "worked_explanation": "Example A: $2x + y = 5$ and $4x + 2y = 10$. Multiplying the first by $2$ gives $4x+2y=10$, identical to the second, so subtracting leaves $0=0$ — infinitely many solutions (same line). Example B: $2x + y = 5$ and $4x + 2y = 9$. Multiplying the first by $2$ gives $4x+2y=10$; subtracting from the second gives $0 = -1$, a false statement — no solution (parallel lines). Common mistakes: mixing up which result means 'no solution' versus 'infinite solutions,' and leaving the answer blank instead of stating the solution type in words. On a test, always write 'no solution' or 'infinitely many solutions' explicitly rather than just showing the equation that resulted.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 5 Systems of Equations Inequalities",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Matrices",
+    "subtopic": "Solving linear systems with an augmented matrix",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A system of two linear equations in standard form $Ax+By=C$ can be written as an **augmented matrix**, where each row holds one equation's coefficients and constant: $\\left[\\begin{array}{cc|c} A_1 & B_1 & C_1 \\\\ A_2 & B_2 & C_2 \\end{array}\\right]$. Reducing this matrix to **reduced row echelon form** (rref) — where the left block becomes the identity matrix — turns the last column directly into the solution values for $x$ and $y$. In practice this reduction is usually done with a graphing calculator's matrix and rref functions rather than by hand, but the underlying idea is the same row operations used in elimination (multiplying a row by a constant, adding a multiple of one row to another).",
+    "worked_explanation": "Example: solve $2x + y = 11$ and $x - 3y = -5$. The augmented matrix is $\\left[\\begin{array}{cc|c} 2 & 1 & 11 \\\\ 1 & -3 & -5 \\end{array}\\right]$. Reducing it to rref yields $\\left[\\begin{array}{cc|c} 1 & 0 & 4 \\\\ 0 & 1 & 3 \\end{array}\\right]$, so $x = 4$ and $y = 3$. Common mistakes: entering the matrix dimensions incorrectly, dropping a negative sign when typing coefficients, and misreading which column of the rref result corresponds to $x$ versus $y$. Test habit: after reading the solution from the matrix, plug both values back into the original equations to confirm they check out.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 5 Systems of Equations Inequalities",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Graphing a linear inequality in two variables",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To graph a linear inequality such as $Ax + By < C$: (1) rewrite it in slope-intercept form, remembering to **flip** the inequality symbol if multiplying or dividing by a negative number; (2) graph the boundary line, using a **dashed** line for strict inequalities ($<$ or $>$) since points on the line are not solutions, and a **solid** line for $\\le$ or $\\ge$ since the line itself is included; (3) shade the half-plane of solutions — above the line for $y >$ or $y \\ge$, below the line for $y <$ or $y \\le$ — or confirm the correct side by testing a point not on the line, such as $(0,0)$, in the original inequality.",
+    "worked_explanation": "Example: graph $3x - y < 6$. Solving for $y$: $-y < -3x + 6$, and dividing by $-1$ flips the inequality to $y > 3x - 6$. Draw the line $y = 3x-6$ dashed (strict inequality), then shade above it. Testing $(0,0)$: $3(0)-0=0 < 6$ is true, and $(0,0)$ is indeed above this line, confirming the shading. Common mistakes: forgetting to flip the inequality symbol after dividing by a negative, using a solid line for a strict inequality, and shading the wrong side without testing a point. Always test a convenient point to double-check the shaded region before finalizing the graph.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 5 Systems of Equations Inequalities",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Graphing systems of linear inequalities",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A **system of linear inequalities** is solved by graphing each inequality on the same coordinate plane, following the usual rules for dashed/solid boundary lines and shading direction, then identifying the **overlap** of all the shaded regions — this overlapping region contains every point that satisfies all inequalities simultaneously. Boundaries that are part of the solution set remain solid; boundaries that are not remain dashed, even within the overlap.",
+    "worked_explanation": "Example: graph the system $y < x + 4$ and $y \\ge -2x + 1$. Graph $y = x+4$ dashed and shade below it; graph $y = -2x+1$ solid and shade above it. The solution region is where both shadings overlap. Testing a point clearly inside the overlap, say $(0,2)$: $2 < 0+4$ is true and $2 \\ge -0+1$ is true, so the point checks out. Common mistakes: shading each inequality correctly but never identifying the shared overlap as the actual answer, and forgetting that a point on a dashed boundary of the overlap still isn't a valid solution even if it satisfies the other inequality. Test habit: pick a test point visibly inside the final shaded region and verify it in **both** original inequalities.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 5 Systems of Equations Inequalities",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Setting up and solving systems word problems",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To model a real situation with a system: (1) define variables clearly in words for the two unknown quantities; (2) translate the problem into two equations — often one equation for a total count or total amount, and a second equation for a total cost or combined value; (3) solve the system using substitution or elimination, whichever fits the equations' form better; (4) translate the numeric answer back into the context, including units, and check that it makes sense (e.g., no negative prices or counts).",
+    "worked_explanation": "Example: at a fair, 2 ride tickets plus 3 snack tickets cost $33, while 3 ride tickets plus 1 snack ticket cost $32. Let $r$ = price of a ride ticket and $s$ = price of a snack ticket, so $2r + 3s = 33$ and $3r + s = 32$. Multiply the second equation by $3$: $9r + 3s = 96$; subtracting the first equation gives $7r = 63$, so $r = 9$, and then $s = 32 - 3(9) = 5$. A ride ticket costs $9 and a snack ticket costs $5. Common mistakes: defining variables vaguely (not stating what each one represents), writing the 'total cost' equation with the wrong coefficients, and forgetting to translate the final numbers back into a sentence with units. Test habit: end with a short sentence stating both answers in context, and verify both equations with the final values.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 5 Systems of Equations Inequalities",
+    "confidence": 0.9
+   }
+  ],
+  "6": [
+   {
+    "topic": "Algebra",
+    "subtopic": "Combining like monomials (addition and subtraction)",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A **monomial** is a single term that is a number, a variable, or a product of numbers and variables with whole-number exponents, such as $7$, $x$, or $4x^{3}y^{2}$. Two monomials are **like terms** only when they have exactly the same variables raised to exactly the same exponents (their coefficients may differ). To add or subtract monomials, combine the coefficients of like terms and leave the variable part completely unchanged; unlike terms cannot be combined and must be left as separate terms.",
+    "worked_explanation": "Simplify $8a^{2}b-3a^{2}b+5ab^{2}$. The first two terms are like terms, so combine them: $5a^{2}b$. The remaining term $5ab^{2}$ has a different exponent pattern, so it cannot be merged in: final answer $5a^{2}b+5ab^{2}$. A common mistake is changing the exponents while combining, turning $a^2b$ into something like $a^4b^2$ -- exponents never change when you add or subtract, only the coefficients do. As a test habit, rewrite the final simplified expression with terms in descending order of degree and re-check every sign before moving on.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 6 Exponents Exponential Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Multiplying monomials with the product rule",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "When multiplying powers that share the same base, keep the base and add the exponents: $x^{m}\\cdot x^{n}=x^{m+n}$. When monomials have numerical coefficients, multiply the coefficients directly and apply the product rule separately to each variable base that appears in both factors.",
+    "worked_explanation": "Multiply $(-4x^{3}y)(5x^{2}y^{4})$. Multiply coefficients: $-4\\times5=-20$. Add exponents on $x$: $3+2=5$. Add exponents on $y$: $1+4=5$. Result: $-20x^{5}y^{5}$. A common mistake is multiplying the exponents instead of adding them. On a test, keep the coefficient multiplication visually separate from the exponent addition (for example, do the numbers first, then each variable one at a time) so the two operations don't get mixed together.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 6 Exponents Exponential Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Power rule and area/perimeter of monomial figures",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To raise a power to another power, multiply the exponents: $(x^{m})^{n}=x^{mn}$. To raise a product to a power, apply the exponent to every factor inside the parentheses, including the coefficient: $(c\\,x^{m})^{n}=c^{n}x^{mn}$. This is useful for finding the area of a rectangle or square whose side lengths are monomials, since area multiplies two side lengths (product rule) while the side length of a square squared uses the power rule.",
+    "worked_explanation": "Simplify $(3x^{2}y)^{3}=3^{3}x^{6}y^{3}=27x^{6}y^{3}$. Application: a rectangle with sides $4x^{2}$ and $5x^{3}$ has area $4x^{2}\\cdot5x^{3}=20x^{5}$, while a square with side $6x^{2}y$ has area $(6x^{2}y)^{2}=36x^{4}y^{2}$. A common mistake is adding the exponents inside the parentheses instead of multiplying them once the outer power is applied, or forgetting to raise the coefficient to the power as well. Habit: apply the outer exponent to the coefficient and to every variable before doing any further simplifying.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 6 Exponents Exponential Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Dividing monomials with the quotient rule",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "When dividing powers with the same base, keep the base and subtract the exponent in the denominator from the exponent in the numerator: $\\frac{x^{m}}{x^{n}}=x^{m-n}$, for $x\\neq0$. Divide the coefficients as ordinary numbers, and apply the quotient rule to each variable separately; if a variable ends up with a negative exponent, that factor belongs in the denominator written with a positive exponent instead.",
+    "worked_explanation": "Simplify $\\frac{18a^{5}b^{2}}{6a^{2}b^{5}}$. Divide coefficients: $18\\div6=3$. Subtract exponents on $a$: $5-2=3$, giving $a^{3}$. Subtract exponents on $b$: $2-5=-3$, so that factor moves to the denominator as $b^{3}$. Final answer: $\\frac{3a^{3}}{b^{3}}$. A common mistake is leaving a negative exponent sitting in the answer instead of flipping that factor across the fraction bar. Habit: scan the finished expression for any negative exponents before declaring the simplification complete.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 6 Exponents Exponential Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Negative exponents",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A negative exponent means **reciprocal**, not a negative value: $x^{-n}=\\frac{1}{x^{n}}$ and $\\frac{1}{x^{-n}}=x^{n}$, for $x\\neq0$. When simplifying, use the product, quotient, and power rules first to combine exponents, and only convert any remaining negative exponents to positive exponents as the very last step, by moving that factor to the other side of the fraction.",
+    "worked_explanation": "Simplify $5x^{-3}y^{2}\\cdot2x^{4}y^{-5}$. Multiply coefficients: $5\\times2=10$. Combine $x$ exponents: $-3+4=1$. Combine $y$ exponents: $2-5=-3$. This gives $10xy^{-3}$, which is rewritten as $\\frac{10x}{y^{3}}$. A common mistake is treating $x^{-3}$ as $-x^{3}$, or making the coefficient negative instead of taking a reciprocal of the variable. Habit: finish all exponent arithmetic first, and convert to positive exponents only in the final line of work.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 6 Exponents Exponential Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Scientific notation and operations",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A number is written in **scientific notation** as $a\\times10^{n}$, where $1\\le|a|<10$ and $n$ is an integer. To convert from standard form, move the decimal point until exactly one nonzero digit remains to its left; moving the decimal left gives a positive exponent (large numbers), moving it right gives a negative exponent (small numbers). To add or subtract two numbers in scientific notation, first rewrite them with a common power of ten, then add or subtract the decimal parts and keep that common exponent. To multiply or divide, multiply or divide the decimal parts and use the product or quotient rule on the powers of ten, then renormalize the decimal part back into the range $1$ to $10$ if needed.",
+    "worked_explanation": "Convert $0.000037$ to scientific notation: move the decimal $5$ places to the right, giving $3.7\\times10^{-5}$. Add $(2.3\\times10^{4})+(5.6\\times10^{5})$: rewrite the first term as $0.23\\times10^{5}$, add the decimal parts $0.23+5.6=5.83$, giving $5.83\\times10^{5}$. A common mistake is adding or subtracting the exponents themselves instead of matching them first (that shortcut only works for multiplication and division), or leaving a decimal part outside the $1$-to-$10$ range. Habit: after any operation, check whether the leading number needs to be renormalized into proper scientific notation.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 6 Exponents Exponential Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Logarithms and Exponentials",
+    "subtopic": "Graphing exponential growth and decay functions",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "An exponential function has the form $f(x)=a\\cdot b^{x-h}+k$, with $a\\neq0$, $b>0$, and $b\\neq1$. When $b>1$, the function models **exponential growth** and increases from left to right; when $0<b<1$, it models **exponential decay** and decreases from left to right. For such a function, the domain is all real numbers, the range is $y>k$ (or $y<k$ if $a<0$), the horizontal asymptote is the line $y=k$, and the y-intercept is found by evaluating $f(0)$.",
+    "worked_explanation": "Graph $f(x)=3\\left(\\frac12\\right)^{x}-2$. Since $b=\\frac12<1$, this is decay. The asymptote is $y=-2$, so the range is $y>-2$ and the domain is all real numbers. The y-intercept is $f(0)=3(1)-2=1$. Plotting $x=-1,0,1,2$ gives points approaching but never touching $y=-2$ as $x$ increases. A common mistake is confusing the asymptote with an x-intercept, since the graph never actually crosses or reaches the asymptote. Habit: always state the domain, range, and asymptote using proper inequality or equation notation, and sketch the asymptote as a dashed line.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 6 Exponents Exponential Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Logarithms and Exponentials",
+    "subtopic": "Exponential growth and decay applications",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Exponential growth is modeled by $A=A_{0}(1+r)^{t}$, and exponential decay by $A=A_{0}(1-r)^{t}$, where $A_{0}$ is the initial amount, $r$ is the percent rate written as a decimal, and $t$ is the number of time periods. Decide growth versus decay from the context (words like 'increases' or 'appreciates' signal growth; 'decreases' or 'depreciates' signal decay), then substitute carefully into the matching formula.",
+    "worked_explanation": "A $2{,}500 investment grows at $4\\%$ per year. After $6$ years: $A=2500(1.04)^{6}\\approx2500(1.2653)\\approx\\$3163.28$. For decay, a $\\$20{,}000$ car depreciating $15\\%$ per year is worth, after $5$ years, $A=20000(0.85)^{5}\\approx20000(0.4437)\\approx\\$8874$. A common mistake is using $(1+r)$ for a decay situation or $(1-r)$ for a growth situation, or forgetting to convert the percent to a decimal (using $4$ instead of $0.04$). Habit: write the general formula first, label $A_{0}$, $r$, and $t$ directly from the problem wording, and round only the final numerical answer.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 6 Exponents Exponential Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Sequences and Series",
+    "subtopic": "Geometric sequences and the nth-term formula",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A **geometric sequence** is a list of numbers in which every term after the first is found by multiplying the previous term by a fixed number called the **common ratio**, $r=\\frac{a_{n}}{a_{n-1}}$. The general formula for the $n$th term is $a_{n}=a_{1}\\cdot r^{\\,n-1}$, where $a_{1}$ is the first term of the sequence.",
+    "worked_explanation": "The sequence $5,15,45,135,\\dots$ has common ratio $r=3$, so its rule is $a_{n}=5\\cdot3^{\\,n-1}$. Find the $6$th term: $a_{6}=5\\cdot3^{5}=5\\cdot243=1215$. A common mistake is using $n$ instead of $n-1$ in the exponent, or finding $r$ by subtracting consecutive terms instead of dividing them. Habit: verify $r$ with at least two different pairs of consecutive terms before writing the rule, since matching only the first two terms can be misleading if the sequence is not actually geometric.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 6 Exponents Exponential Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Simplifying square and cube root radicals",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "The expression $\\sqrt[n]{a}$ represents the $n$th root of $a$; when no index is written, $n=2$ (square root), and the radical symbol denotes only the principal, non-negative root. To simplify a square root, rewrite the radicand as the product of its largest perfect-square factor and a remaining factor, then pull the square root of the perfect square out in front using $\\sqrt{a\\cdot b}=\\sqrt{a}\\cdot\\sqrt{b}$. The same idea applies to cube roots using the largest perfect-cube factor, and cube roots of negative numbers simplify to real negative results since an odd root of a negative number is defined.",
+    "worked_explanation": "Simplify $\\sqrt{72}$: the largest perfect-square factor of $72$ is $36$, so $\\sqrt{72}=\\sqrt{36\\cdot2}=6\\sqrt{2}$. Simplify $\\sqrt[3]{-54}$: the largest perfect-cube factor is $-27$, so $\\sqrt[3]{-54}=\\sqrt[3]{-27\\cdot2}=-3\\sqrt[3]{2}$. A common mistake is pulling out a factor that is not actually the largest perfect square or cube, leaving extra simplifying work, or assuming a square root of a negative number can be simplified (it cannot, since it is not a real number). Habit: check the answer by squaring or cubing it back out to confirm it reproduces the original radicand.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 6 Exponents Exponential Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Simplifying monomial square roots with variables",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "For a variable raised to an even power, $\\sqrt{a^{m}}=a^{m/2}$ since the exponent splits evenly in half. For a variable raised to an odd power, rewrite it first as an even power times one extra factor of the variable, then take the root of the even part: $\\sqrt{a^{m}}=\\sqrt{a^{m-1}\\cdot a}=a^{(m-1)/2}\\sqrt{a}$. Apply this rule to each variable factor one at a time, and simplify any numerical coefficient using ordinary perfect-square rules in the same step.",
+    "worked_explanation": "Simplify $\\sqrt{48x^{5}y^{8}}$. For the coefficient: $48=16\\cdot3$, so $\\sqrt{48}=4\\sqrt{3}$. For $x^{5}=x^{4}\\cdot x$, giving $x^{2}\\sqrt{x}$. For $y^{8}$, which is already even, giving $y^{4}$. Combine everything: $4x^{2}y^{4}\\sqrt{3x}$. A common mistake is dividing an odd exponent by $2$ and rounding instead of splitting off exactly one leftover factor of the variable, or forgetting to simplify the numerical coefficient alongside the variables. Habit: handle the coefficient, then each variable in turn, and only combine the terms outside versus inside the radical in the very last step.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 6 Exponents Exponential Functions",
+    "confidence": 0.9
+   }
+  ],
+  "7": [
+   {
+    "topic": "Algebra",
+    "subtopic": "Classifying polynomials and standard form",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A **polynomial** is a sum of terms with whole-number exponents on the variable(s). A term alone is a **monomial**, two terms form a **binomial**, three terms form a **trinomial**, and four or more terms is just called a polynomial. The **degree** of a polynomial is the largest exponent appearing in any single term (for a term with several variables, add the exponents in that term). Degree 0 is a constant, degree 1 is linear, degree 2 is quadratic, degree 3 is cubic, and degree 4 or higher is usually just called 'degree n'. To write a polynomial in **standard form**, arrange the terms so the exponents go from largest to smallest.",
+    "worked_explanation": "Put $5 - 3x^2 + 7x^4 + x$ in standard form and classify it. Standard form: $7x^4 - 3x^2 + x + 5$. It has 4 terms and degree 4, so it is a degree-4 polynomial (sometimes called a quartic). A common mistake is ranking terms by the order they were originally written instead of by exponent size, or forgetting that a lone number like $5$ still counts as a term of degree 0. On a test, always rewrite the expression in standard form before stating the degree or number of terms, since graders look for that ordering as part of 'showing work'.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 7 Polynomials Factoring",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Adding and subtracting polynomials",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To **add** polynomials, drop the parentheses and combine **like terms** (terms with identical variable parts, including matching exponents). To **subtract** polynomials, distribute a negative sign through every term of the second polynomial first -- this flips each of its signs -- and then combine like terms. Always finish by writing the result in standard form.",
+    "worked_explanation": "Subtract $(3x^2 - 5x + 1)$ from $(7x^2 + 2x - 4)$: write $(7x^2+2x-4)-(3x^2-5x+1)$, distribute the minus sign to get $7x^2+2x-4-3x^2+5x-1$, then combine like terms to get $4x^2+7x-5$. The most frequent error is forgetting to flip the sign on every term of the second polynomial, not just the first one. Students should double-check by circling or underlining matching terms before combining, and rewrite the final answer in standard form as a habit for full credit.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 7 Polynomials Factoring",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Multiplying a monomial by a polynomial",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To multiply a monomial by a polynomial, use the **distributive property**: multiply the monomial by every term inside the parentheses. When multiplying powers of the same base, use the **product rule for exponents**: $x^m \\cdot x^n = x^{m+n}$. Multiply coefficients normally and add exponents on matching variables.",
+    "worked_explanation": "Multiply $-4x^3(2x^2 - 5x + 3)$: distribute to get $-8x^5 + 20x^4 - 12x^3$. A common mistake is adding exponents incorrectly (writing $x^3 \\cdot x^2 = x^5$ is right, but many students mistakenly multiply the exponents instead of adding them) or dropping the negative sign on only some terms. Always check the final answer is in standard form, and verify one term by plugging in a simple value like $x=1$ into both the original and expanded expression to confirm they match.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 7 Polynomials Factoring",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Multiplying binomials and polynomials",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To multiply two binomials, distribute every term of the first binomial across every term of the second; this is often remembered by the acronym **FOIL** (First, Outer, Inner, Last): $(a+b)(c+d) = ac + ad + bc + bd$. To multiply a binomial by a trinomial (or any larger polynomial), distribute each term of the smaller factor across every term of the larger one, then combine like terms.",
+    "worked_explanation": "Multiply $(3x - 2)(x + 5)$: First $3x \\cdot x = 3x^2$, Outer $3x \\cdot 5 = 15x$, Inner $-2 \\cdot x = -2x$, Last $-2\\cdot 5 = -10$; combine the middle terms to get $3x^2 + 13x - 10$. For a larger product like $(x+4)(x^2 - 2x + 6)$, distribute $x$ and then $4$ across the trinomial and combine like terms. A common error is forgetting one of the four FOIL products or mis-combining the outer and inner terms; students should always recount that the number of terms before combining matches (number of terms in factor 1) times (number of terms in factor 2).",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 7 Polynomials Factoring",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Dividing a polynomial by a monomial",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To divide a polynomial by a monomial, split the division into separate fractions, one per term of the numerator, each divided by the monomial denominator. Simplify each piece using the **quotient rule for exponents**: $\\dfrac{x^m}{x^n} = x^{m-n}$ (for $m > n$), and reduce the numeric coefficients.",
+    "worked_explanation": "Divide $\\dfrac{12x^5 - 18x^3 + 6x^2}{6x^2}$: split into $\\dfrac{12x^5}{6x^2} - \\dfrac{18x^3}{6x^2} + \\dfrac{6x^2}{6x^2}$, which simplifies to $2x^3 - 3x + 1$. A frequent mistake is dividing only the first term by the monomial and leaving the rest unchanged, or subtracting exponents backwards. Students should check their answer by multiplying it back by the monomial divisor to confirm it reproduces the original numerator.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 7 Polynomials Factoring",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Factoring out the greatest common factor",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "**Factoring** rewrites a sum of terms as a product. The first step for any polynomial is to pull out the **greatest common factor (GCF)**: (1) find the largest number that divides every coefficient, (2) for each variable that appears in every term, take the smallest exponent of that variable among all terms, (3) divide every term by this GCF and write the GCF multiplied by the parentheses of leftover terms, (4) check by distributing back. If the only common factor is 1, the polynomial is called **prime**.",
+    "worked_explanation": "Factor $20a^3b - 15a^2b^2 + 10ab^3$: the GCF of $20, 15, 10$ is $5$, and the smallest power of $a$ is $a^1$, of $b$ is $b^1$, so the GCF is $5ab$. Dividing each term gives $5ab(4a^2 - 3ab + 2b^2)$. A common mistake is only factoring out the number and forgetting the variable part, or taking the largest exponent of a variable instead of the smallest. Always distribute the GCF back through the parentheses as a check before moving on.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 7 Polynomials Factoring",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Factoring a difference of squares",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A **difference of squares** is a binomial of the form $a^2 - b^2$, which factors as $(a+b)(a-b)$. Before applying this, confirm there is a subtraction sign and that both terms are perfect squares (their square roots are whole or rational expressions); a sum of squares like $a^2+b^2$ cannot be factored this way. Always check for a GCF first.",
+    "worked_explanation": "Factor $9x^2 - 100$: both terms are perfect squares ($3x$ and $10$), so it factors as $(3x+10)(3x-10)$. For $8x^2 - 50$, pull out the GCF of $2$ first to get $2(4x^2-25)$, then factor the difference of squares to get $2(2x+5)(2x-5)$. A common mistake is trying to factor a sum of squares the same way, or forgetting to factor out the GCF before applying the pattern, which leaves the answer not fully factored. Check by multiplying the two binomials back together.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 7 Polynomials Factoring",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Factoring trinomials of the form x^2 + bx + c",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "For a trinomial $x^2 + bx + c$ with leading coefficient 1, find two integers whose **product equals $c$** and whose **sum equals $b$**. Write the trinomial as $(x+p)(x+q)$ using those two integers, then check by multiplying back (FOIL). If no such integer pair exists, the trinomial is prime.",
+    "worked_explanation": "Factor $x^2 + 2x - 15$: look for two integers that multiply to $-15$ and add to $2$; those are $5$ and $-3$. So the factorization is $(x+5)(x-3)$. A common mistake is finding a pair that multiplies correctly but adds incorrectly (for example picking $3$ and $-5$, which also multiply to $-15$ but add to $-2$, not $2$). Students should always check for a GCF first, and verify the final factored form by distributing it back out to confirm it matches the original trinomial.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 7 Polynomials Factoring",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Factoring trinomials of the form ax^2 + bx + c",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "When the leading coefficient $a \\neq 1$ and there is no GCF to remove, use the **ac-method**: multiply $a$ and $c$ together, then find two integers whose product is $ac$ and whose sum is $b$. Temporarily rewrite the trinomial as if it were $x^2 + bx + (ac)$ using those two integers in place of $c$, factor it the simple way into $(x+p)(x+q)$, then divide $p$ and $q$ each by the original $a$, reducing any fraction and sliding a leftover denominator up to become the coefficient of $x$ in that factor.",
+    "worked_explanation": "Factor $3x^2 + 11x + 6$: here $a=3,\\ c=6$, so $ac=18$; two integers multiplying to $18$ and summing to $11$ are $9$ and $2$. Using these as if $a=1$ gives $(x+9)(x+2)$; dividing each by the original $a=3$ gives $(x+9/3)(x+2/3) = (x+3)(x+2/3)$, and sliding the remaining denominator $3$ up next to the $x$ gives $(x+3)(3x+2)$. Checking by FOIL: $3x^2+2x+9x+6 = 3x^2+11x+6$, which matches. The most common mistake is forgetting to divide both numbers by $a$, or forgetting to reduce the fraction before sliding the denominator. Always check for a GCF before starting this method, since it only works cleanly when none remains.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 7 Polynomials Factoring",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Factoring four-term polynomials by grouping",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "**Factoring by grouping** handles polynomials with four terms that have no overall GCF. Group the first two terms together and the last two terms together, factor the GCF out of each pair separately, and if both pairs now share the same binomial factor, factor that common binomial out front, leaving the two leftover factors as the second binomial. Sometimes the terms must be rearranged first so that grouping produces a matching binomial.",
+    "worked_explanation": "Factor $x^3 + 5x^2 + 3x + 15$: group as $(x^3+5x^2) + (3x+15)$, factor each group to get $x^2(x+5) + 3(x+5)$, and since $(x+5)$ is common, factor it out: $(x+5)(x^2+3)$. A common mistake is factoring a different (and incorrect) GCF from one of the groups so the two binomials don't match, or giving up when the first grouping attempt fails instead of trying a rearrangement. Students should always distribute the final answer back out to confirm all four original terms reappear.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 7 Polynomials Factoring",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Choosing a strategy for mixed factoring",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "When a polynomial could use several techniques, work through this order: Step 1, always pull out the GCF first. Step 2, look at how many terms remain -- two terms suggests a difference of squares, three terms suggests a trinomial (basic if $a=1$, ac-method/slip-and-slide if $a \\neq 1$), and four terms suggests grouping. Step 3, after factoring once, check whether any of the resulting factors can be factored again, and keep going until every factor is prime. A polynomial is only considered **factored completely** when no factor can be broken down further.",
+    "worked_explanation": "Factor $4x^3 - 36x$ completely: the GCF is $4x$, leaving $4x(x^2-9)$; the remaining binomial is a difference of squares, giving $4x(x+3)(x-3)$. A common mistake is stopping after the first factoring step and missing that a factor can be broken down again, such as leaving $(x^2-9)$ unfactored. On a test, always re-scan every factor in the answer for one more round of factoring before declaring the work done.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 7 Polynomials Factoring",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Dividing a polynomial by a binomial using factoring",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To divide a polynomial by a binomial when the division isn't exact term-by-term, factor the numerator (and the denominator, if it isn't already a single binomial) completely, then cancel any binomial factor that appears in both the numerator and denominator. Whatever factor remains after cancelling is the quotient. This only works when the divisor is actually a factor of the numerator; note that the divisor cannot equal zero.",
+    "worked_explanation": "Simplify $\\dfrac{x^2+3x-10}{x+5}$: factor the numerator as $(x+5)(x-2)$, cancel the common factor of $(x+5)$ with the denominator, leaving $x-2$ (with the restriction $x \\neq -5$). A common mistake is trying to cancel individual terms instead of full factors, such as incorrectly cancelling an $x$ from the numerator and denominator before factoring. Students should always factor fully first, cancel only matching binomial factors, and state any value that would make the original denominator zero.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 7 Polynomials Factoring",
+    "confidence": 0.9
+   }
+  ],
+  "8": [
+   {
+    "topic": "Quadratics",
+    "subtopic": "Standard Form and Key Features",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A quadratic equation in **standard form** is $y = ax^2 + bx + c$, where $a \\neq 0$. Its graph is a U-shaped curve called a **parabola**. If $a > 0$, the parabola opens upward and has a **minimum** point; if $a < 0$, it opens downward and has a **maximum** point. The **axis of symmetry** is the vertical line $x = -\\frac{b}{2a}$, which splits the parabola into two mirror-image halves. The **vertex** lies on the axis of symmetry: its x-coordinate is $-\\frac{b}{2a}$, and its y-coordinate comes from substituting that x-value back into the equation.",
+    "worked_explanation": "For $y = 2x^2 - 8x + 3$: $a=2, b=-8, c=3$, so the axis of symmetry is $x = -\\frac{-8}{2(2)} = 2$. Substituting $x=2$ gives $y = 2(4) - 16 + 3 = -5$, so the vertex is $(2,-5)$, a minimum since $a>0$. A common mistake is dropping the negative sign in $-\\frac{b}{2a}$, or substituting into a rearranged version of the equation instead of the original. On a test, always **show the substitution step** separately and state whether the vertex is a maximum or minimum based on the sign of $a$.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 8 Quadratic Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Quadratics",
+    "subtopic": "Graphing from a Table of Values",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To graph a quadratic by hand: (1) find the axis of symmetry $x=-\\frac{b}{2a}$; (2) find the vertex; (3) build a table with the vertex's x-value in the middle row, then pick two x-values on each side; (4) plot the points and connect them with a smooth curve. The **domain** of any quadratic function is all real numbers, $(-\\infty,\\infty)$. The **range** depends on the vertex's y-value $k$: if the parabola opens up, the range is $[k,\\infty)$; if it opens down, the range is $(-\\infty,k]$.",
+    "worked_explanation": "For $y = x^2 - 4x + 1$, the axis of symmetry is $x=2$ and the vertex is $(2,-3)$. Using $x = 0,1,2,3,4$ gives $y = 1,-2,-3,-2,1$, a symmetric U-shape. Domain is all real numbers; range is $[-3,\\infty)$. A frequent error is reporting the range using the vertex's x-value instead of its y-value, or assuming domain is restricted when it never is for a quadratic. Habit: box the vertex row in the table to visually confirm it's the turning point before sketching.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 8 Quadratic Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Quadratics",
+    "subtopic": "Vertex Form and Transformations",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "**Vertex form** is $y = a(x-h)^2 + k$, where $(h,k)$ is the vertex and $x=h$ is the axis of symmetry. Comparing to the parent function $y=x^2$: $h$ shifts the graph horizontally ($x-h$ shifts right when $h>0$, left when $h<0$); $k$ shifts it vertically (up when $k>0$, down when $k<0$); a negative leading coefficient $a$ reflects the graph over the x-axis; $|a|>1$ stretches it vertically, while $0<|a|<1$ compresses it vertically.",
+    "worked_explanation": "For $y = -2(x+3)^2 - 1$, rewrite $x+3$ as $x-(-3)$ to see $h=-3, k=-1$: vertex $(-3,-1)$, axis $x=-3$, opens downward (reflected) and is stretched since $|a|=2>1$. A common mistake is reading $h=3$ directly from '$x+3$' instead of recognizing it as $x-(-3)$. Habit: explicitly rewrite the binomial in $x-h$ form before naming the vertex, especially on a timed quiz.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 8 Quadratic Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Quadratics",
+    "subtopic": "Discriminant and Number of Real Solutions",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "For a quadratic in standard form $ax^2+bx+c=0$, the **discriminant** is $D = b^2 - 4ac$. If $D>0$, the equation has two real solutions (the parabola crosses the x-axis twice); if $D=0$, it has exactly one real solution (the vertex touches the x-axis); if $D<0$, it has no real solutions (the parabola never touches the x-axis).",
+    "worked_explanation": "For $3x^2 + 2x + 5 = 0$: $D = 2^2 - 4(3)(5) = 4 - 60 = -56 < 0$, so there are no real solutions. For $x^2 - 6x + 9 = 0$: $D = 36 - 36 = 0$, giving one repeated solution, $x=3$. A common mistake is mishandling the sign when $c$ is negative, treating $-4ac$ as if it were $4ac$. Habit: calculate $D$ as its own labeled line of work before deciding how many solutions exist.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 8 Quadratic Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Quadratics",
+    "subtopic": "Solving Quadratic Equations by Factoring",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To solve by factoring: (1) move all terms to one side so the equation equals $0$ in standard form; (2) factor the resulting expression completely; (3) apply the zero product property, setting each factor equal to $0$; (4) solve each resulting linear equation; (5) write the solution set, e.g. ${x_1, x_2}$.",
+    "worked_explanation": "For $x^2 - 2x - 15 = 0$, factor to $(x-5)(x+3)=0$, giving $x=5$ or $x=-3$. For an equation not already in standard form, like $x^2 + 5x = 14$, first rewrite as $x^2+5x-14=0$, then factor to $(x+7)(x-2)=0$, so $x=-7$ or $x=2$. A common mistake is dividing both sides by $x$ to 'simplify,' which silently discards a valid root. Habit: check both solutions by substituting them back into the original equation before moving on.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 8 Quadratic Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Quadratics",
+    "subtopic": "Solving by Square Roots",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "When a quadratic has no linear ($bx$) term — forms like $ax^2+c=0$ or $a(x-h)^2=k$ — isolate the squared expression, then take the square root of both sides. Since a positive number has two square roots, include $\\pm$. If the result is not a perfect square, leave the answer in simplest radical form (an irrational solution).",
+    "worked_explanation": "For $2x^2 - 50 = 0$: $x^2 = 25$, so $x = \\pm5$. For an irrational case, $x^2 - 12 = 0$ gives $x^2=12$, so $x = \\pm\\sqrt{12} = \\pm2\\sqrt{3}$. A common mistake is reporting only the positive root and forgetting $\\pm$, or leaving a radical unsimplified. Habit: write the $\\pm$ symbol as its own step immediately after taking the square root, before simplifying the radical.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 8 Quadratic Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Quadratics",
+    "subtopic": "Solving by Completing the Square",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To complete the square when $a=1$: move the constant to the right side so the equation reads $x^2+bx=c$; add $\\left(\\frac{b}{2}\\right)^2$ to both sides; factor the left side as a perfect square $(x+\\frac{b}{2})^2$; take the square root of both sides (remembering $\\pm$); solve for $x$. When $a>1$, first divide every term by $a$ before completing the square.",
+    "worked_explanation": "For $x^2+6x-7=0$: rewrite as $x^2+6x=7$, add $3^2=9$ to both sides to get $x^2+6x+9=16$, factor as $(x+3)^2=16$, so $x+3=\\pm4$, giving $x=1$ or $x=-7$. For $a>1$, take $2x^2+12x-8=0$: divide by $2$ to get $x^2+6x-4=0$, then $x^2+6x=4$, add $9$: $(x+3)^2=13$, so $x=-3\\pm\\sqrt{13}$. A common mistake is adding $\\left(\\frac{b}{2}\\right)^2$ to only one side, or forgetting to divide the constant term by $a$ as well. Habit: write the 'add to both sides' step explicitly rather than jumping straight to the factored form.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 8 Quadratic Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Quadratics",
+    "subtopic": "The Quadratic Formula",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "For any equation in standard form $ax^2+bx+c=0$, the solutions are given by $x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$. Identify $a$, $b$, and $c$ carefully, substitute them into the formula, simplify the discriminant first, and then simplify the resulting fraction or radical.",
+    "worked_explanation": "For $x^2+4x-21=0$: $a=1,b=4,c=-21$, so $x=\\frac{-4\\pm\\sqrt{16+84}}{2}=\\frac{-4\\pm10}{2}$, giving $x=3$ or $x=-7$. For an irrational case, $2x^2-4x-3=0$ gives $x=\\frac{4\\pm\\sqrt{16+24}}{4}=\\frac{4\\pm2\\sqrt{10}}{4}=\\frac{2\\pm\\sqrt{10}}{2}$. A common mistake is forgetting parentheses around a negative $b$ or $c$ when substituting, which flips a sign. Habit: write the formula with $a$, $b$, $c$ substituted as numbers before simplifying, so every step earns partial credit.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 8 Quadratic Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Quadratics",
+    "subtopic": "Choosing the Best Solving Method",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "There are four methods for solving quadratics: **factoring** (quick when the trinomial factors over integers), **square roots** (used when there is no linear term), **completing the square** (useful when $a=1$ or small and factoring fails), and the **quadratic formula** (always works). A practical check: if there's no $bx$ term, use square roots; otherwise compute the discriminant — if it's a perfect square, factor; if not, use the quadratic formula.",
+    "worked_explanation": "For $5x^2-45=0$, there is no linear term, so use square roots: $x=\\pm3$. For $x^2-x-12=0$, $D=1+48=49$ (a perfect square), so factor: $(x-4)(x+3)=0$. For $3x^2+5x-1=0$, $D=25+12=37$ is not a perfect square and the trinomial doesn't factor nicely, so use the quadratic formula. A common mistake is forcing an attempt at factoring when the discriminant isn't a perfect square, wasting time. Habit: compute the discriminant first as a quick check before committing to a method.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 8 Quadratic Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Quadratics",
+    "subtopic": "Area and Consecutive Integer Applications",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Translate a word problem into a quadratic equation, then solve and interpret the roots in context. For area problems, write length times width equals the given area, expand, and set the result equal to zero; after solving, reject any root that produces a negative length or width. For consecutive integer problems, represent the integers as $n, n+1, n+2, \\ldots$ (or $n, n+2$ for consecutive even or odd integers), translate the given condition into an equation, solve, and discard any root that doesn't fit the stated constraints (such as requiring positive integers).",
+    "worked_explanation": "A rectangle's length is 5 ft more than its width, and its area is 84 square feet. Let width $=w$ and length $=w+5$: $w(w+5)=84 \\rightarrow w^2+5w-84=0 \\rightarrow (w+12)(w-7)=0$, so $w=7$ or $w=-12$. Reject $-12$ since width can't be negative, so width $=7$ ft and length $=12$ ft. For consecutive integers: two consecutive positive integers have a product of 132: $n(n+1)=132 \\rightarrow n^2+n-132=0 \\rightarrow (n+12)(n-11)=0$, so $n=11$ (reject $-12$), giving integers 11 and 12. A common mistake is forgetting to reject the extraneous negative solution. Habit: always state which root was rejected and why, as part of showing complete work.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 8 Quadratic Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Quadratics",
+    "subtopic": "Projectile Motion Applications",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Height over time for a launched or dropped object is modeled by $h(t) = -16t^2 + v_0t + h_0$ in feet and seconds (or $h(t) = -4.9t^2 + v_0t + h_0$ in meters and seconds), where $v_0$ is the initial vertical velocity and $h_0$ is the initial height. To find when the object lands, set $h(t)=0$ and solve the resulting quadratic (usually with the quadratic formula). To find the maximum height, find the vertex of the parabola using $t = -\\frac{v_0}{2(-16)}$.",
+    "worked_explanation": "A ball is thrown upward from a 6-ft platform with initial velocity 40 ft/s: $h(t) = -16t^2+40t+6$. Maximum height occurs at $t = -\\frac{40}{2(-16)} = 1.25$ s, giving $h(1.25) = -16(1.5625)+50+6 = 31$ ft. To find when it lands, solve $-16t^2+40t+6=0$ with the quadratic formula and keep only the positive time value. A common mistake is reporting a negative time as a solution, or losing the negative sign on the $16t^2$ term that represents gravity pulling the object down. Habit: state the units used and explicitly discard any negative-time root since time cannot be negative.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 8 Quadratic Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Quadratics",
+    "subtopic": "Linear vs Quadratic Regression",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Given a table of data with evenly spaced x-values, check whether a linear or quadratic model fits better by examining differences in the y-values. If the **first differences** (differences between consecutive y-values) are roughly constant, the data is linear, modeled by $y=mx+b$. If the first differences change but the **second differences** (differences of those differences) are roughly constant, the data is quadratic, modeled by $y=ax^2+bx+c$. A graphing calculator's regression feature can then compute the best-fit equation for predictions.",
+    "worked_explanation": "For the data $(0,2),(1,5),(2,10),(3,17),(4,26)$: the first differences are $3,5,7,9$ (not constant), but the second differences are $2,2,2$ (constant), indicating a quadratic model close to $y=x^2+2x+2$. Using this model to predict $y$ at $x=6$ gives roughly $50$. A common mistake is assuming data is linear simply because it's increasing, without checking whether the rate of increase itself is changing. Habit: write out the first- and second-difference rows explicitly before choosing a model, and note whether a prediction is an interpolation (within the data range) or an extrapolation (beyond it).",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 8 Quadratic Equations",
+    "confidence": 0.9
+   }
+  ],
+  "9": [
+   {
+    "topic": "Functions",
+    "subtopic": "Classifying Linear, Quadratic, and Exponential Patterns",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A sequence of data points can be classified by looking at how $y$ changes as $x$ changes by a constant amount. If consecutive $y$-values have a constant **first difference**, the data is **linear** (of the form $y = mx + b$). If the first differences themselves change by a constant amount (a constant **second difference**), the data is **quadratic** (of the form $y = ax^2 + bx + c$). If consecutive $y$-values share a constant **ratio**, the data is **exponential** (of the form $y = ab^x$), and that ratio is the base $b$. This test only works when the $x$-values increase by the same constant amount each time -- if the spacing in $x$ is not constant, the differences and ratios in $y$ cannot be compared directly.",
+    "worked_explanation": "Consider the table $x = 0, 1, 2, 3, 4$ with $y = 3, 7, 11, 15, 19$. The differences in $y$ are $4, 4, 4, 4$ -- constant, so the relationship is linear with slope $m = 4$, giving $y = 4x + 3$. Now compare $x = 0, 1, 2, 3, 4$ with $y = 2, 3, 6, 11, 18$: the first differences are $1, 3, 5, 7$ (not constant), but the second differences are $2, 2, 2$ (constant), so this table is quadratic. **Common mistakes**: forgetting to confirm the $x$-values change by the same amount before comparing differences, and stopping after finding non-constant first differences without checking for a constant second difference or ratio. **Test habit**: write the differences (or ratios) directly under the table so the grader can see the reasoning, not just the final classification.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 9 Linear Quadratic and Exponential Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Writing Linear Equations from Graphs and Tables",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Given a graph, read the $y$-intercept $b$ directly from where the line crosses the $y$-axis, and compute the slope $m$ as $\\frac{\\text{rise}}{\\text{run}}$ between two visible points, then write $y = mx + b$ (**slope-intercept form**). Given a table of values, compute the slope using any two ordered pairs, $m = \\frac{y_2 - y_1}{x_2 - x_1}$, then substitute one point and the slope into **point-slope form**, $y - y_1 = m(x - x_1)$, and solve for $y$ to convert to slope-intercept form.",
+    "worked_explanation": "For the table $x = 1, 3, 5$ with $y = 10, 4, -2$: $m = \\frac{4 - 10}{3 - 1} = -3$. Using point-slope with $(1, 10)$: $y - 10 = -3(x - 1)$, which simplifies to $y = -3x + 13$. **Common mistakes**: swapping the order of $x$- and $y$-coordinates in the slope formula, and sign errors when distributing the negative slope. **Test habit**: check the final equation by substituting both original points back in to confirm they satisfy it.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 9 Linear Quadratic and Exponential Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Quadratics",
+    "subtopic": "Writing Quadratic Equations in Factored Form from Zeros",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "When the two $x$-intercepts (zeros) $p$ and $q$ of a parabola are known, write the equation in **factored form**, $y = a(x - p)(x - q)$. Substitute one additional known point $(x, y)$ and solve for the leading coefficient $a$. Then rewrite the equation with $p$, $q$, and $a$ filled in, and distribute to convert to **standard form**, $y = ax^2 + bx + c$, if required.",
+    "worked_explanation": "Suppose the zeros are $x = -1$ and $x = 5$, and the parabola also passes through $(2, -18)$. Set up $y = a(x + 1)(x - 5)$ and substitute: $-18 = a(2 + 1)(2 - 5) = a(3)(-3) = -9a$, so $a = 2$. The equation is $y = 2(x + 1)(x - 5)$, which expands to $y = 2x^2 - 8x - 10$. **Common mistakes**: substituting the zeros directly instead of their negatives (writing $x - (-1)$ as $x + (-1)$ incorrectly), and forgetting to distribute $a$ through every term when expanding. **Test habit**: verify the finished equation by plugging each zero back in and confirming $y = 0$.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 9 Linear Quadratic and Exponential Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Quadratics",
+    "subtopic": "Writing Quadratic Equations in Vertex Form",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "When the vertex $(h, k)$ of a parabola is known, use **vertex form**, $y = a(x - h)^2 + k$. Substitute a second known point $(x, y)$ into this equation and solve for $a$. Then rewrite the equation with $h$, $k$, and $a$ filled in, and expand to standard form if a standard-form answer is required.",
+    "worked_explanation": "Suppose the vertex is $(3, -2)$ and the parabola also passes through $(5, 6)$. Substituting: $6 = a(5 - 3)^2 - 2 = 4a - 2$, so $a = 2$. The equation is $y = 2(x - 3)^2 - 2$, which expands to $y = 2x^2 - 12x + 16$. **Common mistakes**: writing $(x + h)$ instead of $(x - h)$, and squaring before applying the coefficient $a$ in the wrong order. **Test habit**: substitute the vertex's own $x$-coordinate back into the final equation to confirm it still outputs $k$.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 9 Linear Quadratic and Exponential Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Logarithms and Exponentials",
+    "subtopic": "Writing Exponential Equations from a Table of Values",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "For data with a constant ratio, write $y = ab^x$, where $a$ is the **initial value** (the $y$-value when $x = 0$) and $b$ is the **common ratio**, found by dividing any $y$-value by the one before it. If the table does not include $x = 0$, solve for $a$ by substituting any known point once $b$ has been found.",
+    "worked_explanation": "Given $x = 0, 1, 2, 3$ with $y = 80, 20, 5, 1.25$: the ratio is $\\frac{20}{80} = 0.25$, so $b = 0.25$ and $a = 80$, giving $y = 80(0.25)^x$. Since $0 < b < 1$, this represents exponential decay. **Common mistakes**: dividing in the wrong order (dividing an earlier $y$-value by a later one instead of the reverse), and treating a nonzero $x$-value's $y$-value as $a$ without adjusting for it. **Test habit**: check the ratio between at least two different pairs of consecutive points before writing the equation, to confirm the ratio is truly constant.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 9 Linear Quadratic and Exponential Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Functions",
+    "subtopic": "Modeling Real-World Situations with Linear, Quadratic, and Exponential Functions",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Situations with a constant rate of change that is repeatedly added or subtracted are modeled by **linear functions**, $y = mx + b$. Situations with a constant percent or ratio change that is repeatedly multiplied -- growth or decay -- are modeled by **exponential functions**, $y = a \\cdot b^x$. Situations involving a maximum or minimum, or where two linear quantities are multiplied together, are modeled by **quadratic functions**, $y = ax^2 + bx + c$. Identify which pattern the context describes, assign variables to the quantities involved, build the equation, then evaluate it at the requested value.",
+    "worked_explanation": "A 500-gallon tank drains at a constant rate of 12 gallons per minute. The volume after $m$ minutes is $V = 500 - 12m$, so after 20 minutes, $V = 500 - 12(20) = 260$ gallons. **Common mistakes**: confusing which quantity is the starting value and which is the rate, and using subtraction for a percent-based decay instead of multiplying by $(1 - \\text{rate})$. **Test habit**: label the units in both the equation and the final answer, and check whether the computed value makes sense in context (e.g., a volume should never come out negative).",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 9 Linear Quadratic and Exponential Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Regression",
+    "subtopic": "Choosing and Fitting a Regression Model",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "When real data approximately follows a pattern but is not perfectly linear, quadratic, or exponential, a graphing calculator's regression feature can fit a best-approximating equation. First inspect the data's first differences, second differences, or ratios to decide which model family fits best, then run the matching regression (linear, quadratic, or exponential) to obtain the coefficients of the best-fitting equation.",
+    "worked_explanation": "For the data $x = 0, 1, 2, 3, 4$ with $y = 90, 61, 41, 28, 19$, the ratios between consecutive $y$-values are all close to $0.67$, suggesting an exponential model; running exponential regression might give approximately $y = 90(0.665)^x$. **Common mistakes**: forcing a linear regression onto data that is clearly curved just because it is the first option tried, and rounding regression coefficients too early, which compounds error in later predictions. **Test habit**: state the fitted regression equation explicitly, with coefficients rounded to a consistent number of decimal places, before using it to make a prediction.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 9 Linear Quadratic and Exponential Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Functions",
+    "subtopic": "Evaluating and Graphing Piecewise Functions",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A **piecewise function** is defined by two or more sub-rules, each applying only over a stated interval of the domain. To evaluate $f(x)$ at a given input, first determine which interval the input falls into, then substitute into only that piece's rule. To graph a piecewise function, draw each piece only over its own domain interval, using an open circle at an endpoint that is not included and a filled circle at one that is.",
+    "worked_explanation": "For $f(x) = 2x - 3$ if $x \\leq 2$, and $f(x) = x^2 - 1$ if $x > 2$: $f(0)$ uses the first piece since $0 \\leq 2$, giving $f(0) = -3$; $f(5)$ uses the second piece, giving $f(5) = 24$. **Common mistakes**: substituting into the wrong piece because the inequality direction was misread, and forgetting that the boundary value itself belongs to only one of the two pieces. **Test habit**: write down which piece and interval was used next to each evaluation, and double-check open versus closed circles at every boundary when graphing.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 9 Linear Quadratic and Exponential Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Functions",
+    "subtopic": "Step Functions",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A **step function** is a piecewise function whose output stays constant over each sub-interval of the domain, producing a graph that looks like a series of flat horizontal 'steps.' The output changes abruptly only when the input crosses a boundary value, never gradually, which makes step functions useful for modeling tiered pricing.",
+    "worked_explanation": "A copy shop charges a flat fee based on the number of pages copied: $2 for up to 10 pages, $5 for 11 to 25 pages, and $9 for 26 to 50 pages. This gives the step function $C(p) = 2$ if $0 < p \\leq 10$, $C(p) = 5$ if $10 < p \\leq 25$, and $C(p) = 9$ if $25 < p \\leq 50$. **Common mistakes**: drawing a slanted line between steps instead of flat horizontal segments, and using a closed circle at both the top of one step and the bottom of the next, which creates overlapping outputs at the same input. **Test habit**: state explicitly which step each boundary value belongs to before sketching the graph.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 9 Linear Quadratic and Exponential Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Functions",
+    "subtopic": "Modeling with Piecewise Functions",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Many pricing and billing situations change rules at a threshold value -- a flat or linear rate up to some amount, then a different rate beyond it. Model these with one equation for the lower interval and a second equation, often of the form base cost plus rate times the amount beyond the threshold, for the upper interval, combined into a single piecewise function.",
+    "worked_explanation": "A phone plan costs $30 per month for up to 5 GB of data, with each additional GB costing $4. This gives $C(g) = 30$ if $0 \\leq g \\leq 5$, and $C(g) = 30 + 4(g - 5)$ if $g > 5$. For $g = 9$: $C(9) = 30 + 4(4) = 46$. **Common mistakes**: multiplying the extra rate by the full usage $g$ instead of only the amount beyond the threshold, $(g - 5)$, which double-charges for the first interval. **Test habit**: check that the two pieces give close or matching values right at the boundary as a sanity check on the setup.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 9 Linear Quadratic and Exponential Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Solving Nonlinear Systems by Graphing",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A system of nonlinear equations can have zero, one, two, or infinitely many solutions, and its solution set consists of every point that satisfies both equations at once -- that is, every point where the two graphs intersect. To solve by graphing, plot each equation on the same axes (for example, a line and a parabola, or two parabolas) and read off the coordinates of every intersection point.",
+    "worked_explanation": "For the system $y = x - 1$ and $y = x^2 - 2x - 1$, setting the expressions equal gives $x - 1 = x^2 - 2x - 1$, which simplifies to $0 = x^2 - 3x$, so $x = 0$ or $x = 3$. The graphs intersect at $(0, -1)$ and $(3, 2)$. **Common mistakes**: reading intersection coordinates off a hand-drawn graph imprecisely instead of confirming them algebraically, and assuming there is only one solution without checking the rest of the graph for a second crossing. **Test habit**: list every intersection point found, and write 'no real solution' explicitly when the graphs never cross rather than leaving the answer blank.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 9 Linear Quadratic and Exponential Functions",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Solving Nonlinear Systems by Substitution",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To solve a nonlinear system algebraically, use **substitution**: (1) isolate one variable in one equation, if it is not already solved for that variable; (2) substitute that expression into the other equation and simplify to a single-variable equation; (3) solve the resulting equation, factoring or using the quadratic formula if it is quadratic; (4) substitute each solution back into either original equation to find its matching coordinate; (5) write the full solution set as ordered pairs.",
+    "worked_explanation": "For the system $y = x^2 - x - 6$ and $y = 2x - 6$: substituting gives $x^2 - x - 6 = 2x - 6$, which simplifies to $x^2 - 3x = 0$, or $x(x - 3) = 0$, so $x = 0$ or $x = 3$. At $x = 0$: $y = 2(0) - 6 = -6$. At $x = 3$: $y = 2(3) - 6 = 0$. The solutions are $(0, -6)$ and $(3, 0)$. **Common mistakes**: dividing both sides by $x$ instead of factoring, which loses the solution $x = 0$, and forgetting to substitute each solution back into an original equation to find its paired coordinate. **Test habit**: check every solution pair in both original equations before reporting the final answer, and list every solution found rather than stopping at the first one.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 9 Linear Quadratic and Exponential Functions",
+    "confidence": 0.9
+   }
+  ],
+  "10": [
+   {
+    "topic": "Algebra",
+    "subtopic": "Simplifying square and cube roots",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "The **$n$th root** of a number is written as $\\sqrt[n]{a}$, where $n$ is the **index** and $a$ is the **radicand**. When no index is written, it is understood to be $2$ (a square root). A radical symbol always refers to the **principal root** -- the nonnegative root -- even though a positive number technically has two square roots. **To simplify a square root**: find the largest perfect-square factor of the radicand, rewrite the radicand as that factor times what's left over using the product rule $\\sqrt{ab}=\\sqrt{a}\\cdot\\sqrt{b}$, then pull the square root of the perfect-square factor outside the radical. **To simplify a cube root**, use the same idea but hunt for the largest perfect-cube factor instead.",
+    "worked_explanation": "Simplify $\\sqrt{72}$: the largest perfect-square factor of $72$ is $36$, so $\\sqrt{72}=\\sqrt{36\\cdot2}=6\\sqrt{2}$. Simplify $\\sqrt[3]{54}$: the largest perfect-cube factor is $27$, so $\\sqrt[3]{54}=\\sqrt[3]{27\\cdot2}=3\\sqrt[3]{2}$. A frequent error is pulling out a smaller perfect-square factor (like $4$ instead of $36$) and stopping -- the radical is technically simplified-looking but not in **simplest radical form**, since another perfect square can still be factored out. Students also sometimes apply the square-root shortcut to cube roots or vice versa. **Habit to build**: after pulling a factor out, check whether the number left under the radical still has a perfect square (or cube) factor before calling it done.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 10 Radical Expressions Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Simplifying radicals with variable radicands",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "For square roots of variable expressions: if the exponent on the variable is even, $\\sqrt{a^{m}}=a^{m/2}$ exactly. If the exponent is odd, split it as $a^{m}=a^{m-1}\\cdot a$ so that the first factor has an even exponent, then simplify: $\\sqrt{a^{m}}=a^{(m-1)/2}\\sqrt{a}$. The same idea applies to cube roots, but the target is exponents that are multiples of $3$: $\\sqrt[3]{a^{m}}=a^{m/3}$ when $m$ is a multiple of $3$, otherwise split off the nearest multiple of $3$. Simplify the numeric coefficient and each variable's exponent separately, then combine the results outside and inside the radical.",
+    "worked_explanation": "Simplify $\\sqrt{48x^{5}y^{2}}$: numerically $48=16\\cdot3$, and $x^{5}=x^{4}\\cdot x$, while $y^{2}$ is already even. This gives $\\sqrt{16x^{4}y^{2}\\cdot3x}=4x^{2}y\\sqrt{3x}$. For a cube root, simplify $\\sqrt[3]{40a^{7}}$: $40=8\\cdot5$ and $a^{7}=a^{6}\\cdot a$, giving $\\sqrt[3]{8a^{6}\\cdot5a}=2a^{2}\\sqrt[3]{5a}$. A common slip is dividing an odd exponent straight by $2$ (or $3$) and getting a fractional exponent instead of splitting first; another is simplifying the number but forgetting to also simplify the variable part. **Work each piece -- coefficient and every variable -- separately**, then write the final answer as one product.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 10 Radical Expressions Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Adding and subtracting radical expressions",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Radicals can only be combined by addition or subtraction if they are **like radicals**: the same index AND the same radicand. Before deciding whether terms are like, every radical must first be reduced to simplest radical form, since two radicals that look different can become identical once simplified. Once the radicals match, add or subtract only the coefficients in front and keep the shared radical unchanged -- never combine the radicands themselves.",
+    "worked_explanation": "Simplify $5\\sqrt{12}-2\\sqrt{27}$: first simplify each term, $5\\sqrt{12}=5\\cdot2\\sqrt{3}=10\\sqrt{3}$ and $2\\sqrt{27}=2\\cdot3\\sqrt{3}=6\\sqrt{3}$, so the expression becomes $10\\sqrt{3}-6\\sqrt{3}=4\\sqrt{3}$. The most common mistake is treating $\\sqrt{2}+\\sqrt{3}$ as though it equals $\\sqrt{5}$ -- radicands never add directly. The second most common mistake is declaring two radicals 'unlike' without simplifying first, missing that they actually match. **Always simplify every term before scanning for matching radicands.**",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 10 Radical Expressions Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Multiplying radical expressions",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Use the product rule $\\sqrt[n]{a}\\cdot\\sqrt[n]{b}=\\sqrt[n]{ab}$: multiply the outside coefficients together, multiply the radicands together, then simplify the resulting radical fully. When multiplying a sum or difference of radicals by another binomial, distribute every term across every term (FOIL for two binomials) before simplifying each product.",
+    "worked_explanation": "Multiply $3\\sqrt{2}\\cdot4\\sqrt{10}$: coefficients give $12$, radicands give $\\sqrt{20}$, so the product is $12\\sqrt{20}=12\\cdot2\\sqrt{5}=24\\sqrt{5}$. For a binomial product, $(\\sqrt{3}+2)(\\sqrt{3}-5)$ FOILs to $3-5\\sqrt{3}+2\\sqrt{3}-10=-7-3\\sqrt{3}$. A frequent mistake is multiplying the radicands but forgetting to also multiply the coefficients, or leaving the final radical unsimplified. **Show the multiplication step and the simplification step separately** so a grader (and you, when checking) can see the radical was reduced at the end, not skipped.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 10 Radical Expressions Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Dividing radicals and rationalizing a monomial denominator",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Use the quotient rule $\\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}=\\sqrt[n]{\\dfrac{a}{b}}$: combine into one radical and reduce the fraction inside first, since this is often easier than working with the original radicals. If a radical still remains in the denominator after reducing, **rationalize** it by multiplying both the numerator and denominator by that same radical, then simplify the resulting fraction.",
+    "worked_explanation": "Divide $\\dfrac{\\sqrt{40}}{\\sqrt{5}}=\\sqrt{8}=2\\sqrt{2}$. To rationalize $\\dfrac{3}{\\sqrt{5}}$, multiply top and bottom by $\\sqrt{5}$: $\\dfrac{3\\sqrt{5}}{5}$. A trickier case, $\\dfrac{6}{\\sqrt{12}}$, simplifies faster by reducing $\\sqrt{12}=2\\sqrt{3}$ first, giving $\\dfrac{6}{2\\sqrt{3}}=\\dfrac{3}{\\sqrt{3}}=\\sqrt{3}$ after rationalizing. Common errors include multiplying only the denominator by the radical (forgetting the numerator), and stopping before reducing a numeric fraction left over after rationalizing. **Try simplifying the radicand fraction before rationalizing** -- it frequently avoids a messier rationalizing step later.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 10 Radical Expressions Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Rationalizing binomial denominators using conjugates",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "The **conjugate** of a binomial like $a+\\sqrt{b}$ is $a-\\sqrt{b}$ (flip the middle sign). Multiplying conjugates uses the difference-of-squares pattern, $(a+\\sqrt{b})(a-\\sqrt{b})=a^{2}-b$, which eliminates the radical entirely because the middle terms cancel. To rationalize a fraction with a two-term radical denominator, multiply both numerator and denominator by the conjugate of the denominator, distribute fully, then simplify.",
+    "worked_explanation": "Rationalize $\\dfrac{4}{3+\\sqrt{2}}$ by multiplying by $\\dfrac{3-\\sqrt{2}}{3-\\sqrt{2}}$: the denominator becomes $9-2=7$, and the numerator becomes $4(3-\\sqrt{2})=12-4\\sqrt{2}$, giving $\\dfrac{12-4\\sqrt{2}}{7}$. Common mistakes include using the same sign instead of flipping it (which leaves the radical in the denominator instead of removing it), and forgetting to distribute the numerator across both terms of the conjugate. **After multiplying, check that the denominator came out rational** -- if it didn't, the wrong conjugate sign was likely used.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 10 Radical Expressions Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Solving basic radical equations",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To solve an equation containing a radical: **isolate the radical** on one side of the equation, then raise both sides to the power that matches the radical's index (square both sides for a square root) to eliminate it. Solve the equation that remains, and finally **check every solution in the original equation**, since squaring both sides of an equation can introduce **extraneous solutions** -- values that satisfy the squared equation but not the original, often because they would require a negative number to equal the principal (nonnegative) root.",
+    "worked_explanation": "Solve $\\sqrt{2x+3}-1=4$: isolate to get $\\sqrt{2x+3}=5$, square both sides to get $2x+3=25$, so $x=11$. Checking: $\\sqrt{2(11)+3}-1=\\sqrt{25}-1=4$, which works. Contrast this with $\\sqrt{x-1}=-2$: since a principal square root can never equal a negative number, this equation has no solution at all, no matter what squaring produces -- a good reminder to glance at the isolated radical before squaring. A common mistake is squaring before fully isolating the radical, which mixes the $-1$ into the square incorrectly. **Always substitute the answer back into the original (unsquared) equation**, not the squared version, to confirm it actually checks.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 10 Radical Expressions Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Radical equations that lead to quadratics",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "The same four steps apply -- isolate the radical, raise both sides to eliminate it, solve, and check -- but when the non-radical side already contains the variable (such as a variable by itself or a variable expression being squared), squaring both sides produces a quadratic equation instead of a linear one. Solve the quadratic by factoring or the quadratic formula, which typically produces two candidate solutions, and then **check both candidates in the original radical equation**, since it is common for exactly one of the two to be extraneous.",
+    "worked_explanation": "Solve $x=\\sqrt{2x+15}$: squaring gives $x^{2}=2x+15$, or $x^{2}-2x-15=0$, which factors as $(x-5)(x+3)=0$, giving $x=5$ or $x=-3$. Checking $x=5$: $\\sqrt{2(5)+15}=\\sqrt{25}=5$, which matches. Checking $x=-3$: $\\sqrt{2(-3)+15}=\\sqrt{9}=3$, but the original equation needs this to equal $-3$, so $x=-3$ is extraneous and gets discarded, leaving only $x=5$. The most common mistake is reporting both roots of the quadratic as final answers without checking each one back in the original equation. **Because quadratics almost always hand you two roots here, treat the check step as mandatory, not optional**, and show the substitution for both roots as part of the work.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 10 Radical Expressions Equations",
+    "confidence": 0.9
+   }
+  ],
+  "11": [
+   {
+    "topic": "Algebra",
+    "subtopic": "Simplifying rational expressions",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A **rational expression** is a ratio of two polynomials, such as $\\frac{P(x)}{Q(x)}$, where $Q(x) \\neq 0$. To simplify one: (1) factor the numerator and denominator completely; (2) cancel any **common binomial or monomial factors**, not individual terms; (3) write the leftover factors as the simplified expression. Always state the values that make the original denominator zero as **excluded values**, since those $x$-values are not part of the domain even after cancelling.",
+    "worked_explanation": "Simplify $\\frac{x^2-9}{x^2+5x+6}$. Factor both: numerator becomes $(x-3)(x+3)$ and denominator becomes $(x+2)(x+3)$. The common factor $(x+3)$ cancels, leaving $\\frac{x-3}{x+2}$, with excluded values $x \\neq -3, -2$. The most common student error is cancelling individual terms instead of factors -- for instance incorrectly cancelling the $x^2$ terms before factoring. On a test, always show the fully factored form as a work step before any cancelling, and always list excluded values even though the simplified expression may not obviously show them.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 11 Rational Expressions Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Multiplying rational expressions",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To multiply rational expressions, if the pieces are **monomials only**, multiply straight across (numerator times numerator, denominator times denominator) and then simplify. If **binomials or trinomials** are involved, factor every numerator and denominator first, then cancel any factor that appears in a numerator and a denominator anywhere in the product, and finally multiply what remains: $\\frac{a}{b} \\cdot \\frac{c}{d} = \\frac{ac}{bd}$.",
+    "worked_explanation": "Multiply $\\frac{x^2-4}{3x} \\cdot \\frac{6x}{x+2}$. Factor $x^2-4$ as $(x-2)(x+2)$, giving $\\frac{(x-2)(x+2)}{3x} \\cdot \\frac{6x}{x+2}$. Cancel $(x+2)$ and cancel $x$ into $6x$ (leaving a $6$), and reduce $\\frac{6}{3}=2$, giving a final answer of $2(x-2) = 2x-4$. A frequent mistake is multiplying before factoring, which makes common factors impossible to spot. Teachers expect every cancelled factor to be visibly crossed out in the factored form as proof of work, and the final answer should always be checked to be in lowest terms.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 11 Rational Expressions Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Dividing rational expressions",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To divide rational expressions, keep the first fraction, change division to multiplication, and flip (take the reciprocal of) the second fraction: $\\frac{a}{b} \\div \\frac{c}{d} = \\frac{a}{b} \\cdot \\frac{d}{c}$. Once rewritten as multiplication, factor everything, cancel common factors, and multiply what is left, exactly as in the multiplication method.",
+    "worked_explanation": "Divide $\\frac{x^2-1}{x} \\div \\frac{x+1}{x^2}$. Flip the second fraction to get $\\frac{x^2-1}{x} \\cdot \\frac{x^2}{x+1}$. Factor $x^2-1$ as $(x-1)(x+1)$, cancel $(x+1)$, and cancel one $x$ from $x^2$ into the lone $x$ in the first denominator, leaving $x(x-1) = x^2 - x$. A common error is forgetting to flip the second fraction, or flipping both fractions. Students should also double check that they are not dividing by zero, meaning the original second numerator cannot equal zero, and should note any new excluded values that come from the flipped denominator.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 11 Rational Expressions Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Adding and subtracting rational expressions with like denominators",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "When rational expressions already share a **common denominator**, combine the numerators over that one denominator: $\\frac{a}{c} \\pm \\frac{b}{c} = \\frac{a \\pm b}{c}$. Be careful to distribute a subtraction sign across every term of the second numerator. After combining, factor the resulting numerator and denominator and cancel any common factors to write the answer in simplest form.",
+    "worked_explanation": "Subtract $\\frac{3x+7}{x^2-25} - \\frac{2x+2}{x^2-25}$. Combine numerators over the shared denominator: $\\frac{(3x+7)-(2x+2)}{x^2-25} = \\frac{x+5}{x^2-25}$. Factor the denominator as $(x-5)(x+5)$ and cancel $(x+5)$, leaving $\\frac{1}{x-5}$. A very common mistake is subtracting only the first term of the second numerator and forgetting to distribute the negative sign to the rest, so students should put the second numerator in parentheses before combining. Always simplify the combined fraction fully rather than leaving it unfactored.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 11 Rational Expressions Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Adding and subtracting rational expressions with unlike denominators",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "When denominators differ: (1) factor each denominator; (2) build the **least common denominator (LCD)** using every distinct factor at its highest power; (3) multiply each fraction's numerator by whatever factor is missing from its denominator to reach the LCD; (4) add or subtract the resulting numerators over the common LCD; (5) factor and simplify the final numerator if possible.",
+    "worked_explanation": "Add $\\frac{2}{x+3} + \\frac{5}{x-1}$. The LCD is $(x+3)(x-1)$. Rewrite each: $\\frac{2(x-1)}{(x+3)(x-1)} + \\frac{5(x+3)}{(x+3)(x-1)}$. Combine numerators: $2x-2+5x+15 = 7x+13$, giving $\\frac{7x+13}{(x+3)(x-1)}$, which does not simplify further since the numerator has no common factor with the denominator. A frequent error is adding the original denominators together as if they were common, or forgetting to multiply the numerator by the same factor used to build up the denominator. Students should show the LCD explicitly as a step, and always try to factor the final numerator to check whether anything cancels.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 11 Rational Expressions Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Applications of rational expressions",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Many real-world situations, especially **work-rate** and **rate-time-distance** problems, translate into sums or differences of rational expressions. A common model is the work formula: if a job takes $a$ hours alone, the worker's rate is $\\frac{1}{a}$ of the job per hour, and combined work equals the sum of individual rates set equal to $\\frac{1}{t}$ for the time $t$ working together: $\\frac{1}{a} + \\frac{1}{b} = \\frac{1}{t}$. Set up the equation from the context, then solve it using the rational-equation techniques (common denominator or cross-multiplication).",
+    "worked_explanation": "Suppose a printer can finish a print job alone in $4$ hours, and a faster printer can finish the same job alone in $2$ hours. Working together, their combined equation is $\\frac{1}{4} + \\frac{1}{2} = \\frac{1}{t}$. The left side combines to $\\frac{3}{4}$, so $t = \\frac{4}{3}$ hours. Students often mix up the setup, writing times instead of rates, or forget that the combined time must be less than the fastest individual time as a reasonableness check. On applied problems, always define a variable in words first, state the equation clearly, and verify the final answer makes sense in context (for example, a negative or very large time is a sign of a setup error).",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 11 Rational Expressions Equations",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Algebra",
+    "subtopic": "Solving rational equations",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "To solve a rational equation: (1) if the equation is a single fraction equal to a single fraction, set it up as a proportion $\\frac{a}{b} = \\frac{c}{d}$ and cross-multiply to get $ad = bc$; if either side has multiple terms, first combine that side into one fraction so it becomes a proportion; (2) solve the resulting polynomial equation; (3) check every solution in the original equation to rule out **extraneous solutions**, values that make an original denominator equal zero.",
+    "worked_explanation": "Solve $\\frac{x}{x-2} = \\frac{3}{x+1}$. Cross-multiplying gives $x(x+1) = 3(x-2)$, which expands to $x^2 + x = 3x - 6$, or $x^2 - 2x + 6 = 0$... using a cleaner example instead: solve $\\frac{5}{x-3} = \\frac{2}{x+1}$. Cross-multiply: $5(x+1) = 2(x-3)$, so $5x+5 = 2x-6$, giving $3x = -11$ and $x = -\\frac{11}{3}$. Checking in the original denominators shows neither $x-3$ nor $x+1$ equals zero, so the solution is valid. The most common mistake is skipping the extraneous-solution check -- if a solution makes any original denominator zero, it must be thrown out even though it solved the cross-multiplied equation. Always show the cross-multiplication step and a final line checking the solution against the restricted domain.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 11 Rational Expressions Equations",
+    "confidence": 0.9
+   }
+  ],
+  "12": [
+   {
+    "topic": "Statistics",
+    "subtopic": "Measures of Center and the Five-Number Summary",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "The **mean** is the sum of all data values divided by the number of values, $\\bar{x} = \\dfrac{\\sum x_i}{n}$. The **median** is the middle value once the data is ordered (average the two middle values if $n$ is even). The **mode** is the value(s) that occur most often. The **range** is $\\text{max} - \\text{min}$. To find quartiles: order the data, split it at the median into a lower half and upper half, then take the median of each half as $Q_1$ (**lower quartile**) and $Q_3$ (**upper quartile**). The **interquartile range** is $IQR = Q_3 - Q_1$. Together the minimum, $Q_1$, median, $Q_3$, and maximum form the five-number summary.",
+    "worked_explanation": "For the data set $\\{5, 8, 12, 12, 15, 18, 22, 25\\}$: mean $= \\dfrac{117}{8} = 14.625$; median $= \\dfrac{12+15}{2} = 13.5$; mode $= 12$. Lower half $\\{5,8,12,12\\}$ gives $Q_1 = 10$; upper half $\\{15,18,22,25\\}$ gives $Q_3 = 20$, so $IQR = 10$ and range $= 20$. A common mistake is forgetting to sort the data before locating the median or quartiles, or mixing up whether the overall median gets included in both halves. **Show all work**: list the sorted data, mark the median, then bracket each half before computing $Q_1$ and $Q_3$.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 12 Statistics",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Statistics",
+    "subtopic": "Box-and-Whisker Plots",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A **box-and-whisker plot** displays the five-number summary on a number line: a box drawn from $Q_1$ to $Q_3$ with a line inside at the median, and 'whiskers' extending from the box out to the minimum and maximum. Each of the four sections created (whisker, lower box half, upper box half, whisker) contains approximately 25% of the data, regardless of how long that section looks visually. This makes it easy to compare spread and skew between two data sets plotted on the same scale.",
+    "worked_explanation": "Using the five-number summary $\\{10, 10, 13.5, 20, 25\\}$ from a data set, the plot would show a box from 10 to 20 with the median line at 13.5, and whiskers reaching to 10 on the left (so no left whisker in this case) and 25 on the right. A frequent error is assuming a longer whisker means 'more data' lives there — it actually just means that 25% of the data is more spread out over a wider interval. **Exam habit**: always label the five key values directly under the number line and use a consistent scale, since an unevenly spaced axis will distort comparisons between two plots.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 12 Statistics",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Statistics",
+    "subtopic": "Stem-and-Leaf Plots and Histograms",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A **stem-and-leaf plot** organizes data by splitting each value into a 'stem' (all digits except the last) and a 'leaf' (the last digit); leaves are listed in increasing order next to their stem, with a key showing how to read a value (e.g. stem 7, leaf 2 means 72). A **histogram** groups continuous data into equal-width intervals and uses bar height to show frequency in each interval; unlike a bar graph, the bars touch because the intervals are continuous, not separate categories.",
+    "worked_explanation": "For scores $\\{58, 61, 63, 67, 72, 74, 74, 79, 81, 85, 88, 93\\}$, the stem-and-leaf plot has stem 5 with leaf 8; stem 6 with leaves 1, 3, 7; stem 7 with leaves 2, 4, 4, 9; stem 8 with leaves 1, 5, 8; stem 9 with leaf 3. A common mistake is leaving leaves unsorted or writing the key backwards. With a histogram grouped into intervals like 50-59, 60-69, 70-79, 80-89, 90-99, students often assume they can pull out the exact mode or an individual value — you can only estimate, since the histogram hides which specific numbers fall inside each bar. **Exam habit**: always check the plot's key or the histogram's interval width before reading off any answer.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 12 Statistics",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Statistics",
+    "subtopic": "One-Variable Statistics on a Graphing Calculator",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "Most graphing calculators compute one-variable statistics automatically: enter the data into a list, then run the one-variable statistics command. The output typically includes $\\bar{x}$ (mean), $n$ (sample size), the sample and population standard deviations (often labeled $Sx$ and $\\sigma x$), and the five-number summary ($\\text{minX}$, $Q_1$, $\\text{Med}$, $Q_3$, $\\text{maxX}$). The calculator does **not** report mode or range — those must still be found by scanning the data by hand.",
+    "worked_explanation": "Entering the data set $\\{44, 51, 47, 60, 58, 52, 49, 63, 55, 50\\}$ into a list and running one-variable statistics gives $\\bar{x} = 52.9$ and a five-number summary of roughly $44, 48.5, 51.5, 57.5, 63$. A common mistake is reading the population standard deviation when the problem calls for the sample standard deviation (or vice versa) — they are both listed and are easy to mix up. **Exam habit**: after reading calculator output, manually scan the sorted list to state the mode and range, since the calculator will not supply them.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 12 Statistics",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Statistics",
+    "subtopic": "Mean Absolute Deviation",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "The **mean absolute deviation (MAD)** measures the typical distance of data values from the mean. Formula: $MAD = \\dfrac{\\sum_{i=1}^{n} |x_i - \\bar{x}|}{n}$. Method: compute the mean, find the absolute value of each value's distance from the mean (the deviation), then average those absolute deviations.",
+    "worked_explanation": "For $\\{12, 15, 15, 18, 20\\}$, the mean is $\\bar{x} = 16$. The absolute deviations are $4, 1, 1, 2, 4$, which sum to $12$, giving $MAD = \\dfrac{12}{5} = 2.4$. A very common mistake is skipping the absolute value step, which lets positive and negative deviations cancel out to an average of zero — that tells you nothing about spread. **Exam habit**: build a small table with columns for the data value, the deviation, and the absolute deviation before dividing by $n$, so the work is easy to check.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 12 Statistics",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Statistics",
+    "subtopic": "Standard Deviation and Variance",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "**Variance** ($\\sigma^2$) is the average of the squared deviations from the mean: $\\sigma^2 = \\dfrac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n}$. **Standard deviation** ($\\sigma$) is the square root of the variance, $\\sigma = \\sqrt{\\sigma^2}$, which brings the measure back into the original units of the data (variance is in squared units). Larger values of $\\sigma$ indicate data that is more spread out from the mean.",
+    "worked_explanation": "Using $\\{12, 15, 15, 18, 20\\}$ again, mean $=16$, so the squared deviations are $16, 1, 1, 4, 16$, summing to $38$. Variance $= \\dfrac{38}{5} = 7.6$, and standard deviation $= \\sqrt{7.6} \\approx 2.76$. A common mistake is taking the square root before dividing by $n$, or reporting the variance when the standard deviation was requested (they look similar but are different units). **Exam habit**: keep the unrounded variance while computing, then only round the final standard deviation to the requested decimal place.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 12 Statistics",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Normal Distribution",
+    "subtopic": "The Empirical Rule (68-95-99.7)",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "In a **normal distribution** with mean $\\mu$ and standard deviation $\\sigma$, the **empirical rule** states that approximately 68% of data falls within 1 standard deviation of the mean ($\\mu \\pm \\sigma$), approximately 95% falls within 2 standard deviations ($\\mu \\pm 2\\sigma$), and approximately 99.7% falls within 3 standard deviations ($\\mu \\pm 3\\sigma$). Splitting the curve further, each side of the mean out to 1$\\sigma$ holds about 34%, the band from 1$\\sigma$ to 2$\\sigma$ holds about 13.5%, and the band from 2$\\sigma$ to 3$\\sigma$ holds about 2.35%.",
+    "worked_explanation": "Suppose exam scores are normally distributed with $\\mu = 70$ and $\\sigma = 6$. The percent of scores between 64 and 76 (exactly 1$\\sigma$ on either side) is about 68%. The percent of scores above 82 (which is $\\mu + 2\\sigma$) is about $2.5\\%$, since that is half of the 5% left in the two tails beyond 2$\\sigma$. A common mistake is applying the empirical rule to a data set that is not actually normal, or forgetting that the percentages given are symmetric around the mean, not cumulative from one end. **Exam habit**: sketch the bell curve and label $\\mu$, $\\mu \\pm \\sigma$, $\\mu \\pm 2\\sigma$, $\\mu \\pm 3\\sigma$ before answering any percent question.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 12 Statistics",
+    "confidence": 0.9
+   },
+   {
+    "topic": "Normal Distribution",
+    "subtopic": "Z-Scores",
+    "curriculum": "American curriculum",
+    "level": "Algebra 1",
+    "rule_or_method": "A **z-score** tells how many standard deviations a data value $x$ is above or below the mean: $z = \\dfrac{x - \\mu}{\\sigma}$. A positive $z$ means the value is above the mean; a negative $z$ means it is below the mean. The formula can be rearranged to find a raw value from a given z-score: $x = \\mu + z\\sigma$.",
+    "worked_explanation": "If test scores have $\\mu = 70$ and $\\sigma = 6$, a score of $x = 82$ gives $z = \\dfrac{82 - 70}{6} = 2$, meaning it is 2 standard deviations above the mean. Conversely, a student with $z = -1.5$ on the same test scored $x = 70 + (-1.5)(6) = 61$. A common mistake is subtracting in the wrong order, computing $\\dfrac{\\mu - x}{\\sigma}$ instead of $\\dfrac{x - \\mu}{\\sigma}$, which flips the sign of the answer. **Exam habit**: write the formula first, substitute the given values before simplifying, and state in words whether the result means the value is above or below the mean.",
+    "source_url": "pack:all-things-algebra/algebra-1",
+    "source_title": "All Things Algebra - Algebra 1 Curriculum — Unit 12 Statistics",
+    "confidence": 0.9
+   }
+  ]
+ }
+}

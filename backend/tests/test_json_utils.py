@@ -85,3 +85,47 @@ def test_strips_markdown_fence():
 def test_raises_when_no_json_object_present():
     with pytest.raises(ValueError):
         extract_json_object("no json here")
+
+
+# --- parse_partial_json_object: Logic's live (streamed) answer ---------------
+
+from app.utils.json_utils import parse_partial_json_object  # noqa: E402
+
+_FULL = (
+    '{"topic": "Calculus", "given": "$f(x) = x^3$", "find": "$\frac{dy}{dx}$", '
+    '"steps": [{"step_number": 1, "work": "$3x^2$", "explanation": "Power rule"}, '
+    '{"step_number": 2, "work": "done", "explanation": "End"}], "final_answer": "$3x^2$"}'
+)
+
+
+def test_partial_returns_none_before_any_complete_field():
+    assert parse_partial_json_object("") is None
+    assert parse_partial_json_object('{"topic": "Calc') is None
+
+
+def test_partial_keeps_only_finished_fields():
+    cut = _FULL.index('"find"') + 12  # part-way through the "find" value
+    assert parse_partial_json_object(_FULL[:cut]) == {"topic": "Calculus", "given": "$f(x) = x^3$"}
+
+
+def test_partial_shows_finished_steps_only():
+    cut = _FULL.index('{"step_number": 2') + 25
+    partial = parse_partial_json_object(_FULL[:cut])
+    assert partial["steps"][0] == {"step_number": 1, "work": "$3x^2$", "explanation": "Power rule"}
+    assert all(s.get("work") != "done" for s in partial["steps"])
+    assert "final_answer" not in partial
+
+
+def test_partial_repairs_latex_backslashes():
+    cut = _FULL.index('"steps"')
+    assert parse_partial_json_object(_FULL[:cut])["find"] == "$\frac{dy}{dx}$"
+
+
+def test_partial_of_complete_text_equals_full_parse():
+    assert parse_partial_json_object(_FULL) == extract_json_object(_FULL)
+
+
+def test_partial_never_raises_on_any_prefix():
+    for i in range(len(_FULL) + 1):
+        result = parse_partial_json_object(_FULL[:i])
+        assert result is None or isinstance(result, dict)

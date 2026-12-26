@@ -20,7 +20,7 @@ export default function LoginPage() {
     setError(null);
     try {
       await login(email, password);
-      router.push("/account");
+      router.push("/");
     } catch (err) {
       setError(err instanceof ApiError && err.status === 401 ? "Incorrect email or password." : "Couldn't sign in — is the backend running?");
     } finally {

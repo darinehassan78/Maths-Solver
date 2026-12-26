@@ -1,0 +1,283 @@
+{
+  "topic_title": "Probability Vocabulary, Venn Diagrams & Set Notation",
+  "topic": "Probability",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Statistics 1 (WST01)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Almost every S1 probability question starts with a Venn diagram or set notation, and the whole paper depends on reading $\\cap$, $\\cup$ and $'$ correctly — misread one symbol and every later mark (including conditional probability and independence questions) collapses.",
+  "key_ideas": [
+    "$A \\cap B$ = 'A and B' (intersection, the overlap); $A \\cup B$ = 'A or B or both' (union, everything in either circle)",
+    "$A'$ = complement = 'not A' = everything outside circle A, including outside both circles",
+    "Fill a Venn diagram from the INSIDE out: intersection first, then each 'only' region, then the outside region last",
+    "Addition rule: $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$ — the overlap is subtracted because it was counted twice",
+    "Check your total: regions must sum to $1$ if using probabilities, or to $n$ if using frequencies"
+  ],
+  "formulas": [
+    "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$",
+    "$P(A') = 1 - P(A)$",
+    "$P(A \\text{ only}) = P(A) - P(A \\cap B)$",
+    "$P(A \\cap B) = 0 \\iff A, B \\text{ mutually exclusive}$",
+    "$P(A \\cap B) = P(A) \\times P(B) \\iff A, B \\text{ independent}$"
+  ],
+  "visual_explanation": "Look at the first Venn diagram: the overlap region (AB) is filled in first because it's the easiest known value, then each circle's 'only' slice, then the number outside both circles — notice all four numbers add to 1.00. The second diagram re-uses the same picture but tints only one slice to show exactly what a piece of set notation means on the page: here it's the 'B but not A' slice, matching $A' \\cap B$. Train your eye to match the symbol to the shape of the shaded region, not the words in your head.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "venn",
+      "title": "Filling in a Venn diagram from the inside out",
+      "caption": "A = uses the pool, B = uses the weights room; $P(A)=0.6$, $P(B)=0.45$, $P(A\\cap B)=0.25$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [
+        "A",
+        "B"
+      ],
+      "regions": {
+        "A": "0.35",
+        "AB": "0.25",
+        "B": "0.20",
+        "none": "0.20"
+      },
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [
+        {
+          "set": "A",
+          "total": 0.6
+        },
+        {
+          "set": "B",
+          "total": 0.45
+        },
+        {
+          "set": "everything",
+          "total": 1.0
+        }
+      ],
+      "row_totals": []
+    },
+    {
+      "kind": "venn",
+      "title": "Shading $A' \\cap B$",
+      "caption": "$A' \\cap B$ means 'in B but not in A' — only the B-only slice is shaded, worth $0.20$.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [],
+      "segments": [],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": false,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [
+        "A",
+        "B"
+      ],
+      "regions": {
+        "A": "0.35",
+        "AB": "0.25",
+        "B": "0.20",
+        "none": "0.20"
+      },
+      "shade_regions": [
+        "B"
+      ],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": null,
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [
+        {
+          "set": "A",
+          "total": 0.6
+        },
+        {
+          "set": "B",
+          "total": 0.45
+        },
+        {
+          "set": "everything",
+          "total": 1.0
+        }
+      ],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "At a gym, $A$ = 'uses the pool' and $B$ = 'uses the weights room', with $P(A)=0.6$, $P(B)=0.45$ and $P(A\\cap B)=0.25$. Find $P(A\\cup B)$, $P(\\text{exactly one of } A, B)$, and $P(A' \\cap B')$.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$P(A\\cup B) = P(A)+P(B)-P(A\\cap B) = 0.6+0.45-0.25$$",
+        "explanation": "Apply the addition rule directly, substituting the given values."
+      },
+      {
+        "step_number": 2,
+        "work": "$$P(A\\cup B) = 0.800$$",
+        "explanation": "This is the probability of using the pool, the weights room, or both."
+      },
+      {
+        "step_number": 3,
+        "work": "$$P(A \\text{ only}) = 0.6-0.25 = 0.35, \\qquad P(B \\text{ only}) = 0.45-0.25=0.20$$",
+        "explanation": "Subtract the intersection from each total to fill the 'only' regions of the Venn diagram, working from the inside out."
+      },
+      {
+        "step_number": 4,
+        "work": "$$P(\\text{exactly one}) = 0.35+0.20 = 0.550$$",
+        "explanation": "'Exactly one' means in A-only OR in B-only — add the two non-overlapping regions (equivalently $P(A\\cup B)-P(A\\cap B)=0.80-0.25$)."
+      },
+      {
+        "step_number": 5,
+        "work": "$$P(A'\\cap B') = 1-P(A\\cup B) = 1-0.80 = 0.200$$",
+        "explanation": "$A'\\cap B'$ means outside both circles, i.e. the complement of the union; by De Morgan's law this equals $1-P(A\\cup B)$."
+      },
+      {
+        "step_number": 6,
+        "work": "$$0.35+0.25+0.20+0.20 = 1.00$$",
+        "explanation": "Check: all four regions of the Venn diagram sum to 1, confirming the diagram is consistent."
+      }
+    ],
+    "result": "$$P(A\\cup B)=0.800, \\quad P(\\text{exactly one})=0.550, \\quad P(A'\\cap B')=0.200$$"
+  },
+  "why_the_method_works": "A Venn diagram splits the whole sample space into non-overlapping pieces (A-only, B-only, both, neither), so once you know any two pieces touching a region you can find the third by subtraction, and the addition rule is just a shortcut for 'add A and B, then remove the overlap you double-counted'.",
+  "common_mistakes": [
+    "Using $P(A\\cup B) = P(A)+P(B)$ without subtracting $P(A\\cap B)$ — this only works when A and B are mutually exclusive, and most exam questions deliberately aren't.",
+    "Reading $A'\\cap B$ as 'not (A and B)' — it actually means 'not A, and B', i.e. the B-only region, not the region outside the whole intersection.",
+    "Filling the outside (neither) region in before the intersection — always start inside at $A\\cap B$, or your 'only' regions will be wrong.",
+    "Mixing frequencies and probabilities on the same diagram (e.g. writing 0.25 in one region and 40 in another) — decide at the start and check the total is 1 or $n$ accordingly."
+  ],
+  "exam_tips": [
+    "Draw the Venn diagram even if the question doesn't ask for one — it turns a wordy conditional probability question into simple arithmetic on regions.",
+    "Always label the outside rectangle $\\xi$ and the 'neither' region — examiners give a method mark for a fully labelled, correctly totalled diagram.",
+    "If $P(A\\cap B)$ isn't given directly, rearrange the addition rule $P(A\\cap B) = P(A)+P(B)-P(A\\cup B)$ before you try to fill anything in.",
+    "When a question says 'given that', shade or circle the conditioning set on your Venn diagram first, then only consider what's inside it."
+  ],
+  "calculator_guidance": "A GDC isn't essential for this subtopic, but storing each known probability in memory (e.g. A, B, I for the intersection) before computing regions avoids rounding errors building up through subtraction steps — useful once a question needs 3 or 4 regions chained together.",
+  "memory_trick": "∩ is a little tent that only shelters the overlap — that's AND. ∪ is a cup that scoops up everything in reach — that's OR.",
+  "quick_practice": {
+    "prompt": "Given $P(C)=0.3$, $P(D)=0.5$ and $P(C\\cap D)=0.1$, find $P(C\\cup D)$ and $P(C' \\cap D)$.",
+    "answer": "$$P(C\\cup D) = 0.3+0.5-0.1 = 0.700$$ $$P(C'\\cap D) = P(D)-P(C\\cap D) = 0.5-0.1 = 0.400$$"
+  },
+  "challenge_question": {
+    "prompt": "In a school, $P(\\text{studies French}) = 0.4$ and $P(\\text{studies Spanish}) = 0.35$, and the two events are independent. Find $P(\\text{studies at least one language})$, and determine whether 'studies French' and 'does not study Spanish' are also independent.",
+    "answer": "Since independent, $P(F\\cap S) = 0.4\\times0.35 = 0.14$, so $$P(F\\cup S) = 0.4+0.35-0.14 = 0.610.$$ For the second part: $P(S') = 0.65$ and $P(F\\cap S') = P(F)-P(F\\cap S) = 0.4-0.14 = 0.26$. Since $P(F)\\times P(S') = 0.4\\times0.65 = 0.26 = P(F\\cap S')$, the events 'studies French' and 'does not study Spanish' are also independent."
+  },
+  "verified": true,
+  "verification_notes": []
+}

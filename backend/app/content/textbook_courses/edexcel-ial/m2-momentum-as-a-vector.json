@@ -1,0 +1,493 @@
+{
+  "topic_title": "Impulse and Momentum as Vectors",
+  "topic": "Mechanics",
+  "curriculum": "Edexcel International A-Level",
+  "level": "Mechanics 2 (WME02)",
+  "applicable_curricula": [
+    "Edexcel International A-Level",
+    "A-Level Mathematics"
+  ],
+  "difficulty": "standard",
+  "why_it_matters": "Real collisions and explosions rarely happen along a single line — a snooker ball glances off at an angle, a satellite fragment flies off in a new direction. Edexcel M2 exam questions test whether you can treat momentum and impulse as $\\mathbf i, \\mathbf j$ vectors, split a 2D collision into two independent 'i-equation' and 'j-equation' problems, then recombine to give a speed and a bearing.",
+  "key_ideas": [
+    "Momentum $m\\mathbf v$ and impulse $\\mathbf I$ are vectors — work with $\\mathbf i$ and $\\mathbf j$ components, not just magnitudes.",
+    "$\\mathbf I = m\\mathbf v - m\\mathbf u$: rearrange to $\\mathbf v = \\mathbf u + \\dfrac{\\mathbf I}{m}$ when you need a new velocity.",
+    "Conservation of momentum is really TWO scalar equations in disguise: total $\\mathbf i$-momentum is conserved AND total $\\mathbf j$-momentum is conserved separately.",
+    "To get speed and direction from a velocity vector: magnitude by Pythagoras, bearing from $\\tan\\theta = \\dfrac{\\text{i-component}}{\\text{j-component}}$ (angle measured clockwise from north, the $\\mathbf j$ direction).",
+    "Newton's third law still holds vectorially: the impulse on body A from the collision is the exact negative (both components flip) of the impulse on body B."
+  ],
+  "formulas": [
+    "$$\\mathbf I = m\\mathbf v - m\\mathbf u$$",
+    "$$\\mathbf I = \\mathbf F t \\quad \\text{(constant force)}$$",
+    "$$m_1\\mathbf u_1 + m_2\\mathbf u_2 = m_1\\mathbf v_1 + m_2\\mathbf v_2$$",
+    "$$|\\mathbf v| = \\sqrt{v_x^2 + v_y^2}$$",
+    "$$\\tan\\theta = \\dfrac{\\text{i-component}}{\\text{j-component}} \\quad \\text{(bearing from north)}$$",
+    "$$\\mathbf I_{\\text{on A}} = -\\mathbf I_{\\text{on B}}$$"
+  ],
+  "visual_explanation": "In the first picture, $\\mathbf u$ and $\\mathbf v$ are drawn as arrows from the origin $O$ to the points $U(3,-2)$ and $V(5,6)$. The third arrow, from $U$ to $V$, is $\\mathbf I/m = (2\\mathbf i + 8\\mathbf j)$ — it's the vector you must add to $\\mathbf u$ to land exactly on $\\mathbf v$, which is the whole method in one picture: $\\mathbf v = \\mathbf u + \\mathbf I/m$. Don't judge it by eye as 'small' — here it's actually the longest of the three arrows, because the impulse is large compared to the mass; what matters is that it joins the tip of $\\mathbf u$ to the tip of $\\mathbf v$, nose-to-tail. The second picture takes that same final velocity $\\mathbf v=(5\\mathbf i+6\\mathbf j)$ and marks the angle $\\theta$ between north (the $\\mathbf j$-axis) and $\\mathbf v$ — that's exactly the angle given by $\\tan\\theta = i/j = 5/6$, turning the velocity vector into the bearing $039.8°$.",
+  "graph": null,
+  "area_model_grid": null,
+  "binomial_diagram": null,
+  "diagrams": [
+    {
+      "kind": "geometry",
+      "title": "Velocity before, impulse-per-mass, velocity after",
+      "caption": "$\\mathbf v = \\mathbf u + \\mathbf I/m$: nose-to-tail vector addition.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "O",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "O",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "U",
+          "x": 3.0,
+          "y": -2.0,
+          "label": "U",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "V",
+          "x": 5.0,
+          "y": 6.0,
+          "label": "V",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "O",
+          "end": "U",
+          "label": "u = 3i − 2j",
+          "style": "arrow",
+          "colour": "blue"
+        },
+        {
+          "start": "O",
+          "end": "V",
+          "label": "v = 5i + 6j",
+          "style": "arrow",
+          "colour": "green"
+        },
+        {
+          "start": "U",
+          "end": "V",
+          "label": "I/m = 2i + 8j",
+          "style": "arrow",
+          "colour": "pink"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [],
+      "texts": [],
+      "axes": true,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "O",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "O",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "U",
+            "x": 3.0,
+            "y": -2.0,
+            "label": "U",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "V",
+            "x": 5.0,
+            "y": 6.0,
+            "label": "V",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 3.0,
+            "y2": -2.0,
+            "label": "u = 3i − 2j",
+            "style": "arrow",
+            "colour": "blue",
+            "length": 3.605551275463989,
+            "name": "OU"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 5.0,
+            "y2": 6.0,
+            "label": "v = 5i + 6j",
+            "style": "arrow",
+            "colour": "green",
+            "length": 7.810249675906654,
+            "name": "OV"
+          },
+          {
+            "x1": 3.0,
+            "y1": -2.0,
+            "x2": 5.0,
+            "y2": 6.0,
+            "label": "I/m = 2i + 8j",
+            "style": "arrow",
+            "colour": "pink",
+            "length": 8.246211251235321,
+            "name": "UV"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [],
+        "texts": [],
+        "axes": true,
+        "x_min": 0.0,
+        "x_max": 5.0,
+        "y_min": -2.0,
+        "y_max": 6.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    },
+    {
+      "kind": "geometry",
+      "title": "Reading off the bearing",
+      "caption": "The bearing of $\\mathbf v$ is measured clockwise from north.",
+      "functions": [],
+      "x_min": null,
+      "x_max": null,
+      "y_min": null,
+      "y_max": null,
+      "shade": [],
+      "marked_points": [],
+      "show_intersections": false,
+      "features": null,
+      "overlay_lines": [],
+      "points": [
+        {
+          "name": "O",
+          "x": 0.0,
+          "y": 0.0,
+          "label": "O",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "V",
+          "x": 5.0,
+          "y": 6.0,
+          "label": "V (5, 6)",
+          "dot": true,
+          "colour": "ink",
+          "size": 1.0
+        },
+        {
+          "name": "N",
+          "x": 0.0,
+          "y": 7.0,
+          "label": "North",
+          "dot": false,
+          "colour": "ink",
+          "size": 1.0
+        }
+      ],
+      "segments": [
+        {
+          "start": "O",
+          "end": "V",
+          "label": "v = 5i + 6j",
+          "style": "arrow",
+          "colour": "green"
+        },
+        {
+          "start": "O",
+          "end": "N",
+          "label": "",
+          "style": "dashed",
+          "colour": "slate"
+        }
+      ],
+      "polygons": [],
+      "circles": [],
+      "angles": [
+        {
+          "at": "O",
+          "start": "N",
+          "end": "V",
+          "label": "θ ≈ 39.8°",
+          "right": false,
+          "colour": "magenta"
+        }
+      ],
+      "texts": [],
+      "axes": true,
+      "unit": "",
+      "vertices": [],
+      "side_lengths": {},
+      "angle_sizes": {},
+      "side_labels": {},
+      "angle_labels": {},
+      "side_colours": {},
+      "sets": [],
+      "regions": {},
+      "shade_regions": [],
+      "tree": [],
+      "tree_mode": "probability",
+      "xy": [],
+      "connect": false,
+      "regression": false,
+      "guides": [],
+      "y_label": "",
+      "categories": [],
+      "binomial_n": null,
+      "binomial_p": null,
+      "highlight": [],
+      "show_stats": [],
+      "model_rows": [],
+      "panels": [],
+      "line_points": [],
+      "intervals": [],
+      "classes": [],
+      "x_label": "",
+      "series": [],
+      "data": [],
+      "stem_unit": 10,
+      "key": "",
+      "steps": [],
+      "cyclic": false,
+      "graph": null,
+      "intersections": [],
+      "shade_polygons": [],
+      "number_line_points": [],
+      "number_line_intervals": [],
+      "line_min": null,
+      "line_max": null,
+      "bars": [],
+      "boxes": [],
+      "stem_rows": [],
+      "geo": {
+        "points": [
+          {
+            "name": "O",
+            "x": 0.0,
+            "y": 0.0,
+            "label": "O",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "V",
+            "x": 5.0,
+            "y": 6.0,
+            "label": "V (5, 6)",
+            "dot": true,
+            "colour": "ink",
+            "size": 1.0
+          },
+          {
+            "name": "N",
+            "x": 0.0,
+            "y": 7.0,
+            "label": "North",
+            "dot": false,
+            "colour": "ink",
+            "size": 1.0
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 5.0,
+            "y2": 6.0,
+            "label": "v = 5i + 6j",
+            "style": "arrow",
+            "colour": "green",
+            "length": 7.810249675906654,
+            "name": "OV"
+          },
+          {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 7.0,
+            "label": "",
+            "style": "dashed",
+            "colour": "slate",
+            "length": 7.0,
+            "name": "ON"
+          }
+        ],
+        "polygons": [],
+        "circles": [],
+        "angles": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "ax": 0.0,
+            "ay": 7.0,
+            "bx": 5.0,
+            "by": 6.0,
+            "label": "θ ≈ 39.8°",
+            "right": false,
+            "colour": "magenta",
+            "size": 39.80557109226519,
+            "name": "NOV"
+          }
+        ],
+        "texts": [],
+        "axes": true,
+        "x_min": 0.0,
+        "x_max": 5.0,
+        "y_min": 0.0,
+        "y_max": 7.0
+      },
+      "tree_leaves": [],
+      "fit": null,
+      "guide_x": [],
+      "chart_bars": [],
+      "stats": [],
+      "row_totals": []
+    }
+  ],
+  "worked_example": {
+    "prompt": "A ball of mass $0.5$ kg (modelled as a particle) is moving with velocity $\\mathbf u = (3\\mathbf i - 2\\mathbf j)$ m s$^{-1}$ when it is struck by a bat and given an impulse $\\mathbf I = (1\\mathbf i + 4\\mathbf j)$ N s. Find the velocity of the ball immediately after the impact, and its speed and bearing.",
+    "steps": [
+      {
+        "step_number": 1,
+        "work": "$$\\mathbf I = m\\mathbf v - m\\mathbf u \\;\\Rightarrow\\; m\\mathbf v = m\\mathbf u + \\mathbf I$$",
+        "explanation": "Start from the vector impulse-momentum equation and rearrange to find the final momentum."
+      },
+      {
+        "step_number": 2,
+        "work": "$$m\\mathbf u = 0.5(3\\mathbf i - 2\\mathbf j) = 1.5\\mathbf i - 1\\mathbf j$$",
+        "explanation": "Compute the initial momentum vector by scaling each component by the mass."
+      },
+      {
+        "step_number": 3,
+        "work": "$$m\\mathbf v = (1.5\\mathbf i - 1\\mathbf j) + (1\\mathbf i + 4\\mathbf j) = 2.5\\mathbf i + 3\\mathbf j$$",
+        "explanation": "Add the impulse componentwise (i-components together, j-components together)."
+      },
+      {
+        "step_number": 4,
+        "work": "$$\\mathbf v = \\dfrac{2.5\\mathbf i + 3\\mathbf j}{0.5} = (5\\mathbf i + 6\\mathbf j) \\text{ m s}^{-1}$$",
+        "explanation": "Divide every component of the momentum vector by the mass to recover velocity."
+      },
+      {
+        "step_number": 5,
+        "work": "$$|\\mathbf v| = \\sqrt{5^2 + 6^2} = \\sqrt{61} \\approx 7.81 \\text{ m s}^{-1}$$",
+        "explanation": "Find the speed by Pythagoras on the velocity components."
+      },
+      {
+        "step_number": 6,
+        "work": "$$\\tan\\theta = \\dfrac{5}{6} \\;\\Rightarrow\\; \\theta \\approx 39.8°$$",
+        "explanation": "The i-component is 'east-ness' and the j-component is 'north-ness', so this angle, measured from north, gives the bearing directly (no reflex-angle correction needed since both components are positive)."
+      }
+    ],
+    "result": "$$\\mathbf v = (5\\mathbf i + 6\\mathbf j)\\text{ m s}^{-1}, \\quad \\text{speed} \\approx 7.81 \\text{ m s}^{-1} \\text{ on bearing } 039.8°$$"
+  },
+  "why_the_method_works": "Newton's second law in vector form, $\\mathbf F = m\\mathbf a$, integrates over time to give $\\mathbf I = m\\mathbf v - m\\mathbf u$ — because $\\mathbf i$ and $\\mathbf j$ are independent, fixed directions, the equation is true separately in each direction, so you can add or subtract vectors component by component exactly as you would add forces or displacements.",
+  "common_mistakes": [
+    "Subtracting magnitudes of $\\mathbf u$ and $\\mathbf v$ instead of subtracting the i-components and j-components separately — momentum change is a vector subtraction, not $m|\\mathbf v| - m|\\mathbf u|$.",
+    "Using $\\tan\\theta = \\dfrac{\\text{j-component}}{\\text{i-component}}$ out of habit (the usual maths convention) instead of $\\dfrac{\\text{i-component}}{\\text{j-component}}$, which is what a bearing (measured clockwise from north/j) actually requires.",
+    "When applying Newton's third law to the impulse on the other body in a collision, only flipping the sign of one component instead of both — $\\mathbf I_{\\text{on B}} = -\\mathbf I_{\\text{on A}}$ reverses the ENTIRE vector.",
+    "Forgetting that 'conservation of momentum' gives two separate equations (i and j) that must each be solved — mixing the two components together into one equation loses information."
+  ],
+  "exam_tips": [
+    "Write every vector equation twice underneath each other — once resolved in $\\mathbf i$, once in $\\mathbf j$ — before doing any arithmetic; it stops i and j components getting mixed up.",
+    "Always sketch the final velocity vector roughly on a small set of axes before computing $\\tan\\theta$, so you can sanity-check which bearing quadrant the answer should be in.",
+    "Quote speeds to 3 significant figures and bearings to 1 decimal place or the nearest degree (the value $g = 9.8$ already limits overall accuracy, so don't over-round earlier working).",
+    "If a question says 'find the impulse exerted by A on B', compute the momentum change of B directly — don't compute A's impulse and assume you can skip the sign flip."
+  ],
+  "calculator_guidance": "On a Casio fx-CG50, store each vector's i- and j-components as a list or as simple variables, then use the Pol( ) function (rectangular-to-polar conversion) to get magnitude and angle from the x,y pair in one step — just remember to convert the calculator's angle (measured from the positive x-axis/i) into a compass bearing (measured clockwise from north/j) by computing $90° - \\theta$ (adjusting by $360°$ if negative).",
+  "memory_trick": "\"I equals delta-m-v, vectors split in two\" — treat the i-direction and j-direction as two completely separate M1-style momentum questions running side by side, then stitch the two answers back together with Pythagoras and a tan at the very end.",
+  "quick_practice": {
+    "prompt": "A particle of mass $0.2$ kg has velocity $\\mathbf u = (-3\\mathbf i + \\mathbf j)$ m s$^{-1}$. It receives an impulse $\\mathbf I = (4\\mathbf i - 2\\mathbf j)$ N s. Find its velocity immediately afterwards and its speed.",
+    "answer": "$$\\mathbf v = (17\\mathbf i - 9\\mathbf j) \\text{ m s}^{-1}, \\quad \\text{speed} = \\sqrt{370} \\approx 19.2 \\text{ m s}^{-1}$$"
+  },
+  "challenge_question": {
+    "prompt": "Particle $A$, mass $2$ kg, moving with velocity $(4\\mathbf i - \\mathbf j)$ m s$^{-1}$, collides with particle $B$, mass $3$ kg, moving with velocity $(-2\\mathbf i + 3\\mathbf j)$ m s$^{-1}$. The particles coalesce on impact. Find their common velocity after the collision, and the impulse exerted on $B$ by $A$ during the collision.",
+    "answer": "Common velocity $$\\mathbf v = (0.4\\mathbf i + 1.4\\mathbf j) \\text{ m s}^{-1}$$ Impulse on $B$ from $A$: $$\\mathbf I_{A\\to B} = (7.2\\mathbf i - 4.8\\mathbf j) \\text{ N s}, \\quad |\\mathbf I_{A\\to B}| \\approx 8.65 \\text{ N s}$$"
+  },
+  "verified": true,
+  "verification_notes": []
+}
