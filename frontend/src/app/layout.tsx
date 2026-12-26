@@ -19,8 +19,10 @@ const kalam = Kalam({
 });
 
 export const metadata: Metadata = {
-  title: "EcoMaths by Miss Darine",
+  title: { default: "EcoMaths by Miss Darine", template: "%s | EcoMaths by Miss Darine" },
+  applicationName: "EcoMaths by Miss Darine",
   description: "EcoMaths by Miss Darine: step-by-step solutions, study notes and past-paper model answers for IB Maths, GCSE, A-Level and more.",
+  openGraph: { siteName: "EcoMaths by Miss Darine", title: "EcoMaths by Miss Darine" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

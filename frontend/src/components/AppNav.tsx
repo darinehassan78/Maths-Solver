@@ -21,7 +21,14 @@ export default function AppNav() {
   const isLogic = !isNotes && !isAssessments && !isTutor && !isAccount;
 
   return (
-    <nav className="mx-auto flex max-w-3xl flex-wrap items-center gap-2 px-4 pt-6 print:hidden">
+    <>
+    <div className="mx-auto max-w-3xl px-4 pt-5 print:hidden">
+      <Link href="/" className="inline-flex items-baseline gap-1.5 text-slate-900 hover:opacity-80">
+        <span className="text-xl font-extrabold tracking-tight text-brand-600">EcoMaths</span>
+        <span className="text-sm font-semibold text-slate-500">by Miss Darine</span>
+      </Link>
+    </div>
+    <nav className="mx-auto flex max-w-3xl flex-wrap items-center gap-2 px-4 pt-3 print:hidden">
       <Link
         href="/"
         title="Logic — solve a question"
@@ -79,5 +86,6 @@ export default function AppNav() {
         )}
       </Link>
     </nav>
+    </>
   );
 }
