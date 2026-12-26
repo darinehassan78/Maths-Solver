@@ -6,6 +6,7 @@ import PaywallModal from "@/components/PaywallModal";
 import TrialBanner from "@/components/TrialBanner";
 import { AuthProvider } from "@/components/AuthProvider";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
 
 // Handwritten/marker display font for the Maths Notes Creator's headings —
 // self-hosted at build time by next/font (no runtime third-party request).
@@ -37,6 +38,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             {children}
           </AccessGate>
         </AuthProvider>
+        <Analytics />
       </body>
     </html>
   );

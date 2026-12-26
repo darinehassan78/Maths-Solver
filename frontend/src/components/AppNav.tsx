@@ -69,10 +69,21 @@ export default function AppNav() {
         Ada <span className="font-normal opacity-80">· Tutor</span>
       </Link>
       )}
+      {user?.is_admin && (
+        <Link
+          href="/admin"
+          title="Your private dashboard"
+          className={`ml-auto rounded-full px-4 py-2 text-sm font-semibold transition ${
+            pathname?.startsWith("/admin") ? "bg-emerald-600 text-white" : "bg-white text-slate-600 hover:bg-slate-100"
+          }`}
+        >
+          Dashboard
+        </Link>
+      )}
       <Link
         href={user ? "/account" : "/login"}
         title={user ? "Your account" : "Log in / sign up"}
-        className={`ml-auto rounded-full px-4 py-2 text-sm font-semibold transition ${
+        className={`${user?.is_admin ? "" : "ml-auto "}rounded-full px-4 py-2 text-sm font-semibold transition ${
           isAccount ? "bg-slate-900 text-white" : "bg-white text-slate-600 hover:bg-slate-100"
         }`}
       >

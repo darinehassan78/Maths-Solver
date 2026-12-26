@@ -161,6 +161,10 @@ class Settings(BaseSettings):
     # static files instead of being read from disk and base64-encoded, so the
     # backend only needs the JSON (the PNGs are too big for a Vercel function).
     past_paper_image_base: str = ""
+    # Owner alerts (Resend, resend.com): an email on each signup / subscription.
+    resend_api_key: str = ""
+    notify_email: str = ""
+    notify_from: str = "EcoMaths <onboarding@resend.dev>"
 
     @property
     def cors_origin_list(self) -> list[str]:

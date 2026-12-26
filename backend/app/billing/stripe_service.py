@@ -11,6 +11,8 @@ import datetime
 from functools import lru_cache
 
 import stripe
+
+from app.activity import log_event
 from sqlalchemy.orm import Session
 
 from app.config import get_settings
@@ -97,6 +99,7 @@ def apply_webhook_event(event: stripe.Event, db: Session) -> None:
         user.stripe_subscription_id = data.get("subscription")
         user.subscription_status = "active"
         db.commit()
+        log_event(db, "subscribed", user)
         return
 
     if event_type in ("customer.subscription.updated", "customer.subscription.deleted"):
@@ -105,6 +108,8 @@ def apply_webhook_event(event: stripe.Event, db: Session) -> None:
         if user is None:
             return
         status = "canceled" if event_type == "customer.subscription.deleted" else data.get("status", "none")
+        if status == "canceled" and user.subscription_status != "canceled":
+            log_event(db, "subscription_ended", user)
         user.subscription_status = status
         period_end = data.get("current_period_end")
         if period_end:

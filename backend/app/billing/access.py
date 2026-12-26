@@ -93,4 +93,8 @@ async def count_solve(user: User | None = Depends(require_solver_access), db: Se
         fresh = db.get(User, user.id)
         fresh.solves_used = (fresh.solves_used or 0) + 1
         db.commit()
+    if user is not None:
+        from app.activity import log_event
+
+        log_event(db, "solve", user)
     return user

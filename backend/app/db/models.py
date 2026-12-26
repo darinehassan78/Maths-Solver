@@ -47,6 +47,20 @@ class User(Base):
         return self.subscription_status in ("active", "trialing")
 
 
+class ActivityEvent(Base):
+    """One thing a visitor did: signup, solve, checkout_started, subscribed,
+    subscription_ended. Feeds the owner's private dashboard and email alerts."""
+
+    __tablename__ = "activity_events"
+
+    id: Mapped[str] = mapped_column(String, primary_key=True, default=_uuid)
+    kind: Mapped[str] = mapped_column(String, index=True)
+    user_id: Mapped[str] = mapped_column(String, nullable=True, index=True)
+    email: Mapped[str] = mapped_column(String, nullable=True)
+    detail: Mapped[str] = mapped_column(String, default="")
+    created_at: Mapped[datetime.datetime] = mapped_column(DateTime, default=datetime.datetime.utcnow, index=True)
+
+
 class KnowledgeChunk(Base):
     """A single stored, structured note produced by the research agent.
     Schema mirrors spec section 5: every fact carries its provenance and a

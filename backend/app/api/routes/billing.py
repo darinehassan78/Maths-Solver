@@ -1,3 +1,4 @@
+from app.activity import log_event
 import stripe as stripe_lib
 from fastapi import APIRouter, Depends, HTTPException, Request
 from sqlalchemy.orm import Session
@@ -36,7 +37,8 @@ def subscription_status(user: User = Depends(get_current_user_required)):
 
 
 @router.post("/checkout", response_model=CheckoutSessionOut)
-def checkout(user: User = Depends(get_current_user_required)):
+def checkout(user: User = Depends(get_current_user_required), db: Session = Depends(get_db)):
+    log_event(db, "checkout_started", user)
     try:
         url = create_checkout_session(user)
     except stripe_lib.error.StripeError as exc:

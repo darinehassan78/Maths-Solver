@@ -1,6 +1,7 @@
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 
+from app.activity import log_event
 from app.auth.dependencies import get_current_user_required, is_admin
 from app.auth.security import create_access_token, hash_password, verify_password
 from app.db.models import User
@@ -35,6 +36,7 @@ def signup(request: SignupRequest, db: Session = Depends(get_db)):
     user = User(email=request.email.lower(), hashed_password=hash_password(request.password))
     db.add(user)
     db.commit()
+    log_event(db, "signup", user)
     return TokenResponse(access_token=create_access_token(user.id))
 
 

@@ -10,6 +10,7 @@ from fastapi.staticfiles import StaticFiles
 logger = logging.getLogger("app")
 
 from app.api.routes import (
+    admin,
     assessments,
     auth,
     billing,
@@ -87,6 +88,7 @@ app.include_router(health.router)
 app.include_router(meta.router)
 app.include_router(auth.router)
 app.include_router(billing.router)
+app.include_router(admin.router)
 app.include_router(settings_routes.router)
 app.include_router(solve.router)
 app.include_router(upload.router)
